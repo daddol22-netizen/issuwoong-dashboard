@@ -1,220 +1,289 @@
 {
   "date": "2026-11-29",
-  "hour": "10",
-  "slot": "2026-11-29_10",
-  "crawled_at": "2026-11-29 10:00:04",
+  "hour": "13",
+  "slot": "2026-11-29_13",
+  "crawled_at": "2026-11-29 13:00:05",
   "total_articles": 394,
   "topics": [
     {
       "rank": 1,
       "keyword": "만원",
-      "count": 15,
-      "representative_title": "200kg 돌덩이 굴린 10대들…피해액만 1000만원",
-      "representative_link": "https://n.news.naver.com/article/030/0003490842?ntype=RANKING",
-      "press": "전자신문",
+      "count": 18,
+      "representative_title": "내년 공시가 올해만큼 오르면…원베일리 보유세 4천544만원",
+      "representative_link": "https://n.news.naver.com/article/374/0000546474?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "현대차 100만원 간다며 70만원에도 안 팔았는데…5억 '몰빵' 고민에 김구라도 한숨",
-          "link": "https://n.news.naver.com/article/277/0005849066?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "내년 공시가 올해만큼 오르면…원베일리 보유세 4천544만원",
+          "link": "https://n.news.naver.com/article/374/0000546474?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유 [숫자 뒤의 진실]",
-          "link": "https://n.news.naver.com/article/022/0004178871?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "한국서 골프 한 번에 23만원, 일본선 6만원…발길 끊긴 진짜 이유",
-          "link": "https://n.news.naver.com/article/022/0004178885?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "한국서 골프 한 번에 23만원, 일본선 6만원…발길 끊긴 진짜 이유",
-          "link": "https://n.news.naver.com/article/022/0004178885?ntype=RANKING",
-          "press": "세계일보"
+          "title": "가죽 대신 '반성 재킷' 입은 젠슨 황&#8943;알고 보니 470만원 디올",
+          "link": "https://n.news.naver.com/article/031/0001079296?ntype=RANKING",
+          "press": "아이뉴스24"
         },
         {
           "title": "\"100만원 간대서 70만원때도 안팔았더니\"…김구라, 64% 급락에 한숨 토한 '이 종목'",
           "link": "https://n.news.naver.com/article/014/0005611062?ntype=RANKING",
           "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "가족사진 촬영 이벤트 당첨이라더니…원본 받으려면 180만원? [소비의 정석]",
+          "link": "https://n.news.naver.com/article/014/0005611073?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "'집 한 채·월 200만원' 은퇴자도 건보료 폭탄?…생활비 지키려면[연금술사]",
+          "link": "https://n.news.naver.com/article/018/0006416918?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "현대차 100만원 간다며 70만원에도 안 팔았는데…5억 '몰빵' 고민에 김구라도 한숨",
-        "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유 [숫자 뒤의 진실]",
-        "한국서 골프 한 번에 23만원, 일본선 6만원…발길 끊긴 진짜 이유",
-        "한국서 골프 한 번에 23만원, 일본선 6만원…발길 끊긴 진짜 이유",
-        "\"100만원 간대서 70만원때도 안팔았더니\"…김구라, 64% 급락에 한숨 토한 '이 종목'"
+        "내년 공시가 올해만큼 오르면…원베일리 보유세 4천544만원",
+        "가죽 대신 '반성 재킷' 입은 젠슨 황&#8943;알고 보니 470만원 디올",
+        "\"100만원 간대서 70만원때도 안팔았더니\"…김구라, 64% 급락에 한숨 토한 '이 종목'",
+        "가족사진 촬영 이벤트 당첨이라더니…원본 받으려면 180만원? [소비의 정석]",
+        "'집 한 채·월 200만원' 은퇴자도 건보료 폭탄?…생활비 지키려면[연금술사]"
       ],
-      "category": "산업/테크"
+      "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "회장",
-      "count": 12,
-      "representative_title": "DL그룹 회장, 질책하다 '논란의 한밤중 수백명 호출'",
-      "representative_link": "https://n.news.naver.com/article/243/0000106422?ntype=RANKING",
-      "press": "이코노미스트",
+      "keyword": "대치동",
+      "count": 18,
+      "representative_title": "서울 대치동 아파트 1층서 불…2명 사망",
+      "representative_link": "https://n.news.naver.com/article/056/0012303255?ntype=RANKING",
+      "press": "KBS",
       "related_articles": [
         {
-          "title": "이해욱 DL그룹 회장, 직원 수백 명 한밤 호출 '물의'",
-          "link": "https://n.news.naver.com/article/214/0001538683?ntype=RANKING",
-          "press": "MBC"
+          "title": "서울 대치동 아파트서 화재 발생…2명 사망·2명 병원 이송",
+          "link": "https://n.news.naver.com/article/079/0004214892?ntype=RANKING",
+          "press": "노컷뉴스"
         },
         {
-          "title": "밤 10시에 \"다시 출근하라\"…회장 질책에 직원 수백 명 호출",
-          "link": "https://n.news.naver.com/article/437/0000522936?ntype=RANKING",
-          "press": "JTBC"
+          "title": "“둘째 아들이 지적 장애”… 대치동 아파트 화재로 70대 부모 사망",
+          "link": "https://n.news.naver.com/article/023/0004012298?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "금요일 오밤중에 직원 400명 ‘소집령’…이해욱 DL회장 ‘갑질 논란’ 또 도마에",
-          "link": "https://n.news.naver.com/article/032/0003485617?ntype=RANKING",
+          "title": "서울 대치동 아파트서 새벽 화재…주민 2명 숨지고 2명 부상",
+          "link": "https://n.news.naver.com/article/032/0003485647?ntype=RANKING",
           "press": "경향신문"
         },
         {
-          "title": "밤 10시 “다 나와”…직원 수백명 호출한 대기업 회장, 누구",
-          "link": "https://n.news.naver.com/article/018/0006416872?ntype=RANKING",
-          "press": "이데일리"
+          "title": "대치동 아파트 1층서 불…70대 노부부 숨지고 아들 2명 이송",
+          "link": "https://n.news.naver.com/article/005/0001887997?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "밤 10시 회사로 직원 400명 호출…DL그룹 회장 또 구설",
-          "link": "https://n.news.naver.com/article/057/0001980259?ntype=RANKING",
-          "press": "MBN"
+          "title": "서울 대치동 아파트 1층서 불…2명 사망",
+          "link": "https://n.news.naver.com/article/056/0012303255?ntype=RANKING",
+          "press": "KBS"
         }
       ],
       "related_titles": [
-        "이해욱 DL그룹 회장, 직원 수백 명 한밤 호출 '물의'",
-        "밤 10시에 \"다시 출근하라\"…회장 질책에 직원 수백 명 호출",
-        "금요일 오밤중에 직원 400명 ‘소집령’…이해욱 DL회장 ‘갑질 논란’ 또 도마에",
-        "밤 10시 “다 나와”…직원 수백명 호출한 대기업 회장, 누구",
-        "밤 10시 회사로 직원 400명 호출…DL그룹 회장 또 구설"
+        "서울 대치동 아파트서 화재 발생…2명 사망·2명 병원 이송",
+        "“둘째 아들이 지적 장애”… 대치동 아파트 화재로 70대 부모 사망",
+        "서울 대치동 아파트서 새벽 화재…주민 2명 숨지고 2명 부상",
+        "대치동 아파트 1층서 불…70대 노부부 숨지고 아들 2명 이송",
+        "서울 대치동 아파트 1층서 불…2명 사망"
       ],
-      "category": "사회/일반"
+      "category": "사건/사고"
     },
     {
       "rank": 3,
       "keyword": "로또",
-      "count": 11,
-      "representative_title": "로또 1252회 당첨번호 조회···'1등 자동은 7명'",
-      "representative_link": "https://n.news.naver.com/article/629/0000556471?ntype=RANKING",
-      "press": "더팩트",
+      "count": 14,
+      "representative_title": "\"로또 3등 됐는데, 왜 안 샀어요?\"…51억 가로채다 결국",
+      "representative_link": "https://n.news.naver.com/article/055/0001406617?ntype=RANKING",
+      "press": "SBS",
       "related_articles": [
         {
-          "title": "로또 1등 35억 ‘잭팟’ 터졌나…강원 횡성 1곳서 수동 2명 당첨",
-          "link": "https://n.news.naver.com/article/011/0004687184?ntype=RANKING",
-          "press": "서울경제"
+          "title": "‘35억 대박’ 터졌나…1252회 로또 1등, 한곳서 수동 2장 나왔다",
+          "link": "https://n.news.naver.com/article/009/0005770354?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
-          "link": "https://n.news.naver.com/article/016/0002729848?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "“로또 3등 당첨 축하합니다…이런, 번호 알려드렸는데 안사셨어요?”",
+          "link": "https://n.news.naver.com/article/009/0005770349?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "'개인정보 유출' 로또 운영사 동행복권, 5억원 과징금 소송 1심 패소",
-          "link": "https://n.news.naver.com/article/654/0000213903?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "“로또 3등 축하해요” 몰래 번호 바꿨다…51억 챙긴 일당 결국",
+          "link": "https://n.news.naver.com/article/025/0003568636?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "강원 횡성 로또 1등 2게임 당첨, 동일인이면 '35억원' 대박…부산 해운대구는 2등 이어 1등 잭팟",
-          "link": "https://n.news.naver.com/article/088/0001042845?ntype=RANKING",
-          "press": "매일신문"
+          "title": "\"3등 축하! 어, 안 샀어요?\"…51억 챙긴 로또 예측 사기단 실형",
+          "link": "https://n.news.naver.com/article/422/0000930961?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "로또 추첨 15시간 전 공개 AI 이미지, 1등 당첨번호 7개 중 3개 적중",
-          "link": "https://n.news.naver.com/article/088/0001042843?ntype=RANKING",
-          "press": "매일신문"
+          "title": "\"로또 당첨될 수 있었는데 왜 안 샀어요\"…51억 뜯은 일당 수법 보니",
+          "link": "https://n.news.naver.com/article/277/0005849149?ntype=RANKING",
+          "press": "아시아경제"
         }
       ],
       "related_titles": [
-        "로또 1등 35억 ‘잭팟’ 터졌나…강원 횡성 1곳서 수동 2명 당첨",
-        "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
-        "'개인정보 유출' 로또 운영사 동행복권, 5억원 과징금 소송 1심 패소",
-        "강원 횡성 로또 1등 2게임 당첨, 동일인이면 '35억원' 대박…부산 해운대구는 2등 이어 1등 잭팟",
-        "로또 추첨 15시간 전 공개 AI 이미지, 1등 당첨번호 7개 중 3개 적중"
-      ],
-      "category": "산업/테크"
-    },
-    {
-      "rank": 4,
-      "keyword": "직원",
-      "count": 10,
-      "representative_title": "회장님 호출에 다시 출근…DL 직원 400명 '한밤 소집' 논란",
-      "representative_link": "https://n.news.naver.com/article/586/0000143233?ntype=RANKING",
-      "press": "시사저널",
-      "related_articles": [
-        {
-          "title": "회장님 호출에 다시 출근…DL 직원 400명 '한밤 소집' 논란",
-          "link": "https://n.news.naver.com/article/586/0000143233?ntype=RANKING",
-          "press": "시사저널"
-        }
-      ],
-      "related_titles": [
-        "회장님 호출에 다시 출근…DL 직원 400명 '한밤 소집' 논란"
+        "‘35억 대박’ 터졌나…1252회 로또 1등, 한곳서 수동 2장 나왔다",
+        "“로또 3등 당첨 축하합니다…이런, 번호 알려드렸는데 안사셨어요?”",
+        "“로또 3등 축하해요” 몰래 번호 바꿨다…51억 챙긴 일당 결국",
+        "\"3등 축하! 어, 안 샀어요?\"…51억 챙긴 로또 예측 사기단 실형",
+        "\"로또 당첨될 수 있었는데 왜 안 샀어요\"…51억 뜯은 일당 수법 보니"
       ],
       "category": "사회/일반"
     },
     {
-      "rank": 5,
-      "keyword": "정부",
-      "count": 9,
-      "representative_title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-      "representative_link": "https://n.news.naver.com/article/422/0000930884?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "rank": 4,
+      "keyword": "아파트",
+      "count": 13,
+      "representative_title": "\"너도 나도 탈서울\"...경기 아파트 매입 '4년 만에 최대'",
+      "representative_link": "https://n.news.naver.com/article/243/0000106438?ntype=RANKING",
+      "press": "이코노미스트",
       "related_articles": [
         {
-          "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-          "link": "https://n.news.naver.com/article/422/0000930884?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "94년생 아이돌, '56억 현금 박치기' 한강뷰 아파트 샀다…어디?[누구집]",
+          "link": "https://n.news.naver.com/article/018/0006416923?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
-          "link": "https://n.news.naver.com/article/082/0001409377?ntype=RANKING",
-          "press": "부산일보"
+          "title": "\"너도 나도 탈서울\"...경기 아파트 매입 '4년 만에 최대'",
+          "link": "https://n.news.naver.com/article/243/0000106438?ntype=RANKING",
+          "press": "이코노미스트"
         },
         {
-          "title": "[속보]유승민 “일개 中대사 도발에 정부 침묵하면 대한민국 우스워져”",
-          "link": "https://n.news.naver.com/article/021/0002836169?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "강금실, 中 특별고문 논란에 첫 해명…\"박근혜 정부 때 무보수 명예직\"",
-          "link": "https://n.news.naver.com/article/448/0000653995?ntype=RANKING",
-          "press": "TV조선"
-        },
-        {
-          "title": "강금실, '친중' '간첩' 프레임'에 반박 \"박근혜 정부 당시 명예직\"",
-          "link": "https://n.news.naver.com/article/006/0000139005?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "주민들 돌 던져 창문 깨고 아들 구했지만…아파트 불로 70대 부부 사망",
+          "link": "https://n.news.naver.com/article/123/0002395044?ntype=RANKING",
+          "press": "조세일보"
         }
       ],
       "related_titles": [
-        "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-        "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
-        "[속보]유승민 “일개 中대사 도발에 정부 침묵하면 대한민국 우스워져”",
-        "강금실, 中 특별고문 논란에 첫 해명…\"박근혜 정부 때 무보수 명예직\"",
-        "강금실, '친중' '간첩' 프레임'에 반박 \"박근혜 정부 당시 명예직\""
+        "94년생 아이돌, '56억 현금 박치기' 한강뷰 아파트 샀다…어디?[누구집]",
+        "\"너도 나도 탈서울\"...경기 아파트 매입 '4년 만에 최대'",
+        "주민들 돌 던져 창문 깨고 아들 구했지만…아파트 불로 70대 부부 사망"
       ],
-      "category": "국제"
+      "category": "사건/사고"
+    },
+    {
+      "rank": 5,
+      "keyword": "서울",
+      "count": 12,
+      "representative_title": "서울 관악구에서 택시가 사람·차량 등 잇따라 충격‥택시기사 심정지",
+      "representative_link": "https://n.news.naver.com/article/214/0001538726?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "서울 관악구에서 택시가 사람·차량 등 잇따라 충격‥택시기사 심정지",
+          "link": "https://n.news.naver.com/article/214/0001538726?ntype=RANKING",
+          "press": "MBC"
+        }
+      ],
+      "related_titles": [
+        "서울 관악구에서 택시가 사람·차량 등 잇따라 충격‥택시기사 심정지"
+      ],
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "삼성전자",
+      "keyword": "주식",
       "count": 5,
-      "representative_title": "\"삼성전자 4만원대로 떨어진다\" 섬뜩한 전망 나왔다",
-      "representative_link": "https://n.news.naver.com/article/243/0000106424?ntype=RANKING",
-      "press": "이코노미스트",
+      "representative_title": "삼전닉스 호황기 주식 판 고액자산가들...강남 3구 주택 샀다",
+      "representative_link": "https://n.news.naver.com/article/437/0000522929?ntype=RANKING",
+      "press": "JTBC",
       "related_articles": [
+        {
+          "title": "주식 고점에 산 친구와 저점에 산 친구, 10년 뒤 차이는[경제적 본능]",
+          "link": "https://n.news.naver.com/article/079/0004214874?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
+          "link": "https://n.news.naver.com/article/052/0002439532?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "삼전닉스 호황기 주식 판 고액자산가들...강남 3구 주택 샀다",
+          "link": "https://n.news.naver.com/article/437/0000522929?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "“주식 안한 사람이 승자” 곳곳에서 곡소리…AI 뉴스 하나에 한국증시 통째로 흔들",
+          "link": "https://n.news.naver.com/article/081/0003704135?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "\"집 대신 주식 사라더니\"…정부 '매도 폭탄'에 中 개미 분노 [차이나 워치]",
+          "link": "https://n.news.naver.com/article/015/0005359385?ntype=RANKING",
+          "press": "한국경제"
+        }
+      ],
+      "related_titles": [
+        "주식 고점에 산 친구와 저점에 산 친구, 10년 뒤 차이는[경제적 본능]",
+        "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
+        "삼전닉스 호황기 주식 판 고액자산가들...강남 3구 주택 샀다",
+        "“주식 안한 사람이 승자” 곳곳에서 곡소리…AI 뉴스 하나에 한국증시 통째로 흔들",
+        "\"집 대신 주식 사라더니\"…정부 '매도 폭탄'에 中 개미 분노 [차이나 워치]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "만원",
+      "count": 5,
+      "representative_title": "1억이 2300만원 됐다...'반등' 바라며 레버리지에 16조 뭉칫돈",
+      "representative_link": "https://n.news.naver.com/article/008/0005447819?ntype=RANKING",
+      "press": "머니투데이",
+      "related_articles": [
+        {
+          "title": "\"100만원 간대서 70만원때도 안팔았더니\"…김구라, 64% 급락에 한숨 토한 '이 종목'",
+          "link": "https://n.news.naver.com/article/014/0005611062?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "1억이 2300만원 됐다...'반등' 바라며 레버리지에 16조 뭉칫돈",
+          "link": "https://n.news.naver.com/article/008/0005447819?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "‘4억 주담대 월 196만→218만원…이젠 200만원도 모자라’ 고정형 금리 10개월새 0.91%p↑[머니뭐니]",
+          "link": "https://n.news.naver.com/article/016/0002729904?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
         {
           "title": "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유 [숫자 뒤의 진실]",
           "link": "https://n.news.naver.com/article/022/0004178871?ntype=RANKING",
           "press": "세계일보"
         },
         {
-          "title": "삼성전자·하이닉스 급락에도 매수 기회?…지금 주목할 투자 신호",
-          "link": "https://n.news.naver.com/article/003/0014350971?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "“삼성전자 14만원·하이닉스 75만원” 피켓 주인공...‘여의도 현인’에 듣는 투자는",
+          "link": "https://n.news.naver.com/article/666/0000134190?ntype=RANKING",
+          "press": "경기일보"
+        }
+      ],
+      "related_titles": [
+        "\"100만원 간대서 70만원때도 안팔았더니\"…김구라, 64% 급락에 한숨 토한 '이 종목'",
+        "1억이 2300만원 됐다...'반등' 바라며 레버리지에 16조 뭉칫돈",
+        "‘4억 주담대 월 196만→218만원…이젠 200만원도 모자라’ 고정형 금리 10개월새 0.91%p↑[머니뭐니]",
+        "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유 [숫자 뒤의 진실]",
+        "“삼성전자 14만원·하이닉스 75만원” 피켓 주인공...‘여의도 현인’에 듣는 투자는"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "삼성전자",
+      "count": 5,
+      "representative_title": "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결",
+      "representative_link": "https://n.news.naver.com/article/293/0000093974?ntype=RANKING",
+      "press": "블로터",
+      "related_articles": [
+        {
+          "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
+          "link": "https://n.news.naver.com/article/028/0002834412?ntype=RANKING",
+          "press": "한겨레"
         },
         {
           "title": "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수도\"",
@@ -227,177 +296,108 @@
           "press": "블로터"
         },
         {
-          "title": "\"삼성전자 4만원대로 떨어진다\" 섬뜩한 전망 나왔다",
-          "link": "https://n.news.naver.com/article/243/0000106424?ntype=RANKING",
-          "press": "이코노미스트"
+          "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
+          "link": "https://n.news.naver.com/article/028/0002834412?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수도\"",
+          "link": "https://n.news.naver.com/article/002/0002468035?ntype=RANKING",
+          "press": "프레시안"
         }
       ],
       "related_titles": [
-        "삼성전자 1000만원어치 샀다가 457만원 됐다…두 배 올라도 본전 못 찾는 이유 [숫자 뒤의 진실]",
-        "삼성전자·하이닉스 급락에도 매수 기회?…지금 주목할 투자 신호",
+        "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
         "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수도\"",
         "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결",
-        "\"삼성전자 4만원대로 떨어진다\" 섬뜩한 전망 나왔다"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "주식",
-      "count": 4,
-      "representative_title": "[단독] 배우자 주식 1억 2천만 원…심사도 신탁도 안 해",
-      "representative_link": "https://n.news.naver.com/article/055/0001406579?ntype=RANKING",
-      "press": "SBS",
-      "related_articles": [
-        {
-          "title": "\"참으려고 했는데 생방송 중 터져\"…이유 공개한 주식 전문가 \"추가 하락 경고 부담 때문에\"",
-          "link": "https://n.news.naver.com/article/277/0005849047?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "[단독] 배우자 주식 1억 2천만 원…심사도 신탁도 안 해",
-          "link": "https://n.news.naver.com/article/055/0001406579?ntype=RANKING",
-          "press": "SBS"
-        },
-        {
-          "title": "삼전닉스 호황기 주식 판 고액자산가들...강남 3구 주택 샀다",
-          "link": "https://n.news.naver.com/article/437/0000522929?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "주식 고점에 산 친구와 저점에 산 친구, 10년 뒤 차이는[경제적 본능]",
-          "link": "https://n.news.naver.com/article/079/0004214874?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "\"참으려고 했는데 생방송 중 터져\"…이유 공개한 주식 전문가 \"추가 하락 경고 부담 때문에\"",
-          "link": "https://n.news.naver.com/article/277/0005849047?ntype=RANKING",
-          "press": "아시아경제"
-        }
-      ],
-      "related_titles": [
-        "\"참으려고 했는데 생방송 중 터져\"…이유 공개한 주식 전문가 \"추가 하락 경고 부담 때문에\"",
-        "[단독] 배우자 주식 1억 2천만 원…심사도 신탁도 안 해",
-        "삼전닉스 호황기 주식 판 고액자산가들...강남 3구 주택 샀다",
-        "주식 고점에 산 친구와 저점에 산 친구, 10년 뒤 차이는[경제적 본능]",
-        "\"참으려고 했는데 생방송 중 터져\"…이유 공개한 주식 전문가 \"추가 하락 경고 부담 때문에\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 4,
-      "representative_title": "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
-      "representative_link": "https://n.news.naver.com/article/031/0001079275?ntype=RANKING",
-      "press": "아이뉴스24",
-      "related_articles": [
-        {
-          "title": "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
-          "link": "https://n.news.naver.com/article/031/0001079275?ntype=RANKING",
-          "press": "아이뉴스24"
-        },
-        {
-          "title": "‘수익률 1위 펀드매니저’였던 김광진도 “투자 잘 안돼”…고수들도 힘겨운 급락장 [내가샀다]",
-          "link": "https://n.news.naver.com/article/081/0003704113?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "“12월만 기다렸다” 호재 즐비한 SK하이닉스…당장 12월 1일부터 신바람 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002729835?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
-          "link": "https://n.news.naver.com/article/031/0001079275?ntype=RANKING",
-          "press": "아이뉴스24"
-        },
-        {
-          "title": "‘수익률 1위 펀드매니저’였던 김광진도 “투자 잘 안돼”…고수들도 힘겨운 급락장 [내가샀다]",
-          "link": "https://n.news.naver.com/article/081/0003704113?ntype=RANKING",
-          "press": "서울신문"
-        }
-      ],
-      "related_titles": [
-        "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
-        "‘수익률 1위 펀드매니저’였던 김광진도 “투자 잘 안돼”…고수들도 힘겨운 급락장 [내가샀다]",
-        "“12월만 기다렸다” 호재 즐비한 SK하이닉스…당장 12월 1일부터 신바람 [투자360]",
-        "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
-        "‘수익률 1위 펀드매니저’였던 김광진도 “투자 잘 안돼”…고수들도 힘겨운 급락장 [내가샀다]"
+        "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
+        "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수도\""
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
       "keyword": "주가",
-      "count": 3,
-      "representative_title": "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-      "representative_link": "https://n.news.naver.com/article/053/0000063422?ntype=RANKING",
-      "press": "주간조선",
+      "count": 4,
+      "representative_title": "\"주가 떨어지면 큰일 난다\"...70년 만에 벌어진 일 '충격'",
+      "representative_link": "https://n.news.naver.com/article/050/0000113903?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-          "link": "https://n.news.naver.com/article/053/0000063422?ntype=RANKING",
-          "press": "주간조선"
+          "title": "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
+          "link": "https://n.news.naver.com/article/031/0001079275?ntype=RANKING",
+          "press": "아이뉴스24"
         },
         {
-          "title": "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-          "link": "https://n.news.naver.com/article/053/0000063422?ntype=RANKING",
-          "press": "주간조선"
+          "title": "주가 저점일 때 ‘41억’ 베팅한 안철수, 5개월 만에 ‘수익률 231.5%’",
+          "link": "https://n.news.naver.com/article/666/0000134162?ntype=RANKING",
+          "press": "경기일보"
         },
         {
-          "title": "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-          "link": "https://n.news.naver.com/article/053/0000063422?ntype=RANKING",
-          "press": "주간조선"
+          "title": "\"주가 떨어지면 큰일 난다\"...70년 만에 벌어진 일 '충격'",
+          "link": "https://n.news.naver.com/article/050/0000113903?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
+          "link": "https://n.news.naver.com/article/031/0001079275?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "주가 저점일 때 ‘41억’ 베팅한 안철수, 5개월 만에 ‘수익률 231.5%’",
+          "link": "https://n.news.naver.com/article/666/0000134162?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-        "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
-        "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억"
+        "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
+        "주가 저점일 때 ‘41억’ 베팅한 안철수, 5개월 만에 ‘수익률 231.5%’",
+        "\"주가 떨어지면 큰일 난다\"...70년 만에 벌어진 일 '충격'",
+        "\"주가 70만원일 때 더 팔았어야\"&#8943;김구라 '현대차' 투자 후회",
+        "주가 저점일 때 ‘41억’ 베팅한 안철수, 5개월 만에 ‘수익률 231.5%’"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "엔비디아",
+      "keyword": "코스피",
       "count": 3,
-      "representative_title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-      "representative_link": "https://n.news.naver.com/article/056/0012303174?ntype=RANKING",
-      "press": "KBS",
+      "representative_title": "‘반토막 코스피’에 촛불든 투자자들…분노의 함성·추모 묵념도",
+      "representative_link": "https://n.news.naver.com/article/082/0001409387?ntype=RANKING",
+      "press": "부산일보",
       "related_articles": [
         {
-          "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-          "link": "https://n.news.naver.com/article/056/0012303174?ntype=RANKING",
-          "press": "KBS"
+          "title": "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+          "link": "https://n.news.naver.com/article/018/0006416968?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "\"중국과 손잡으면 엔비디아 칩 못 산다\"…엔비디아 유통망, 중국 겨냥 '초강수'",
-          "link": "https://n.news.naver.com/article/050/0000113886?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+          "link": "https://n.news.naver.com/article/018/0006416903?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "\"중국과 손잡으면 엔비디아 칩 못 산다\"…엔비디아 유통망, 중국 겨냥 '초강수'",
-          "link": "https://n.news.naver.com/article/050/0000113886?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "‘반토막 코스피’에 촛불든 투자자들…분노의 함성·추모 묵념도",
+          "link": "https://n.news.naver.com/article/082/0001409387?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "중국에 넘어간 엔비디아 칩…돌고 돌아 美 항모전단 겨눈다",
-          "link": "https://n.news.naver.com/article/053/0000063428?ntype=RANKING",
-          "press": "주간조선"
+          "title": "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+          "link": "https://n.news.naver.com/article/018/0006416968?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-          "link": "https://n.news.naver.com/article/056/0012303174?ntype=RANKING",
-          "press": "KBS"
+          "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+          "link": "https://n.news.naver.com/article/018/0006416903?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-        "\"중국과 손잡으면 엔비디아 칩 못 산다\"…엔비디아 유통망, 중국 겨냥 '초강수'",
-        "\"중국과 손잡으면 엔비디아 칩 못 산다\"…엔비디아 유통망, 중국 겨냥 '초강수'",
-        "중국에 넘어간 엔비디아 칩…돌고 돌아 美 항모전단 겨눈다",
-        "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?"
+        "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+        "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+        "‘반토막 코스피’에 촛불든 투자자들…분노의 함성·추모 묵념도",
+        "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+        "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'"
       ],
       "category": "주식/코인"
     }
@@ -473,12 +473,12 @@
       "series_title": "처참한의 몰락",
       "count": 1,
       "representative_title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YT1k2dEZET2NsV2Zwc2luMkZST2dMUFV1ZlR2ZTVjUUhiYVlWYUFpZU54RTJ5bW1pM2dfaS1ULU1GSXN5SUs1cXlvUG9kMXduXzU2ZTBXZ1BTRVdVR3hfcUN4bw?oc=5",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
       "press": "",
       "related_articles": [
         {
           "title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YT1k2dEZET2NsV2Zwc2luMkZST2dMUFV1ZlR2ZTVjUUhiYVlWYUFpZU54RTJ5bW1pM2dfaS1ULU1GSXN5SUs1cXlvUG9kMXduXzU2ZTBXZ1BTRVdVR3hfcUN4bw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
           "press": ""
         }
       ],
@@ -489,6 +489,26 @@
     },
     {
       "rank": 4,
+      "keyword": "유나이티드",
+      "series_title": "유나이티드의 몰락",
+      "count": 1,
+      "representative_title": "'맨체스터 유나이티드의 몰락' 96년 전 강등 재현되나...포체티노 첫 승 실패, 브렌트포드에 0-4 대패",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcTgxYmVCbFlBNXdKTUw3MzlZcHFrTkw4RW5tQ0VsMVdWSDlqUlo1YVVZdkcxcnBRbml2MXF4REdfT2FSb1huWE0wNm9rT2R0Z3NiS1pQMkpjUkJCVXNtUmNkdFNLZmo3Smw4RlJyeVQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "'맨체스터 유나이티드의 몰락' 96년 전 강등 재현되나...포체티노 첫 승 실패, 브렌트포드에 0-4 대패",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcTgxYmVCbFlBNXdKTUw3MzlZcHFrTkw4RW5tQ0VsMVdWSDlqUlo1YVVZdkcxcnBRbml2MXF4REdfT2FSb1huWE0wNm9rT2R0Z3NiS1pQMkpjUkJCVXNtUmNkdFNLZmo3Smw4RlJyeVQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "'맨체스터 유나이티드의 몰락' 96년 전 강등 재현되나...포체티노 첫 승 실패, 브렌트포드에 0-4 대패"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
       "keyword": "황제",
       "series_title": "황제의 몰락",
       "count": 1,
@@ -506,33 +526,13 @@
         "김종대 “몰락한 황제 젠슨 황, 트럼프 등에 업고 괴물 돼 돌아와” [김은지의 뉴스IN]"
       ],
       "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "만점자",
-      "series_title": "만점자의 몰락",
-      "count": 1,
-      "representative_title": "만점자의 몰락이라는 희비극 [한겨레 프리즘]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hMF83ZlBnTFFaSVpDQ0tsUFhLbTExQXI3anhoUURxMUdOYkhNTVV1cDdiR2JNM1lEUHlTNkNjSVY5XzU5YU5IQ3NKd1EwSjkxa2NBOG42WFRjTGNiWERtYV9hS0RoQQ?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "만점자의 몰락이라는 희비극 [한겨레 프리즘]",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hMF83ZlBnTFFaSVpDQ0tsUFhLbTExQXI3anhoUURxMUdOYkhNTVV1cDdiR2JNM1lEUHlTNkNjSVY5XzU5YU5IQ3NKd1EwSjkxa2NBOG42WFRjTGNiWERtYV9hS0RoQQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "만점자의 몰락이라는 희비극 [한겨레 프리즘]"
-      ],
-      "category": "몰락"
     }
   ],
   "budongsan_topics": [
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 8,
+      "count": 7,
       "representative_title": "서울 아파트 언제쯤 하락 전환할까?",
       "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNFo0NnFzb0JYY2hlS1R5QmZHUzV4bko2OEI3STZ5RzBNc3ZCZ3RlMFJhWTctOE9iNDMtSWlvcXAwWkpRSGo3aXZEdmJlaDNpbGY2a0FKR0d6dTg?oc=5",
       "press": "",
