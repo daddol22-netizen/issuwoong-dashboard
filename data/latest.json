@@ -1,201 +1,207 @@
 {
   "date": "2026-11-30",
-  "hour": "13",
-  "slot": "2026-11-30_13",
-  "crawled_at": "2026-11-30 13:00:04",
-  "total_articles": 396,
+  "hour": "16",
+  "slot": "2026-11-30_16",
+  "crawled_at": "2026-11-30 16:00:03",
+  "total_articles": 398,
   "topics": [
     {
       "rank": 1,
-      "keyword": "중학교서",
-      "count": 44,
-      "representative_title": "중학교서 외부인이 흉기 난동...1명 심정지",
-      "representative_link": "https://n.news.naver.com/article/660/0000122502?ntype=RANKING",
-      "press": "kbc광주방송",
+      "keyword": "중학교",
+      "count": 38,
+      "representative_title": "\"이미 벌금형\"…세종 중학교 흉기 난동범 정체 밝혀졌다",
+      "representative_link": "https://n.news.naver.com/article/055/0001406882?ntype=RANKING",
+      "press": "SBS",
       "related_articles": [
         {
-          "title": "세종 한 중학교서 흉기 난동…1명 심정지 등 3명 다쳐",
-          "link": "https://n.news.naver.com/article/003/0014352973?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "\"이미 벌금형\"…세종 중학교 흉기 난동범 정체 밝혀졌다",
+          "link": "https://n.news.naver.com/article/055/0001406882?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "[속보] 세종시 중학교서 흉기 난동 신고...3명 부상",
-          "link": "https://n.news.naver.com/article/052/0002439902?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려…1명 심정지",
-          "link": "https://n.news.naver.com/article/009/0005770758?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "[속보]세종시 중학교서 흉기 난동…1명 심정지",
-          "link": "https://n.news.naver.com/article/032/0003485854?ntype=RANKING",
+          "title": "[속보]스토킹해온 교직원 학교 찾아가 ‘흉기 난동’···세종 중학교 1명 심정지, 가해자는 전 교육청 공무원",
+          "link": "https://n.news.naver.com/article/032/0003485891?ntype=RANKING",
           "press": "경향신문"
         },
         {
-          "title": "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거",
-          "link": "https://n.news.naver.com/article/056/0012303678?ntype=RANKING",
-          "press": "KBS"
+          "title": "[속보]‘스토킹 처벌’ 받자 피해자 근무 중학교 찾아갔다",
+          "link": "https://n.news.naver.com/article/021/0002836529?ntype=RANKING",
+          "press": "문화일보"
+        },
+        {
+          "title": "[속보] ‘세종 중학교’ 흉기 난동자는 전 교육청 공무원…스토킹으로 ‘벌금형’, 피해자 찾아가",
+          "link": "https://n.news.naver.com/article/029/0003061886?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "[속보] 세종 중학교 흉기 난동 피의자는 스토킹 전력 있는 전 교육청 직원",
+          "link": "https://n.news.naver.com/article/009/0005770758?ntype=RANKING",
+          "press": "매일경제"
         }
       ],
       "related_titles": [
-        "세종 한 중학교서 흉기 난동…1명 심정지 등 3명 다쳐",
-        "[속보] 세종시 중학교서 흉기 난동 신고...3명 부상",
-        "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려…1명 심정지",
-        "[속보]세종시 중학교서 흉기 난동…1명 심정지",
-        "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거"
+        "\"이미 벌금형\"…세종 중학교 흉기 난동범 정체 밝혀졌다",
+        "[속보]스토킹해온 교직원 학교 찾아가 ‘흉기 난동’···세종 중학교 1명 심정지, 가해자는 전 교육청 공무원",
+        "[속보]‘스토킹 처벌’ 받자 피해자 근무 중학교 찾아갔다",
+        "[속보] ‘세종 중학교’ 흉기 난동자는 전 교육청 공무원…스토킹으로 ‘벌금형’, 피해자 찾아가",
+        "[속보] 세종 중학교 흉기 난동 피의자는 스토킹 전력 있는 전 교육청 직원"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "흉기",
-      "count": 42,
-      "representative_title": "[속보]세종시 중학교 흉기 난동…1명 심정지",
-      "representative_link": "https://n.news.naver.com/article/021/0002836420?ntype=RANKING",
-      "press": "문화일보",
+      "keyword": "세종",
+      "count": 35,
+      "representative_title": "세종 중학교서 흉기난동…난동범은 ‘스토킹’ 전력 있는 공무원",
+      "representative_link": "https://n.news.naver.com/article/005/0001888224?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
-          "link": "https://n.news.naver.com/article/028/0002834560?ntype=RANKING",
-          "press": "한겨레"
+          "title": "세종 중학교서 흉기난동…난동범은 ‘스토킹’ 전력 있는 공무원",
+          "link": "https://n.news.naver.com/article/005/0001888224?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "세종 한 중학교에 외부인 침입해 흉기 휘둘러…3명 부상",
-          "link": "https://n.news.naver.com/article/056/0012303650?ntype=RANKING",
+          "title": "세종 흉기 사건 피의자, 전 교육청 직원… 스토킹 전력 확인",
+          "link": "https://n.news.naver.com/article/003/0014353333?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "세종 흉기난동 피해 교장 \"외부인 소행 추정...학생 전원 안전귀가\" [현장영상+]",
+          "link": "https://n.news.naver.com/article/052/0002440024?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거",
+          "link": "https://n.news.naver.com/article/056/0012303678?ntype=RANKING",
           "press": "KBS"
         },
         {
-          "title": "세종 중학교에 외부인 침입해 흉기 휘둘러…행정직원 1명 심정지",
-          "link": "https://n.news.naver.com/article/081/0003704386?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "[속보]세종 흉기 난동 피의자 40대 추정…보건교사 심정지 이송",
-          "link": "https://n.news.naver.com/article/277/0005849606?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "[속보]\"세종 한 중학교에서 교직원 다수 흉기 찔려\" 신고",
-          "link": "https://n.news.naver.com/article/277/0005849544?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "세종 중학교서 흉기 난동…40대 공무원 심정지·학생 전원 귀가",
+          "link": "https://n.news.naver.com/article/656/0000193935?ntype=RANKING",
+          "press": "대전일보"
         }
       ],
       "related_titles": [
-        "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
-        "세종 한 중학교에 외부인 침입해 흉기 휘둘러…3명 부상",
-        "세종 중학교에 외부인 침입해 흉기 휘둘러…행정직원 1명 심정지",
-        "[속보]세종 흉기 난동 피의자 40대 추정…보건교사 심정지 이송",
-        "[속보]\"세종 한 중학교에서 교직원 다수 흉기 찔려\" 신고"
+        "세종 중학교서 흉기난동…난동범은 ‘스토킹’ 전력 있는 공무원",
+        "세종 흉기 사건 피의자, 전 교육청 직원… 스토킹 전력 확인",
+        "세종 흉기난동 피해 교장 \"외부인 소행 추정...학생 전원 안전귀가\" [현장영상+]",
+        "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거",
+        "세종 중학교서 흉기 난동…40대 공무원 심정지·학생 전원 귀가"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 3,
-      "keyword": "세종",
-      "count": 39,
-      "representative_title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
-      "representative_link": "https://n.news.naver.com/article/437/0000523070?ntype=RANKING",
-      "press": "JTBC",
+      "keyword": "흉기",
+      "count": 32,
+      "representative_title": "중학교서 외부인이 흉기 난동...1명 심정지",
+      "representative_link": "https://n.news.naver.com/article/660/0000122502?ntype=RANKING",
+      "press": "kbc광주방송",
       "related_articles": [
         {
-          "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
-          "link": "https://n.news.naver.com/article/437/0000523070?ntype=RANKING",
-          "press": "JTBC"
+          "title": "세종시 중학교서 교직원 2명 흉기 피습‥ 40대 교사 심정지",
+          "link": "https://n.news.naver.com/article/214/0001538907?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "[속보] 세종 중학교 흉기난동 피의자 검거…교사 1명 심정지",
-          "link": "https://n.news.naver.com/article/658/0000162626?ntype=RANKING",
-          "press": "국제신문"
+          "title": "[속보] 경찰 \"세종시 중학교서 흉기 찔려 심정지 교직원 의식 회복\"",
+          "link": "https://n.news.naver.com/article/001/0016471665?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "세종시 중학교서 흉기 난동…교직원 1명 심정지·1명 중상",
+          "link": "https://n.news.naver.com/article/056/0012303728?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "중학교서 외부인이 흉기 난동...1명 심정지",
+          "link": "https://n.news.naver.com/article/660/0000122502?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "흉기 난동 30대 '스토킹 파면'...흉기 피습 심정지 교직원 '의식 회복'",
+          "link": "https://n.news.naver.com/article/660/0000122513?ntype=RANKING",
+          "press": "kbc광주방송"
         }
       ],
       "related_titles": [
-        "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
-        "[속보] 세종 중학교 흉기난동 피의자 검거…교사 1명 심정지"
+        "세종시 중학교서 교직원 2명 흉기 피습‥ 40대 교사 심정지",
+        "[속보] 경찰 \"세종시 중학교서 흉기 찔려 심정지 교직원 의식 회복\"",
+        "세종시 중학교서 흉기 난동…교직원 1명 심정지·1명 중상",
+        "중학교서 외부인이 흉기 난동...1명 심정지",
+        "흉기 난동 30대 '스토킹 파면'...흉기 피습 심정지 교직원 '의식 회복'"
       ],
-      "category": "사회/일반"
+      "category": "사건/사고"
     },
     {
       "rank": 4,
-      "keyword": "심정지",
-      "count": 34,
-      "representative_title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+      "keyword": "스토킹",
+      "count": 31,
+      "representative_title": "세종시 교내 칼부림, 1주전 스토킹 파면된 교육청 前직원 소행",
       "representative_link": "https://n.news.naver.com/article/020/0003766153?ntype=RANKING",
       "press": "동아일보",
       "related_articles": [
         {
-          "title": "세종시 중학교 칼부림…교직원 1명 심정지, 피의자 등 2명 중상",
-          "link": "https://n.news.naver.com/article/025/0003568849?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+          "title": "세종시 교내 칼부림, 1주전 스토킹 파면된 교육청 前직원 소행",
           "link": "https://n.news.naver.com/article/020/0003766153?ntype=RANKING",
           "press": "동아일보"
         },
         {
-          "title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
-          "link": "https://n.news.naver.com/article/374/0000546619?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "흉기난동 피의자, 스토킹 피해자 학교 찾아갔다 애먼 직원에 칼부림",
+          "link": "https://n.news.naver.com/article/001/0016471276?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "‘스토킹 파면’ 전 세종교육청 직원, 중학교서 교직원 2명 찔러…행정실 직원 의식 회복",
+          "link": "https://n.news.naver.com/article/023/0004012489?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "세종시 학교 흉기난동 피의자는 전 교육청 공무원…과거 스토킹 전력",
+          "link": "https://n.news.naver.com/article/656/0000193939?ntype=RANKING",
+          "press": "대전일보"
+        },
+        {
+          "title": "‘스토킹 파면’ 교육청 전 직원이 흉기난동…피해자 근무 학교 찾아가",
+          "link": "https://n.news.naver.com/article/028/0002834585?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "세종시 중학교 칼부림…교직원 1명 심정지, 피의자 등 2명 중상",
-        "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
-        "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지"
+        "세종시 교내 칼부림, 1주전 스토킹 파면된 교육청 前직원 소행",
+        "흉기난동 피의자, 스토킹 피해자 학교 찾아갔다 애먼 직원에 칼부림",
+        "‘스토킹 파면’ 전 세종교육청 직원, 중학교서 교직원 2명 찔러…행정실 직원 의식 회복",
+        "세종시 학교 흉기난동 피의자는 전 교육청 공무원…과거 스토킹 전력",
+        "‘스토킹 파면’ 교육청 전 직원이 흉기난동…피해자 근무 학교 찾아가"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "대통령",
-      "count": 19,
-      "representative_title": "이 대통령 \"허위조작보도 정부광고 집행 중단해야\"",
-      "representative_link": "https://n.news.naver.com/article/006/0000139016?ntype=RANKING",
-      "press": "미디어오늘",
+      "keyword": "공무원",
+      "count": 22,
+      "representative_title": "李대통령 기소 성남FC 의혹…공무원·기업 임원은 징역형 구형",
+      "representative_link": "https://n.news.naver.com/article/005/0001888254?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
-          "link": "https://n.news.naver.com/article/057/0001980419?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
-          "link": "https://n.news.naver.com/article/001/0016470361?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범위 밖\"",
-          "link": "https://n.news.naver.com/article/422/0000931174?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "‘李대통령 윤석열 탄핵 반대’, ‘기자들 하이에나 떼’ 발언으로 당원권 정지 2년 중징계 받은 최민희 “민주당에서 정치적 사형선고 받은 상태”",
-          "link": "https://n.news.naver.com/article/087/0001234311?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]",
-          "link": "https://n.news.naver.com/article/586/0000143266?ntype=RANKING",
-          "press": "시사저널"
+          "title": "李대통령 기소 성남FC 의혹…공무원·기업 임원은 징역형 구형",
+          "link": "https://n.news.naver.com/article/005/0001888254?ntype=RANKING",
+          "press": "국민일보"
         }
       ],
       "related_titles": [
-        "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
-        "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
-        "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범위 밖\"",
-        "‘李대통령 윤석열 탄핵 반대’, ‘기자들 하이에나 떼’ 발언으로 당원권 정지 2년 중징계 받은 최민희 “민주당에서 정치적 사형선고 받은 상태”",
-        "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]"
+        "李대통령 기소 성남FC 의혹…공무원·기업 임원은 징역형 구형"
       ],
-      "category": "국제"
+      "category": "정치"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "코스피",
-      "count": 6,
+      "count": 9,
       "representative_title": "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다",
       "representative_link": "https://n.news.naver.com/article/050/0000113936?ntype=RANKING",
       "press": "한경비즈니스",
@@ -206,9 +212,14 @@
           "press": "JTBC"
         },
         {
-          "title": "\"코스피, 전례없는 폭등락…닷컴버블 붕괴보다 변동성 커\"",
-          "link": "https://n.news.naver.com/article/374/0000546570?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
+          "link": "https://n.news.naver.com/article/660/0000122510?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "코스피, 증안펀드 기대에 4%대 급등…장중 매수 사이드카 발동",
+          "link": "https://n.news.naver.com/article/629/0000556814?ntype=RANKING",
+          "press": "더팩트"
         },
         {
           "title": "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
@@ -216,42 +227,63 @@
           "press": "비즈워치"
         },
         {
-          "title": "“코스피 추세 반전은 시기상조”…한국투자증권, 12월 FOMC 주목",
-          "link": "https://n.news.naver.com/article/138/0002250306?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다",
-          "link": "https://n.news.naver.com/article/050/0000113936?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "코스피, 증안펀드 기대감에 5%대 급등…5100선 돌파",
+          "link": "https://n.news.naver.com/article/648/0000053110?ntype=RANKING",
+          "press": "비즈워치"
         }
       ],
       "related_titles": [
         "코스피 116% 폭등 뒤 '급추락'…역대급 붕괴? 블룸버그도 깜짝",
-        "\"코스피, 전례없는 폭등락…닷컴버블 붕괴보다 변동성 커\"",
+        "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
+        "코스피, 증안펀드 기대에 4%대 급등…장중 매수 사이드카 발동",
         "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
-        "“코스피 추세 반전은 시기상조”…한국투자증권, 12월 FOMC 주목",
-        "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다"
+        "코스피, 증안펀드 기대감에 5%대 급등…5100선 돌파"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "삼성전자",
-      "count": 3,
-      "representative_title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
-      "representative_link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
-      "press": "한국경제TV",
+      "keyword": "증안펀드",
+      "count": 6,
+      "representative_title": "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+      "representative_link": "https://n.news.naver.com/article/629/0000556827?ntype=RANKING",
+      "press": "더팩트",
       "related_articles": [
         {
-          "title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
-          "link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+          "link": "https://n.news.naver.com/article/629/0000556827?ntype=RANKING",
+          "press": "더팩트"
         },
         {
-          "title": "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
-          "link": "https://n.news.naver.com/article/293/0000093986?ntype=RANKING",
-          "press": "블로터"
+          "title": "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+          "link": "https://n.news.naver.com/article/629/0000556827?ntype=RANKING",
+          "press": "더팩트"
+        },
+        {
+          "title": "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+          "link": "https://n.news.naver.com/article/629/0000556827?ntype=RANKING",
+          "press": "더팩트"
+        }
+      ],
+      "related_titles": [
+        "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+        "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세",
+        "삼성전자·SK하이닉스, 美 반도체 훈풍·증안펀드 기대감에 동반 강세"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+      "representative_link": "https://n.news.naver.com/article/138/0002250317?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+          "link": "https://n.news.naver.com/article/138/0002250317?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
           "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
@@ -259,53 +291,15 @@
           "press": "디지털데일리"
         },
         {
-          "title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
-          "link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
-          "link": "https://n.news.naver.com/article/293/0000093986?ntype=RANKING",
-          "press": "블로터"
+          "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+          "link": "https://n.news.naver.com/article/138/0002250317?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
-        "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
         "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
-        "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
-        "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "코스닥",
-      "count": 3,
-      "representative_title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-      "representative_link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
-      "press": "비즈워치",
-      "related_articles": [
-        {
-          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
-          "press": "비즈워치"
-        }
-      ],
-      "related_titles": [
-        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계"
+        "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+        "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대"
       ],
       "category": "주식/코인"
     }
@@ -315,11 +309,16 @@
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 4,
+      "count": 5,
       "representative_title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
       "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "[화요초대석] 이재명 정권 몰락의 결정적 분기점",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mR0dTMWYzbEhFdnZPMFFfc0M1bXBXbEQzWEltZHhVajd0Q0xqcDNYbU5ESVFZV19ydkFaVUgtQUItWm5qNkM4Z3lBSHYzUzJscWNfRE5ZVkRDcVJOaEJBOERn?oc=5",
+          "press": ""
+        },
         {
           "title": "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUmxEeEZQYW15ZzRMeHd2OUdSbWdyZHg1b2ROSGxnTVAwWFMtOTVxaFdEMkk4bC10UFNaYlJfMlNVekZWMDFBVHBqb3RVQ0t5Tmt0WmJB?oc=5",
@@ -342,6 +341,7 @@
         }
       ],
       "related_titles": [
+        "[화요초대석] 이재명 정권 몰락의 결정적 분기점",
         "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
         "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
         "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
@@ -417,21 +417,21 @@
     },
     {
       "rank": 5,
-      "keyword": "비극적",
-      "series_title": "비극적의 몰락",
+      "keyword": "스타를",
+      "series_title": "스타를의 몰락",
       "count": 1,
-      "representative_title": "‘자해공갈 전과자’에서 ‘리트 만점자’로…가짜 천재의 비극적 몰락 [정락인의 사건 속으로]",
-      "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TYjZ0ZlFqYjZvTlNOLU4zc2k4ZVVtNkNWVkxkYVpSN3M0QWxxb2ItNWxCMHRZUXJiZXd1bjY2SHFFOUpNcGpTQlpkUGJJUUxxbXdKSkh2dlZKRUtZekF3Ry1IdGpWRkhHMGdpaWx4b9IBc0FVX3lxTE9SblduT2prR0EyNVpXVTR3WnlVN0pzazEwRGw1cmdvalVjZnlnUHFCMEZiMWdDNDJGQm94MmVRUXhlbWlKUTE4TFowYzY0YVIyWDRFNTltNlRSejBuZ2VUZVM4NkVkTzVCTUc3ajdXMTIwUlk?oc=5",
+      "representative_title": "인공지능이 스톱모션 애니메이션의 스타를 몰락시킬까요?",
+      "representative_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclpia0pocy0tVVBpekU4UEFVM3ZSX1o3cGZUQmVKWkJ6amVkTmVvbmJFem9MNnd3T2M5N194eFFyT2FJWVBORVVJQ1NsZi1iMjhKZWJkeXZCaG0tbHV0TFhHT0RNTFAydUFaMU42eHRaN0Zta3RFRGxXVG42cjEybFU1ZnQ2NG5FS0R3Rg?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "‘자해공갈 전과자’에서 ‘리트 만점자’로…가짜 천재의 비극적 몰락 [정락인의 사건 속으로]",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TYjZ0ZlFqYjZvTlNOLU4zc2k4ZVVtNkNWVkxkYVpSN3M0QWxxb2ItNWxCMHRZUXJiZXd1bjY2SHFFOUpNcGpTQlpkUGJJUUxxbXdKSkh2dlZKRUtZekF3Ry1IdGpWRkhHMGdpaWx4b9IBc0FVX3lxTE9SblduT2prR0EyNVpXVTR3WnlVN0pzazEwRGw1cmdvalVjZnlnUHFCMEZiMWdDNDJGQm94MmVRUXhlbWlKUTE4TFowYzY0YVIyWDRFNTltNlRSejBuZ2VUZVM4NkVkTzVCTUc3ajdXMTIwUlk?oc=5",
+          "title": "인공지능이 스톱모션 애니메이션의 스타를 몰락시킬까요?",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclpia0pocy0tVVBpekU4UEFVM3ZSX1o3cGZUQmVKWkJ6amVkTmVvbmJFem9MNnd3T2M5N194eFFyT2FJWVBORVVJQ1NsZi1iMjhKZWJkeXZCaG0tbHV0TFhHT0RNTFAydUFaMU42eHRaN0Zta3RFRGxXVG42cjEybFU1ZnQ2NG5FS0R3Rg?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "‘자해공갈 전과자’에서 ‘리트 만점자’로…가짜 천재의 비극적 몰락 [정락인의 사건 속으로]"
+        "인공지능이 스톱모션 애니메이션의 스타를 몰락시킬까요?"
       ],
       "category": "몰락"
     }
@@ -440,7 +440,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 6,
+      "count": 7,
       "representative_title": "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4d9IBYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4dw?oc=5",
       "press": "",
@@ -456,6 +456,11 @@
           "press": ""
         },
         {
+          "title": "서울 집값 상승 전망 꺾였다... 1년 4개월 만",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0tmNFNjQlp0Tkx3VEJaSDIyZmdmMXl2emN2aERBaGFiYzJUaGxWOUFMLVVwQThvQmNUWkF3R2lEVHAwSnVpWDRkUzFodnNIRWZGMGJXQVd3OXhsbnp1cEFFdVByQkQybGhRbVpvUGFmUzRPWGEyV3pkVzJZN3owZnRTREkwbldm?oc=5",
+          "press": ""
+        },
+        {
           "title": "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTERJbVR5anBqYjJjS2NqeVhaT0FLTlRUQXdBa2dzdnVnZmtodjVhOElYczlmdTQ5VEx4X0F6VlFoOVcwUjdvbGtoQnFKOWdJZ0w1aGxFdXV3SXhvNV9ka1R6TUZkdUhFRjNTaVdqSWgtdw?oc=5",
           "press": ""
@@ -464,19 +469,14 @@
           "title": "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UYlZCaGpGQ25sa3RxMUU4U1ktc2QybzFRaW9FR3VIWjZ0YXBoZHdVMnE4cEQwOG1aTnhvbnpvMXl2YjJnTllNdV9VYkh4ZXV1RFVlbWZQNlp6bXVKNktKVXV2V1JNS3liLU85czViZ9IBb0FVX3lxTE1UYlZCaGpGQ25sa3RxMUU4U1ktc2QybzFRaW9FR3VIWjZ0YXBoZHdVMnE4cEQwOG1aTnhvbnpvMXl2YjJnTllNdV9VYkh4ZXV1RFVlbWZQNlp6bXVKNktKVXV2V1JNS3liLU85czViZw?oc=5",
           "press": ""
-        },
-        {
-          "title": "서울 고가 아파트 3년 10개월 만 최대↓…집값 전망도 하락 우세",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3JxNHhianliTk1NSHNad3gxZ1VSbTlwZG5uOFpBaU14R2U4N3pza1VRN1RQMGo0MjNXaFRfZWpmUGtyaWtLQ0hJWG1ZdF9yeHJITGpCU3hzb3RQanFsNWI2aHJEVUdtbTlnUm5raWZTYUhuQk9scjN6dGYtRmdvNg?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
         "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
+        "서울 집값 상승 전망 꺾였다... 1년 4개월 만",
         "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
-        "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이",
-        "서울 고가 아파트 3년 10개월 만 최대↓…집값 전망도 하락 우세"
+        "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이"
       ],
       "category": "부동산"
     },
