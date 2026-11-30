@@ -1,210 +1,192 @@
 {
   "date": "2026-11-30",
-  "hour": "10",
-  "slot": "2026-11-30_10",
-  "crawled_at": "2026-11-30 10:00:02",
-  "total_articles": 389,
+  "hour": "13",
+  "slot": "2026-11-30_13",
+  "crawled_at": "2026-11-30 13:00:04",
+  "total_articles": 396,
   "topics": [
     {
       "rank": 1,
-      "keyword": "대통령",
-      "count": 27,
-      "representative_title": "이재명 대통령 “집값 폭락 땐 공공 매입 검토”",
-      "representative_link": "https://n.news.naver.com/article/050/0000113913?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "중학교서",
+      "count": 44,
+      "representative_title": "중학교서 외부인이 흉기 난동...1명 심정지",
+      "representative_link": "https://n.news.naver.com/article/660/0000122502?ntype=RANKING",
+      "press": "kbc광주방송",
       "related_articles": [
         {
-          "title": "\"하도 오래 신어서\" 李대통령, 등산화 밑창이 '덜렁'...골프 실력엔 \"백돌이\"",
-          "link": "https://n.news.naver.com/article/215/0001274369?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "세종 한 중학교서 흉기 난동…1명 심정지 등 3명 다쳐",
+          "link": "https://n.news.naver.com/article/003/0014352973?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "李대통령 20년 된 등산화 밑창 ‘뚝’…골프 질문엔 “난 백돌이”",
-          "link": "https://n.news.naver.com/article/666/0000134296?ntype=RANKING",
-          "press": "경기일보"
+          "title": "[속보] 세종시 중학교서 흉기 난동 신고...3명 부상",
+          "link": "https://n.news.naver.com/article/052/0002439902?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "이재명 대통령 '밑창' 떨어진 등산화...20년 된 애착템",
-          "link": "https://n.news.naver.com/article/018/0006417257?ntype=RANKING",
-          "press": "이데일리"
+          "title": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려…1명 심정지",
+          "link": "https://n.news.naver.com/article/009/0005770758?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "이 대통령 \"부동산 과도한 하락 대비해야... 전월세 대책 마련도 지시\"",
-          "link": "https://n.news.naver.com/article/469/0000968475?ntype=RANKING",
-          "press": "한국일보"
+          "title": "[속보]세종시 중학교서 흉기 난동…1명 심정지",
+          "link": "https://n.news.naver.com/article/032/0003485854?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "이 대통령 지지율 36.3%로 하락…증시 급락 원인 [리얼미터]",
-          "link": "https://n.news.naver.com/article/243/0000106455?ntype=RANKING",
-          "press": "이코노미스트"
+          "title": "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거",
+          "link": "https://n.news.naver.com/article/056/0012303678?ntype=RANKING",
+          "press": "KBS"
         }
       ],
       "related_titles": [
-        "\"하도 오래 신어서\" 李대통령, 등산화 밑창이 '덜렁'...골프 실력엔 \"백돌이\"",
-        "李대통령 20년 된 등산화 밑창 ‘뚝’…골프 질문엔 “난 백돌이”",
-        "이재명 대통령 '밑창' 떨어진 등산화...20년 된 애착템",
-        "이 대통령 \"부동산 과도한 하락 대비해야... 전월세 대책 마련도 지시\"",
-        "이 대통령 지지율 36.3%로 하락…증시 급락 원인 [리얼미터]"
+        "세종 한 중학교서 흉기 난동…1명 심정지 등 3명 다쳐",
+        "[속보] 세종시 중학교서 흉기 난동 신고...3명 부상",
+        "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려…1명 심정지",
+        "[속보]세종시 중학교서 흉기 난동…1명 심정지",
+        "세종 한 중학교서 교직원 2명 흉기 피습…피의자 30대 남성 검거"
       ],
-      "category": "경제/투자"
+      "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "만에",
-      "count": 19,
-      "representative_title": "출소 1년 만에 또…남경필 장남 스토킹 혐의 구속",
-      "representative_link": "https://n.news.naver.com/article/422/0000931097?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "keyword": "흉기",
+      "count": 42,
+      "representative_title": "[속보]세종시 중학교 흉기 난동…1명 심정지",
+      "representative_link": "https://n.news.naver.com/article/021/0002836420?ntype=RANKING",
+      "press": "문화일보",
       "related_articles": [
         {
-          "title": "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
-          "link": "https://n.news.naver.com/article/015/0005359679?ntype=RANKING",
-          "press": "한국경제"
+          "title": "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
+          "link": "https://n.news.naver.com/article/028/0002834560?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "당구장 알바하던 숙대 여신, 6년 만에 여제 김가영 꺾었다",
-          "link": "https://n.news.naver.com/article/025/0003568798?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "[2보] 생산 1년 만에 최대폭↓…소비·투자까지 두달만에 트리플 감소",
-          "link": "https://n.news.naver.com/article/001/0016470122?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "민주당, 5년 만에 ‘최저 지지율’ 31.8% 찍었다",
-          "link": "https://n.news.naver.com/article/005/0001888191?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "\"너무 죄송하고 면목 없다\"…'보복운전 의혹' 김영광, 한 달여 만에 복귀",
-          "link": "https://n.news.naver.com/article/014/0005611353?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        }
-      ],
-      "related_titles": [
-        "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
-        "당구장 알바하던 숙대 여신, 6년 만에 여제 김가영 꺾었다",
-        "[2보] 생산 1년 만에 최대폭↓…소비·투자까지 두달만에 트리플 감소",
-        "민주당, 5년 만에 ‘최저 지지율’ 31.8% 찍었다",
-        "\"너무 죄송하고 면목 없다\"…'보복운전 의혹' 김영광, 한 달여 만에 복귀"
-      ],
-      "category": "경제/투자"
-    },
-    {
-      "rank": 3,
-      "keyword": "만원",
-      "count": 15,
-      "representative_title": "1000만원이 50만원 됐다…트럼프 일가 코인의 추락",
-      "representative_link": "https://n.news.naver.com/article/053/0000063445?ntype=RANKING",
-      "press": "주간조선",
-      "related_articles": [
-        {
-          "title": "'12만원→7만원' 뚝뚝 떨어졌다…'캠핑계 에르메스' 무슨 일 [권용훈의 트렌드워치]",
-          "link": "https://n.news.naver.com/article/015/0005359669?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "'12만원→7만원' 뚝뚝 떨어졌다…'캠핑계 에르메스' 무슨 일 [권용훈의 트렌드워치]",
-          "link": "https://n.news.naver.com/article/015/0005359669?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "\"시간당 1000만원\"…일본 성인물 배우 22명, 강남 호텔서 성매매",
-          "link": "https://n.news.naver.com/article/008/0005448014?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "“대야째 퍼주던 생선인데”…10마리 6만원, 무슨 일 있었길래",
-          "link": "https://n.news.naver.com/article/018/0006417267?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "日 성인물 배우들 불러 ‘원정 성매매’…시간당 최대 1000만원 받았다",
-          "link": "https://n.news.naver.com/article/018/0006417199?ntype=RANKING",
-          "press": "이데일리"
-        }
-      ],
-      "related_titles": [
-        "'12만원→7만원' 뚝뚝 떨어졌다…'캠핑계 에르메스' 무슨 일 [권용훈의 트렌드워치]",
-        "'12만원→7만원' 뚝뚝 떨어졌다…'캠핑계 에르메스' 무슨 일 [권용훈의 트렌드워치]",
-        "\"시간당 1000만원\"…일본 성인물 배우 22명, 강남 호텔서 성매매",
-        "“대야째 퍼주던 생선인데”…10마리 6만원, 무슨 일 있었길래",
-        "日 성인물 배우들 불러 ‘원정 성매매’…시간당 최대 1000만원 받았다"
-      ],
-      "category": "연예/문화"
-    },
-    {
-      "rank": 4,
-      "keyword": "지지율",
-      "count": 13,
-      "representative_title": "李지지율, 3주만에 하락 전환 36.3%…여야 10%p 이상 벌어져 [리얼미터]",
-      "representative_link": "https://n.news.naver.com/article/031/0001079406?ntype=RANKING",
-      "press": "아이뉴스24",
-      "related_articles": [
-        {
-          "title": "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주만 하락",
-          "link": "https://n.news.naver.com/article/029/0003061804?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "[속보] 민주당 지지율 와르르…국힘, 尹정부 이후 4년 반만에 민주 10%포인트 이상 앞질러",
-          "link": "https://n.news.naver.com/article/002/0002468099?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "李지지율, 3주만에 하락 전환 36.3%…여야 10%p 이상 벌어져 [리얼미터]",
-          "link": "https://n.news.naver.com/article/031/0001079406?ntype=RANKING",
-          "press": "아이뉴스24"
-        }
-      ],
-      "related_titles": [
-        "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주만 하락",
-        "[속보] 민주당 지지율 와르르…국힘, 尹정부 이후 4년 반만에 민주 10%포인트 이상 앞질러",
-        "李지지율, 3주만에 하락 전환 36.3%…여야 10%p 이상 벌어져 [리얼미터]"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 5,
-      "keyword": "무슨",
-      "count": 11,
-      "representative_title": "아내와 이혼하고 장모와 결혼까지…우크라 남성에 무슨 일이",
-      "representative_link": "https://n.news.naver.com/article/030/0003491085?ntype=RANKING",
-      "press": "전자신문",
-      "related_articles": [
-        {
-          "title": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
-          "link": "https://n.news.naver.com/article/014/0005611086?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "“국민연금 202조 원 증발”…석 달 새 무슨 일이? [잇슈 머니]",
-          "link": "https://n.news.naver.com/article/056/0012303481?ntype=RANKING",
+          "title": "세종 한 중학교에 외부인 침입해 흉기 휘둘러…3명 부상",
+          "link": "https://n.news.naver.com/article/056/0012303650?ntype=RANKING",
           "press": "KBS"
         },
         {
-          "title": "\"더러워서 도저히 못 살겠다\"…오죽하면 출근까지 막는 '이 나라', 무슨 일",
-          "link": "https://n.news.naver.com/article/277/0005849219?ntype=RANKING",
+          "title": "세종 중학교에 외부인 침입해 흉기 휘둘러…행정직원 1명 심정지",
+          "link": "https://n.news.naver.com/article/081/0003704386?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "[속보]세종 흉기 난동 피의자 40대 추정…보건교사 심정지 이송",
+          "link": "https://n.news.naver.com/article/277/0005849606?ntype=RANKING",
           "press": "아시아경제"
         },
         {
-          "title": "차 지붕에 돈가방 얹고 출발…미국 도로에 현금 '우수수', 무슨 일?",
-          "link": "https://n.news.naver.com/article/422/0000931120?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "20살 연상도 모자라 장모와 결혼까지…우크라 남성들에 무슨 일이",
-          "link": "https://n.news.naver.com/article/088/0001043008?ntype=RANKING",
-          "press": "매일신문"
+          "title": "[속보]\"세종 한 중학교에서 교직원 다수 흉기 찔려\" 신고",
+          "link": "https://n.news.naver.com/article/277/0005849544?ntype=RANKING",
+          "press": "아시아경제"
         }
       ],
       "related_titles": [
-        "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
-        "“국민연금 202조 원 증발”…석 달 새 무슨 일이? [잇슈 머니]",
-        "\"더러워서 도저히 못 살겠다\"…오죽하면 출근까지 막는 '이 나라', 무슨 일",
-        "차 지붕에 돈가방 얹고 출발…미국 도로에 현금 '우수수', 무슨 일?",
-        "20살 연상도 모자라 장모와 결혼까지…우크라 남성들에 무슨 일이"
+        "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
+        "세종 한 중학교에 외부인 침입해 흉기 휘둘러…3명 부상",
+        "세종 중학교에 외부인 침입해 흉기 휘둘러…행정직원 1명 심정지",
+        "[속보]세종 흉기 난동 피의자 40대 추정…보건교사 심정지 이송",
+        "[속보]\"세종 한 중학교에서 교직원 다수 흉기 찔려\" 신고"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 3,
+      "keyword": "세종",
+      "count": 39,
+      "representative_title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
+      "representative_link": "https://n.news.naver.com/article/437/0000523070?ntype=RANKING",
+      "press": "JTBC",
+      "related_articles": [
+        {
+          "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
+          "link": "https://n.news.naver.com/article/437/0000523070?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "[속보] 세종 중학교 흉기난동 피의자 검거…교사 1명 심정지",
+          "link": "https://n.news.naver.com/article/658/0000162626?ntype=RANKING",
+          "press": "국제신문"
+        }
+      ],
+      "related_titles": [
+        "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
+        "[속보] 세종 중학교 흉기난동 피의자 검거…교사 1명 심정지"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "심정지",
+      "count": 34,
+      "representative_title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+      "representative_link": "https://n.news.naver.com/article/020/0003766153?ntype=RANKING",
+      "press": "동아일보",
+      "related_articles": [
+        {
+          "title": "세종시 중학교 칼부림…교직원 1명 심정지, 피의자 등 2명 중상",
+          "link": "https://n.news.naver.com/article/025/0003568849?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+          "link": "https://n.news.naver.com/article/020/0003766153?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+          "link": "https://n.news.naver.com/article/374/0000546619?ntype=RANKING",
+          "press": "SBS Biz"
+        }
+      ],
+      "related_titles": [
+        "세종시 중학교 칼부림…교직원 1명 심정지, 피의자 등 2명 중상",
+        "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지",
+        "세종시 중학교에 외부인 침입 칼부림…교직원 1명 심정지"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "대통령",
+      "count": 19,
+      "representative_title": "이 대통령 \"허위조작보도 정부광고 집행 중단해야\"",
+      "representative_link": "https://n.news.naver.com/article/006/0000139016?ntype=RANKING",
+      "press": "미디어오늘",
+      "related_articles": [
+        {
+          "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
+          "link": "https://n.news.naver.com/article/057/0001980419?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
+          "link": "https://n.news.naver.com/article/001/0016470361?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범위 밖\"",
+          "link": "https://n.news.naver.com/article/422/0000931174?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "‘李대통령 윤석열 탄핵 반대’, ‘기자들 하이에나 떼’ 발언으로 당원권 정지 2년 중징계 받은 최민희 “민주당에서 정치적 사형선고 받은 상태”",
+          "link": "https://n.news.naver.com/article/087/0001234311?ntype=RANKING",
+          "press": "강원일보"
+        },
+        {
+          "title": "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]",
+          "link": "https://n.news.naver.com/article/586/0000143266?ntype=RANKING",
+          "press": "시사저널"
+        }
+      ],
+      "related_titles": [
+        "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
+        "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터](종합)",
+        "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범위 밖\"",
+        "‘李대통령 윤석열 탄핵 반대’, ‘기자들 하이에나 떼’ 발언으로 당원권 정지 2년 중징계 받은 최민희 “민주당에서 정치적 사형선고 받은 상태”",
+        "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]"
       ],
       "category": "국제"
     }
@@ -212,44 +194,118 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "투자",
+      "keyword": "코스피",
       "count": 6,
-      "representative_title": "[속보] 10월 생산·소비·투자 2개월 만 '트리플 감소'",
-      "representative_link": "https://n.news.naver.com/article/469/0000968486?ntype=RANKING",
-      "press": "한국일보",
+      "representative_title": "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다",
+      "representative_link": "https://n.news.naver.com/article/050/0000113936?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "[속보] 10월 생산·소비·투자 2개월 만 '트리플 감소'",
-          "link": "https://n.news.naver.com/article/469/0000968486?ntype=RANKING",
-          "press": "한국일보"
+          "title": "코스피 116% 폭등 뒤 '급추락'…역대급 붕괴? 블룸버그도 깜짝",
+          "link": "https://n.news.naver.com/article/437/0000523057?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "10월 산업 생산·소비·투자 두 달 만에 ‘동반 감소’… 반도체 생산 7.4% 줄어",
-          "link": "https://n.news.naver.com/article/366/0001208079?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "[속보] 10월 생산 2.1%↓·소비 4.2%↓·투자 0.9%↓…트리플 감소",
-          "link": "https://n.news.naver.com/article/057/0001980408?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "10월 생산 2.1%·소비 4.2%·투자 0.9% '트리플 감소'",
-          "link": "https://n.news.naver.com/article/374/0000546559?ntype=RANKING",
+          "title": "\"코스피, 전례없는 폭등락…닷컴버블 붕괴보다 변동성 커\"",
+          "link": "https://n.news.naver.com/article/374/0000546570?ntype=RANKING",
           "press": "SBS Biz"
         },
         {
-          "title": "[속보]'생산·소비·투자' 트리플 감소…반도체 생산도 7.4% 줄었다",
-          "link": "https://n.news.naver.com/article/660/0000122487?ntype=RANKING",
-          "press": "kbc광주방송"
+          "title": "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
+          "link": "https://n.news.naver.com/article/648/0000053100?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "“코스피 추세 반전은 시기상조”…한국투자증권, 12월 FOMC 주목",
+          "link": "https://n.news.naver.com/article/138/0002250306?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다",
+          "link": "https://n.news.naver.com/article/050/0000113936?ntype=RANKING",
+          "press": "한경비즈니스"
         }
       ],
       "related_titles": [
-        "[속보] 10월 생산·소비·투자 2개월 만 '트리플 감소'",
-        "10월 산업 생산·소비·투자 두 달 만에 ‘동반 감소’… 반도체 생산 7.4% 줄어",
-        "[속보] 10월 생산 2.1%↓·소비 4.2%↓·투자 0.9%↓…트리플 감소",
-        "10월 생산 2.1%·소비 4.2%·투자 0.9% '트리플 감소'",
-        "[속보]'생산·소비·투자' 트리플 감소…반도체 생산도 7.4% 줄었다"
+        "코스피 116% 폭등 뒤 '급추락'…역대급 붕괴? 블룸버그도 깜짝",
+        "\"코스피, 전례없는 폭등락…닷컴버블 붕괴보다 변동성 커\"",
+        "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
+        "“코스피 추세 반전은 시기상조”…한국투자증권, 12월 FOMC 주목",
+        "코스피 ‘역대급 거품’...외신도 깜짝 놀랐다"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
+      "representative_link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
+      "press": "한국경제TV",
+      "related_articles": [
+        {
+          "title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
+          "link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
+          "link": "https://n.news.naver.com/article/293/0000093986?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+          "link": "https://n.news.naver.com/article/138/0002250317?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
+          "link": "https://n.news.naver.com/article/215/0001274405?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
+          "link": "https://n.news.naver.com/article/293/0000093986?ntype=RANKING",
+          "press": "블로터"
+        }
+      ],
+      "related_titles": [
+        "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
+        "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개",
+        "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+        "삼성전자 로봇 사업 기대감에…코스닥 주도주 바뀌나",
+        "삼성전자, '일하는 로봇' 승부수…CES 2027서 첫 휴머노이드 공개"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "코스닥",
+      "count": 3,
+      "representative_title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+      "representative_link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
+      "press": "비즈워치",
+      "related_articles": [
+        {
+          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+          "link": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING",
+          "press": "비즈워치"
+        }
+      ],
+      "related_titles": [
+        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
+        "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계"
       ],
       "category": "주식/코인"
     }
@@ -270,11 +326,6 @@
           "press": ""
         },
         {
-          "title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
-          "press": ""
-        },
-        {
           "title": "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laHN2bV9yZ25OX1hFWUFsWnJtWDU1STk2LVhVeld0UXRHQndRMGRTX0pRSkxxMnIxeWZUZjRGa1ZGYi1aTXR6Vl9qbEtZTk5ja1lmOXJ5cXNTN2FubkFDekRsMm5TX3ZaUzloNWtCQdIBc0FVX3lxTE5jOEtyM3BpaVJRUWU4anZVVTlORWhqdVRpQXVuaUtmMU80R0gwbnlJcWRpdzIxWk9Rd3VwalN1Y0k3SVUzWjcxV2RUZXRFSGJJSmhKdWdwdlc3ZUFWRmI0UnJnQWV2SWx4bUlXeFZKbVJTSEk?oc=5",
           "press": ""
@@ -283,13 +334,18 @@
           "title": "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kZEpyVllwZ2RvOVlwRmI5bDN5ZFRfYW5ROWFRbnZHWWpfdVc1aDBDdnEzUU1OcVhsM3lXaGJhZC1idjNCRHdyMWlGVUxSY3RzZW5BaQ?oc=5",
           "press": ""
+        },
+        {
+          "title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
         "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
-        "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
         "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
-        "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]"
+        "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
+        "민주당 지지층 이탈, 이재명 정권 몰락 재촉"
       ],
       "category": "몰락"
     },
@@ -321,6 +377,26 @@
     },
     {
       "rank": 3,
+      "keyword": "좌파정권",
+      "series_title": "좌파정권의 몰락",
+      "count": 1,
+      "representative_title": "주택난 해결 못한 스페인 좌파정권 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0k3LW41dnNsVTM3c2ZTc0pnNndBMnNXNDBKc1Z0S28zV1pBOHF5bWdMdHludFM0MDYyaTFQUW1BcGtZLTU2aS15SmNzTDVLMXREZWdDcGhWZ0RYSTMzcWlzYVVma1c1c2Y0eg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "주택난 해결 못한 스페인 좌파정권 몰락",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0k3LW41dnNsVTM3c2ZTc0pnNndBMnNXNDBKc1Z0S28zV1pBOHF5bWdMdHludFM0MDYyaTFQUW1BcGtZLTU2aS15SmNzTDVLMXREZWdDcGhWZ0RYSTMzcWlzYVVma1c1c2Y0eg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "주택난 해결 못한 스페인 좌파정권 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
       "keyword": "여당",
       "series_title": "여당의 몰락",
       "count": 1,
@@ -340,7 +416,7 @@
       "category": "몰락"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "비극적",
       "series_title": "비극적의 몰락",
       "count": 1,
@@ -358,45 +434,30 @@
         "‘자해공갈 전과자’에서 ‘리트 만점자’로…가짜 천재의 비극적 몰락 [정락인의 사건 속으로]"
       ],
       "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
-      "count": 1,
-      "representative_title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락"
-      ],
-      "category": "몰락"
     }
   ],
   "budongsan_topics": [
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 5,
+      "count": 6,
       "representative_title": "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4d9IBYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4dw?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTERJbVR5anBqYjJjS2NqeVhaT0FLTlRUQXdBa2dzdnVnZmtodjVhOElYczlmdTQ5VEx4X0F6VlFoOVcwUjdvbGtoQnFKOWdJZ0w1aGxFdXV3SXhvNV9ka1R6TUZkdUhFRjNTaVdqSWgtdw?oc=5",
+          "title": "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rYnlZdlRJcXhFYnIwXy11SFdUM0xtcF9Nb2dkR1FmbXQ0WmQ0ZnNOUERtNnpBSm9aNmtPUHRKbDNEX1FfYnJhNGplYmFpVjZBSzNYS09B?oc=5",
           "press": ""
         },
         {
           "title": "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4d9IBYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4dw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTERJbVR5anBqYjJjS2NqeVhaT0FLTlRUQXdBa2dzdnVnZmtodjVhOElYczlmdTQ5VEx4X0F6VlFoOVcwUjdvbGtoQnFKOWdJZ0w1aGxFdXV3SXhvNV9ka1R6TUZkdUhFRjNTaVdqSWgtdw?oc=5",
           "press": ""
         },
         {
@@ -408,19 +469,33 @@
           "title": "서울 고가 아파트 3년 10개월 만 최대↓…집값 전망도 하락 우세",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3JxNHhianliTk1NSHNad3gxZ1VSbTlwZG5uOFpBaU14R2U4N3pza1VRN1RQMGo0MjNXaFRfZWpmUGtyaWtLQ0hJWG1ZdF9yeHJITGpCU3hzb3RQanFsNWI2aHJEVUdtbTlnUm5raWZTYUhuQk9scjN6dGYtRmdvNg?oc=5",
           "press": ""
-        },
+        }
+      ],
+      "related_titles": [
+        "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
+        "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
+        "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
+        "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이",
+        "서울 고가 아파트 3년 10개월 만 최대↓…집값 전망도 하락 우세"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "하락장",
+      "count": 2,
+      "representative_title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+      "representative_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
+      "press": "",
+      "related_articles": [
         {
-          "title": "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWGtlNU5OTkxTUkdDS2l2dmVWZmd2dnVsbE5LanJBcmRhZnBMbHRkMG10aktXMHZsX0tQNHB1ZEd6QTAyazRTTUhOcmZTVk5BTzFEOF9zODVQb2oz?oc=5",
+          "title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "[부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라",
-        "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
-        "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이",
-        "서울 고가 아파트 3년 10개월 만 최대↓…집값 전망도 하락 우세",
-        "서울 집값 상승폭 반토막…전세 매물 줄고 분양도 급감"
+        "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’"
       ],
       "category": "부동산"
     }
