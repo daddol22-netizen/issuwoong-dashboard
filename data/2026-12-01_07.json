@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-01",
+  "hour": "07",
+  "slot": "2026-12-01_07",
+  "crawled_at": "2026-12-01 07:00:01",
+  "total_articles": 399,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "탄핵",
+      "count": 27,
+      "representative_title": "‘윤 탄핵 결정문’ 수업 교재 활용 논란",
+      "representative_link": "https://n.news.naver.com/article/082/0001409720?ntype=RANKING",
+      "press": "부산일보",
+      "related_articles": [
+        {
+          "title": "법관대표들 “탄핵 반대”… 與 “조희대 방탄” 野 “용기에 박수”",
+          "link": "https://n.news.naver.com/article/022/0004179362?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "'조희대 탄핵' 강경 비판한 법관대표들…사법부 집단행동 번지나",
+          "link": "https://n.news.naver.com/article/001/0016472460?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "‘윤 탄핵 결정문’ 수업 교재 활용 논란",
+          "link": "https://n.news.naver.com/article/082/0001409720?ntype=RANKING",
+          "press": "부산일보"
+        },
+        {
+          "title": "법관대표들 “재판 흔드는 부당한 탄핵 반대”",
+          "link": "https://n.news.naver.com/article/005/0001888339?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "조희대 탄핵 시도에 판사 모였다…“사법권 흔드는 부당한 탄핵 반대”",
+          "link": "https://n.news.naver.com/article/056/0012304105?ntype=RANKING",
+          "press": "KBS"
+        }
+      ],
+      "related_titles": [
+        "법관대표들 “탄핵 반대”… 與 “조희대 방탄” 野 “용기에 박수”",
+        "'조희대 탄핵' 강경 비판한 법관대표들…사법부 집단행동 번지나",
+        "‘윤 탄핵 결정문’ 수업 교재 활용 논란",
+        "법관대표들 “재판 흔드는 부당한 탄핵 반대”",
+        "조희대 탄핵 시도에 판사 모였다…“사법권 흔드는 부당한 탄핵 반대”"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "징역",
+      "count": 23,
+      "representative_title": "‘헌법재판관 미임명’ 한덕수, 1심서 징역 3년",
+      "representative_link": "https://n.news.naver.com/article/024/0000109996?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "‘제자 성폭행’ 남경주, 징역 1년6개월…법정구속은 면해",
+          "link": "https://n.news.naver.com/article/022/0004179363?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "‘제자 성폭행 혐의’ 남경주 1심 징역 1년 6개월...배심원 만장일치 유죄",
+          "link": "https://n.news.naver.com/article/023/0004012685?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "‘제자 성폭행 혐의’ 남경주, 1심 징역 1년 6개월… 배심원 만장일치",
+          "link": "https://n.news.naver.com/article/366/0001208342?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "‘제자 성폭행 혐의’ 남경주에 징역 5년 구형...7년간 취업 제한까지",
+          "link": "https://n.news.naver.com/article/666/0000134491?ntype=RANKING",
+          "press": "경기일보"
+        },
+        {
+          "title": "국민 배심원 모두 '유죄'…'제자 성폭행' 남경주, 징역 1년 6개월(종합)",
+          "link": "https://n.news.naver.com/article/421/0009318679?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "‘제자 성폭행’ 남경주, 징역 1년6개월…법정구속은 면해",
+        "‘제자 성폭행 혐의’ 남경주 1심 징역 1년 6개월...배심원 만장일치 유죄",
+        "‘제자 성폭행 혐의’ 남경주, 1심 징역 1년 6개월… 배심원 만장일치",
+        "‘제자 성폭행 혐의’ 남경주에 징역 5년 구형...7년간 취업 제한까지",
+        "국민 배심원 모두 '유죄'…'제자 성폭행' 남경주, 징역 1년 6개월(종합)"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 3,
+      "keyword": "제자",
+      "count": 19,
+      "representative_title": "남경주 \"로맨틱 분위기였다\"…피해 제자 \"교수 거절 무서웠다\"",
+      "representative_link": "https://n.news.naver.com/article/003/0014354456?ntype=RANKING",
+      "press": "뉴시스",
+      "related_articles": [
+        {
+          "title": "‘제자 성폭행’ 남경주에 ‘선처’ 탄원서…“곁에서 돕겠다”는 유준상·송승환",
+          "link": "https://n.news.naver.com/article/016/0002730606?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "남경주 \"로맨틱 분위기였다\"…피해 제자 \"교수 거절 무서웠다\"",
+          "link": "https://n.news.naver.com/article/003/0014354456?ntype=RANKING",
+          "press": "뉴시스"
+        }
+      ],
+      "related_titles": [
+        "‘제자 성폭행’ 남경주에 ‘선처’ 탄원서…“곁에서 돕겠다”는 유준상·송승환",
+        "남경주 \"로맨틱 분위기였다\"…피해 제자 \"교수 거절 무서웠다\""
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "조희대",
+      "count": 17,
+      "representative_title": "법관대표회의, 조희대 탄핵에 집단 반발…“재판 독립 뿌리째 흔들어”",
+      "representative_link": "https://n.news.naver.com/article/123/0002395147?ntype=RANKING",
+      "press": "조세일보",
+      "related_articles": [
+        {
+          "title": "법관대표회의, 조희대 탄핵에 집단 반발…“재판 독립 뿌리째 흔들어”",
+          "link": "https://n.news.naver.com/article/123/0002395147?ntype=RANKING",
+          "press": "조세일보"
+        }
+      ],
+      "related_titles": [
+        "법관대표회의, 조희대 탄핵에 집단 반발…“재판 독립 뿌리째 흔들어”"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 5,
+      "keyword": "남경주",
+      "count": 16,
+      "representative_title": "“아내 전화 받고도 성행위 강요” 남경주 피해자 증언 나왔다",
+      "representative_link": "https://n.news.naver.com/article/009/0005770933?ntype=RANKING",
+      "press": "매일경제",
+      "related_articles": [
+        {
+          "title": "“아내 전화 받고도 성행위 강요” 남경주 피해자 증언 나왔다",
+          "link": "https://n.news.naver.com/article/009/0005770933?ntype=RANKING",
+          "press": "매일경제"
+        }
+      ],
+      "related_titles": [
+        "“아내 전화 받고도 성행위 강요” 남경주 피해자 증언 나왔다"
+      ],
+      "category": "사회/일반"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "코스피",
+      "count": 11,
+      "representative_title": "[속보]코스피 출렁이자 '빚투' 급감",
+      "representative_link": "https://n.news.naver.com/article/050/0000113965?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은",
+          "link": "https://n.news.naver.com/article/025/0003569034?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "“4600선이 바닥”…유안타증권, 내년 코스피 최대 9200 전망",
+          "link": "https://n.news.naver.com/article/138/0002250376?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "“외국인 2.9조원 쓸어 담았다”…코스피 6.21% 폭등, 5220선 돌파",
+          "link": "https://n.news.naver.com/article/138/0002250375?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "모건스탠리, 코스피 눈높이 2000p 낮췄다···\"완만한 회복 예상\"",
+          "link": "https://n.news.naver.com/article/014/0005612008?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]",
+          "link": "https://n.news.naver.com/article/011/0004687829?ntype=RANKING",
+          "press": "서울경제"
+        }
+      ],
+      "related_titles": [
+        "코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은",
+        "“4600선이 바닥”…유안타증권, 내년 코스피 최대 9200 전망",
+        "“외국인 2.9조원 쓸어 담았다”…코스피 6.21% 폭등, 5220선 돌파",
+        "모건스탠리, 코스피 눈높이 2000p 낮췄다···\"완만한 회복 예상\"",
+        "모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "외국인",
+      "count": 4,
+      "representative_title": "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+      "representative_link": "https://n.news.naver.com/article/586/0000143328?ntype=RANKING",
+      "press": "시사저널",
+      "related_articles": [
+        {
+          "title": "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+          "link": "https://n.news.naver.com/article/586/0000143328?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+          "link": "https://n.news.naver.com/article/586/0000143328?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+          "link": "https://n.news.naver.com/article/586/0000143328?ntype=RANKING",
+          "press": "시사저널"
+        }
+      ],
+      "related_titles": [
+        "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+        "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+        "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "만에",
+      "count": 3,
+      "representative_title": "레인보우로보틱스 ‘불기둥’...한 달 만에 58% 올랐다 [오늘, 이 종목]",
+      "representative_link": "https://n.news.naver.com/article/024/0000110000?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002730594?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "레인보우로보틱스 ‘불기둥’...한 달 만에 58% 올랐다 [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110000?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002730594?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "레인보우로보틱스 ‘불기둥’...한 달 만에 58% 올랐다 [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110000?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002730594?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
+        "레인보우로보틱스 ‘불기둥’...한 달 만에 58% 올랐다 [오늘, 이 종목]",
+        "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
+        "레인보우로보틱스 ‘불기둥’...한 달 만에 58% 올랐다 [오늘, 이 종목]",
+        "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "급등",
+      "count": 3,
+      "representative_title": "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+      "representative_link": "https://n.news.naver.com/article/052/0002440307?ntype=RANKING",
+      "press": "YTN",
+      "related_articles": [
+        {
+          "title": "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+          "link": "https://n.news.naver.com/article/052/0002440307?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+          "link": "https://n.news.naver.com/article/052/0002440307?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+          "link": "https://n.news.naver.com/article/052/0002440307?ntype=RANKING",
+          "press": "YTN"
+        }
+      ],
+      "related_titles": [
+        "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+        "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+        "증안펀드 기대에 증시 연일 급등...상승세 이어가나"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "정권",
+      "series_title": "정권의 몰락",
+      "count": 5,
+      "representative_title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mR0dTMWYzbEhFdnZPMFFfc0M1bXBXbEQzWEltZHhVajd0Q0xqcDNYbU5ESVFZV19ydkFaVUgtQUItWm5qNkM4Z3lBSHYzUzJscWNfRE5ZVkRDcVJOaEJBOERn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUmxEeEZQYW15ZzRMeHd2OUdSbWdyZHg1b2ROSGxnTVAwWFMtOTVxaFdEMkk4bC10UFNaYlJfMlNVekZWMDFBVHBqb3RVQ0t5Tmt0WmJB?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laHN2bV9yZ25OX1hFWUFsWnJtWDU1STk2LVhVeld0UXRHQndRMGRTX0pRSkxxMnIxeWZUZjRGa1ZGYi1aTXR6Vl9qbEtZTk5ja1lmOXJ5cXNTN2FubkFDekRsMm5TX3ZaUzloNWtCQdIBc0FVX3lxTE5jOEtyM3BpaVJRUWU4anZVVTlORWhqdVRpQXVuaUtmMU80R0gwbnlJcWRpdzIxWk9Rd3VwalN1Y0k3SVUzWjcxV2RUZXRFSGJJSmhKdWdwdlc3ZUFWRmI0UnJnQWV2SWx4bUlXeFZKbVJTSEk?oc=5",
+          "press": ""
+        },
+        {
+          "title": "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kZEpyVllwZ2RvOVlwRmI5bDN5ZFRfYW5ROWFRbnZHWWpfdVc1aDBDdnEzUU1OcVhsM3lXaGJhZC1idjNCRHdyMWlGVUxSY3RzZW5BaQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
+        "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
+        "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
+        "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
+        "민주당 지지층 이탈, 이재명 정권 몰락 재촉"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "좌파",
+      "series_title": "좌파의 몰락",
+      "count": 2,
+      "representative_title": "참사에 무능 민낯 드러나 스페인 좌파의 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5laXFhVGNxWVdXc3F3VWl4bHFOSmg5MHN2VHFLV3V6WUs2UWRqTi1pb3JjQmhpS3FpTU9GNzhFdk1MT2VYVTZvbWJ5bGdZRUdNTzFxX3kyekN0X2pDdVFqWjVhTmc0Z1piajBN0gFvQVVfeXFMTVRJX1IweUxWZ1VPSFAxR0x5ZDk3Z0E2Z2pHOXJyOGhyYXlFVjFPUWc2dEZiY2JQYUNDcWZTLTNZVDRjLUFNLXVCYmtVZkp6VGRjMUpDMjJCVXdMeDFkOTJVNlY4eW9wcndTa2NHQm5N?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "집값 85% 뛰자 민심 돌아섰다…집권 8년만에 좌파 몰락하는 스페인",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PYnNZUmd5M05Ta3NVTzZYam45LWdYdGlQWFRhSTZCNDczQ3k1TF9MYXlpM3oxaXo1blRka2dlZDdmRGlabE9oNFBoS0xaMEVDekE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "참사에 무능 민낯 드러나 스페인 좌파의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5laXFhVGNxWVdXc3F3VWl4bHFOSmg5MHN2VHFLV3V6WUs2UWRqTi1pb3JjQmhpS3FpTU9GNzhFdk1MT2VYVTZvbWJ5bGdZRUdNTzFxX3kyekN0X2pDdVFqWjVhTmc0Z1piajBN0gFvQVVfeXFMTVRJX1IweUxWZ1VPSFAxR0x5ZDk3Z0E2Z2pHOXJyOGhyYXlFVjFPUWc2dEZiY2JQYUNDcWZTLTNZVDRjLUFNLXVCYmtVZkp6VGRjMUpDMjJCVXdMeDFkOTJVNlY4eW9wcndTa2NHQm5N?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "집값 85% 뛰자 민심 돌아섰다…집권 8년만에 좌파 몰락하는 스페인",
+        "참사에 무능 민낯 드러나 스페인 좌파의 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "자주파",
+      "series_title": "자주파의 몰락",
+      "count": 2,
+      "representative_title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzeXl0LWtIZVpUa3M5MHB2ZFpMR19zRk1uVE9BcDdvSXJLNHpNQXVabmdWNVE5N05mQzVvNlZYajZoeVJOM09tallxUFd6Qnozc3EtQXVVQm11WVdIUEVkeUh6Y1pTajByS2w1ZHJucw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
+        "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "8년만에",
+      "series_title": "8년만에의 몰락",
+      "count": 1,
+      "representative_title": "\"집값 잡겠다\" 규제 남발한 좌파 정부, 8년만에 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aY3pTLWoxanR4emlnbjRMQWd3NV9vdGFLdnloTzhUSDl5UDdWWERfMWNMbTZzS3NLbFppSVN5T3NQa0Vtc0g3Q1BkVnpUTDU2U0c1OUsyaTNlb2lTX25YZmFhUG1XdFdaV3NaQjVCeVhyNXljeXUyWEhIemhURFXSAXNBVV95cUxQMVJSem9fc2E3cjhSMnV0OEY0Wm5hVTY0RUhydWRLcEpuQ2Q5cS1ISVVsZG84WFVOalE0cHA3bG5lTWt0bUxlUTQ4MVZma1hwcldFRkJMSDVfVEd5OG5qUU4zU0RXTkdzN0ZTS243ZXFnY05Z?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "\"집값 잡겠다\" 규제 남발한 좌파 정부, 8년만에 몰락",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aY3pTLWoxanR4emlnbjRMQWd3NV9vdGFLdnloTzhUSDl5UDdWWERfMWNMbTZzS3NLbFppSVN5T3NQa0Vtc0g3Q1BkVnpUTDU2U0c1OUsyaTNlb2lTX25YZmFhUG1XdFdaV3NaQjVCeVhyNXljeXUyWEhIemhURFXSAXNBVV95cUxQMVJSem9fc2E3cjhSMnV0OEY0Wm5hVTY0RUhydWRLcEpuQ2Q5cS1ISVVsZG84WFVOalE0cHA3bG5lTWt0bUxlUTQ4MVZma1hwcldFRkJMSDVfVEd5OG5qUU4zU0RXTkdzN0ZTS243ZXFnY05Z?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "\"집값 잡겠다\" 규제 남발한 좌파 정부, 8년만에 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "좌파정권",
+      "series_title": "좌파정권의 몰락",
+      "count": 1,
+      "representative_title": "주택난 해결 못한 스페인 좌파정권 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0k3LW41dnNsVTM3c2ZTc0pnNndBMnNXNDBKc1Z0S28zV1pBOHF5bWdMdHludFM0MDYyaTFQUW1BcGtZLTU2aS15SmNzTDVLMXREZWdDcGhWZ0RYSTMzcWlzYVVma1c1c2Y0eg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "주택난 해결 못한 스페인 좌파정권 몰락",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0k3LW41dnNsVTM3c2ZTc0pnNndBMnNXNDBKc1Z0S28zV1pBOHF5bWdMdHludFM0MDYyaTFQUW1BcGtZLTU2aS15SmNzTDVLMXREZWdDcGhWZ0RYSTMzcWlzYVVma1c1c2Y0eg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "주택난 해결 못한 스페인 좌파정권 몰락"
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 8,
+      "representative_title": "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4d9IBYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4dw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [손품브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GOHJMdTdxWGxMNzQ2Q1VvMHg4ZDcxenZnQ21DOUZXRkIwRGR4SUpRcDRuemp6M0lBQ1Vpdm15VGxCV1NaMGw5XzlucDdZSk11OTFLY1J1ZEk?oc=5",
+          "press": ""
+        },
+        {
+          "title": "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4d9IBYEFVX3lxTE94MlNfTC0xaGdqVTFqWkt4NHpQSXBpQWRmSmEzZE5pTWlvcDc2YUl3NkR4U2VvWGdNYkhhUWlXSmJmLXpjanU3ZENCLWY4Q01SLUdwZEhlbTRXRlZ2eGt4dw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rYnlZdlRJcXhFYnIwXy11SFdUM0xtcF9Nb2dkR1FmbXQ0WmQ0ZnNOUERtNnpBSm9aNmtPUHRKbDNEX1FfYnJhNGplYmFpVjZBSzNYS09B?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 상승 전망 꺾였다... 1년 4개월 만",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0tmNFNjQlp0Tkx3VEJaSDIyZmdmMXl2emN2aERBaGFiYzJUaGxWOUFMLVVwQThvQmNUWkF3R2lEVHAwSnVpWDRkUzFodnNIRWZGMGJXQVd3OXhsbnp1cEFFdVByQkQybGhRbVpvUGFmUzRPWGEyV3pkVzJZN3owZnRTREkwbldm?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UYlZCaGpGQ25sa3RxMUU4U1ktc2QybzFRaW9FR3VIWjZ0YXBoZHdVMnE4cEQwOG1aTnhvbnpvMXl2YjJnTllNdV9VYkh4ZXV1RFVlbWZQNlp6bXVKNktKVXV2V1JNS3liLU85czViZ9IBb0FVX3lxTE1UYlZCaGpGQ25sa3RxMUU4U1ktc2QybzFRaW9FR3VIWjZ0YXBoZHdVMnE4cEQwOG1aTnhvbnpvMXl2YjJnTllNdV9VYkh4ZXV1RFVlbWZQNlp6bXVKNktKVXV2V1JNS3liLU85czViZw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [손품브리핑]",
+        "금리 인상까지…서울 집값 '최장기간 상승' 꺾일까",
+        "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
+        "서울 집값 상승 전망 꺾였다... 1년 4개월 만",
+        "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락 - 머니투데이"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "고가",
+      "count": 3,
+      "representative_title": "[부동산 프리즘] 서울집값 상승세 유지한다지만…강남 고가 아파트 꺾이고 매물은 쌓인다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwdXBQazFIQ1pIRGFjaXRwXzJMaG9uYWo2WkYtSzdQYjFyX0NCRmYwVEdRcWFsN2psMjJaWnUwWUJxSy1uS0hGSnV1a24tMkduRy1tdGxOZWRpRjRfTjM3WHNJSWNzcHdRZVE?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[부동산 프리즘] 서울집값 상승세 유지한다지만…강남 고가 아파트 꺾이고 매물은 쌓인다",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwdXBQazFIQ1pIRGFjaXRwXzJMaG9uYWo2WkYtSzdQYjFyX0NCRmYwVEdRcWFsN2psMjJaWnUwWUJxSy1uS0hGSnV1a24tMkduRy1tdGxOZWRpRjRfTjM3WHNJSWNzcHdRZVE?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[부동산 프리즘] 서울집값 상승세 유지한다지만…강남 고가 아파트 꺾이고 매물은 쌓인다"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "하락장",
+      "count": 2,
+      "representative_title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+      "representative_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’"
+      ],
+      "category": "부동산"
+    }
+  ]
+}
