@@ -1,16 +1,59 @@
 {
   "date": "2026-12-01",
-  "hour": "13",
-  "slot": "2026-12-01_13",
-  "crawled_at": "2026-12-01 13:00:03",
-  "total_articles": 400,
+  "hour": "16",
+  "slot": "2026-12-01_16",
+  "crawled_at": "2026-12-01 16:00:00",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
+      "keyword": "대통령",
+      "count": 27,
+      "representative_title": "‘대통령 등산화’ 라벨 공개 왜?",
+      "representative_link": "https://n.news.naver.com/article/056/0012304587?ntype=RANKING",
+      "press": "KBS",
+      "related_articles": [
+        {
+          "title": "靑 \"대통령 등산화는 2007년 출시 제품\" 신발 라벨사진 공개",
+          "link": "https://n.news.naver.com/article/214/0001539214?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "밑창 떨어진 이 대통령 등산화는 8년 전 제품?…청와대 “2007년 모델” 반박",
+          "link": "https://n.news.naver.com/article/028/0002834771?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "이 대통령, 세종 흉기난동 거론하며 “흉악범 가석방 없는 무기형 추진”",
+          "link": "https://n.news.naver.com/article/028/0002834744?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "靑, 李대통령 등산화 라벨 공개…\"2018년 출시 주장 사실아냐\"",
+          "link": "https://n.news.naver.com/article/001/0016473648?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "청와대 “밑창 떨어진 李대통령 등산화, 2007년 출시 제품 맞다”",
+          "link": "https://n.news.naver.com/article/666/0000134578?ntype=RANKING",
+          "press": "경기일보"
+        }
+      ],
+      "related_titles": [
+        "靑 \"대통령 등산화는 2007년 출시 제품\" 신발 라벨사진 공개",
+        "밑창 떨어진 이 대통령 등산화는 8년 전 제품?…청와대 “2007년 모델” 반박",
+        "이 대통령, 세종 흉기난동 거론하며 “흉악범 가석방 없는 무기형 추진”",
+        "靑, 李대통령 등산화 라벨 공개…\"2018년 출시 주장 사실아냐\"",
+        "청와대 “밑창 떨어진 李대통령 등산화, 2007년 출시 제품 맞다”"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 2,
       "keyword": "세종",
-      "count": 31,
+      "count": 22,
       "representative_title": "세종 중학교서 흉기 난동…40대 교직원 숨져",
-      "representative_link": "https://n.news.naver.com/article/056/0012304435?ntype=RANKING",
+      "representative_link": "https://n.news.naver.com/article/056/0012304544?ntype=RANKING",
       "press": "KBS",
       "related_articles": [
         {
@@ -19,19 +62,19 @@
           "press": "한국경제"
         },
         {
-          "title": "세종 중학교 보건교사, 흉기 난동범 제지하다 중상 입었다",
-          "link": "https://n.news.naver.com/article/001/0016473479?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "세종 중학교서 흉기에 찔린 40대 교직원, 끝내 사망",
+          "link": "https://n.news.naver.com/article/005/0001888450?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "세종 중학교서 흉기 난동…40대 교직원 숨져",
-          "link": "https://n.news.naver.com/article/056/0012304435?ntype=RANKING",
-          "press": "KBS"
+          "title": "“세종 흉기 난동범, 범행 전 3시간 넘게 학교에 숨어 있었다”",
+          "link": "https://n.news.naver.com/article/005/0001888515?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "이 대통령 \"세종 흉기 피습 피해자 명복…흉악범 영구 격리 신속 추진\"",
-          "link": "https://n.news.naver.com/article/437/0000523291?ntype=RANKING",
-          "press": "JTBC"
+          "title": "‘세종 칼부림’ 본 표창원 섬뜩 경고…“스토킹 처벌 이후 더 위험”",
+          "link": "https://n.news.naver.com/article/025/0003569189?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
           "title": "세종 교직원 결국 숨져…교원단체들 \"학교 내 모든 구성원 안전해야\"",
@@ -41,140 +84,133 @@
       ],
       "related_titles": [
         "세종 중학교 피습에 교직원 사망…표창원이 경고한 위험",
-        "세종 중학교 보건교사, 흉기 난동범 제지하다 중상 입었다",
-        "세종 중학교서 흉기 난동…40대 교직원 숨져",
-        "이 대통령 \"세종 흉기 피습 피해자 명복…흉악범 영구 격리 신속 추진\"",
+        "세종 중학교서 흉기에 찔린 40대 교직원, 끝내 사망",
+        "“세종 흉기 난동범, 범행 전 3시간 넘게 학교에 숨어 있었다”",
+        "‘세종 칼부림’ 본 표창원 섬뜩 경고…“스토킹 처벌 이후 더 위험”",
         "세종 교직원 결국 숨져…교원단체들 \"학교 내 모든 구성원 안전해야\""
       ],
       "category": "사건/사고"
     },
     {
-      "rank": 2,
-      "keyword": "중학교",
-      "count": 27,
-      "representative_title": "흉기 피습 세종시 중학교 교직원 끝내 사망",
-      "representative_link": "https://n.news.naver.com/article/001/0016472715?ntype=RANKING",
-      "press": "연합뉴스",
-      "related_articles": [
-        {
-          "title": "[속보] 세종시 중학교 '흉기 피습' 40대 교직원 끝내 사망",
-          "link": "https://n.news.naver.com/article/015/0005360247?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "흉기 피습 세종시 중학교 교직원 끝내 사망",
-          "link": "https://n.news.naver.com/article/001/0016472715?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "[속보]흉기 피습 세종시 중학교 40대 교직원 끝내 숨져… 50대 보건교사도 중상 입고 치료중",
-          "link": "https://n.news.naver.com/article/087/0001234606?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "[속보] ‘세종시 중학교 흉기 피습’ 여성 교직원 끝내 사망",
-          "link": "https://n.news.naver.com/article/029/0003062041?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "'스토커 중학교 흉기난동' 피해 교직원, 끝내 숨져…교육계 \"비통\"",
-          "link": "https://n.news.naver.com/article/002/0002468321?ntype=RANKING",
-          "press": "프레시안"
-        }
-      ],
-      "related_titles": [
-        "[속보] 세종시 중학교 '흉기 피습' 40대 교직원 끝내 사망",
-        "흉기 피습 세종시 중학교 교직원 끝내 사망",
-        "[속보]흉기 피습 세종시 중학교 40대 교직원 끝내 숨져… 50대 보건교사도 중상 입고 치료중",
-        "[속보] ‘세종시 중학교 흉기 피습’ 여성 교직원 끝내 사망",
-        "'스토커 중학교 흉기난동' 피해 교직원, 끝내 숨져…교육계 \"비통\""
-      ],
-      "category": "사건/사고"
-    },
-    {
       "rank": 3,
-      "keyword": "흉기",
-      "count": 26,
-      "representative_title": "흉기 피습 40대 교직원 사망...피의자 진술 거부",
-      "representative_link": "https://n.news.naver.com/article/052/0002440456?ntype=RANKING",
-      "press": "YTN",
+      "keyword": "등산화",
+      "count": 21,
+      "representative_title": "서민 코스프레 논란에…靑 \"20년된 등산화 맞다\"",
+      "representative_link": "https://n.news.naver.com/article/215/0001274559?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "흉기 피습 40대 교직원 사망...피의자 진술 거부",
-          "link": "https://n.news.naver.com/article/052/0002440456?ntype=RANKING",
-          "press": "YTN"
+          "title": "\"李 등산화 '20년 애착템' 거짓\" 주장에…靑,  '캠프라인' 2007년 라벨 공개",
+          "link": "https://n.news.naver.com/article/421/0009319560?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "세종시 중학교서 흉기 피습당한 40대 행정직원 사망",
-          "link": "https://n.news.naver.com/article/022/0004179444?ntype=RANKING",
-          "press": "세계일보"
+          "title": "李 \"20년 된 등산화\" 논란에 靑 라벨 공개…\"2018년 출시 제품 사실 아냐\"",
+          "link": "https://n.news.naver.com/article/277/0005850224?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "“20년 애착템 거짓” 李 밑창 떨어진 등산화 논란에…靑 공개한 사진",
+          "link": "https://n.news.naver.com/article/025/0003569214?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "밑창이 '뚝'...李 '20년 등산화' 논란에 靑 \"2007년 제품 맞다\" 품번 공개",
+          "link": "https://n.news.naver.com/article/008/0005448877?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "서민 코스프레 논란에…靑 \"20년된 등산화 맞다\"",
+          "link": "https://n.news.naver.com/article/215/0001274559?ntype=RANKING",
+          "press": "한국경제TV"
         }
       ],
       "related_titles": [
-        "흉기 피습 40대 교직원 사망...피의자 진술 거부",
-        "세종시 중학교서 흉기 피습당한 40대 행정직원 사망"
+        "\"李 등산화 '20년 애착템' 거짓\" 주장에…靑,  '캠프라인' 2007년 라벨 공개",
+        "李 \"20년 된 등산화\" 논란에 靑 라벨 공개…\"2018년 출시 제품 사실 아냐\"",
+        "“20년 애착템 거짓” 李 밑창 떨어진 등산화 논란에…靑 공개한 사진",
+        "밑창이 '뚝'...李 '20년 등산화' 논란에 靑 \"2007년 제품 맞다\" 품번 공개",
+        "서민 코스프레 논란에…靑 \"20년된 등산화 맞다\""
       ],
-      "category": "사건/사고"
+      "category": "사회/일반"
     },
     {
       "rank": 4,
-      "keyword": "대통령",
-      "count": 24,
-      "representative_title": "[속보] 李대통령 지지율 32%…취임 후 최저치",
-      "representative_link": "https://n.news.naver.com/article/024/0000110010?ntype=RANKING",
-      "press": "매경이코노미",
+      "keyword": "흉기",
+      "count": 20,
+      "representative_title": "‘세종시 중학교 흉기 피습’ 여성 교직원 끝내 사망",
+      "representative_link": "https://n.news.naver.com/article/029/0003062041?ntype=RANKING",
+      "press": "디지털타임스",
       "related_articles": [
         {
-          "title": "李대통령 \"금리조정 불가피…고금리 파장 최소화할 대책 강구\"",
-          "link": "https://n.news.naver.com/article/374/0000546866?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "비명 듣고 뛰쳐나온 보건교사…흉기 피습 동료 구하려다 찔렸다",
+          "link": "https://n.news.naver.com/article/421/0009319880?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "李대통령 \"흉악범 영구격리 '가석방 없는 무기형' 신속 추진\"",
-          "link": "https://n.news.naver.com/article/001/0016473165?ntype=RANKING",
+          "title": "\"접수 먼저 해야\" 안내에 격분…응급실서 흉기 꺼내든 30대",
+          "link": "https://n.news.naver.com/article/008/0005448955?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "세종시교육감 \"중학교 흉기 난동범, 오전 6시30분께 담장 넘어\"",
+          "link": "https://n.news.naver.com/article/001/0016473638?ntype=RANKING",
           "press": "연합뉴스"
         },
         {
-          "title": "[속보] 조작기소특검, 이 대통령 이해충돌 우려에 \"관련 사건 잘살필 것\"",
-          "link": "https://n.news.naver.com/article/057/0001980642?ntype=RANKING",
-          "press": "MBN"
+          "title": "표창원, 세종시 중학교 흉기 난동에 “스토킹, ‘이 시점’에 위험 극대화”... 분석",
+          "link": "https://n.news.naver.com/article/666/0000134547?ntype=RANKING",
+          "press": "경기일보"
         },
         {
-          "title": "이 대통령 \"흉악범 영구 격리 '가석방 없는 무기형' 신속 추진\"",
-          "link": "https://n.news.naver.com/article/055/0001407138?ntype=RANKING",
-          "press": "SBS"
-        },
-        {
-          "title": "[속보]李대통령 취임후 최저 지지 찍었다…1003명에 물은 결과-여론조사공정",
-          "link": "https://n.news.naver.com/article/021/0002836710?ntype=RANKING",
-          "press": "문화일보"
+          "title": "“중학교 흉기 난동범, 새벽 담 넘어 3시간 반 숨어있었다”",
+          "link": "https://n.news.naver.com/article/016/0002731009?ntype=RANKING",
+          "press": "헤럴드경제"
         }
       ],
       "related_titles": [
-        "李대통령 \"금리조정 불가피…고금리 파장 최소화할 대책 강구\"",
-        "李대통령 \"흉악범 영구격리 '가석방 없는 무기형' 신속 추진\"",
-        "[속보] 조작기소특검, 이 대통령 이해충돌 우려에 \"관련 사건 잘살필 것\"",
-        "이 대통령 \"흉악범 영구 격리 '가석방 없는 무기형' 신속 추진\"",
-        "[속보]李대통령 취임후 최저 지지 찍었다…1003명에 물은 결과-여론조사공정"
+        "비명 듣고 뛰쳐나온 보건교사…흉기 피습 동료 구하려다 찔렸다",
+        "\"접수 먼저 해야\" 안내에 격분…응급실서 흉기 꺼내든 30대",
+        "세종시교육감 \"중학교 흉기 난동범, 오전 6시30분께 담장 넘어\"",
+        "표창원, 세종시 중학교 흉기 난동에 “스토킹, ‘이 시점’에 위험 극대화”... 분석",
+        "“중학교 흉기 난동범, 새벽 담 넘어 3시간 반 숨어있었다”"
       ],
-      "category": "정치"
+      "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "끝내",
-      "count": 20,
-      "representative_title": "끝내 눈물 쏟은 걸그룹…5년 활동 끝 ‘마이너스 1억’, 이력서 한 줄은 ‘고졸’",
-      "representative_link": "https://n.news.naver.com/article/081/0003704773?ntype=RANKING",
-      "press": "서울신문",
+      "keyword": "중학교",
+      "count": 19,
+      "representative_title": "세종시 중학교 피습 교직원 끝내 숨져",
+      "representative_link": "https://n.news.naver.com/article/374/0000546922?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "끝내 눈물 쏟은 걸그룹…5년 활동 끝 ‘마이너스 1억’, 이력서 한 줄은 ‘고졸’",
-          "link": "https://n.news.naver.com/article/081/0003704773?ntype=RANKING",
-          "press": "서울신문"
+          "title": "\"항상 친절하셨는데 안타깝네요\"…직원 숨진 중학교 앞 추모 국화",
+          "link": "https://n.news.naver.com/article/001/0016473560?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "[단독]세종시 중학교 흉기살해범, 등교시간 전 상자 들고 학교 옆 배회",
+          "link": "https://n.news.naver.com/article/449/0000369240?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "세종시 중학교 40대 교직원 살해한 30대 전직 교육공무원 구속영장 신청",
+          "link": "https://n.news.naver.com/article/087/0001234647?ntype=RANKING",
+          "press": "강원일보"
+        },
+        {
+          "title": "세종시 중학교 피습 교직원 끝내 숨져",
+          "link": "https://n.news.naver.com/article/374/0000546922?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "끝내 눈물 쏟은 걸그룹…5년 활동 끝 ‘마이너스 1억’, 이력서 한 줄은 ‘고졸’"
+        "\"항상 친절하셨는데 안타깝네요\"…직원 숨진 중학교 앞 추모 국화",
+        "[단독]세종시 중학교 흉기살해범, 등교시간 전 상자 들고 학교 옆 배회",
+        "세종시 중학교 40대 교직원 살해한 30대 전직 교육공무원 구속영장 신청",
+        "세종시 중학교 피습 교직원 끝내 숨져"
       ],
       "category": "사회/일반"
     }
@@ -182,31 +218,74 @@
   "stock_topics": [
     {
       "rank": 1,
+      "keyword": "금리",
+      "count": 4,
+      "representative_title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+      "representative_link": "https://n.news.naver.com/article/023/0004012687?ntype=RANKING",
+      "press": "조선일보",
+      "related_articles": [
+        {
+          "title": "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’",
+          "link": "https://n.news.naver.com/article/005/0001888370?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+          "link": "https://n.news.naver.com/article/023/0004012687?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담은 덜어야\"",
+          "link": "https://n.news.naver.com/article/002/0002468353?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "연준 12월 금리 25bp 올릴 듯… 공격적 인상 필요성 낮아져",
+          "link": "https://n.news.naver.com/article/037/0000039240?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’",
+          "link": "https://n.news.naver.com/article/005/0001888370?ntype=RANKING",
+          "press": "국민일보"
+        }
+      ],
+      "related_titles": [
+        "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’",
+        "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+        "李대통령 \"금리 조정 불가피…국민 생활비 부담은 덜어야\"",
+        "연준 12월 금리 25bp 올릴 듯… 공격적 인상 필요성 낮아져",
+        "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
       "keyword": "코스피",
-      "count": 5,
+      "count": 3,
       "representative_title": "“4600선이 바닥”…유안타증권, 내년 코스피 최대 9200 전망",
       "representative_link": "https://n.news.naver.com/article/138/0002250376?ntype=RANKING",
       "press": "디지털데일리",
       "related_articles": [
-        {
-          "title": "잔인했던 11월 보낸 코스피…\"연말 반등 올까\" 산타랠리 기다리는 개미들",
-          "link": "https://n.news.naver.com/article/215/0001274560?ntype=RANKING",
-          "press": "한국경제TV"
-        },
         {
           "title": "\"팔지 마, 이러다 다 물려\" 코스피 오르기만 기다렸는데…개미들, 100조 '눈치게임'",
           "link": "https://n.news.naver.com/article/277/0005849915?ntype=RANKING",
           "press": "아시아경제"
         },
         {
-          "title": "코스피 저가 매수 대기자금 수십 조?…삼전닉스 배당금 44조 향방에 ‘촉각’",
-          "link": "https://n.news.naver.com/article/009/0005771382?ntype=RANKING",
-          "press": "매일경제"
+          "title": "“코스피 최악 땐 4000까지 하락”…모건스탠리, 내년 증시 전망 대폭 수정",
+          "link": "https://n.news.naver.com/article/138/0002250502?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
           "title": "“4600선이 바닥”…유안타증권, 내년 코스피 최대 9200 전망",
           "link": "https://n.news.naver.com/article/138/0002250376?ntype=RANKING",
           "press": "디지털데일리"
+        },
+        {
+          "title": "\"팔지 마, 이러다 다 물려\" 코스피 오르기만 기다렸는데…개미들, 100조 '눈치게임'",
+          "link": "https://n.news.naver.com/article/277/0005849915?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
           "title": "“코스피 최악 땐 4000까지 하락”…모건스탠리, 내년 증시 전망 대폭 수정",
@@ -215,171 +294,85 @@
         }
       ],
       "related_titles": [
-        "잔인했던 11월 보낸 코스피…\"연말 반등 올까\" 산타랠리 기다리는 개미들",
         "\"팔지 마, 이러다 다 물려\" 코스피 오르기만 기다렸는데…개미들, 100조 '눈치게임'",
-        "코스피 저가 매수 대기자금 수십 조?…삼전닉스 배당금 44조 향방에 ‘촉각’",
+        "“코스피 최악 땐 4000까지 하락”…모건스탠리, 내년 증시 전망 대폭 수정",
         "“4600선이 바닥”…유안타증권, 내년 코스피 최대 9200 전망",
+        "\"팔지 마, 이러다 다 물려\" 코스피 오르기만 기다렸는데…개미들, 100조 '눈치게임'",
         "“코스피 최악 땐 4000까지 하락”…모건스탠리, 내년 증시 전망 대폭 수정"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 2,
-      "keyword": "금리",
-      "count": 4,
-      "representative_title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
-      "representative_link": "https://n.news.naver.com/article/023/0004012687?ntype=RANKING",
-      "press": "조선일보",
-      "related_articles": [
-        {
-          "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
-          "link": "https://n.news.naver.com/article/023/0004012687?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’",
-          "link": "https://n.news.naver.com/article/005/0001888370?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "[속보] 이 대통령 \"금리 조정 불가피...부정적 파장 최소화할 대책 강구\"",
-          "link": "https://n.news.naver.com/article/243/0000106539?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "연준 12월 금리 25bp 올릴 듯… 공격적 인상 필요성 낮아져",
-          "link": "https://n.news.naver.com/article/037/0000039240?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
-          "link": "https://n.news.naver.com/article/023/0004012687?ntype=RANKING",
-          "press": "조선일보"
-        }
-      ],
-      "related_titles": [
-        "한국 경제, 금리 인상보다 무서운 게 오고 있다",
-        "“주식 팔아 집 사려다 계약금 2억 날렸다” 증시 급락·금리 인상 ‘이중고’",
-        "[속보] 이 대통령 \"금리 조정 불가피...부정적 파장 최소화할 대책 강구\"",
-        "연준 12월 금리 25bp 올릴 듯… 공격적 인상 필요성 낮아져",
-        "한국 경제, 금리 인상보다 무서운 게 오고 있다"
-      ],
-      "category": "주식/코인"
-    },
-    {
       "rank": 3,
-      "keyword": "엔비디아",
+      "keyword": "내년",
       "count": 3,
-      "representative_title": "엔비디아, 젠슨 황 美 의회 출석 앞두고 수출 감독 강화",
-      "representative_link": "https://n.news.naver.com/article/293/0000094052?ntype=RANKING",
-      "press": "블로터",
+      "representative_title": "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+      "representative_link": "https://n.news.naver.com/article/421/0009320050?ntype=RANKING",
+      "press": "뉴스1",
       "related_articles": [
         {
-          "title": "젠슨 황은 돌아왔는데… ‘사내 불륜 의혹’ 엔비디아 부사장, 공개 석상서 증발",
-          "link": "https://n.news.naver.com/article/366/0001208466?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+          "link": "https://n.news.naver.com/article/421/0009320050?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "“엔비디아 주식 엄청나게 샀습니다”…기를 쓰고 젠슨황 복귀시킨 트럼프家",
-          "link": "https://n.news.naver.com/article/009/0005771320?ntype=RANKING",
-          "press": "매일경제"
+          "title": "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+          "link": "https://n.news.naver.com/article/421/0009320050?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "엔비디아, 젠슨 황 美 의회 출석 앞두고 수출 감독 강화",
-          "link": "https://n.news.naver.com/article/293/0000094052?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "젠슨 황은 돌아왔는데… ‘사내 불륜 의혹’ 엔비디아 부사장, 공개 석상서 증발",
-          "link": "https://n.news.naver.com/article/366/0001208466?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "“엔비디아 주식 엄청나게 샀습니다”…기를 쓰고 젠슨황 복귀시킨 트럼프家",
-          "link": "https://n.news.naver.com/article/009/0005771320?ntype=RANKING",
-          "press": "매일경제"
+          "title": "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+          "link": "https://n.news.naver.com/article/421/0009320050?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "젠슨 황은 돌아왔는데… ‘사내 불륜 의혹’ 엔비디아 부사장, 공개 석상서 증발",
-        "“엔비디아 주식 엄청나게 샀습니다”…기를 쓰고 젠슨황 복귀시킨 트럼프家",
-        "엔비디아, 젠슨 황 美 의회 출석 앞두고 수출 감독 강화",
-        "젠슨 황은 돌아왔는데… ‘사내 불륜 의혹’ 엔비디아 부사장, 공개 석상서 증발",
-        "“엔비디아 주식 엄청나게 샀습니다”…기를 쓰고 젠슨황 복귀시킨 트럼프家"
+        "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+        "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질",
+        "\"내년 팔면 양도세 8200만원 덜 낼 수도\"…집주인 매도 시점 저울질"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "비트코인",
+      "keyword": "만원",
       "count": 3,
-      "representative_title": "비트코인 한달 새 24% 폭락…시가총액 465조원 증발",
-      "representative_link": "https://n.news.naver.com/article/654/0000214396?ntype=RANKING",
-      "press": "강원도민일보",
+      "representative_title": "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+      "representative_link": "https://n.news.naver.com/article/009/0005771481?ntype=RANKING",
+      "press": "매일경제",
       "related_articles": [
         {
-          "title": "비트코인, 11월 24% 급락...4년여 만에 최악의 달",
-          "link": "https://n.news.naver.com/article/052/0002440438?ntype=RANKING",
-          "press": "YTN"
+          "title": "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+          "link": "https://n.news.naver.com/article/009/0005771481?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "트럼프 미디어, 비트코인 팔아 빚 1조 갚아…트럼프家 코인 69%↓",
-          "link": "https://n.news.naver.com/article/008/0005448815?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "경쟁률 200대 1 ‘산타알바’ 돌아왔다…“선물 배달하면 하루 10만원”",
+          "link": "https://n.news.naver.com/article/662/0000109668?ntype=RANKING",
+          "press": "농민신문"
         },
         {
-          "title": "비트코인 한달 새 24% 폭락…시가총액 465조원 증발",
-          "link": "https://n.news.naver.com/article/654/0000214396?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+          "link": "https://n.news.naver.com/article/009/0005771481?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "비트코인, 11월 24% 급락...4년여 만에 최악의 달",
-          "link": "https://n.news.naver.com/article/052/0002440438?ntype=RANKING",
-          "press": "YTN"
+          "title": "경쟁률 200대 1 ‘산타알바’ 돌아왔다…“선물 배달하면 하루 10만원”",
+          "link": "https://n.news.naver.com/article/662/0000109668?ntype=RANKING",
+          "press": "농민신문"
         },
         {
-          "title": "트럼프 미디어, 비트코인 팔아 빚 1조 갚아…트럼프家 코인 69%↓",
-          "link": "https://n.news.naver.com/article/008/0005448815?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+          "link": "https://n.news.naver.com/article/009/0005771481?ntype=RANKING",
+          "press": "매일경제"
         }
       ],
       "related_titles": [
-        "비트코인, 11월 24% 급락...4년여 만에 최악의 달",
-        "트럼프 미디어, 비트코인 팔아 빚 1조 갚아…트럼프家 코인 69%↓",
-        "비트코인 한달 새 24% 폭락…시가총액 465조원 증발",
-        "비트코인, 11월 24% 급락...4년여 만에 최악의 달",
-        "트럼프 미디어, 비트코인 팔아 빚 1조 갚아…트럼프家 코인 69%↓"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "개미들",
-      "count": 3,
-      "representative_title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-      "representative_link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        }
-      ],
-      "related_titles": [
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식"
+        "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+        "경쟁률 200대 1 ‘산타알바’ 돌아왔다…“선물 배달하면 하루 10만원”",
+        "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+        "경쟁률 200대 1 ‘산타알바’ 돌아왔다…“선물 배달하면 하루 10만원”",
+        "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”"
       ],
       "category": "주식/코인"
     }
@@ -389,7 +382,7 @@
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 5,
+      "count": 4,
       "representative_title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
       "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
       "press": "",
@@ -397,11 +390,6 @@
         {
           "title": "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mR0dTMWYzbEhFdnZPMFFfc0M1bXBXbEQzWEltZHhVajd0Q0xqcDNYbU5ESVFZV19ydkFaVUgtQUItWm5qNkM4Z3lBSHYzUzJscWNfRE5ZVkRDcVJOaEJBOERn?oc=5",
-          "press": ""
-        },
-        {
-          "title": "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUmxEeEZQYW15ZzRMeHd2OUdSbWdyZHg1b2ROSGxnTVAwWFMtOTVxaFdEMkk4bC10UFNaYlJfMlNVekZWMDFBVHBqb3RVQ0t5Tmt0WmJB?oc=5",
           "press": ""
         },
         {
@@ -422,7 +410,6 @@
       ],
       "related_titles": [
         "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
-        "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
         "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
         "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
         "민주당 지지층 이탈, 이재명 정권 몰락 재촉"
@@ -431,6 +418,32 @@
     },
     {
       "rank": 2,
+      "keyword": "중도좌파",
+      "series_title": "중도좌파의 몰락",
+      "count": 2,
+      "representative_title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
+          "press": ""
+        },
+        {
+          "title": "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bWN6RGpDSXJvS1dlQWFnd2UwWUVJbFN3OHY3QUFpTFJIV195OTJBdlcyb0RLdmVKbENtRngwM3J6aWpHMEEzRHdjdW1EeWxKM0ozczZ1LUt5ODRQb19xR2dURThHR09IdUVv0gFvQVVfeXFMTXhJbVlnYUc1aUh5bWVYLTN4NUJsWUJqM0QzVW5PSzNlZWJ3YmhtQ2ZmWVYxOTVGVW1IMjE5NDNZcU9Ick9MOWlkc1dMdW5OTk5oWVR2V3dqSlEwRXNWdHZHZFJ1ankwLU02NVpYWlln?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
+        "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
       "keyword": "좌파",
       "series_title": "좌파의 몰락",
       "count": 2,
@@ -456,7 +469,7 @@
       "category": "몰락"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "자주파",
       "series_title": "자주파의 몰락",
       "count": 2,
@@ -478,26 +491,6 @@
       "related_titles": [
         "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
         "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
-      "keyword": "중도좌파",
-      "series_title": "중도좌파의 몰락",
-      "count": 1,
-      "representative_title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기"
       ],
       "category": "몰락"
     },
