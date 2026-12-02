@@ -1,95 +1,106 @@
 {
   "date": "2026-12-02",
-  "hour": "13",
-  "slot": "2026-12-02_13",
-  "crawled_at": "2026-12-02 13:00:02",
-  "total_articles": 405,
+  "hour": "16",
+  "slot": "2026-12-02_16",
+  "crawled_at": "2026-12-02 16:00:03",
+  "total_articles": 408,
   "topics": [
     {
       "rank": 1,
       "keyword": "버핏",
-      "count": 33,
-      "representative_title": "버핏 재산 211조 추산…99% 기부하기로",
-      "representative_link": "https://n.news.naver.com/article/374/0000547141?ntype=RANKING",
-      "press": "SBS Biz",
+      "count": 24,
+      "representative_title": "투자의 전설 워런 버핏 사망… 향년 96세",
+      "representative_link": "https://n.news.naver.com/article/366/0001208724?ntype=RANKING",
+      "press": "조선비즈",
       "related_articles": [
         {
-          "title": "버핏 재산 211조 추산…99% 기부하기로 생전에 약속",
-          "link": "https://n.news.naver.com/article/001/0016475648?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "‘수익률 610만%’ 워런 버핏 별세…“시간이 내게는 관대했다”",
+          "link": "https://n.news.naver.com/article/005/0001888722?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "워런 버핏 별세…4천만원 집 평생 안 떠난 ‘가치투자 전설’",
-          "link": "https://n.news.naver.com/article/028/0002834942?ntype=RANKING",
-          "press": "한겨레"
+          "title": "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?",
+          "link": "https://n.news.naver.com/article/023/0004012974?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "‘투자의 신’ 워런 버핏 하늘로 돌아가다, 96세",
+          "link": "https://n.news.naver.com/article/023/0004012940?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "투자의 전설 워런 버핏 사망… 향년 96세",
+          "link": "https://n.news.naver.com/article/366/0001208724?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
           "title": "\"한국은 성공할 수밖에 없는 나라\"…韓 기업 가치 알아본 워런 버핏",
           "link": "https://n.news.naver.com/article/277/0005850688?ntype=RANKING",
           "press": "아시아경제"
-        },
-        {
-          "title": "버크셔 CEO “버핏 명예회장 마지막 메시지는 ‘친절’…평화롭게 세상 떠나” [추도사 전문]",
-          "link": "https://n.news.naver.com/article/022/0004179766?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "“많은 돈은 자식 망친다” 재산 99% 기부…워런 버핏 별세",
-          "link": "https://n.news.naver.com/article/025/0003569463?ntype=RANKING",
-          "press": "중앙일보"
         }
       ],
       "related_titles": [
-        "버핏 재산 211조 추산…99% 기부하기로 생전에 약속",
-        "워런 버핏 별세…4천만원 집 평생 안 떠난 ‘가치투자 전설’",
-        "\"한국은 성공할 수밖에 없는 나라\"…韓 기업 가치 알아본 워런 버핏",
-        "버크셔 CEO “버핏 명예회장 마지막 메시지는 ‘친절’…평화롭게 세상 떠나” [추도사 전문]",
-        "“많은 돈은 자식 망친다” 재산 99% 기부…워런 버핏 별세"
+        "‘수익률 610만%’ 워런 버핏 별세…“시간이 내게는 관대했다”",
+        "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?",
+        "‘투자의 신’ 워런 버핏 하늘로 돌아가다, 96세",
+        "투자의 전설 워런 버핏 사망… 향년 96세",
+        "\"한국은 성공할 수밖에 없는 나라\"…韓 기업 가치 알아본 워런 버핏"
       ],
       "category": "경제/투자"
     },
     {
       "rank": 2,
       "keyword": "워런",
-      "count": 26,
-      "representative_title": "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-      "representative_link": "https://n.news.naver.com/article/215/0001274688?ntype=RANKING",
-      "press": "한국경제TV",
+      "count": 20,
+      "representative_title": "번 돈 99% 사회에 돌려준다…워런 버핏이 남긴 ‘나눔의 유산’",
+      "representative_link": "https://n.news.naver.com/article/666/0000134749?ntype=RANKING",
+      "press": "경기일보",
       "related_articles": [
-        {
-          "title": "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-          "link": "https://n.news.naver.com/article/215/0001274688?ntype=RANKING",
-          "press": "한국경제TV"
-        },
         {
           "title": "\"아내에 남긴 유언장 보니\"…故워런 버핏이 콕집은 투자법, 90%는 '여기'에",
           "link": "https://n.news.naver.com/article/088/0001043541?ntype=RANKING",
           "press": "매일신문"
+        },
+        {
+          "title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+          "link": "https://n.news.naver.com/article/421/0009321627?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "번 돈 99% 사회에 돌려준다…워런 버핏이 남긴 ‘나눔의 유산’",
+          "link": "https://n.news.naver.com/article/666/0000134749?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-        "\"아내에 남긴 유언장 보니\"…故워런 버핏이 콕집은 투자법, 90%는 '여기'에"
+        "\"아내에 남긴 유언장 보니\"…故워런 버핏이 콕집은 투자법, 90%는 '여기'에",
+        "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+        "번 돈 99% 사회에 돌려준다…워런 버핏이 남긴 ‘나눔의 유산’"
       ],
       "category": "경제/투자"
     },
     {
       "rank": 3,
       "keyword": "대통령",
-      "count": 23,
-      "representative_title": "호남도 돌아섰나…李대통령 지지율 취임후 최저",
-      "representative_link": "https://n.news.naver.com/article/448/0000654713?ntype=RANKING",
-      "press": "TV조선",
+      "count": 16,
+      "representative_title": "李대통령 \"권력 잃으면서 극단적 광인 행태\"...유시민 겨냥?",
+      "representative_link": "https://n.news.naver.com/article/002/0002468572?ntype=RANKING",
+      "press": "프레시안",
       "related_articles": [
         {
-          "title": "李대통령 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"",
-          "link": "https://n.news.naver.com/article/001/0016475602?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "유시민 겨냥?···이 대통령 “권력 잃고 극단적 광인 행태, 안타까워”",
+          "link": "https://n.news.naver.com/article/032/0003486422?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "유시민 ‘동물농장’ 비판 하루 만에…李대통령 ‘절대반지·완장’ 꺼냈다",
-          "link": "https://n.news.naver.com/article/018/0006418754?ntype=RANKING",
-          "press": "이데일리"
+          "title": "이 대통령 \"'집값 띄우기' 과태료 3천만원, 너무 약해…제재 강화 어떨까\"",
+          "link": "https://n.news.naver.com/article/003/0014358858?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "'등산화 밑창' 연출 논란에‥이 대통령 \"왜 그런 거짓말 퍼트리나\"",
+          "link": "https://n.news.naver.com/article/214/0001539370?ntype=RANKING",
+          "press": "MBC"
         },
         {
           "title": "유시민 직격 이튿날…이 대통령 “권력 잃으며 자신까지 잃고 해악, 안타까워”",
@@ -97,29 +108,24 @@
           "press": "한겨레"
         },
         {
-          "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
-          "link": "https://n.news.naver.com/article/437/0000523506?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "유시민 \"尹 닮아가\" 직격 이튿날…이 대통령 \"권력 얻거나 잃고 극단적 광인 행태\"",
-          "link": "https://n.news.naver.com/article/082/0001409976?ntype=RANKING",
-          "press": "부산일보"
+          "title": "국힘 “권력 얻거나 잃을 때 광인… 李 대통령 자서전 대목인 줄”",
+          "link": "https://n.news.naver.com/article/022/0004179842?ntype=RANKING",
+          "press": "세계일보"
         }
       ],
       "related_titles": [
-        "李대통령 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"",
-        "유시민 ‘동물농장’ 비판 하루 만에…李대통령 ‘절대반지·완장’ 꺼냈다",
+        "유시민 겨냥?···이 대통령 “권력 잃고 극단적 광인 행태, 안타까워”",
+        "이 대통령 \"'집값 띄우기' 과태료 3천만원, 너무 약해…제재 강화 어떨까\"",
+        "'등산화 밑창' 연출 논란에‥이 대통령 \"왜 그런 거짓말 퍼트리나\"",
         "유시민 직격 이튿날…이 대통령 “권력 잃으며 자신까지 잃고 해악, 안타까워”",
-        "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
-        "유시민 \"尹 닮아가\" 직격 이튿날…이 대통령 \"권력 얻거나 잃고 극단적 광인 행태\""
+        "국힘 “권력 얻거나 잃을 때 광인… 李 대통령 자서전 대목인 줄”"
       ],
       "category": "정치"
     },
     {
       "rank": 4,
       "keyword": "별세",
-      "count": 20,
+      "count": 14,
       "representative_title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
       "representative_link": "https://n.news.naver.com/article/662/0000109783?ntype=RANKING",
       "press": "농민신문",
@@ -128,59 +134,53 @@
           "title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
           "link": "https://n.news.naver.com/article/662/0000109783?ntype=RANKING",
           "press": "농민신문"
-        },
-        {
-          "title": "6·25전쟁 참전했던 '배트맨 집사'…명배우 마이클 케인 93세로 별세",
-          "link": "https://n.news.naver.com/article/053/0000063513?ntype=RANKING",
-          "press": "주간조선"
         }
       ],
       "related_titles": [
-        "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
-        "6·25전쟁 참전했던 '배트맨 집사'…명배우 마이클 케인 93세로 별세"
+        "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세"
       ],
       "category": "국제"
     },
     {
       "rank": 5,
-      "keyword": "유시민",
-      "count": 18,
-      "representative_title": "李, 유시민 겨냥 \"권력 얻거나 잃을 때 광인 행태\"",
-      "representative_link": "https://n.news.naver.com/article/031/0001080339?ntype=RANKING",
-      "press": "아이뉴스24",
+      "keyword": "여성",
+      "count": 14,
+      "representative_title": "또 흉기 참극…대전서 30대 남성, 여성 살해",
+      "representative_link": "https://n.news.naver.com/article/057/0001980745?ntype=RANKING",
+      "press": "MBN",
       "related_articles": [
         {
-          "title": "李 “권력 얻거나 잃을때 광인 행태”…유시민 비판 다음날 올린 글",
-          "link": "https://n.news.naver.com/article/025/0003569487?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "\"키 작은 여성 노렸다\"…日 여대생 지하철 살해 中 유학생 진술 '분노'",
+          "link": "https://n.news.naver.com/article/003/0014358144?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "유시민 '권력 중독' 비판 이튿날…李 \"권력 잃었을 때 극단적 광인 행태\"",
-          "link": "https://n.news.naver.com/article/586/0000143448?ntype=RANKING",
-          "press": "시사저널"
+          "title": "대전 도심 복판서 칼부림에 참변 30대 여성…‘여성 체감안전 특별 치안활동’도 못 막았다 [세상&]",
+          "link": "https://n.news.naver.com/article/016/0002731598?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "유시민 \"'권력 중독' 이재명, 모든 증상 윤석열과 닮아간다\"",
-          "link": "https://n.news.naver.com/article/006/0000139055?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "대전 도심 복판서 칼부림에 참변 30대 여성…‘여성 체감안전 특별 치안활동’도 못 막았다 [세상&]",
+          "link": "https://n.news.naver.com/article/016/0002731598?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "유시민 \"李, 점점 尹 닮아가\"…경제정책엔 \"디지털 시대의 박정희 정책\" 비판",
-          "link": "https://n.news.naver.com/article/088/0001043508?ntype=RANKING",
-          "press": "매일신문"
+          "title": "[단독] 숭실대 강의실서 ‘스토킹’ 20대 남성이 여성 폭행",
+          "link": "https://n.news.naver.com/article/028/0002834963?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "李, 유시민 겨냥 \"권력 얻거나 잃을 때 광인 행태\"",
-          "link": "https://n.news.naver.com/article/031/0001080339?ntype=RANKING",
-          "press": "아이뉴스24"
+          "title": "또 흉기 참극…대전서 30대 남성, 여성 살해",
+          "link": "https://n.news.naver.com/article/057/0001980745?ntype=RANKING",
+          "press": "MBN"
         }
       ],
       "related_titles": [
-        "李 “권력 얻거나 잃을때 광인 행태”…유시민 비판 다음날 올린 글",
-        "유시민 '권력 중독' 비판 이튿날…李 \"권력 잃었을 때 극단적 광인 행태\"",
-        "유시민 \"'권력 중독' 이재명, 모든 증상 윤석열과 닮아간다\"",
-        "유시민 \"李, 점점 尹 닮아가\"…경제정책엔 \"디지털 시대의 박정희 정책\" 비판",
-        "李, 유시민 겨냥 \"권력 얻거나 잃을 때 광인 행태\""
+        "\"키 작은 여성 노렸다\"…日 여대생 지하철 살해 中 유학생 진술 '분노'",
+        "대전 도심 복판서 칼부림에 참변 30대 여성…‘여성 체감안전 특별 치안활동’도 못 막았다 [세상&]",
+        "대전 도심 복판서 칼부림에 참변 30대 여성…‘여성 체감안전 특별 치안활동’도 못 막았다 [세상&]",
+        "[단독] 숭실대 강의실서 ‘스토킹’ 20대 남성이 여성 폭행",
+        "또 흉기 참극…대전서 30대 남성, 여성 살해"
       ],
       "category": "사회/일반"
     }
@@ -188,64 +188,26 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
-      "count": 6,
-      "representative_title": "3% 넘게 뛰던 코스피, 상승폭 반납…코스닥은 결국 '파란불'",
-      "representative_link": "https://n.news.naver.com/article/629/0000557342?ntype=RANKING",
-      "press": "더팩트",
-      "related_articles": [
-        {
-          "title": "내년 코스피 9000→7500→7000으로…말 바꾼 월가 “그래도, K-주식 사라” 이유가",
-          "link": "https://n.news.naver.com/article/030/0003492028?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "[속보] 20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
-          "link": "https://n.news.naver.com/article/215/0001274698?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "3% 넘게 뛰던 코스피, 상승폭 반납…코스닥은 결국 '파란불'",
-          "link": "https://n.news.naver.com/article/629/0000557342?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
-          "title": "“삼성전자 20만원 눈앞”…코스피 2.7% 급등, 5400선 돌파",
-          "link": "https://n.news.naver.com/article/138/0002250615?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "한화투자證 “반도체 비관론 지나쳤다…내년 코스피 최대 9300 간다”",
-          "link": "https://n.news.naver.com/article/138/0002250671?ntype=RANKING",
-          "press": "디지털데일리"
-        }
-      ],
-      "related_titles": [
-        "내년 코스피 9000→7500→7000으로…말 바꾼 월가 “그래도, K-주식 사라” 이유가",
-        "[속보] 20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
-        "3% 넘게 뛰던 코스피, 상승폭 반납…코스닥은 결국 '파란불'",
-        "“삼성전자 20만원 눈앞”…코스피 2.7% 급등, 5400선 돌파",
-        "한화투자證 “반도체 비관론 지나쳤다…내년 코스피 최대 9300 간다”"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "투자",
+      "keyword": "버핏",
       "count": 4,
-      "representative_title": "현대차그룹, ‘美 260억달러 투자’ 공로 인정 받았다",
-      "representative_link": "https://n.news.naver.com/article/119/0003161812?ntype=RANKING",
-      "press": "데일리안",
+      "representative_title": "'투자 전설' 워렌 버핏 별세…가치투자 대부 96세로 영면",
+      "representative_link": "https://n.news.naver.com/article/092/0002447789?ntype=RANKING",
+      "press": "지디넷코리아",
       "related_articles": [
         {
-          "title": "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-          "link": "https://n.news.naver.com/article/215/0001274688?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?",
+          "link": "https://n.news.naver.com/article/023/0004012974?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "현대차그룹, ‘美 260억달러 투자’ 공로 인정 받았다",
-          "link": "https://n.news.naver.com/article/119/0003161812?ntype=RANKING",
-          "press": "데일리안"
+          "title": "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
+          "link": "https://n.news.naver.com/article/469/0000969014?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
+          "link": "https://n.news.naver.com/article/087/0001234914?ntype=RANKING",
+          "press": "강원일보"
         },
         {
           "title": "'투자 전설' 워렌 버핏 별세…가치투자 대부 96세로 영면",
@@ -253,37 +215,32 @@
           "press": "지디넷코리아"
         },
         {
-          "title": "[단독] 몸값 3000억이 30억으로…고려아연, 타이드스퀘어 투자 '참패'",
-          "link": "https://n.news.naver.com/article/293/0000094130?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-          "link": "https://n.news.naver.com/article/215/0001274688?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?",
+          "link": "https://n.news.naver.com/article/023/0004012974?ntype=RANKING",
+          "press": "조선일보"
         }
       ],
       "related_titles": [
-        "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명",
-        "현대차그룹, ‘美 260억달러 투자’ 공로 인정 받았다",
+        "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?",
+        "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
+        "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
         "'투자 전설' 워렌 버핏 별세…가치투자 대부 96세로 영면",
-        "[단독] 몸값 3000억이 30억으로…고려아연, 타이드스퀘어 투자 '참패'",
-        "\"두 곳에 나눠 넣어라\"…'현인' 워런 버핏이 남긴 투자 원칙 재조명"
+        "버핏 “삼성전자로 수억달러 벌었을 것”... 코스피 투자 성적표는?"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "삼전닉스",
       "count": 3,
-      "representative_title": "삼전닉스 조정 끝, 상승 시작…\"반도체 슈퍼사이클 2028년까지\"",
-      "representative_link": "https://n.news.naver.com/article/018/0006418623?ntype=RANKING",
-      "press": "이데일리",
+      "representative_title": "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'",
+      "representative_link": "https://n.news.naver.com/article/008/0005449521?ntype=RANKING",
+      "press": "머니투데이",
       "related_articles": [
         {
-          "title": "삼전닉스 조정 끝, 상승 시작…\"반도체 슈퍼사이클 2028년까지\"",
-          "link": "https://n.news.naver.com/article/018/0006418623?ntype=RANKING",
-          "press": "이데일리"
+          "title": "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'",
+          "link": "https://n.news.naver.com/article/008/0005449521?ntype=RANKING",
+          "press": "머니투데이"
         },
         {
           "title": "“삼전닉스, 조정 끝났다…美빅테크 AI메모리 재고 열흘치뿐” [오늘 나온 보고서]",
@@ -301,251 +258,53 @@
           "press": "이코노미스트"
         },
         {
-          "title": "삼전닉스 조정 끝, 상승 시작…\"반도체 슈퍼사이클 2028년까지\"",
-          "link": "https://n.news.naver.com/article/018/0006418623?ntype=RANKING",
-          "press": "이데일리"
+          "title": "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'",
+          "link": "https://n.news.naver.com/article/008/0005449521?ntype=RANKING",
+          "press": "머니투데이"
         }
       ],
       "related_titles": [
-        "삼전닉스 조정 끝, 상승 시작…\"반도체 슈퍼사이클 2028년까지\"",
+        "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'",
         "“삼전닉스, 조정 끝났다…美빅테크 AI메모리 재고 열흘치뿐” [오늘 나온 보고서]",
         "[오늘의 삼전닉스] '믿을 건 역시 삼전닉스' 외인 3일간 4조 이상 담았다",
         "[오늘의 삼전닉스] '믿을 건 역시 삼전닉스' 외인 3일간 4조 이상 담았다",
-        "삼전닉스 조정 끝, 상승 시작…\"반도체 슈퍼사이클 2028년까지\""
+        "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'"
       ],
       "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "워런",
-      "count": 3,
-      "representative_title": "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-      "representative_link": "https://n.news.naver.com/article/469/0000969014?ntype=RANKING",
-      "press": "한국일보",
-      "related_articles": [
-        {
-          "title": "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-          "link": "https://n.news.naver.com/article/469/0000969014?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
-          "link": "https://n.news.naver.com/article/087/0001234914?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-          "link": "https://n.news.naver.com/article/469/0000969014?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
-          "link": "https://n.news.naver.com/article/087/0001234914?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-          "link": "https://n.news.naver.com/article/469/0000969014?ntype=RANKING",
-          "press": "한국일보"
-        }
-      ],
-      "related_titles": [
-        "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-        "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
-        "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏",
-        "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
-        "3달러 맥모닝 먹으면서 700억 달러 기부… '부의 품격' 보인 워런 버핏"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "삼성전자",
-      "count": 3,
-      "representative_title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-      "representative_link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "\"착공 지연 우려 깼다\"…삼성전자 용인 산단 2029년 양산 청신호",
-          "link": "https://n.news.naver.com/article/293/0000094073?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "\"착공 지연 우려 깼다\"…삼성전자 용인 산단 2029년 양산 청신호",
-          "link": "https://n.news.naver.com/article/293/0000094073?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-          "link": "https://n.news.naver.com/article/050/0000114014?ntype=RANKING",
-          "press": "한경비즈니스"
-        }
-      ],
-      "related_titles": [
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-        "\"착공 지연 우려 깼다\"…삼성전자 용인 산단 2029년 양산 청신호",
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식",
-        "\"착공 지연 우려 깼다\"…삼성전자 용인 산단 2029년 양산 청신호",
-        "\"내년에 더 귀해진다\"...삼성전자 개미들 환호할 소식"
-      ],
-      "category": "주식/코인"
-    }
-  ],
-  "moljak_topics": [
-    {
-      "rank": 1,
-      "keyword": "정권",
-      "series_title": "정권의 몰락",
-      "count": 5,
-      "representative_title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
-      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mR0dTMWYzbEhFdnZPMFFfc0M1bXBXbEQzWEltZHhVajd0Q0xqcDNYbU5ESVFZV19ydkFaVUgtQUItWm5qNkM4Z3lBSHYzUzJscWNfRE5ZVkRDcVJOaEJBOERn?oc=5",
-          "press": ""
-        },
-        {
-          "title": "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laHN2bV9yZ25OX1hFWUFsWnJtWDU1STk2LVhVeld0UXRHQndRMGRTX0pRSkxxMnIxeWZUZjRGa1ZGYi1aTXR6Vl9qbEtZTk5ja1lmOXJ5cXNTN2FubkFDekRsMm5TX3ZaUzloNWtCQdIBc0FVX3lxTE5jOEtyM3BpaVJRUWU4anZVVTlORWhqdVRpQXVuaUtmMU80R0gwbnlJcWRpdzIxWk9Rd3VwalN1Y0k3SVUzWjcxV2RUZXRFSGJJSmhKdWdwdlc3ZUFWRmI0UnJnQWV2SWx4bUlXeFZKbVJTSEk?oc=5",
-          "press": ""
-        },
-        {
-          "title": "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUmxEeEZQYW15ZzRMeHd2OUdSbWdyZHg1b2ROSGxnTVAwWFMtOTVxaFdEMkk4bC10UFNaYlJfMlNVekZWMDFBVHBqb3RVQ0t5Tmt0WmJB?oc=5",
-          "press": ""
-        },
-        {
-          "title": "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kZEpyVllwZ2RvOVlwRmI5bDN5ZFRfYW5ROWFRbnZHWWpfdVc1aDBDdnEzUU1OcVhsM3lXaGJhZC1idjNCRHdyMWlGVUxSY3RzZW5BaQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "민주당 지지층 이탈, 이재명 정권 몰락 재촉",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRU14Q2oxXzJzMHBEMUxfZTR1VFhpQlkyWHl1bjlwS2Q3ek5SSFVEclZmeGpCaG13YllsbU5yLUpwb01obmx2ZUlSY2syREJfV0Z6Q2NsTXJVVDByRWREYUU1aW9KbGpkQnJr0gFvQVVfeXFMTlk5eEpzOV9IN2JWWDhFMDNNV3ZqTmRYY25IdkNPdG4wS0xkZGs1eDVSb0xMSjBKYVBuWUNDT043T2E3eE9IbzFWR0p6QS1MbHAwLXhlOU5hMTI2TU53WU1ZQTU4N2VBV2k5bjVyd2ZZ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[화요초대석-김형준] 이재명 정권 몰락의 결정적 분기점",
-        "국민의힘 “공소취소 방아쇠 당기면 정권 몰락”",
-        "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts",
-        "조희대 탄핵 강행의 위험한 결말 \"이재명 정권 몰락, 트리거 될 것\"ㅣ이현종의 뉴스쇼 [문화일보]",
-        "민주당 지지층 이탈, 이재명 정권 몰락 재촉"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 2,
-      "keyword": "자주파",
-      "series_title": "자주파의 몰락",
-      "count": 2,
-      "representative_title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzeXl0LWtIZVpUa3M5MHB2ZFpMR19zRk1uVE9BcDdvSXJLNHpNQXVabmdWNVE5N05mQzVvNlZYajZoeVJOM09tallxUFd6Qnozc3EtQXVVQm11WVdIUEVkeUh6Y1pTajByS2w1ZHJucw?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-        "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대"
-      ],
-      "category": "몰락"
     },
     {
       "rank": 3,
-      "keyword": "중도좌파",
-      "series_title": "중도좌파의 몰락",
-      "count": 2,
-      "representative_title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
-      "press": "",
+      "keyword": "워런",
+      "count": 3,
+      "representative_title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+      "representative_link": "https://n.news.naver.com/article/421/0009321627?ntype=RANKING",
+      "press": "뉴스1",
       "related_articles": [
         {
-          "title": "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYmM0dHRyOHVtMVdETUhfcTZxUUh0QmxxbFdfUEotZ1QyWmNKV1dWdWk4OWNTZXo1VEpUWGpUM3VEUGZuN2VVN0FyN0MyZE9nTVZNNHY4aXB3YmPSAWBBVV95cUxPYmVYM2Z4eU5QbWlaek5EeVRsWXBVRDc5cVhiek9GRXdBcDJTMldjbDJiREtOOWg2bVAtbGNTeHlWd3U5LWVGTnR1cGVZanM3QlVWWVJpbk9pbndYUTBBVm8?oc=5",
-          "press": ""
+          "title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+          "link": "https://n.news.naver.com/article/421/0009321627?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bWN6RGpDSXJvS1dlQWFnd2UwWUVJbFN3OHY3QUFpTFJIV195OTJBdlcyb0RLdmVKbENtRngwM3J6aWpHMEEzRHdjdW1EeWxKM0ozczZ1LUt5ODRQb19xR2dURThHR09IdUVv0gFvQVVfeXFMTXhJbVlnYUc1aUh5bWVYLTN4NUJsWUJqM0QzVW5PSzNlZWJ3YmhtQ2ZmWVYxOTVGVW1IMjE5NDNZcU9Ick9MOWlkc1dMdW5OTk5oWVR2V3dqSlEwRXNWdHZHZFJ1ankwLU02NVpYWlln?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-        "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
-      "count": 2,
-      "representative_title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Q1RmN1lNbmNkLUQzdGp6MVpoMEQxUkViemc3THRqRS11bFhTWnptYng0SjVtc2NzWXBpeHN5QTNlUjBKdmZ0OWk2RlpHbUFsdlo0TEdjbXNCV1k?oc=5",
-          "press": ""
+          "title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+          "link": "https://n.news.naver.com/article/421/0009321627?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUFBUdHR4Y055NmJHN0p6VmhNZVNFZWFmMlplTHR2bURDSEk3TDRPOHVZM29HZEhZN1pGRGJuYk9MY2UyRDEtOXRHQlZsS1lpTkFFdQ?oc=5",
-          "press": ""
+          "title": "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+          "link": "https://n.news.naver.com/article/421/0009321627?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "“300만원 가던 SK하이닉스마저”…‘황제주’의 처참한 몰락",
-        "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지"
+        "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+        "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\"",
+        "워런 버핏이 아내에게 한 유언…\"현금 90%, S&P500 펀드에 넣어라\""
       ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "법정에서",
-      "series_title": "법정에서의 몰락",
-      "count": 1,
-      "representative_title": "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcTBDdnQ5Rm1mdUxkRnhLTWRtZVY2ZFA2TnRneG5aUk5lYTlKSEpSX2VUeENpSkVEaDJ0TTJ6bGRMdkxqX2VNTlpoRFQzblhr?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcTBDdnQ5Rm1mdUxkRnhLTWRtZVY2ZFA2TnRneG5aUk5lYTlKSEpSX2VUeENpSkVEaDJ0TTJ6bGRMdkxqX2VNTlpoRFQzblhr?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”"
-      ],
-      "category": "몰락"
+      "category": "주식/코인"
     }
   ],
+  "moljak_topics": [],
   "budongsan_topics": [
     {
       "rank": 1,
@@ -592,20 +351,44 @@
     },
     {
       "rank": 2,
-      "keyword": "개월",
-      "count": 4,
-      "representative_title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
+      "keyword": "미등기",
+      "count": 5,
+      "representative_title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aM3hhRnB4NEQzRk12TTdpU3lobEEwMDNzUm9BbEtZNFIzejF4Tk5MY0ZYQVAydGd1dnJNMDlwdk9nd2VwVmR0OXAxbFV4RWdOTURJNnlyZkstaVJfM0ZDRm9aeTNtd3JoZFFv?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
+          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
+          "press": ""
+        },
+        {
+          "title": "27억 원 아파트 10개월째 미등기... 국토부, ‘집값 띄우기’ 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DVklST3pBZnpsa1ZVMnpfTml6Z05TUzJ4WWk2V205dHhkWTg3WG9VemFVVDllWkpNU2hmS282d0FIaDlXS2lEWW9YN2loaDlneU9VUE5TU1JsR3prUnJiX3Q1Rm5JdmVDNmpHSmp5cXB1dG8?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aM3hhRnB4NEQzRk12TTdpU3lobEEwMDNzUm9BbEtZNFIzejF4Tk5MY0ZYQVAydGd1dnJNMDlwdk9nd2VwVmR0OXAxbFV4RWdOTURJNnlyZkstaVJfM0ZDRm9aeTNtd3JoZFFv?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국토부, 미등기 아파트 거래 1518건 전수조사…집값 띄우기 차단",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xSmlOSm9FN1BNNkRXSDgxRks1SE92TnFMNEtFb0hDRFlobm91T1BqUDhUbm5EazNNcEk3bEhMYXVBa0dTRnB1NmFqdlVvdmx1MTBGUHUwbkpVV1I2U2UyNnY2TzU4OVgzdDNGRHFn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'집값 띄우기' 의심 미등기 아파트 1518건… 국토부 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYmxZX3MxTXRjQ3p5QWVsZ2gwM2lETm5RM08xWGlFRThoYTNubm1kZGRsc1NpM0ZQUmE2TGtUOWIyckw3N1JaYjk5V3pOVHpNMUxOVUlvbmJwOE9CTkh3Wkh3T25KcTJNd2tHRkJtNNIBb0FVX3lxTE5HYmxZX3MxTXRjQ3p5QWVsZ2gwM2lETm5RM08xWGlFRThoYTNubm1kZGRsc1NpM0ZQUmE2TGtUOWIyckw3N1JaYjk5V3pOVHpNMUxOVUlvbmJwOE9CTkh3Wkh3T25KcTJNd2tHRkJtNA?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓"
+        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+        "27억 원 아파트 10개월째 미등기... 국토부, ‘집값 띄우기’ 전수조사",
+        "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+        "국토부, 미등기 아파트 거래 1518건 전수조사…집값 띄우기 차단",
+        "'집값 띄우기' 의심 미등기 아파트 1518건… 국토부 전수조사"
       ],
       "category": "부동산"
     },
@@ -636,51 +419,39 @@
     },
     {
       "rank": 4,
-      "keyword": "미등기",
-      "count": 3,
-      "representative_title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
-      "representative_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFFfQkhqQnh2b1pBNlFBUTRqVzBwQTV2R0JwaHZ2TWxlS0pKSnhNU2NYdm9yY1ZjTkRsemQxQWkwM2hWOVBXLUpTd2NCNmNYSVZEVVd3T0I4X3pjVHVmZVFkOHB5d2dHVWV1QlNSSlJnYjVsOVdITUZfdGhwREF5dmpJODFSQUh1aVlXbnhVcw?oc=5",
+      "keyword": "개월",
+      "count": 4,
+      "representative_title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
-          "press": ""
-        },
-        {
-          "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFFfQkhqQnh2b1pBNlFBUTRqVzBwQTV2R0JwaHZ2TWxlS0pKSnhNU2NYdm9yY1ZjTkRsemQxQWkwM2hWOVBXLUpTd2NCNmNYSVZEVVd3T0I4X3pjVHVmZVFkOHB5d2dHVWV1QlNSSlJnYjVsOVdITUZfdGhwREF5dmpJODFSQUh1aVlXbnhVcw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "국토부, 미등기 아파트 거래 1518건 전수조사…집값 띄우기 차단",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xSmlOSm9FN1BNNkRXSDgxRks1SE92TnFMNEtFb0hDRFlobm91T1BqUDhUbm5EazNNcEk3bEhMYXVBa0dTRnB1NmFqdlVvdmx1MTBGUHUwbkpVV1I2U2UyNnY2TzU4OVgzdDNGRHFn?oc=5",
+          "title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-        "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
-        "국토부, 미등기 아파트 거래 1518건 전수조사…집값 띄우기 차단"
+        "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓"
       ],
       "category": "부동산"
     },
     {
       "rank": 5,
-      "keyword": "만에",
+      "keyword": "강남",
       "count": 3,
-      "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
+      "representative_title": "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?",
+      "representative_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95UngzdUZwNTNmZnRHUjM4TlZzb2pFeG5sd2tsb21YZUlNV0tfTUZEUEJlYl9LaElDMWdjbmFHb0VBZnlMOG5ySVdGNTdoQkpJbTc3ME9MUkxNSWZLb19LU1VZYw?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
+          "title": "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95UngzdUZwNTNmZnRHUjM4TlZzb2pFeG5sd2tsb21YZUlNV0tfTUZEUEJlYl9LaElDMWdjbmFHb0VBZnlMOG5ySVdGNTdoQkpJbTc3ME9MUkxNSWZLb19LU1VZYw?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나"
+        "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?"
       ],
       "category": "부동산"
     }
