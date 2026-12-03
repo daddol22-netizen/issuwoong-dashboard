@@ -1,65 +1,113 @@
 {
   "date": "2026-12-03",
-  "hour": "13",
-  "slot": "2026-12-03_13",
-  "crawled_at": "2026-12-03 13:00:05",
-  "total_articles": 405,
+  "hour": "16",
+  "slot": "2026-12-03_16",
+  "crawled_at": "2026-12-03 16:00:04",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
       "keyword": "김건희",
-      "count": 37,
-      "representative_title": "김건희 여사, ‘매관매직’ 징역 5년 확정",
-      "representative_link": "https://n.news.naver.com/article/366/0001209120?ntype=RANKING",
-      "press": "조선비즈",
+      "count": 21,
+      "representative_title": "대법, 김건희 ‘매관매직’ 징역 5년 확정",
+      "representative_link": "https://n.news.naver.com/article/028/0002835185?ntype=RANKING",
+      "press": "한겨레",
       "related_articles": [
         {
-          "title": "김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’ 무죄 유지",
-          "link": "https://n.news.naver.com/article/056/0012306194?ntype=RANKING",
+          "title": "김건희 '매관매직' 징역 5년 확정‥바쉐론 시계 수수 무죄",
+          "link": "https://n.news.naver.com/article/214/0001539722?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "김건희 형량 9년으로 늘었다… ‘매관매직’ 징역 5년 확정 [세상&]",
+          "link": "https://n.news.naver.com/article/016/0002732158?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "김건희 ‘매관매직’ 징역 5년 확정…총 징역 9년",
+          "link": "https://n.news.naver.com/article/056/0012306278?ntype=RANKING",
           "press": "KBS"
         },
         {
-          "title": "김건희 ‘매관매직’ 최종 판단…이 시각 대법원",
-          "link": "https://n.news.naver.com/article/056/0012306160?ntype=RANKING",
-          "press": "KBS"
+          "title": "[속보]윤석열·김건희, 계엄 2년에 옥중기도문…\"대적 세력 다스려주시옵소서\"",
+          "link": "https://n.news.naver.com/article/277/0005851581?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "디올백·목걸이·금거북이 유죄, 3990만원 바쉐론시계 무죄…김건희 '징역 5년' 확정",
-          "link": "https://n.news.naver.com/article/437/0000523742?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
-          "link": "https://n.news.naver.com/article/032/0003486741?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수 무죄",
-          "link": "https://n.news.naver.com/article/003/0014361029?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "비상계엄 2년 되는 날…김건희 ‘매관매직’ 징역 5년 확정…“겸허히 수용”",
+          "link": "https://n.news.naver.com/article/005/0001889014?ntype=RANKING",
+          "press": "국민일보"
         }
       ],
       "related_titles": [
-        "김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’ 무죄 유지",
-        "김건희 ‘매관매직’ 최종 판단…이 시각 대법원",
-        "디올백·목걸이·금거북이 유죄, 3990만원 바쉐론시계 무죄…김건희 '징역 5년' 확정",
-        "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
-        "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수 무죄"
+        "김건희 '매관매직' 징역 5년 확정‥바쉐론 시계 수수 무죄",
+        "김건희 형량 9년으로 늘었다… ‘매관매직’ 징역 5년 확정 [세상&]",
+        "김건희 ‘매관매직’ 징역 5년 확정…총 징역 9년",
+        "[속보]윤석열·김건희, 계엄 2년에 옥중기도문…\"대적 세력 다스려주시옵소서\"",
+        "비상계엄 2년 되는 날…김건희 ‘매관매직’ 징역 5년 확정…“겸허히 수용”"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "확정",
-      "count": 34,
-      "representative_title": "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
-      "representative_link": "https://n.news.naver.com/article/082/0001410212?ntype=RANKING",
-      "press": "부산일보",
+      "keyword": "계엄",
+      "count": 20,
+      "representative_title": "尹, 계엄 2년에 옥중기도문 공개…“대적세력 다스려달라”",
+      "representative_link": "https://n.news.naver.com/article/025/0003569882?ntype=RANKING",
+      "press": "중앙일보",
       "related_articles": [
         {
-          "title": "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
-          "link": "https://n.news.naver.com/article/082/0001410212?ntype=RANKING",
-          "press": "부산일보"
+          "title": "계엄 해제 찬성하자 \"배신자\" 꼬리표... 박정하 \"국민의힘, '계몽령' 세력 절연해야\"",
+          "link": "https://n.news.naver.com/article/469/0000969270?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "계엄 2년에 윤석열 부부 옥중기도문…\"대적 세력에 나라 근본 무너져\"",
+          "link": "https://n.news.naver.com/article/055/0001407818?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "[속보] 윤석열, 계엄 2년에 옥중기도문 공개…\"대적세력 다스려달라\"",
+          "link": "https://n.news.naver.com/article/057/0001981028?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "尹, 계엄 2년에 옥중기도문 공개…“대적세력 다스려달라”",
+          "link": "https://n.news.naver.com/article/025/0003569882?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "계엄 2년에 尹부부 옥중기도문…\"대적 세력 다스려주시옵소서\"",
+          "link": "https://n.news.naver.com/article/001/0016479002?ntype=RANKING",
+          "press": "연합뉴스"
+        }
+      ],
+      "related_titles": [
+        "계엄 해제 찬성하자 \"배신자\" 꼬리표... 박정하 \"국민의힘, '계몽령' 세력 절연해야\"",
+        "계엄 2년에 윤석열 부부 옥중기도문…\"대적 세력에 나라 근본 무너져\"",
+        "[속보] 윤석열, 계엄 2년에 옥중기도문 공개…\"대적세력 다스려달라\"",
+        "尹, 계엄 2년에 옥중기도문 공개…“대적세력 다스려달라”",
+        "계엄 2년에 尹부부 옥중기도문…\"대적 세력 다스려주시옵소서\""
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 3,
+      "keyword": "확정",
+      "count": 18,
+      "representative_title": "북한 태권도 유네스코 인류무형유산 단독 등재 확정…남북 공동등재 무산",
+      "representative_link": "https://n.news.naver.com/article/028/0002835199?ntype=RANKING",
+      "press": "한겨레",
+      "related_articles": [
+        {
+          "title": "북한 태권도 유네스코 인류무형유산 단독 등재 확정…남북 공동등재 무산",
+          "link": "https://n.news.naver.com/article/028/0002835199?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "[속보] '선거운동 대가 보직 약속' 신경호 전 강원교육감 당선무효형 확정…2022년 선거비용 10억9179만원 전액 반환",
+          "link": "https://n.news.naver.com/article/654/0000214919?ntype=RANKING",
+          "press": "강원도민일보"
         },
         {
           "title": "성평등가족부 내년 예산 2조1648억 확정…‘관계성 범죄’ 대응 강화",
@@ -68,15 +116,16 @@
         }
       ],
       "related_titles": [
-        "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
+        "북한 태권도 유네스코 인류무형유산 단독 등재 확정…남북 공동등재 무산",
+        "[속보] '선거운동 대가 보직 약속' 신경호 전 강원교육감 당선무효형 확정…2022년 선거비용 10억9179만원 전액 반환",
         "성평등가족부 내년 예산 2조1648억 확정…‘관계성 범죄’ 대응 강화"
       ],
-      "category": "사회/일반"
+      "category": "정치"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "징역",
-      "count": 33,
+      "count": 16,
       "representative_title": "참다 못한 박보검 “지금부터 하지 마라” 경고장…최대 징역 10년이라는 ‘이 행위’",
       "representative_link": "https://n.news.naver.com/article/011/0004688757?ntype=RANKING",
       "press": "서울경제",
@@ -93,110 +142,67 @@
       "category": "사회/일반"
     },
     {
-      "rank": 4,
-      "keyword": "대법",
-      "count": 17,
-      "representative_title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
-      "representative_link": "https://n.news.naver.com/article/052/0002441686?ntype=RANKING",
-      "press": "YTN",
-      "related_articles": [
-        {
-          "title": "대법 \"김성태 대북송금 뇌물 혐의, 이중기소 아냐\"…다시 1심으로",
-          "link": "https://n.news.naver.com/article/437/0000523746?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
-          "link": "https://n.news.naver.com/article/032/0003486753?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
-          "link": "https://n.news.naver.com/article/052/0002441686?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "[속보] 김성태 '대북송금' 뇌물공여 1심 재판 다시...대법, \"이중기소 아니다\"",
-          "link": "https://n.news.naver.com/article/469/0000969277?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아냐”…다시 1심 재판으로",
-          "link": "https://n.news.naver.com/article/449/0000369495?ntype=RANKING",
-          "press": "채널A"
-        }
-      ],
-      "related_titles": [
-        "대법 \"김성태 대북송금 뇌물 혐의, 이중기소 아냐\"…다시 1심으로",
-        "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
-        "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
-        "[속보] 김성태 '대북송금' 뇌물공여 1심 재판 다시...대법, \"이중기소 아니다\"",
-        "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아냐”…다시 1심 재판으로"
-      ],
-      "category": "사회/일반"
-    },
-    {
       "rank": 5,
       "keyword": "만원",
-      "count": 15,
-      "representative_title": "“61만원 뺏고 흉기까지”…대전 살해범, 진검 든 주민 맞서자",
-      "representative_link": "https://n.news.naver.com/article/018/0006419349?ntype=RANKING",
-      "press": "이데일리",
+      "count": 16,
+      "representative_title": "“15세 아들 도박빚 대신 갚아라”…500만원 뜯긴 부모",
+      "representative_link": "https://n.news.naver.com/article/020/0003767178?ntype=RANKING",
+      "press": "동아일보",
       "related_articles": [
         {
-          "title": "일본서 술 한잔 받아마셨다가 ‘날벼락’…“눈 떠보니 카드로 5000만원 긁혔다”",
-          "link": "https://n.news.naver.com/article/011/0004688595?ntype=RANKING",
+          "title": "“현금 800만원 버리고 발만 동동”…80대 어르신 위해 쓰레기산 2시간 뒤진 미화원들",
+          "link": "https://n.news.naver.com/article/011/0004688979?ntype=RANKING",
           "press": "서울경제"
         },
         {
-          "title": "尹 부부 영치금 21억9000만원…시민 3만2687명 가압류 신청",
-          "link": "https://n.news.naver.com/article/003/0014360784?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "“월 100만원 보장할게” 앳된 중학생 후배는 ‘마약 드라퍼’의 수렁에 빠졌다 [세상&]",
+          "link": "https://n.news.naver.com/article/016/0002732143?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "[단독] '15세 살해' 피의자 아들, 조건男 2300만원 롤렉스 훔쳐",
-          "link": "https://n.news.naver.com/article/079/0004216401?ntype=RANKING",
-          "press": "노컷뉴스"
+          "title": "“15세 아들 도박빚 대신 갚아라”…500만원 뜯긴 부모",
+          "link": "https://n.news.naver.com/article/020/0003767178?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "\"패딩에 40만원 쓰느니 차라리\"…올겨울 이렇게 버틴다 [트렌드+]",
-          "link": "https://n.news.naver.com/article/015/0005361345?ntype=RANKING",
-          "press": "한국경제"
+          "title": "\"13만원 청구하던 도수치료가 4만원으로\"..실손보험료 인상폭 줄어드나",
+          "link": "https://n.news.naver.com/article/014/0005613491?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "\"터졌어? 사고야\"…서인영, 2000만원 드레스 입다가 '진땀'",
-          "link": "https://n.news.naver.com/article/015/0005361441?ntype=RANKING",
+          "title": "이게 1750만원?…곽튜브 패션에 \"차라리 기부하자\" 반응 폭발 [이거 봤어?]",
+          "link": "https://n.news.naver.com/article/015/0005361530?ntype=RANKING",
           "press": "한국경제"
         }
       ],
       "related_titles": [
-        "일본서 술 한잔 받아마셨다가 ‘날벼락’…“눈 떠보니 카드로 5000만원 긁혔다”",
-        "尹 부부 영치금 21억9000만원…시민 3만2687명 가압류 신청",
-        "[단독] '15세 살해' 피의자 아들, 조건男 2300만원 롤렉스 훔쳐",
-        "\"패딩에 40만원 쓰느니 차라리\"…올겨울 이렇게 버틴다 [트렌드+]",
-        "\"터졌어? 사고야\"…서인영, 2000만원 드레스 입다가 '진땀'"
+        "“현금 800만원 버리고 발만 동동”…80대 어르신 위해 쓰레기산 2시간 뒤진 미화원들",
+        "“월 100만원 보장할게” 앳된 중학생 후배는 ‘마약 드라퍼’의 수렁에 빠졌다 [세상&]",
+        "“15세 아들 도박빚 대신 갚아라”…500만원 뜯긴 부모",
+        "\"13만원 청구하던 도수치료가 4만원으로\"..실손보험료 인상폭 줄어드나",
+        "이게 1750만원?…곽튜브 패션에 \"차라리 기부하자\" 반응 폭발 [이거 봤어?]"
       ],
-      "category": "사건/사고"
+      "category": "건강/의료"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "코스피",
-      "count": 4,
+      "count": 6,
       "representative_title": "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
       "representative_link": "https://n.news.naver.com/article/629/0000557874?ntype=RANKING",
       "press": "더팩트",
       "related_articles": [
         {
-          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
+          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’을 주목하라는데 [나만없어]",
           "link": "https://n.news.naver.com/article/081/0003705657?ntype=RANKING",
           "press": "서울신문"
         },
         {
-          "title": "코스피, 일시적 반등이냐 상승전환이냐...6000선에 달렸다",
-          "link": "https://n.news.naver.com/article/648/0000053224?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
+          "link": "https://n.news.naver.com/article/008/0005450173?ntype=RANKING",
+          "press": "머니투데이"
         },
         {
           "title": "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
@@ -204,139 +210,108 @@
           "press": "더팩트"
         },
         {
-          "title": "“美 반도체주 약세에도 외국인 매수”…코스피 5400선 회복, 6일째 상승",
-          "link": "https://n.news.naver.com/article/138/0002250780?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "'삼전닉스' 다시 뛰자 코스피 5500 돌파…기관 1조원 베팅",
+          "link": "https://n.news.naver.com/article/629/0000558121?ntype=RANKING",
+          "press": "더팩트"
         },
         {
-          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
-          "link": "https://n.news.naver.com/article/081/0003705657?ntype=RANKING",
-          "press": "서울신문"
+          "title": "'반짝' 20만전자·130만닉스…코스피, 닷새째 올라 5300선 탈환",
+          "link": "https://n.news.naver.com/article/629/0000557721?ntype=RANKING",
+          "press": "더팩트"
         }
       ],
       "related_titles": [
-        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
-        "코스피, 일시적 반등이냐 상승전환이냐...6000선에 달렸다",
+        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’을 주목하라는데 [나만없어]",
+        "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
         "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
-        "“美 반도체주 약세에도 외국인 매수”…코스피 5400선 회복, 6일째 상승",
-        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]"
+        "'삼전닉스' 다시 뛰자 코스피 5500 돌파…기관 1조원 베팅",
+        "'반짝' 20만전자·130만닉스…코스피, 닷새째 올라 5300선 탈환"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "테슬라",
-      "count": 3,
-      "representative_title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
-      "representative_link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
-      "press": "한국경제TV",
+      "keyword": "선물",
+      "count": 5,
+      "representative_title": "제사 14번·택시 30년…종갓집 맏며느리 마지막 선물 [아살세]",
+      "representative_link": "https://n.news.naver.com/article/005/0001889001?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
-          "link": "https://n.news.naver.com/article/009/0005772659?ntype=RANKING",
+          "title": "제사 14번·택시 30년…종갓집 맏며느리 마지막 선물 [아살세]",
+          "link": "https://n.news.naver.com/article/005/0001889001?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "‘정을영과 사실혼’ 박정수 “230억 건물 선물? 증여세 내면 줄게”",
+          "link": "https://n.news.naver.com/article/009/0005772590?ntype=RANKING",
           "press": "매일경제"
         },
         {
-          "title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
-          "link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "박정수, '사실혼' 정을영에 압구정 건물 선물?… \"세금 낼 돈만 있으면 얼마든지\"",
+          "link": "https://n.news.naver.com/article/469/0000969231?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "테슬라, 11월 수입차 점유율 38.5% 독주…사상 첫 연 10만대 돌파",
-          "link": "https://n.news.naver.com/article/030/0003492788?ntype=RANKING",
-          "press": "전자신문"
+          "title": "“엄마, 우리 낳아주고 키워주느라 고생 많았어”&#8943;30년간 택시 몰며 홀로 두 딸 키운 어머니 장기기증으로 새 생명 선물",
+          "link": "https://n.news.naver.com/article/087/0001235200?ntype=RANKING",
+          "press": "강원일보"
         },
         {
-          "title": "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
-          "link": "https://n.news.naver.com/article/009/0005772659?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
-          "link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "30년간 택시 몰며 두 딸 키운 어머니…떠나는 길에도 새 생명 선물",
+          "link": "https://n.news.naver.com/article/119/0003162421?ntype=RANKING",
+          "press": "데일리안"
         }
       ],
       "related_titles": [
-        "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
-        "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
-        "테슬라, 11월 수입차 점유율 38.5% 독주…사상 첫 연 10만대 돌파",
-        "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
-        "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나"
+        "제사 14번·택시 30년…종갓집 맏며느리 마지막 선물 [아살세]",
+        "‘정을영과 사실혼’ 박정수 “230억 건물 선물? 증여세 내면 줄게”",
+        "박정수, '사실혼' 정을영에 압구정 건물 선물?… \"세금 낼 돈만 있으면 얼마든지\"",
+        "“엄마, 우리 낳아주고 키워주느라 고생 많았어”&#8943;30년간 택시 몰며 홀로 두 딸 키운 어머니 장기기증으로 새 생명 선물",
+        "30년간 택시 몰며 두 딸 키운 어머니…떠나는 길에도 새 생명 선물"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "젠슨",
+      "keyword": "삼성전자",
       "count": 3,
-      "representative_title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
-      "representative_link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
-      "press": "한국경제",
+      "representative_title": "삼성전자, ‘CES 2027’에서 휴머노이드 첫 공개",
+      "representative_link": "https://n.news.naver.com/article/037/0000039250?ntype=RANKING",
+      "press": "주간동아",
       "related_articles": [
         {
-          "title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
-          "link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
-          "press": "한국경제"
+          "title": "게임 접속 안 해도 파티원과 대화…삼성전자·넥슨 '맞손'",
+          "link": "https://n.news.naver.com/article/374/0000547408?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
-          "link": "https://n.news.naver.com/article/024/0000110052?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "삼성전자, ‘CES 2027’에서 휴머노이드 첫 공개",
+          "link": "https://n.news.naver.com/article/037/0000039250?ntype=RANKING",
+          "press": "주간동아"
         },
         {
-          "title": "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
-          "link": "https://n.news.naver.com/article/417/0001166577?ntype=RANKING",
-          "press": "시대신문"
+          "title": "대기업 장애인 고용 증가세 둔화… 삼성전자 늘고 현대차는 줄어",
+          "link": "https://n.news.naver.com/article/310/0000142320?ntype=RANKING",
+          "press": "여성신문"
         },
         {
-          "title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
-          "link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
-          "press": "한국경제"
+          "title": "게임 접속 안 해도 파티원과 대화…삼성전자·넥슨 '맞손'",
+          "link": "https://n.news.naver.com/article/374/0000547408?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
-          "link": "https://n.news.naver.com/article/024/0000110052?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "삼성전자, ‘CES 2027’에서 휴머노이드 첫 공개",
+          "link": "https://n.news.naver.com/article/037/0000039250?ntype=RANKING",
+          "press": "주간동아"
         }
       ],
       "related_titles": [
-        "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
-        "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
-        "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
-        "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
-        "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "엔비디아",
-      "count": 3,
-      "representative_title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-      "representative_link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
-      "press": "국제신문",
-      "related_articles": [
-        {
-          "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-          "link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
-          "press": "국제신문"
-        },
-        {
-          "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-          "link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
-          "press": "국제신문"
-        },
-        {
-          "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-          "link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
-          "press": "국제신문"
-        }
-      ],
-      "related_titles": [
-        "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-        "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
-        "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”"
+        "게임 접속 안 해도 파티원과 대화…삼성전자·넥슨 '맞손'",
+        "삼성전자, ‘CES 2027’에서 휴머노이드 첫 공개",
+        "대기업 장애인 고용 증가세 둔화… 삼성전자 늘고 현대차는 줄어",
+        "게임 접속 안 해도 파티원과 대화…삼성전자·넥슨 '맞손'",
+        "삼성전자, ‘CES 2027’에서 휴머노이드 첫 공개"
       ],
       "category": "주식/코인"
     }
@@ -458,12 +433,12 @@
       "series_title": "영부인의 몰락",
       "count": 1,
       "representative_title": "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KVHh4bl9BY3VNSXY4V2lZVDZYVmx1Ylh5dXFqajI2QnBvRjRpbHAwendIR2FmSk9nVnEya2x3bFhNM0JaSUpSaUluZDN0N1RXTWd2TS1jLUx5S1NLRnc?oc=5",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RTTVpSFpjWjFhV0dTY0l6YjROd2NUek9rYjJjMjBMTDJzYjZsaGFSMk5UTHlOMFJJaVR3QjYtYzdjRGNCR3RIUTB6bXBUVVVLSTFhMkNIcWpFcWIwS3c?oc=5",
       "press": "",
       "related_articles": [
         {
           "title": "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KVHh4bl9BY3VNSXY4V2lZVDZYVmx1Ylh5dXFqajI2QnBvRjRpbHAwendIR2FmSk9nVnEya2x3bFhNM0JaSUpSaUluZDN0N1RXTWd2TS1jLUx5S1NLRnc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RTTVpSFpjWjFhV0dTY0l6YjROd2NUek9rYjJjMjBMTDJzYjZsaGFSMk5UTHlOMFJJaVR3QjYtYzdjRGNCR3RIUTB6bXBUVVVLSTFhMkNIcWpFcWIwS3c?oc=5",
           "press": ""
         }
       ],
@@ -477,7 +452,7 @@
     {
       "rank": 1,
       "keyword": "띄우기",
-      "count": 13,
+      "count": 14,
       "representative_title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFV3VHRFRzWnRJeThtOVBnNEdneENONURnZ2ZFNEo0OTVEV2ZTSHRRT0s3Nm5KTzB3TlVNOFFUeVJkamV1STJkdlRaUy1YZzg4LVJmeVRwRkNDeGtGSjZpYURHRzZpSl8zNWc?oc=5",
       "press": "",
@@ -498,13 +473,13 @@
           "press": ""
         },
         {
-          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
+          "title": "'집값 띄우기' 등 허위거래 막는다...미등기 아파트 1,518건 전수 조사",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KTXJzczZwb3dSZXFoUV80SWNfSUxEZHdodmMwbUdTaTJ1SkdWV20xdjhzYlF3OTBya3NJTTRYdm95OWM3RzAtMVRmNEl5Z1AwbnhFU0J2bHMtRFFvXzlVQ2tsTVljbUYy?oc=5",
           "press": ""
         },
         {
-          "title": "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94VlV1XzlhRDZLeGU2dnh3UkM3X0szZWRvWWpVUl9JQ19kV1ZEYU50bFlRQ3dGQzV5OUZGUkp1MWJvVl9PMFdUajJHRmZoTFplQ2tJLUNfVC1Ic2pkcGxnSm5CX09Wa1ZPMl93?oc=5",
+          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
           "press": ""
         }
       ],
@@ -512,19 +487,24 @@
         "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
         "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
         "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
-        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-        "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사"
+        "'집값 띄우기' 등 허위거래 막는다...미등기 아파트 1,518건 전수 조사",
+        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "서울",
-      "count": 4,
-      "representative_title": "서울 집값 주간 상승률…0.01%냐 0.11%냐",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQi1lSFFzbnJBMkRLeTZDcHF2X2syRjAtdE5oRlhhZkYtbGI1dGllaW5XemVqNUM0NUc3MHdJcDlsSVFDam1peFp6RzVHY04tc2tkUzlaTENPbTFKa3lLUkN3?oc=5",
+      "count": 5,
+      "representative_title": "95주만에 꺾인 서울 집값…송파 울고 노원 웃고",
+      "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycFpzblBvLV9xdWF1MVpqWlVEZk0yQThUbE5UeUFLb0RYUU0ydUFJZDlrcXphTjN5OWxiM0pobXl2dGYwZXUxcUE0YWxBdmJGa010bXloOU8waXJuUW83c1pDZHFJOEJEaHY2UThn?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "95주만에 꺾인 서울 집값…송파 울고 노원 웃고",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycFpzblBvLV9xdWF1MVpqWlVEZk0yQThUbE5UeUFLb0RYUU0ydUFJZDlrcXphTjN5OWxiM0pobXl2dGYwZXUxcUE0YWxBdmJGa010bXloOU8waXJuUW83c1pDZHFJOEJEaHY2UThn?oc=5",
+          "press": ""
+        },
         {
           "title": "서울 집값 주간 상승률…0.01%냐 0.11%냐",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQi1lSFFzbnJBMkRLeTZDcHF2X2syRjAtdE5oRlhhZkYtbGI1dGllaW5XemVqNUM0NUc3MHdJcDlsSVFDam1peFp6RzVHY04tc2tkUzlaTENPbTFKa3lLUkN3?oc=5",
@@ -547,6 +527,7 @@
         }
       ],
       "related_titles": [
+        "95주만에 꺾인 서울 집값…송파 울고 노원 웃고",
         "서울 집값 주간 상승률…0.01%냐 0.11%냐",
         "압구정 36억 뚝, 서울 집값 하락장? 평균 매매가는 ‘16.4억’ 최고치 [부동산360]",
         "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [손품브리핑]",
@@ -557,11 +538,16 @@
     {
       "rank": 3,
       "keyword": "강남",
-      "count": 3,
-      "representative_title": "강남 고가 아파트 급매 확산…강북은 오름세 유지",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlR2VwUTNxeGNJYmlfV1ktVzNncDEySTJWZXBjYTRZVzJuRnNTU2tuNE4wVDc0NE5qWEoxNkc1X0pSVS1xSjJXZTVtOElIRVlDczdma2hKOTc1T2Jx?oc=5",
+      "count": 4,
+      "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
+      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
+          "press": ""
+        },
         {
           "title": "[부동산 프리즘] 서울집값 상승세 유지한다지만…강남 고가 아파트 꺾이고 매물은 쌓인다",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwdXBQazFIQ1pIRGFjaXRwXzJMaG9uYWo2WkYtSzdQYjFyX0NCRmYwVEdRcWFsN2psMjJaWnUwWUJxSy1uS0hGSnV1a24tMkduRy1tdGxOZWRpRjRfTjM3WHNJSWNzcHdRZVE?oc=5",
@@ -579,6 +565,7 @@
         }
       ],
       "related_titles": [
+        "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
         "[부동산 프리즘] 서울집값 상승세 유지한다지만…강남 고가 아파트 꺾이고 매물은 쌓인다",
         "강남 고가 아파트 급매 확산…강북은 오름세 유지",
         "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?"
@@ -606,26 +593,20 @@
     },
     {
       "rank": 5,
-      "keyword": "대통령",
-      "count": 3,
-      "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
+      "keyword": "수도권",
+      "count": 2,
+      "representative_title": "국민의힘 \"수도권 집값 9억 돌파, 온 나라가 부동산 불안…정책 전면 재검토해야\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3RXVHU1JWM2VFUkg4M1JyYkpkVWtIQ1UxbVFvMXZPZWYxa2JobFlSaFJ5am1LRGJhLXNsRjd5VnBBOGY0NmFMY3FkSTdJemp0STkyam1xOFAweWV4LXhvOElVaGFhWXlBc0Jhdg?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
+          "title": "국민의힘 \"수도권 집값 9억 돌파, 온 나라가 부동산 불안…정책 전면 재검토해야\"",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3RXVHU1JWM2VFUkg4M1JyYkpkVWtIQ1UxbVFvMXZPZWYxa2JobFlSaFJ5am1LRGJhLXNsRjd5VnBBOGY0NmFMY3FkSTdJemp0STkyam1xOFAweWV4LXhvOElVaGFhWXlBc0Jhdg?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
-        "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나"
+        "국민의힘 \"수도권 집값 9억 돌파, 온 나라가 부동산 불안…정책 전면 재검토해야\""
       ],
       "category": "부동산"
     }
