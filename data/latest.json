@@ -1,340 +1,331 @@
 {
   "date": "2026-12-03",
-  "hour": "10",
-  "slot": "2026-12-03_10",
-  "crawled_at": "2026-12-03 10:00:02",
-  "total_articles": 406,
+  "hour": "13",
+  "slot": "2026-12-03_13",
+  "crawled_at": "2026-12-03 13:00:05",
+  "total_articles": 405,
   "topics": [
     {
       "rank": 1,
-      "keyword": "만원",
-      "count": 15,
-      "representative_title": "4000만원 그랜저 LPG, 돈값 할까 [타봤어요]",
-      "representative_link": "https://n.news.naver.com/article/243/0000106612?ntype=RANKING",
-      "press": "이코노미스트",
+      "keyword": "김건희",
+      "count": 37,
+      "representative_title": "김건희 여사, ‘매관매직’ 징역 5년 확정",
+      "representative_link": "https://n.news.naver.com/article/366/0001209120?ntype=RANKING",
+      "press": "조선비즈",
       "related_articles": [
         {
-          "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-          "link": "https://n.news.naver.com/article/082/0001410159?ntype=RANKING",
-          "press": "부산일보"
+          "title": "김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’ 무죄 유지",
+          "link": "https://n.news.naver.com/article/056/0012306194?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "“61만원 뺏고 흉기까지”…대전 살해범, 진검 든 주민 맞서자",
-          "link": "https://n.news.naver.com/article/018/0006419349?ntype=RANKING",
-          "press": "이데일리"
+          "title": "김건희 ‘매관매직’ 최종 판단…이 시각 대법원",
+          "link": "https://n.news.naver.com/article/056/0012306160?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "\"월 이자 61만원 껑충\"…무늬만 고정금리에 9만명 '이자 폭탄'",
-          "link": "https://n.news.naver.com/article/018/0006419307?ntype=RANKING",
-          "press": "이데일리"
+          "title": "디올백·목걸이·금거북이 유죄, 3990만원 바쉐론시계 무죄…김건희 '징역 5년' 확정",
+          "link": "https://n.news.naver.com/article/437/0000523742?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "30대 여성 위협해 차에 태워 61만원 빼앗고 살해한 남성 영장심사",
-          "link": "https://n.news.naver.com/article/001/0016477708?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
+          "link": "https://n.news.naver.com/article/032/0003486741?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "1120만원 순금 열 돈, 열 달 새 587만원…원금 47.6% 날린 이유 [숫자 뒤의 진실]",
-          "link": "https://n.news.naver.com/article/022/0004180026?ntype=RANKING",
-          "press": "세계일보"
+          "title": "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수 무죄",
+          "link": "https://n.news.naver.com/article/003/0014361029?ntype=RANKING",
+          "press": "뉴시스"
         }
       ],
       "related_titles": [
-        "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-        "“61만원 뺏고 흉기까지”…대전 살해범, 진검 든 주민 맞서자",
-        "\"월 이자 61만원 껑충\"…무늬만 고정금리에 9만명 '이자 폭탄'",
-        "30대 여성 위협해 차에 태워 61만원 빼앗고 살해한 남성 영장심사",
-        "1120만원 순금 열 돈, 열 달 새 587만원…원금 47.6% 날린 이유 [숫자 뒤의 진실]"
+        "김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’ 무죄 유지",
+        "김건희 ‘매관매직’ 최종 판단…이 시각 대법원",
+        "디올백·목걸이·금거북이 유죄, 3990만원 바쉐론시계 무죄…김건희 '징역 5년' 확정",
+        "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
+        "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수 무죄"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "버핏",
-      "count": 15,
-      "representative_title": "\"지나치게 저평가\"…워런 버핏, 한국 증시서 뭘 샀나",
-      "representative_link": "https://n.news.naver.com/article/654/0000214732?ntype=RANKING",
-      "press": "강원도민일보",
+      "keyword": "확정",
+      "count": 34,
+      "representative_title": "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
+      "representative_link": "https://n.news.naver.com/article/082/0001410212?ntype=RANKING",
+      "press": "부산일보",
       "related_articles": [
         {
-          "title": "버핏, 생전에 “나 죽으면 오를 것”… 예언대로 버크셔 주가 소폭 상승",
-          "link": "https://n.news.naver.com/article/023/0004013191?ntype=RANKING",
-          "press": "조선일보"
+          "title": "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
+          "link": "https://n.news.naver.com/article/082/0001410212?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-          "link": "https://n.news.naver.com/article/277/0005851155?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
-          "link": "https://n.news.naver.com/article/366/0001209022?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "콜라 하루 5캔 마신 버핏…96세까지 산 비결은 따로 있었다",
-          "link": "https://n.news.naver.com/article/022/0004180025?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "'210조 원 버핏 유산' 어디로…세 남매의 '만장일치' 숙제",
-          "link": "https://n.news.naver.com/article/422/0000932399?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "성평등가족부 내년 예산 2조1648억 확정…‘관계성 범죄’ 대응 강화",
+          "link": "https://n.news.naver.com/article/310/0000142314?ntype=RANKING",
+          "press": "여성신문"
         }
       ],
       "related_titles": [
-        "버핏, 생전에 “나 죽으면 오를 것”… 예언대로 버크셔 주가 소폭 상승",
-        "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-        "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
-        "콜라 하루 5캔 마신 버핏…96세까지 산 비결은 따로 있었다",
-        "'210조 원 버핏 유산' 어디로…세 남매의 '만장일치' 숙제"
+        "대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
+        "성평등가족부 내년 예산 2조1648억 확정…‘관계성 범죄’ 대응 강화"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 3,
-      "keyword": "만에",
-      "count": 11,
-      "representative_title": "[속보]외환보유액, 4년 7개월 만에 최대",
-      "representative_link": "https://n.news.naver.com/article/050/0000114084?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "징역",
+      "count": 33,
+      "representative_title": "참다 못한 박보검 “지금부터 하지 마라” 경고장…최대 징역 10년이라는 ‘이 행위’",
+      "representative_link": "https://n.news.naver.com/article/011/0004688757?ntype=RANKING",
+      "press": "서울경제",
       "related_articles": [
         {
-          "title": "응원봉 들고 여의도 달려갔던 20대인데요, 2년 만에 이렇게",
-          "link": "https://n.news.naver.com/article/047/0002538136?ntype=RANKING",
-          "press": "오마이뉴스"
-        },
-        {
-          "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-          "link": "https://n.news.naver.com/article/015/0005361318?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "\"너무 무서웠다\"...친구엄마 포르쉐 몰다 박살낸 20대, 13시간 만에 자수",
-          "link": "https://n.news.naver.com/article/014/0005613513?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "MLB, 결국 문 닫았다…5년 만에 직장폐쇄",
-          "link": "https://n.news.naver.com/article/032/0003486617?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "차디찬 바다에 묻혔던 '해경 경비정 72정' 46년 만에 인양",
-          "link": "https://n.news.naver.com/article/654/0000214875?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "참다 못한 박보검 “지금부터 하지 마라” 경고장…최대 징역 10년이라는 ‘이 행위’",
+          "link": "https://n.news.naver.com/article/011/0004688757?ntype=RANKING",
+          "press": "서울경제"
         }
       ],
       "related_titles": [
-        "응원봉 들고 여의도 달려갔던 20대인데요, 2년 만에 이렇게",
-        "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-        "\"너무 무서웠다\"...친구엄마 포르쉐 몰다 박살낸 20대, 13시간 만에 자수",
-        "MLB, 결국 문 닫았다…5년 만에 직장폐쇄",
-        "차디찬 바다에 묻혔던 '해경 경비정 72정' 46년 만에 인양"
+        "참다 못한 박보검 “지금부터 하지 마라” 경고장…최대 징역 10년이라는 ‘이 행위’"
       ],
-      "category": "노동/파업"
+      "category": "사회/일반"
     },
     {
       "rank": 4,
-      "keyword": "여성",
-      "count": 10,
-      "representative_title": "지나가는 여성 차로 납치‥달아나자 흉기로 살해",
-      "representative_link": "https://n.news.naver.com/article/214/0001539591?ntype=RANKING",
-      "press": "MBC",
+      "keyword": "대법",
+      "count": 17,
+      "representative_title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
+      "representative_link": "https://n.news.naver.com/article/052/0002441686?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "지나가는 여성 차로 납치‥달아나자 흉기로 살해",
-          "link": "https://n.news.naver.com/article/214/0001539591?ntype=RANKING",
-          "press": "MBC"
+          "title": "대법 \"김성태 대북송금 뇌물 혐의, 이중기소 아냐\"…다시 1심으로",
+          "link": "https://n.news.naver.com/article/437/0000523746?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "200억 당첨돼 직장 그만둔 여성…저축한 돈까지 다 쓰고 우울증, 왜?",
-          "link": "https://n.news.naver.com/article/421/0009323779?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
+          "link": "https://n.news.naver.com/article/032/0003486753?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "\"2000년생, 여성, 학사\" 길거리서 '일자리 구합니다'...피켓 든 개발자",
-          "link": "https://n.news.naver.com/article/008/0005449967?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
+          "link": "https://n.news.naver.com/article/052/0002441686?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "10년 전 실종된 美여성 4명, 한 집에서 모두 유골로…집주인 사망 후 드러난 비밀",
-          "link": "https://n.news.naver.com/article/030/0003492638?ntype=RANKING",
-          "press": "전자신문"
+          "title": "[속보] 김성태 '대북송금' 뇌물공여 1심 재판 다시...대법, \"이중기소 아니다\"",
+          "link": "https://n.news.naver.com/article/469/0000969277?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "뱃살 뺀다고 매일 운동했는데… 30세 여성, 알고 보니 ‘15kg 종양’",
-          "link": "https://n.news.naver.com/article/346/0000119811?ntype=RANKING",
-          "press": "헬스조선"
+          "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아냐”…다시 1심 재판으로",
+          "link": "https://n.news.naver.com/article/449/0000369495?ntype=RANKING",
+          "press": "채널A"
         }
       ],
       "related_titles": [
-        "지나가는 여성 차로 납치‥달아나자 흉기로 살해",
-        "200억 당첨돼 직장 그만둔 여성…저축한 돈까지 다 쓰고 우울증, 왜?",
-        "\"2000년생, 여성, 학사\" 길거리서 '일자리 구합니다'...피켓 든 개발자",
-        "10년 전 실종된 美여성 4명, 한 집에서 모두 유골로…집주인 사망 후 드러난 비밀",
-        "뱃살 뺀다고 매일 운동했는데… 30세 여성, 알고 보니 ‘15kg 종양’"
+        "대법 \"김성태 대북송금 뇌물 혐의, 이중기소 아냐\"…다시 1심으로",
+        "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
+        "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
+        "[속보] 김성태 '대북송금' 뇌물공여 1심 재판 다시...대법, \"이중기소 아니다\"",
+        "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아냐”…다시 1심 재판으로"
       ],
-      "category": "노동/파업"
+      "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "탄핵",
-      "count": 10,
-      "representative_title": "‘탄핵 공화국’ 대한민국, 이대로 둘 것인가&#160;",
-      "representative_link": "https://n.news.naver.com/article/262/0000019900?ntype=RANKING",
-      "press": "신동아",
+      "keyword": "만원",
+      "count": 15,
+      "representative_title": "“61만원 뺏고 흉기까지”…대전 살해범, 진검 든 주민 맞서자",
+      "representative_link": "https://n.news.naver.com/article/018/0006419349?ntype=RANKING",
+      "press": "이데일리",
       "related_articles": [
         {
-          "title": "정성호 “조희대 탄핵 명분 있지만 걱정…국정성과 다 묻힐 수도”",
-          "link": "https://n.news.naver.com/article/025/0003569767?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "일본서 술 한잔 받아마셨다가 ‘날벼락’…“눈 떠보니 카드로 5000만원 긁혔다”",
+          "link": "https://n.news.naver.com/article/011/0004688595?ntype=RANKING",
+          "press": "서울경제"
         },
         {
-          "title": "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
-          "link": "https://n.news.naver.com/article/448/0000654890?ntype=RANKING",
-          "press": "TV조선"
+          "title": "尹 부부 영치금 21억9000만원…시민 3만2687명 가압류 신청",
+          "link": "https://n.news.naver.com/article/003/0014360784?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "이재명 지지율 38.1%로 소폭 상승…조희대 탄핵 반대 49.9%",
-          "link": "https://n.news.naver.com/article/448/0000654939?ntype=RANKING",
-          "press": "TV조선"
-        },
-        {
-          "title": "\"다수파·소수파 언제든 뒤바뀐다\"…서울중앙지법 판사들, 與 탄핵 추진에 경고장",
-          "link": "https://n.news.naver.com/article/586/0000143504?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "김상욱 \"조희대 탄핵 신중해야…정계은퇴 수준 책임져야\"[한판승부]",
-          "link": "https://n.news.naver.com/article/079/0004216412?ntype=RANKING",
+          "title": "[단독] '15세 살해' 피의자 아들, 조건男 2300만원 롤렉스 훔쳐",
+          "link": "https://n.news.naver.com/article/079/0004216401?ntype=RANKING",
           "press": "노컷뉴스"
+        },
+        {
+          "title": "\"패딩에 40만원 쓰느니 차라리\"…올겨울 이렇게 버틴다 [트렌드+]",
+          "link": "https://n.news.naver.com/article/015/0005361345?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "\"터졌어? 사고야\"…서인영, 2000만원 드레스 입다가 '진땀'",
+          "link": "https://n.news.naver.com/article/015/0005361441?ntype=RANKING",
+          "press": "한국경제"
         }
       ],
       "related_titles": [
-        "정성호 “조희대 탄핵 명분 있지만 걱정…국정성과 다 묻힐 수도”",
-        "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
-        "이재명 지지율 38.1%로 소폭 상승…조희대 탄핵 반대 49.9%",
-        "\"다수파·소수파 언제든 뒤바뀐다\"…서울중앙지법 판사들, 與 탄핵 추진에 경고장",
-        "김상욱 \"조희대 탄핵 신중해야…정계은퇴 수준 책임져야\"[한판승부]"
+        "일본서 술 한잔 받아마셨다가 ‘날벼락’…“눈 떠보니 카드로 5000만원 긁혔다”",
+        "尹 부부 영치금 21억9000만원…시민 3만2687명 가압류 신청",
+        "[단독] '15세 살해' 피의자 아들, 조건男 2300만원 롤렉스 훔쳐",
+        "\"패딩에 40만원 쓰느니 차라리\"…올겨울 이렇게 버틴다 [트렌드+]",
+        "\"터졌어? 사고야\"…서인영, 2000만원 드레스 입다가 '진땀'"
       ],
-      "category": "국제"
+      "category": "사건/사고"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "버핏",
-      "count": 9,
-      "representative_title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-      "representative_link": "https://n.news.naver.com/article/277/0005851155?ntype=RANKING",
-      "press": "아시아경제",
+      "keyword": "코스피",
+      "count": 4,
+      "representative_title": "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
+      "representative_link": "https://n.news.naver.com/article/629/0000557874?ntype=RANKING",
+      "press": "더팩트",
       "related_articles": [
         {
-          "title": "버핏, 생전에 “나 죽으면 오를 것”… 예언대로 버크셔 주가 소폭 상승",
-          "link": "https://n.news.naver.com/article/023/0004013191?ntype=RANKING",
-          "press": "조선일보"
+          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
+          "link": "https://n.news.naver.com/article/081/0003705657?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-          "link": "https://n.news.naver.com/article/277/0005851155?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "코스피, 일시적 반등이냐 상승전환이냐...6000선에 달렸다",
+          "link": "https://n.news.naver.com/article/648/0000053224?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
-          "title": "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
-          "link": "https://n.news.naver.com/article/366/0001209022?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
+          "link": "https://n.news.naver.com/article/629/0000557874?ntype=RANKING",
+          "press": "더팩트"
         },
         {
-          "title": "워런 버핏 띄운 애플 공홈…'10년 인연'에 마지막 인사",
-          "link": "https://n.news.naver.com/article/031/0001080660?ntype=RANKING",
-          "press": "아이뉴스24"
+          "title": "“美 반도체주 약세에도 외국인 매수”…코스피 5400선 회복, 6일째 상승",
+          "link": "https://n.news.naver.com/article/138/0002250780?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "\"전 세계 비트코인 25달러에도 안 사\"…코인 끝내 외면한 '투자의 신' 버핏",
-          "link": "https://n.news.naver.com/article/421/0009322263?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
+          "link": "https://n.news.naver.com/article/081/0003705657?ntype=RANKING",
+          "press": "서울신문"
         }
       ],
       "related_titles": [
-        "버핏, 생전에 “나 죽으면 오를 것”… 예언대로 버크셔 주가 소폭 상승",
-        "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-        "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
-        "워런 버핏 띄운 애플 공홈…'10년 인연'에 마지막 인사",
-        "\"전 세계 비트코인 25달러에도 안 사\"…코인 끝내 외면한 '투자의 신' 버핏"
+        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]",
+        "코스피, 일시적 반등이냐 상승전환이냐...6000선에 달렸다",
+        "'삼전닉스' 빠져도 코스피 웃었다…코스닥은 이차전지 질주",
+        "“美 반도체주 약세에도 외국인 매수”…코스피 5400선 회복, 6일째 상승",
+        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’일을 주목하라는데 [나만없어]"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "주가",
-      "count": 8,
-      "representative_title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-      "representative_link": "https://n.news.naver.com/article/015/0005361318?ntype=RANKING",
-      "press": "한국경제",
+      "keyword": "테슬라",
+      "count": 3,
+      "representative_title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
+      "representative_link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-          "link": "https://n.news.naver.com/article/015/0005361318?ntype=RANKING",
-          "press": "한국경제"
+          "title": "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
+          "link": "https://n.news.naver.com/article/009/0005772659?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "'상폐설' 도는데 주가 1주새 61% '폭등'...\"대체 왜?\"",
-          "link": "https://n.news.naver.com/article/215/0001274809?ntype=RANKING",
+          "title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
+          "link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
           "press": "한국경제TV"
         },
         {
-          "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-          "link": "https://n.news.naver.com/article/015/0005361318?ntype=RANKING",
-          "press": "한국경제"
+          "title": "테슬라, 11월 수입차 점유율 38.5% 독주…사상 첫 연 10만대 돌파",
+          "link": "https://n.news.naver.com/article/030/0003492788?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "'상폐설' 도는데 주가 1주새 61% '폭등'...\"대체 왜?\"",
-          "link": "https://n.news.naver.com/article/215/0001274809?ntype=RANKING",
+          "title": "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
+          "link": "https://n.news.naver.com/article/009/0005772659?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
+          "link": "https://n.news.naver.com/article/215/0001274838?ntype=RANKING",
           "press": "한국경제TV"
-        },
-        {
-          "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-          "link": "https://n.news.naver.com/article/015/0005361318?ntype=RANKING",
-          "press": "한국경제"
         }
       ],
       "related_titles": [
-        "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-        "'상폐설' 도는데 주가 1주새 61% '폭등'...\"대체 왜?\"",
-        "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
-        "'상폐설' 도는데 주가 1주새 61% '폭등'...\"대체 왜?\"",
-        "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'"
+        "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
+        "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나",
+        "테슬라, 11월 수입차 점유율 38.5% 독주…사상 첫 연 10만대 돌파",
+        "“결국 쏘렌토까지, 무섭다”…올해 한국인이 가장 사랑한 차, 테슬라 모델Y 유력 [세상만車]",
+        "테슬라 독주에 BYD까지 '돌풍'…벤츠·BMW 시대 저무나"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "엔비디아",
-      "count": 5,
-      "representative_title": "\"젠슨황, 엔비디아 칩 中 우회 반출 인정\"…GTC 깜짝 등장",
-      "representative_link": "https://n.news.naver.com/article/422/0000932423?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "keyword": "젠슨",
+      "count": 3,
+      "representative_title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
+      "representative_link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
+      "press": "한국경제",
       "related_articles": [
         {
-          "title": "뉴욕증시, 엔비디아 3% 하락에 기술주 약세… 다우는 7일째 상승",
-          "link": "https://n.news.naver.com/article/366/0001209024?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
+          "link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
+          "press": "한국경제"
         },
         {
-          "title": "\"젠슨황, 엔비디아 칩 中 우회 반출 인정\"…GTC 깜짝 등장",
-          "link": "https://n.news.naver.com/article/422/0000932423?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
+          "link": "https://n.news.naver.com/article/024/0000110052?ntype=RANKING",
+          "press": "매경이코노미"
         },
         {
-          "title": "'젠슨황 악재' 또 터졌다...엔비디아 하락에 반도체주 '약세'",
-          "link": "https://n.news.naver.com/article/215/0001274797?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "뉴욕증시, AI 관련주 약세…젠슨 황 청문회 후 엔비디아 3%↓",
-          "link": "https://n.news.naver.com/article/417/0001166533?ntype=RANKING",
+          "title": "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
+          "link": "https://n.news.naver.com/article/417/0001166577?ntype=RANKING",
           "press": "시대신문"
+        },
+        {
+          "title": "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
+          "link": "https://n.news.naver.com/article/015/0005361439?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
+          "link": "https://n.news.naver.com/article/024/0000110052?ntype=RANKING",
+          "press": "매경이코노미"
+        }
+      ],
+      "related_titles": [
+        "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
+        "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]",
+        "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
+        "젠슨 황 없어도 정말 괜찮을까…엔비디아 '폭풍전야'",
+        "“中 우회 반출” 시인한 젠슨 황…나스닥 하락 [뉴욕증시]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "엔비디아",
+      "count": 3,
+      "representative_title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
+      "representative_link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
+      "press": "국제신문",
+      "related_articles": [
+        {
+          "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
+          "link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
+          "press": "국제신문"
+        },
+        {
+          "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
+          "link": "https://n.news.naver.com/article/658/0000162957?ntype=RANKING",
+          "press": "국제신문"
         },
         {
           "title": "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
@@ -343,73 +334,9 @@
         }
       ],
       "related_titles": [
-        "뉴욕증시, 엔비디아 3% 하락에 기술주 약세… 다우는 7일째 상승",
-        "\"젠슨황, 엔비디아 칩 中 우회 반출 인정\"…GTC 깜짝 등장",
-        "'젠슨황 악재' 또 터졌다...엔비디아 하락에 반도체주 '약세'",
-        "뉴욕증시, AI 관련주 약세…젠슨 황 청문회 후 엔비디아 3%↓",
+        "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
+        "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”",
         "12시간 청문회 마친 젠슨황…“엔비디아 칩 中 우회 반출 인정”"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "약세",
-      "count": 4,
-      "representative_title": "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-      "representative_link": "https://n.news.naver.com/article/657/0000058111?ntype=RANKING",
-      "press": "대구MBC",
-      "related_articles": [
-        {
-          "title": "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-          "link": "https://n.news.naver.com/article/657/0000058111?ntype=RANKING",
-          "press": "대구MBC"
-        },
-        {
-          "title": "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-          "link": "https://n.news.naver.com/article/657/0000058111?ntype=RANKING",
-          "press": "대구MBC"
-        },
-        {
-          "title": "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-          "link": "https://n.news.naver.com/article/657/0000058111?ntype=RANKING",
-          "press": "대구MBC"
-        }
-      ],
-      "related_titles": [
-        "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-        "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-        "AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "워런",
-      "count": 3,
-      "representative_title": "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-      "representative_link": "https://n.news.naver.com/article/119/0003162183?ntype=RANKING",
-      "press": "데일리안",
-      "related_articles": [
-        {
-          "title": "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-          "link": "https://n.news.naver.com/article/119/0003162183?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-          "link": "https://n.news.naver.com/article/119/0003162183?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-          "link": "https://n.news.naver.com/article/119/0003162183?ntype=RANKING",
-          "press": "데일리안"
-        }
-      ],
-      "related_titles": [
-        "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-        "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\"",
-        "워런 버핏이 아내에게 남긴 유언장…\"현금 90%, S&P500 인덱스펀드에 투자하라\""
       ],
       "category": "주식/코인"
     }
@@ -527,21 +454,21 @@
     },
     {
       "rank": 5,
-      "keyword": "법정에서",
-      "series_title": "법정에서의 몰락",
+      "keyword": "영부인",
+      "series_title": "영부인의 몰락",
       "count": 1,
-      "representative_title": "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcTBDdnQ5Rm1mdUxkRnhLTWRtZVY2ZFA2TnRneG5aUk5lYTlKSEpSX2VUeENpSkVEaDJ0TTJ6bGRMdkxqX2VNTlpoRFQzblhr?oc=5",
+      "representative_title": "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KVHh4bl9BY3VNSXY4V2lZVDZYVmx1Ylh5dXFqajI2QnBvRjRpbHAwendIR2FmSk9nVnEya2x3bFhNM0JaSUpSaUluZDN0N1RXTWd2TS1jLUx5S1NLRnc?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcTBDdnQ5Rm1mdUxkRnhLTWRtZVY2ZFA2TnRneG5aUk5lYTlKSEpSX2VUeENpSkVEaDJ0TTJ6bGRMdkxqX2VNTlpoRFQzblhr?oc=5",
+          "title": "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KVHh4bl9BY3VNSXY4V2lZVDZYVmx1Ylh5dXFqajI2QnBvRjRpbHAwendIR2FmSk9nVnEya2x3bFhNM0JaSUpSaUluZDN0N1RXTWd2TS1jLUx5S1NLRnc?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "조갑제 “한동훈 제명, 조작이고 엉터리…장동혁, 법정에서 몰락할 것”"
+        "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다"
       ],
       "category": "몰락"
     }
@@ -550,7 +477,7 @@
     {
       "rank": 1,
       "keyword": "띄우기",
-      "count": 12,
+      "count": 13,
       "representative_title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFV3VHRFRzWnRJeThtOVBnNEdneENONURnZ2ZFNEo0OTVEV2ZTSHRRT0s3Nm5KTzB3TlVNOFFUeVJkamV1STJkdlRaUy1YZzg4LVJmeVRwRkNDeGtGSjZpYURHRzZpSl8zNWc?oc=5",
       "press": "",
@@ -576,8 +503,8 @@
           "press": ""
         },
         {
-          "title": "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWTc5eERFSnVBaDdEWGlKcE5PdWlXNldWOUQ4enRUb1JFcFp2dmJBM0Jab0lhRVc2aXQ5cWRsRW5HRTRWV1hhZEN6WVNsVEhqLTcyTFlWX3dLcFpTMmFnQzdSMURncFpwMi1KUE8xTQ?oc=5",
+          "title": "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94VlV1XzlhRDZLeGU2dnh3UkM3X0szZWRvWWpVUl9JQ19kV1ZEYU50bFlRQ3dGQzV5OUZGUkp1MWJvVl9PMFdUajJHRmZoTFplQ2tJLUNfVC1Ic2pkcGxnSm5CX09Wa1ZPMl93?oc=5",
           "press": ""
         }
       ],
@@ -586,7 +513,7 @@
         "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
         "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
         "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-        "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사"
+        "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사"
       ],
       "category": "부동산"
     },
