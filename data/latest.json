@@ -1,27 +1,137 @@
 {
   "date": "2026-12-04",
-  "hour": "07",
-  "slot": "2026-12-04_07",
-  "crawled_at": "2026-12-04 07:00:01",
-  "total_articles": 408,
+  "hour": "10",
+  "slot": "2026-12-04_10",
+  "crawled_at": "2026-12-04 10:00:02",
+  "total_articles": 406,
   "topics": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "count": 18,
-      "representative_title": "한준호 \"원광보건대 졸업 이력 누락 사과\"",
-      "representative_link": "https://n.news.naver.com/article/469/0000969441?ntype=RANKING",
-      "press": "한국일보",
+      "keyword": "젠슨",
+      "count": 25,
+      "representative_title": "젠슨 황, 또 사고쳤다...반도체 ‘충격’",
+      "representative_link": "https://n.news.naver.com/article/050/0000114086?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "한준호 \"인사청문요청안에 원광보건대 졸업증명서 누락…사과\"",
-          "link": "https://n.news.naver.com/article/001/0016479815?ntype=RANKING",
+          "title": "앨리스 의심 안했다는 젠슨 황…의원들 “당신이 그리 순진한가”",
+          "link": "https://n.news.naver.com/article/020/0003767388?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "젠슨 황 “앨리스 황과 올해 초까지 불륜… 스파이 의혹 보도 보고 알아”",
+          "link": "https://n.news.naver.com/article/366/0001209329?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "“엔비디아칩 탑재 컴퓨터 중국 밀반입”… 젠슨 황 공개 인정",
+          "link": "https://n.news.naver.com/article/005/0001889256?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "\"올해 초까지 앨리스와 성관계\" 사생활까지 낱낱이 답한 젠슨 황의 굴욕",
+          "link": "https://n.news.naver.com/article/088/0001043974?ntype=RANKING",
+          "press": "매일신문"
+        },
+        {
+          "title": "트럼프 “젠슨 황에 대한 지지 철회 권리 있다” 청문회 보고 손절하나[이태규의 워싱턴 플레이북]",
+          "link": "https://n.news.naver.com/article/011/0004689311?ntype=RANKING",
+          "press": "서울경제"
+        }
+      ],
+      "related_titles": [
+        "앨리스 의심 안했다는 젠슨 황…의원들 “당신이 그리 순진한가”",
+        "젠슨 황 “앨리스 황과 올해 초까지 불륜… 스파이 의혹 보도 보고 알아”",
+        "“엔비디아칩 탑재 컴퓨터 중국 밀반입”… 젠슨 황 공개 인정",
+        "\"올해 초까지 앨리스와 성관계\" 사생활까지 낱낱이 답한 젠슨 황의 굴욕",
+        "트럼프 “젠슨 황에 대한 지지 철회 권리 있다” 청문회 보고 손절하나[이태규의 워싱턴 플레이북]"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "앨리스",
+      "count": 16,
+      "representative_title": "젠슨황 \"앨리스 황과 성관계 올초까지\"…제재 중에도 '불륜' 시인",
+      "representative_link": "https://n.news.naver.com/article/008/0005450608?ntype=RANKING",
+      "press": "머니투데이",
+      "related_articles": [
+        {
+          "title": "젠슨황 \"앨리스 황과 성관계 올초까지\"…제재 중에도 '불륜' 시인",
+          "link": "https://n.news.naver.com/article/008/0005450608?ntype=RANKING",
+          "press": "머니투데이"
+        }
+      ],
+      "related_titles": [
+        "젠슨황 \"앨리스 황과 성관계 올초까지\"…제재 중에도 '불륜' 시인"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 3,
+      "keyword": "성관계",
+      "count": 15,
+      "representative_title": "젠슨황 \"앨리스황과 성관계, 올해초까지…사랑 안해\"",
+      "representative_link": "https://n.news.naver.com/article/018/0006420020?ntype=RANKING",
+      "press": "이데일리",
+      "related_articles": [
+        {
+          "title": "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
+          "link": "https://n.news.naver.com/article/001/0016480001?ntype=RANKING",
           "press": "연합뉴스"
         },
         {
-          "title": "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸업 누락 사과",
-          "link": "https://n.news.naver.com/article/366/0001209299?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "젠슨황 \"앨리스황과 성관계, 올해초까지…사랑 안해\"",
+          "link": "https://n.news.naver.com/article/018/0006420020?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "젠슨황 \"앨리스황과 올해 초까지 성관계…사랑하진 않았다\"",
+          "link": "https://n.news.naver.com/article/448/0000655176?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "젠슨황 \"앨리스황과 올해초까지 성관계\"…엔비디아칩 中 밀반입 인정",
+          "link": "https://n.news.naver.com/article/031/0001081111?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "\"나랑 성관계 안 하면 목숨을\"&#8943;여제자 여러 차례 성폭행한 70대 승려",
+          "link": "https://n.news.naver.com/article/031/0001081123?ntype=RANKING",
+          "press": "아이뉴스24"
+        }
+      ],
+      "related_titles": [
+        "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
+        "젠슨황 \"앨리스황과 성관계, 올해초까지…사랑 안해\"",
+        "젠슨황 \"앨리스황과 올해 초까지 성관계…사랑하진 않았다\"",
+        "젠슨황 \"앨리스황과 올해초까지 성관계\"…엔비디아칩 中 밀반입 인정",
+        "\"나랑 성관계 안 하면 목숨을\"&#8943;여제자 여러 차례 성폭행한 70대 승려"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "한준호",
+      "count": 13,
+      "representative_title": "연세대 편입 한준호, 원광보건대 졸업증명서 미제출 논란",
+      "representative_link": "https://n.news.naver.com/article/020/0003767351?ntype=RANKING",
+      "press": "동아일보",
+      "related_articles": [
+        {
+          "title": "연세대 편입 한준호, 원광보건대 졸업증명서 미제출 논란",
+          "link": "https://n.news.naver.com/article/020/0003767351?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "‘연대 졸업’만 기재 한준호, 원광보건대 졸업 누락 사과",
+          "link": "https://n.news.naver.com/article/022/0004180324?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "‘연세대’ 한준호, 원광보건대 졸업 누락 사과…“IQ는 154”",
+          "link": "https://n.news.naver.com/article/005/0001889170?ntype=RANKING",
+          "press": "국민일보"
         },
         {
           "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연세대 졸업’만 기재",
@@ -29,188 +139,60 @@
           "press": "경향신문"
         },
         {
-          "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
-          "link": "https://n.news.naver.com/article/003/0014362713?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "한준호, 원광보건대 졸업 이력 누락…연대 입학도 1년 빠르게 기재",
-          "link": "https://n.news.naver.com/article/028/0002835301?ntype=RANKING",
-          "press": "한겨레"
+          "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
+          "link": "https://n.news.naver.com/article/023/0004013325?ntype=RANKING",
+          "press": "조선일보"
         }
       ],
       "related_titles": [
-        "한준호 \"인사청문요청안에 원광보건대 졸업증명서 누락…사과\"",
-        "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸업 누락 사과",
+        "연세대 편입 한준호, 원광보건대 졸업증명서 미제출 논란",
+        "‘연대 졸업’만 기재 한준호, 원광보건대 졸업 누락 사과",
+        "‘연세대’ 한준호, 원광보건대 졸업 누락 사과…“IQ는 154”",
         "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연세대 졸업’만 기재",
-        "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
-        "한준호, 원광보건대 졸업 이력 누락…연대 입학도 1년 빠르게 기재"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 2,
-      "keyword": "사과",
-      "count": 16,
-      "representative_title": "한동훈 \"尹 조기퇴진 약속 지키도록 설득 못해 죄송…국민께 사과\"",
-      "representative_link": "https://n.news.naver.com/article/655/0000033805?ntype=RANKING",
-      "press": "CJB청주방송",
-      "related_articles": [
-        {
-          "title": "한동훈 \"尹 조기퇴진 약속 지키도록 설득 못해 죄송…국민께 사과\"",
-          "link": "https://n.news.naver.com/article/655/0000033805?ntype=RANKING",
-          "press": "CJB청주방송"
-        },
-        {
-          "title": "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\"",
-          "link": "https://n.news.naver.com/article/123/0002395412?ntype=RANKING",
-          "press": "조세일보"
-        },
-        {
-          "title": "나경원, 계엄 사과 묻자 “이재명 정권 만들어낸 것 반성”… 한동훈 소송엔 “부끄러운 일”",
-          "link": "https://n.news.naver.com/article/661/0000087444?ntype=RANKING",
-          "press": "JIBS"
-        },
-        {
-          "title": "한동훈, 계엄 못 막은 데 사과… 尹엔 “진솔하게”, 장동혁엔 “국민이 그만됐다고 할 때까지”",
-          "link": "https://n.news.naver.com/article/661/0000087474?ntype=RANKING",
-          "press": "JIBS"
-        }
-      ],
-      "related_titles": [
-        "한동훈 \"尹 조기퇴진 약속 지키도록 설득 못해 죄송…국민께 사과\"",
-        "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\"",
-        "나경원, 계엄 사과 묻자 “이재명 정권 만들어낸 것 반성”… 한동훈 소송엔 “부끄러운 일”",
-        "한동훈, 계엄 못 막은 데 사과… 尹엔 “진솔하게”, 장동혁엔 “국민이 그만됐다고 할 때까지”"
+        "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해"
       ],
       "category": "사회/일반"
     },
     {
-      "rank": 3,
-      "keyword": "내란",
-      "count": 13,
-      "representative_title": "내란 극복 못한 2년… \"국민은 부끄럽고 참담하다\"",
-      "representative_link": "https://n.news.naver.com/article/127/0000040158?ntype=RANKING",
-      "press": "기자협회보",
-      "related_articles": [
-        {
-          "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
-          "link": "https://n.news.naver.com/article/052/0002441959?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "이 대통령 \"내란 가담자 철저한 단죄…민주주의 흔들리지 않도록 개헌 비롯한 장치 확고히 마련\"",
-          "link": "https://n.news.naver.com/article/003/0014362759?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "헌재 이어 대법도 '12·3내란=위헌'…국힘 '정당해산' 가능할까",
-          "link": "https://n.news.naver.com/article/079/0004216856?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "이 대통령 “‘빛의 혁명’, 위대한 승리…다시 내란 꿈꿀 수 없는 민주공화국으로”",
-          "link": "https://n.news.naver.com/article/056/0012306489?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "2030세대 과반 \"尹 12·3 비상계엄, 내란 아냐\"",
-          "link": "https://n.news.naver.com/article/088/0001043934?ntype=RANKING",
-          "press": "매일신문"
-        }
-      ],
-      "related_titles": [
-        "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
-        "이 대통령 \"내란 가담자 철저한 단죄…민주주의 흔들리지 않도록 개헌 비롯한 장치 확고히 마련\"",
-        "헌재 이어 대법도 '12·3내란=위헌'…국힘 '정당해산' 가능할까",
-        "이 대통령 “‘빛의 혁명’, 위대한 승리…다시 내란 꿈꿀 수 없는 민주공화국으로”",
-        "2030세대 과반 \"尹 12·3 비상계엄, 내란 아냐\""
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 4,
-      "keyword": "대통령",
-      "count": 13,
-      "representative_title": "이 대통령 \"누구도 내란을 꿈꿀 수 없는 나라 만들겠다\"",
-      "representative_link": "https://n.news.naver.com/article/006/0000139098?ntype=RANKING",
-      "press": "미디어오늘",
-      "related_articles": [
-        {
-          "title": "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안 돼\"",
-          "link": "https://n.news.naver.com/article/437/0000523895?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "'국민주권의날' 기념식 참석한 이 대통령…'국민통합' 강조",
-          "link": "https://n.news.naver.com/article/656/0000194486?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안돼\"",
-          "link": "https://n.news.naver.com/article/656/0000194496?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "이기인 “대법원장 탄핵 반대해달라” 요구에 李대통령 “이런 데서 하는 얘기 아냐”",
-          "link": "https://n.news.naver.com/article/023/0004013322?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "계엄 2주년 저녁 입 연 홍준표 \"대통령 깜도, 영부인 깜도, 후계자 깜도 아니었다\"",
-          "link": "https://n.news.naver.com/article/088/0001043948?ntype=RANKING",
-          "press": "매일신문"
-        }
-      ],
-      "related_titles": [
-        "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안 돼\"",
-        "'국민주권의날' 기념식 참석한 이 대통령…'국민통합' 강조",
-        "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안돼\"",
-        "이기인 “대법원장 탄핵 반대해달라” 요구에 李대통령 “이런 데서 하는 얘기 아냐”",
-        "계엄 2주년 저녁 입 연 홍준표 \"대통령 깜도, 영부인 깜도, 후계자 깜도 아니었다\""
-      ],
-      "category": "국제"
-    },
-    {
       "rank": 5,
       "keyword": "탄핵",
-      "count": 12,
+      "count": 11,
       "representative_title": "법관대표회의 이어 법원장회의…대법원장 탄핵 반발 확산",
       "representative_link": "https://n.news.naver.com/article/629/0000558314?ntype=RANKING",
       "press": "더팩트",
       "related_articles": [
         {
-          "title": "이기인 “조희대 탄핵 반대해달라” 李 “여기서 그런 얘기 안 돼”",
-          "link": "https://n.news.naver.com/article/025/0003570000?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "“대법원장 탄핵 반대해달라” 이기인에 李 “이런 데서 하는 얘기 아냐”",
-          "link": "https://n.news.naver.com/article/366/0001209302?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "한동훈 “계엄은 잘못, 탄핵 못 막은 것은 온전히 제 책임”",
-          "link": "https://n.news.naver.com/article/029/0003062675?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "법관대표회의 이어 법원장회의…대법원장 탄핵 반발 확산",
-          "link": "https://n.news.naver.com/article/629/0000558314?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
           "title": "[단독] 국제법관협회 회장단 “조희대 대법원장 탄핵 추진, 즉각 중단해야”",
           "link": "https://n.news.naver.com/article/022/0004180121?ntype=RANKING",
           "press": "세계일보"
+        },
+        {
+          "title": "전국 법원장들 오늘 모인다…'대법원장 탄핵' 규탄 의견 내나",
+          "link": "https://n.news.naver.com/article/001/0016480027?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나",
+          "link": "https://n.news.naver.com/article/028/0002835354?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "[속보] 전국 법원장들 오늘 모인다…‘조희대 탄핵’ 규탄 의견 가능성",
+          "link": "https://n.news.naver.com/article/029/0003062761?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "전국법원장회의에 조희대도 참석…'탄핵 추진' 입장 나올까",
+          "link": "https://n.news.naver.com/article/448/0000655189?ntype=RANKING",
+          "press": "TV조선"
         }
       ],
       "related_titles": [
-        "이기인 “조희대 탄핵 반대해달라” 李 “여기서 그런 얘기 안 돼”",
-        "“대법원장 탄핵 반대해달라” 이기인에 李 “이런 데서 하는 얘기 아냐”",
-        "한동훈 “계엄은 잘못, 탄핵 못 막은 것은 온전히 제 책임”",
-        "법관대표회의 이어 법원장회의…대법원장 탄핵 반발 확산",
-        "[단독] 국제법관협회 회장단 “조희대 대법원장 탄핵 추진, 즉각 중단해야”"
+        "[단독] 국제법관협회 회장단 “조희대 대법원장 탄핵 추진, 즉각 중단해야”",
+        "전국 법원장들 오늘 모인다…'대법원장 탄핵' 규탄 의견 내나",
+        "전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나",
+        "[속보] 전국 법원장들 오늘 모인다…‘조희대 탄핵’ 규탄 의견 가능성",
+        "전국법원장회의에 조희대도 참석…'탄핵 추진' 입장 나올까"
       ],
       "category": "국제"
     }
@@ -220,24 +202,24 @@
       "rank": 1,
       "keyword": "비트코인",
       "count": 7,
-      "representative_title": "[코인뉴스] 비트코인 지지선 뚫렸다…이젠 청산 경계",
-      "representative_link": "https://n.news.naver.com/article/119/0003162663?ntype=RANKING",
-      "press": "데일리안",
+      "representative_title": "빅테크 \"암호체계 전면개편\" 성명에 비트코인 12% 급락",
+      "representative_link": "https://n.news.naver.com/article/374/0000547595?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-          "link": "https://n.news.naver.com/article/001/0016479946?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "‘암호 무력화’ 우려에 공포… 비트코인 5만달러선까지 추락",
+          "link": "https://n.news.naver.com/article/005/0001889255?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발",
-          "link": "https://n.news.naver.com/article/366/0001209310?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "빅테크 \"암호체계 전면개편\" 성명에 비트코인 12% 급락",
+          "link": "https://n.news.naver.com/article/374/0000547595?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "\"AI, 코인 암호체계 보안 위협\" 우려에…비트코인 '11% 급락'",
-          "link": "https://n.news.naver.com/article/008/0005450599?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "비트코인, 보안 경고에 '와르르'...14% 추락해 '5만달러대'",
+          "link": "https://n.news.naver.com/article/215/0001274960?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
           "title": "AI발 암호체계 위협에 가상화폐주 급락…비트코인 2년여만에 최저치",
@@ -245,47 +227,47 @@
           "press": "디지털타임스"
         },
         {
-          "title": "[코인뉴스] 비트코인 지지선 뚫렸다…이젠 청산 경계",
-          "link": "https://n.news.naver.com/article/119/0003162663?ntype=RANKING",
-          "press": "데일리안"
+          "title": "AI發 보안 우려에 가상자산 시장 흔들…비트코인 약 2년만에 최저",
+          "link": "https://n.news.naver.com/article/293/0000094268?ntype=RANKING",
+          "press": "블로터"
         }
       ],
       "related_titles": [
-        "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-        "비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발",
-        "\"AI, 코인 암호체계 보안 위협\" 우려에…비트코인 '11% 급락'",
+        "‘암호 무력화’ 우려에 공포… 비트코인 5만달러선까지 추락",
+        "빅테크 \"암호체계 전면개편\" 성명에 비트코인 12% 급락",
+        "비트코인, 보안 경고에 '와르르'...14% 추락해 '5만달러대'",
         "AI발 암호체계 위협에 가상화폐주 급락…비트코인 2년여만에 최저치",
-        "[코인뉴스] 비트코인 지지선 뚫렸다…이젠 청산 경계"
+        "AI發 보안 우려에 가상자산 시장 흔들…비트코인 약 2년만에 최저"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
       "keyword": "코스피",
-      "count": 7,
-      "representative_title": "“6000선 돌파가 첫 관문”…신한투자증권, 코스피 추세 반등 조건 제시",
-      "representative_link": "https://n.news.naver.com/article/138/0002250884?ntype=RANKING",
-      "press": "디지털데일리",
+      "count": 5,
+      "representative_title": "“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다",
+      "representative_link": "https://n.news.naver.com/article/018/0006420044?ntype=RANKING",
+      "press": "이데일리",
       "related_articles": [
         {
-          "title": "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’을 주목하라는데 [나만없어]",
-          "link": "https://n.news.naver.com/article/081/0003705657?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-          "link": "https://n.news.naver.com/article/032/0003486914?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
-          "link": "https://n.news.naver.com/article/030/0003493085?ntype=RANKING",
-          "press": "전자신문"
+          "title": "“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다",
+          "link": "https://n.news.naver.com/article/018/0006420044?ntype=RANKING",
+          "press": "이데일리"
         },
         {
           "title": "‘진짜 이게 맞아?’ 코스피 오르니 개미들, 이번엔 ‘곱버스’에 3000억 베팅…순매수 1위 [투자360]",
           "link": "https://n.news.naver.com/article/016/0002732309?ntype=RANKING",
           "press": "헤럴드경제"
+        },
+        {
+          "title": "\"코스피 오를 만큼 올랐다?\"…인버스 1000억 사들인 '개미의 좌절'",
+          "link": "https://n.news.naver.com/article/421/0009326334?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
+          "link": "https://n.news.naver.com/article/030/0003493085?ntype=RANKING",
+          "press": "전자신문"
         },
         {
           "title": "“6000선 돌파가 첫 관문”…신한투자증권, 코스피 추세 반등 조건 제시",
@@ -294,10 +276,10 @@
         }
       ],
       "related_titles": [
-        "“코스피 이대로 날아가나”…도망쳤던 개미들, ‘12월 8일’을 주목하라는데 [나만없어]",
-        "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-        "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
+        "“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다",
         "‘진짜 이게 맞아?’ 코스피 오르니 개미들, 이번엔 ‘곱버스’에 3000억 베팅…순매수 1위 [투자360]",
+        "\"코스피 오를 만큼 올랐다?\"…인버스 1000억 사들인 '개미의 좌절'",
+        "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
         "“6000선 돌파가 첫 관문”…신한투자증권, 코스피 추세 반등 조건 제시"
       ],
       "category": "주식/코인"
@@ -305,25 +287,15 @@
     {
       "rank": 3,
       "keyword": "엔비디아",
-      "count": 6,
+      "count": 4,
       "representative_title": "엔비디아, 다음 카드 꺼냈다…\"지금까지의 투자는 극히 일부\"",
       "representative_link": "https://n.news.naver.com/article/050/0000114113?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "“엔비디아 반도체 中 밀수 실태 유감”… 젠슨 황, 공개 청문회서 첫 인정",
-          "link": "https://n.news.naver.com/article/366/0001209314?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "젠슨 황, 엔비디아 칩 밀수 첫 인정…\"유감스럽게도 밀수되고 있다\"",
-          "link": "https://n.news.naver.com/article/421/0009326239?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "트럼프, 엔비디아 中 수출 수익 50% 요구했나…美 의회 내부 증언 공개",
-          "link": "https://n.news.naver.com/article/123/0002395432?ntype=RANKING",
-          "press": "조세일보"
+          "title": "[이슈분석] 젠슨 황, 엔비디아 칩 中 밀반입 인정…청문회 쟁점은?",
+          "link": "https://n.news.naver.com/article/374/0000547601?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
           "title": "우주항공 소부장 ‘불기둥’왜?…엔비디아 우주 진출 소식에...",
@@ -334,100 +306,98 @@
           "title": "엔비디아, 다음 카드 꺼냈다…\"지금까지의 투자는 극히 일부\"",
           "link": "https://n.news.naver.com/article/050/0000114113?ntype=RANKING",
           "press": "한경비즈니스"
+        },
+        {
+          "title": "젠슨 황 리스크 벗어나려는 엔비디아, 스페이스X와 우주 데이터센터 협력",
+          "link": "https://n.news.naver.com/article/037/0000039249?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "[이슈분석] 젠슨 황, 엔비디아 칩 中 밀반입 인정…청문회 쟁점은?",
+          "link": "https://n.news.naver.com/article/374/0000547601?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "“엔비디아 반도체 中 밀수 실태 유감”… 젠슨 황, 공개 청문회서 첫 인정",
-        "젠슨 황, 엔비디아 칩 밀수 첫 인정…\"유감스럽게도 밀수되고 있다\"",
-        "트럼프, 엔비디아 中 수출 수익 50% 요구했나…美 의회 내부 증언 공개",
+        "[이슈분석] 젠슨 황, 엔비디아 칩 中 밀반입 인정…청문회 쟁점은?",
         "우주항공 소부장 ‘불기둥’왜?…엔비디아 우주 진출 소식에...",
-        "엔비디아, 다음 카드 꺼냈다…\"지금까지의 투자는 극히 일부\""
+        "엔비디아, 다음 카드 꺼냈다…\"지금까지의 투자는 극히 일부\"",
+        "젠슨 황 리스크 벗어나려는 엔비디아, 스페이스X와 우주 데이터센터 협력",
+        "[이슈분석] 젠슨 황, 엔비디아 칩 中 밀반입 인정…청문회 쟁점은?"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "주식",
-      "count": 4,
-      "representative_title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-      "representative_link": "https://n.news.naver.com/article/015/0005361775?ntype=RANKING",
-      "press": "한국경제",
+      "keyword": "투자",
+      "count": 3,
+      "representative_title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+      "representative_link": "https://n.news.naver.com/article/009/0005773185?ntype=RANKING",
+      "press": "매일경제",
       "related_articles": [
         {
-          "title": "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언",
-          "link": "https://n.news.naver.com/article/277/0005851738?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+          "link": "https://n.news.naver.com/article/009/0005773185?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-          "link": "https://n.news.naver.com/article/015/0005361775?ntype=RANKING",
-          "press": "한국경제"
+          "title": "“마침내 그들이 왔다” 9월 만에 처음…‘삼전닉스’ 주가 신바람 나는 이유 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002732343?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "올해만 60억 번 단타 고수의 타이밍…“주식 매매, 오전 '이 시간' 치고 빠져라”",
-          "link": "https://n.news.naver.com/article/030/0003493152?ntype=RANKING",
-          "press": "전자신문"
+          "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+          "link": "https://n.news.naver.com/article/009/0005773185?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "\"주식+예적금 합해 얼마 있어요?\"…금융자산 봤더니 '깜짝'",
-          "link": "https://n.news.naver.com/article/215/0001274954?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "“마침내 그들이 왔다” 9월 만에 처음…‘삼전닉스’ 주가 신바람 나는 이유 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002732343?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언",
-          "link": "https://n.news.naver.com/article/277/0005851738?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+          "link": "https://n.news.naver.com/article/009/0005773185?ntype=RANKING",
+          "press": "매일경제"
         }
       ],
       "related_titles": [
-        "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언",
-        "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-        "올해만 60억 번 단타 고수의 타이밍…“주식 매매, 오전 '이 시간' 치고 빠져라”",
-        "\"주식+예적금 합해 얼마 있어요?\"…금융자산 봤더니 '깜짝'",
-        "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언"
+        "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+        "“마침내 그들이 왔다” 9월 만에 처음…‘삼전닉스’ 주가 신바람 나는 이유 [투자360]",
+        "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+        "“마침내 그들이 왔다” 9월 만에 처음…‘삼전닉스’ 주가 신바람 나는 이유 [투자360]",
+        "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "테슬라",
-      "count": 4,
-      "representative_title": "정의선 \"자율주행 늦었다…2년 후 테슬라·중국차 따라잡을 것\"",
-      "representative_link": "https://n.news.naver.com/article/092/0002448121?ntype=RANKING",
-      "press": "지디넷코리아",
+      "keyword": "공포",
+      "count": 3,
+      "representative_title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+      "representative_link": "https://n.news.naver.com/article/023/0004013415?ntype=RANKING",
+      "press": "조선일보",
       "related_articles": [
         {
-          "title": "[현장] 정의선 현대차그룹 회장 \"자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것\"",
-          "link": "https://n.news.naver.com/article/003/0014362040?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+          "link": "https://n.news.naver.com/article/023/0004013415?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "정의선 \"자율주행 늦었다…2년 후 테슬라·중국차 따라잡을 것\"",
-          "link": "https://n.news.naver.com/article/092/0002448121?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+          "link": "https://n.news.naver.com/article/023/0004013415?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "테슬라, 차세대 FSD칩 폐기…삼성전자, 텍사스에서 AI6 생산 예정",
-          "link": "https://n.news.naver.com/article/374/0000547475?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10만대 돌파",
-          "link": "https://n.news.naver.com/article/119/0003162645?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "[현장] 정의선 현대차그룹 회장 \"자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것\"",
-          "link": "https://n.news.naver.com/article/003/0014362040?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+          "link": "https://n.news.naver.com/article/023/0004013415?ntype=RANKING",
+          "press": "조선일보"
         }
       ],
       "related_titles": [
-        "[현장] 정의선 현대차그룹 회장 \"자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것\"",
-        "정의선 \"자율주행 늦었다…2년 후 테슬라·중국차 따라잡을 것\"",
-        "테슬라, 차세대 FSD칩 폐기…삼성전자, 텍사스에서 AI6 생산 예정",
-        "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10만대 돌파",
-        "[현장] 정의선 현대차그룹 회장 \"자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것\""
+        "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+        "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”",
+        "‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”"
       ],
       "category": "주식/코인"
     }
@@ -435,6 +405,50 @@
   "moljak_topics": [
     {
       "rank": 1,
+      "keyword": "지성",
+      "series_title": "지성의 몰락",
+      "count": 7,
+      "representative_title": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdpOThJelVwZlZGV3c0R3UzejI5MkFocnNXTEx4ZFlhbmJuaXkybE1ubl9GZ0YyZ2xKckRZd1NzZVdGanVtSHFVUGhlWExJcnVvSjFhaTZrczZkQ0pyMmJ6RmxBWGlmSTlObXBDcS1JSjZ4TWhBU0tOdGlEejJ1Ml9ob05XTVJwa19SbnB1Vlg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1V0pXTnpGbEJWYXlmSmFfVjljUmw2Y2ZQMjFPZXoxYVJOS21LT19rVFVzRGI4ck9Lc1ZDNGxZWUNvdzlOQnJETFdIUmhIc0hfMGdnU0R1Vkg2RDdJRXc1VQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "윤호중, 李대통령·민주당 비판한 유시민에 \"진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DUm5TR0FKU0RiUFlaSmpKN2ZfRzVaaVNVRTMzN1laUDNqNThHZ3lzTi1Rc1REb21TUWREYjBKS2J6YkVFRHd1cWlLQnJHdnVwMFJCR3g3dVhOVUk?oc=5",
+          "press": ""
+        },
+        {
+          "title": "퇴임 앞둔 윤호중 행안장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 비판",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFlaRTlIOVNBbUxLOG5ncFBXMG5xRzhyZkptUU5xUFd4SFJGS2dtbE5NdkhEWlZ3T1NrSUFiSU51UHZJdXZab19yZGVlUGhHcThVNXZuWkx3NGpBVHoyOG92TExVSktjZVlVTHBnQnVpZTktVU80XzJFMGZwbEgzRVR4ZkpjQXVONE9KODUtRldSOEJYcmJSRXlWWTNHZkxwUDZfUnhmUTZaSFFO?oc=5",
+          "press": ""
+        },
+        {
+          "title": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdpOThJelVwZlZGV3c0R3UzejI5MkFocnNXTEx4ZFlhbmJuaXkybE1ubl9GZ0YyZ2xKckRZd1NzZVdGanVtSHFVUGhlWExJcnVvSjFhaTZrczZkQ0pyMmJ6RmxBWGlmSTlObXBDcS1JSjZ4TWhBU0tOdGlEejJ1Ml9ob05XTVJwa19SbnB1Vlg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "윤호중 행안장관 \"추미애, 재정위기 과장…유시민은 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92OWdCQ255S2lDUDZWNEhMc1JTQWswV2tfNFpsb3FYNmF2RjVHWnphdnlyNTFma2pWVlpIdmZFazRMOEJGNFN3UG1qYXFQZVAycll4Q3RfQTB3aEdzODl4aXpOSFQzWkVnd0HSAW9BVV95cUxPMGxpN252U3RqemJ0WnM3dThkdndPRGVnWDcwZnFxcXA0YzNtbF9CQm1reHJNQjQ1YUNLMlFHS0t1V0VVMkdseWhqT09HTnlXekZEZlE5T1I3aUY3bE5SVXRpSDNGTk91MUtZMGtDbDA?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
+        "윤호중, 李대통령·민주당 비판한 유시민에 \"진보적 지성의 몰락\"",
+        "퇴임 앞둔 윤호중 행안장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 비판",
+        "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+        "윤호중 행안장관 \"추미애, 재정위기 과장…유시민은 지성의 몰락\""
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
       "keyword": "중도좌파",
       "series_title": "중도좌파의 몰락",
       "count": 3,
@@ -466,7 +480,33 @@
       "category": "몰락"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "keyword": "진보지성",
+      "series_title": "진보지성의 몰락",
+      "count": 2,
+      "representative_title": "윤호중 \"추미애, 재정위기 과장 유감…유시민, 진보지성 몰락\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNXl1OVBRc3pCT0tDSVNzRS1MdUx3cTN2aGNXTXpEN0NzSFlqQUljR3RTZUVTOUR2ckE1eGJienRMemh3SVBKbG90Sm9SV2pyNk9SS2lqQ2NCbXppaURfd9IBeEFVX3lxTE1qeUpRa0diUEllcm56NFpuVnVaMUdCaGNDdlB1ZW1JWGVsV0I0S3BZUU9lMFBHMTBuXzE4ZFFsdkJYSFhuMXdKMkdmZEE4UWJ0WVY4eXBOTHhwZy1aYnJLVWhCNnQ1SFdEbkpVZzM1c094OE5ZVFVPMg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "윤호중 \"추미애, 재정위기 과장 유감…유시민, 진보지성 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNXl1OVBRc3pCT0tDSVNzRS1MdUx3cTN2aGNXTXpEN0NzSFlqQUljR3RTZUVTOUR2ckE1eGJienRMemh3SVBKbG90Sm9SV2pyNk9SS2lqQ2NCbXppaURfd9IBeEFVX3lxTE1qeUpRa0diUEllcm56NFpuVnVaMUdCaGNDdlB1ZW1JWGVsV0I0S3BZUU9lMFBHMTBuXzE4ZFFsdkJYSFhuMXdKMkdmZEE4UWJ0WVY4eXBOTHhwZy1aYnJLVWhCNnQ1SFdEbkpVZzM1c094OE5ZVFVPMg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "윤호중 유시민, 진보지성 몰락 안타까워…한준호는 행안장관 적임자",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13YTVDMkI4QmctQkNrREtIekVMSlFSa0N4LVdMaWVjNWZ6aHpfanY2bDFmU0ZqSnpBVjF3MGkxVE8yR1o0alFwYU9IcGM1bjI4SmFfYVpNUWw1d9IBWEFVX3lxTE5CQTFxX0pjTXBkYnFiYnVRR1MydGVlXzRTSE4xZVVvdy1uMFliZHNkTG8xbzJuQ1JCUGlSNHk2M2JmeFlqTkVVY1Rzc3RpM0FFS3dZbVYycGY?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "윤호중 \"추미애, 재정위기 과장 유감…유시민, 진보지성 몰락\"",
+        "윤호중 유시민, 진보지성 몰락 안타까워…한준호는 행안장관 적임자"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
       "keyword": "처참한",
       "series_title": "처참한의 몰락",
       "count": 2,
@@ -492,33 +532,7 @@
       "category": "몰락"
     },
     {
-      "rank": 3,
-      "keyword": "자주파",
-      "series_title": "자주파의 몰락",
-      "count": 2,
-      "representative_title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TDdMTUJsa1hmd1BxaF96OTY0TUFIcWVfUTh0cm0wQzRSa3BRRnZwYnVIVHpnSFlZdXZHTnRGX1V1MzNid29zSkQ1LXdPanNzbFFQT0JtZl9sUkt5d3lubk9TVDVBd0MtYU1tUVg0WGs?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzeXl0LWtIZVpUa3M5MHB2ZFpMR19zRk1uVE9BcDdvSXJLNHpNQXVabmdWNVE5N05mQzVvNlZYajZoeVJOM09tallxUFd6Qnozc3EtQXVVQm11WVdIUEVkeUh6Y1pTajByS2w1ZHJucw?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[장금석 칼럼] 대통령실 개각, 자주파의 몰락인가",
-        "[핫이슈] “반미 자주파 몰락…친미 동맹파 득세”, 李 대통령 외교‧안보 정책 시험대"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "keyword": "영부인",
       "series_title": "영부인의 몰락",
       "count": 1,
@@ -534,26 +548,6 @@
       ],
       "related_titles": [
         "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "중국농구",
-      "series_title": "중국농구의 몰락",
-      "count": 1,
-      "representative_title": "“야오밍 취임 후 몰락한 중국농구, 어쩌다 월드컵 탈락위기까지…” 중국농구협회, 언론과 전쟁 선포…유명 스포츠 기자, 中협회 작심 비판",
-      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ZTByalVrOXk3UmhqN3k3TTdmeHVYSF9iQy1TVGJkVFBlYVNuZ1U3Nnd2MVRCT1BybHR2RE53TnZpVDRtam44a0ZLOWN3b0haN3Rjc253b09BQ1NxdUFiV1NRRnlLOFhWaHfSAW9BVV95cUxNaG41WUNWRE95ZjlDNU1zT19zX19QM3Z6Qm1QS0lHVlBFQmRHUnVpZzRJXzZqeU5xM3RNM1BNSUprUDhJZjQyUlQzR2hmenV6S2tTclV6dEFvQ0F0Vk5FRkpnQXFZQk5QbGpPTDY5Tmc?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "“야오밍 취임 후 몰락한 중국농구, 어쩌다 월드컵 탈락위기까지…” 중국농구협회, 언론과 전쟁 선포…유명 스포츠 기자, 中협회 작심 비판",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ZTByalVrOXk3UmhqN3k3TTdmeHVYSF9iQy1TVGJkVFBlYVNuZ1U3Nnd2MVRCT1BybHR2RE53TnZpVDRtam44a0ZLOWN3b0haN3Rjc253b09BQ1NxdUFiV1NRRnlLOFhWaHfSAW9BVV95cUxNaG41WUNWRE95ZjlDNU1zT19zX19QM3Z6Qm1QS0lHVlBFQmRHUnVpZzRJXzZqeU5xM3RNM1BNSUprUDhJZjQyUlQzR2hmenV6S2tTclV6dEFvQ0F0Vk5FRkpnQXFZQk5QbGpPTDY5Tmc?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "“야오밍 취임 후 몰락한 중국농구, 어쩌다 월드컵 탈락위기까지…” 중국농구협회, 언론과 전쟁 선포…유명 스포츠 기자, 中협회 작심 비판"
       ],
       "category": "몰락"
     }
@@ -573,11 +567,6 @@
           "press": ""
         },
         {
-          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
-          "press": ""
-        },
-        {
           "title": "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeW5YTEVTcjQ5bVg1SE42eGZWOWJyeWVhZjRiUTVtZUhyMGE3VU9LVUVxWEdPVFZmUGQ0UkNNcDlKZjc1NDRpVWpRMGNwSXg1V1F3QUVhcUNDSWVIaDZLN1l1SEdNVkZxODZpeVFn?oc=5",
           "press": ""
@@ -588,28 +577,38 @@
           "press": ""
         },
         {
-          "title": "'집값 띄우기' 등 허위거래 막는다...미등기 아파트 1,518건 전수 조사",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KTXJzczZwb3dSZXFoUV80SWNfSUxEZHdodmMwbUdTaTJ1SkdWV20xdjhzYlF3OTBya3NJTTRYdm95OWM3RzAtMVRmNEl5Z1AwbnhFU0J2bHMtRFFvXzlVQ2tsTVljbUYy?oc=5",
+          "title": "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWTc5eERFSnVBaDdEWGlKcE5PdWlXNldWOUQ4enRUb1JFcFp2dmJBM0Jab0lhRVc2aXQ5cWRsRW5HRTRWV1hhZEN6WVNsVEhqLTcyTFlWX3dLcFpTMmFnQzdSMURncFpwMi1KUE8xTQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
         "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
-        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
         "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
         "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
-        "'집값 띄우기' 등 허위거래 막는다...미등기 아파트 1,518건 전수 조사"
+        "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사",
+        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "서울",
-      "count": 10,
+      "count": 11,
       "representative_title": "1년10개월만에…서울 집값 떨어졌다",
       "representative_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zRWMwNS1QZnJmcnBhckhGNlc2TkRSRThyZDRKa0tCeC1yT0tqU09aZnJ3TGFJSUxhQTB1SlM3dWJDS2FOVlduUmhJRDROa1J2d090ZWJfajB4dXRpamdPMmRR?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "세금·금리에 꺾인 서울 집값…하락장 시작됐나",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsQUJucFFKbFRuWlk0QUg2c0oySERMbnNpb1JubEZWNE93QmxfcFpVUThUcjdqMmZsbFJKRmVBeFVsN2FYbHZoejA4dGRlNXJfbnJvSHBpS3R4VzN3TzdJRNIBeEFVX3lxTE9KaFVFckExcDdEWm1SbHlLZ1p3TXFpaWlBd2NCWnJ2NlNScnQ4V3Q2cnJYYk1GZGUzMmliSW5TQS1qeXlfM1dqQ1VieVM0QndaVzd1SmUwamR6Q242RmV3THhXaGRvNU5IMTVITEFHZ25MRjFYMmJQUg?oc=5",
+          "press": ""
+        },
         {
           "title": "서울 집값, 2년 8개월 만에 하락 전환했다",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9McFBvZ2tWZHp6emRxV1NEaEpHSl96ZFNod3ZWNEk0X3cxd3ZwdW0yWUxKeWc2a1oxQWg5UlJvWER1b04yOVg4M1NsRV9UTU1nZjFCQnVGbVQ1Q2NaY0NqZkdzU3REWXpDV1kwQQ?oc=5",
@@ -626,21 +625,16 @@
           "press": ""
         },
         {
-          "title": "95주만에 꺾인 서울 집값…송파 울고 노원 웃고",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycFpzblBvLV9xdWF1MVpqWlVEZk0yQThUbE5UeUFLb0RYUU0ydUFJZDlrcXphTjN5OWxiM0pobXl2dGYwZXUxcUE0YWxBdmJGa010bXloOU8waXJuUW83c1pDZHFJOEJEaHY2UThn?oc=5",
-          "press": ""
-        },
-        {
           "title": "서울 집값 '온도차'…강북 14개구 '상승'·강남 11개구 '하락'",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00UTd1WUwzNUlUOHdZS2x3TmNqcEdfbnY3QUxFTmtPMUdNbDh2Vks3dzVSRlZ6eEEzNmpjWHNUQ285RVlWUWxDTDZLcUZYVTctLUxudFNUcFVfN1NwTVZicDZ3RzloNWlaVkJqdw?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
+        "세금·금리에 꺾인 서울 집값…하락장 시작됐나",
         "서울 집값, 2년 8개월 만에 하락 전환했다",
         "1년10개월만에…서울 집값 떨어졌다",
         "서울 동북권 집값 오름폭 둔화, 성동은 4주째 하락",
-        "95주만에 꺾인 서울 집값…송파 울고 노원 웃고",
         "서울 집값 '온도차'…강북 14개구 '상승'·강남 11개구 '하락'"
       ],
       "category": "부동산"
@@ -684,6 +678,25 @@
     },
     {
       "rank": 4,
+      "keyword": "하락장",
+      "count": 4,
+      "representative_title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+      "representative_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOGkwY0V4NTFwTEFKMHRBaXRkNWZoUnZEM2g0WFdoY1JwN2lwTHQzYlZCQTI1R2lNMHdXRlVac0tuVFJyZXJXR0tZNkIxcUZqUjdmWXM0RnFHaTZMcDJMSzdFME5feE5jRHVQQUV6bkIxZw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
       "keyword": "개월",
       "count": 4,
       "representative_title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
@@ -698,25 +711,6 @@
       ],
       "related_titles": [
         "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 5,
-      "keyword": "만에",
-      "count": 4,
-      "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나"
       ],
       "category": "부동산"
     }
