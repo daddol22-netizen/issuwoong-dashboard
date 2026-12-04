@@ -1,392 +1,233 @@
 {
-  "date": "2026-12-04",
-  "hour": "16",
-  "slot": "2026-12-04_16",
-  "crawled_at": "2026-12-04 16:00:04",
+  "date": "2026-12-05",
+  "hour": "07",
+  "slot": "2026-12-05_07",
+  "crawled_at": "2026-12-05 07:00:01",
   "total_articles": 406,
   "topics": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "count": 30,
-      "representative_title": "학력부터 멘사·인생사까지…한준호 의혹, '일파만파'",
-      "representative_link": "https://n.news.naver.com/article/586/0000143625?ntype=RANKING",
-      "press": "시사저널",
+      "keyword": "김건학",
+      "count": 26,
+      "representative_title": "세종시 중학교 흉기살인 피의자는 35세 김건학",
+      "representative_link": "https://n.news.naver.com/article/658/0000163116?ntype=RANKING",
+      "press": "국제신문",
       "related_articles": [
         {
-          "title": "한동훈, 한준호 학력 논란 겨냥 “허언증 행안부 장관 안 돼…망신 전에 접어야”",
-          "link": "https://n.news.naver.com/article/016/0002732563?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "중학교 흉기 살인 '35세 김건학'…49차례 스토킹",
+          "link": "https://n.news.naver.com/article/055/0001408192?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "한준호, 학력·경력 의혹 사과…신문배달부터 멘사까지 해명",
-          "link": "https://n.news.naver.com/article/081/0003706087?ntype=RANKING",
-          "press": "서울신문"
+          "title": "세종 중학교 흉기난동 피의자 신상공개…35세 김건학",
+          "link": "https://n.news.naver.com/article/005/0001889349?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "멘사 가입도 헷갈리는데... 한준호 IQ 154? 163?",
-          "link": "https://n.news.naver.com/article/023/0004013454?ntype=RANKING",
-          "press": "조선일보"
+          "title": "세종시 중학교 흉기살인 피의자는 35세 김건학…경찰, 신상공개",
+          "link": "https://n.news.naver.com/article/001/0016481658?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "\"싱가포르에 더러운 인종들 모여\"…한준호 15년 전 발언에 이준석 \"행안부 장관 후보자 사퇴하라\"",
-          "link": "https://n.news.naver.com/article/437/0000523962?ntype=RANKING",
-          "press": "JTBC"
+          "title": "'세종시 중학교 흉기 살인' 피의자 35세 김건학…신상공개",
+          "link": "https://n.news.naver.com/article/082/0001410459?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "멘사 출신 한준호, 전문대 이력 빠뜨려 사과…“졸업학교 하나만 내면 되는 줄”",
-          "link": "https://n.news.naver.com/article/029/0003062783?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "[속보] '35세 김건학'...세종시 중학교 살인범 신상 공개",
+          "link": "https://n.news.naver.com/article/018/0006420518?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "한동훈, 한준호 학력 논란 겨냥 “허언증 행안부 장관 안 돼…망신 전에 접어야”",
-        "한준호, 학력·경력 의혹 사과…신문배달부터 멘사까지 해명",
-        "멘사 가입도 헷갈리는데... 한준호 IQ 154? 163?",
-        "\"싱가포르에 더러운 인종들 모여\"…한준호 15년 전 발언에 이준석 \"행안부 장관 후보자 사퇴하라\"",
-        "멘사 출신 한준호, 전문대 이력 빠뜨려 사과…“졸업학교 하나만 내면 되는 줄”"
+        "중학교 흉기 살인 '35세 김건학'…49차례 스토킹",
+        "세종 중학교 흉기난동 피의자 신상공개…35세 김건학",
+        "세종시 중학교 흉기살인 피의자는 35세 김건학…경찰, 신상공개",
+        "'세종시 중학교 흉기 살인' 피의자 35세 김건학…신상공개",
+        "[속보] '35세 김건학'...세종시 중학교 살인범 신상 공개"
       ],
-      "category": "정치"
+      "category": "사건/사고"
     },
     {
       "rank": 2,
-      "keyword": "젠슨",
-      "count": 24,
-      "representative_title": "젠슨 황, 또 사고쳤다...반도체 ‘충격’",
-      "representative_link": "https://n.news.naver.com/article/050/0000114086?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "중학교",
+      "count": 23,
+      "representative_title": "[속보] '세종 중학교 흉기살인' 피의자, 신상 공개 결정",
+      "representative_link": "https://n.news.naver.com/article/031/0001081381?ntype=RANKING",
+      "press": "아이뉴스24",
       "related_articles": [
         {
-          "title": "“20살 어린 매력적인 중국女…위험신호 안 줬나” 조롱거리된 젠슨 황, 여당도 “못 믿겠다”",
-          "link": "https://n.news.naver.com/article/016/0002732536?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "중학교 때 스승·동급생 딥페이크 영상 제작해 유포한 10대 송치",
+          "link": "https://n.news.naver.com/article/082/0001410464?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
-          "link": "https://n.news.naver.com/article/052/0002442152?ntype=RANKING",
-          "press": "YTN"
+          "title": "[속보] '세종 중학교 흉기살인' 피의자, 신상 공개 결정",
+          "link": "https://n.news.naver.com/article/031/0001081381?ntype=RANKING",
+          "press": "아이뉴스24"
         },
         {
-          "title": "젠슨 황 감싸던 트럼프, 청문회 끝나자 '거리두기'?... \" 얼마든지 마음 바꿀 수 있다\"",
-          "link": "https://n.news.naver.com/article/469/0000969523?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "젠슨 황 “앨리스 황과 성관계 올해 초까지…사랑하지 않았다”",
-          "link": "https://n.news.naver.com/article/025/0003570101?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "젠슨 황 “앨리스와 잤지만, 사랑에 빠진 건 아니다”",
-          "link": "https://n.news.naver.com/article/023/0004013422?ntype=RANKING",
-          "press": "조선일보"
+          "title": "세종 중학교 흉기 난동 30대…'2년간 스토킹 무려 49회'",
+          "link": "https://n.news.naver.com/article/655/0000033817?ntype=RANKING",
+          "press": "CJB청주방송"
         }
       ],
       "related_titles": [
-        "“20살 어린 매력적인 중국女…위험신호 안 줬나” 조롱거리된 젠슨 황, 여당도 “못 믿겠다”",
-        "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
-        "젠슨 황 감싸던 트럼프, 청문회 끝나자 '거리두기'?... \" 얼마든지 마음 바꿀 수 있다\"",
-        "젠슨 황 “앨리스 황과 성관계 올해 초까지…사랑하지 않았다”",
-        "젠슨 황 “앨리스와 잤지만, 사랑에 빠진 건 아니다”"
+        "중학교 때 스승·동급생 딥페이크 영상 제작해 유포한 10대 송치",
+        "[속보] '세종 중학교 흉기살인' 피의자, 신상 공개 결정",
+        "세종 중학교 흉기 난동 30대…'2년간 스토킹 무려 49회'"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     },
     {
       "rank": 3,
-      "keyword": "조희대",
-      "count": 19,
-      "representative_title": "조희대 “법원 중심 잃으면 법치주의 흔들린다”",
-      "representative_link": "https://n.news.naver.com/article/023/0004013474?ntype=RANKING",
-      "press": "조선일보",
+      "keyword": "한준호",
+      "count": 18,
+      "representative_title": "‘흙수저 서사’ 과장됐나···한준호, 여전한 의문점들",
+      "representative_link": "https://n.news.naver.com/article/033/0000053832?ntype=RANKING",
+      "press": "주간경향",
       "related_articles": [
         {
-          "title": "조희대 “사법부 전례 없는 도전 직면…시련에도 사명 다해야”",
-          "link": "https://n.news.naver.com/article/056/0012307009?ntype=RANKING",
-          "press": "KBS"
+          "title": "‘냥이’ 딱지 붙은 장관 후보자…한준호 학력 논란 일파만파",
+          "link": "https://n.news.naver.com/article/005/0001889369?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "[속보] 전국법원장회의 시작...'조희대 탄핵' 논의 주목",
-          "link": "https://n.news.naver.com/article/052/0002442166?ntype=RANKING",
-          "press": "YTN"
+          "title": "\"노숙·신문배달·고졸로 일하다 연세대 갔다\"던 한준호…이미 원광보건대 입학해 있었다",
+          "link": "https://n.news.naver.com/article/014/0005614587?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "[속보] 조희대 \"사법부, 전례 없는 도전 직면\"… 탄핵 추진 후 첫 공식 인사말",
-          "link": "https://n.news.naver.com/article/469/0000969532?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "조희대 “법원 중심 잃으면 법치주의 흔들린다”",
-          "link": "https://n.news.naver.com/article/023/0004013474?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "조희대 \"사법부, 전례 없는 변화와 도전…정치·사회 갈등에 재판 부담 커져\"",
-          "link": "https://n.news.naver.com/article/437/0000523976?ntype=RANKING",
-          "press": "JTBC"
-        }
-      ],
-      "related_titles": [
-        "조희대 “사법부 전례 없는 도전 직면…시련에도 사명 다해야”",
-        "[속보] 전국법원장회의 시작...'조희대 탄핵' 논의 주목",
-        "[속보] 조희대 \"사법부, 전례 없는 도전 직면\"… 탄핵 추진 후 첫 공식 인사말",
-        "조희대 “법원 중심 잃으면 법치주의 흔들린다”",
-        "조희대 \"사법부, 전례 없는 변화와 도전…정치·사회 갈등에 재판 부담 커져\""
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
-      "keyword": "한동훈",
-      "count": 16,
-      "representative_title": "차기 정치지도자 선호도 조사…한동훈 10%·오세훈 8%·조국 6%",
-      "representative_link": "https://n.news.naver.com/article/022/0004180515?ntype=RANKING",
-      "press": "세계일보",
-      "related_articles": [
-        {
-          "title": "한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽]",
-          "link": "https://n.news.naver.com/article/023/0004013459?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4%",
-          "link": "https://n.news.naver.com/article/029/0003062797?ntype=RANKING",
+          "title": "“IQ가 154? 163? 여의도 전청조”…한준호 학력·이력·IQ 논란, 韓 측 “기재 미흡”",
+          "link": "https://n.news.naver.com/article/029/0003062840?ntype=RANKING",
           "press": "디지털타임스"
         },
         {
-          "title": "한동훈, 한준호에 직격 “허언증은 장관 안 돼…접어라” [자막뉴스]",
-          "link": "https://n.news.naver.com/article/449/0000369626?ntype=RANKING",
-          "press": "채널A"
+          "title": "'2년제 대학' 이력 숨기고 \"고졸\" 강조‥논란 커진 한준호",
+          "link": "https://n.news.naver.com/article/214/0001540110?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "홍준표 \"중진도 한동훈 패거리에 줄 서… 국힘 망둥이들 전성시대 돼\"",
-          "link": "https://n.news.naver.com/article/656/0000194509?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "[속보]차기 대통령감, 한동훈 10%·오세훈 8%·조국 6%-한국갤럽",
-          "link": "https://n.news.naver.com/article/021/0002837618?ntype=RANKING",
-          "press": "문화일보"
+          "title": "한준호 '학력 누락' 논란…\"서울역 노숙·신문 배달 일화도 의문...후보자에 큰 악재\"[박영환의 시사1번지]",
+          "link": "https://n.news.naver.com/article/660/0000122906?ntype=RANKING",
+          "press": "kbc광주방송"
         }
       ],
       "related_titles": [
-        "한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽]",
-        "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4%",
-        "한동훈, 한준호에 직격 “허언증은 장관 안 돼…접어라” [자막뉴스]",
-        "홍준표 \"중진도 한동훈 패거리에 줄 서… 국힘 망둥이들 전성시대 돼\"",
-        "[속보]차기 대통령감, 한동훈 10%·오세훈 8%·조국 6%-한국갤럽"
+        "‘냥이’ 딱지 붙은 장관 후보자…한준호 학력 논란 일파만파",
+        "\"노숙·신문배달·고졸로 일하다 연세대 갔다\"던 한준호…이미 원광보건대 입학해 있었다",
+        "“IQ가 154? 163? 여의도 전청조”…한준호 학력·이력·IQ 논란, 韓 측 “기재 미흡”",
+        "'2년제 대학' 이력 숨기고 \"고졸\" 강조‥논란 커진 한준호",
+        "한준호 '학력 누락' 논란…\"서울역 노숙·신문 배달 일화도 의문...후보자에 큰 악재\"[박영환의 시사1번지]"
       ],
       "category": "정치"
     },
     {
-      "rank": 5,
-      "keyword": "코스닥",
-      "count": 15,
-      "representative_title": "코스닥 5% 급락…매도 사이드카 발동",
-      "representative_link": "https://n.news.naver.com/article/374/0000547685?ntype=RANKING",
-      "press": "SBS Biz",
+      "rank": 4,
+      "keyword": "세종",
+      "count": 16,
+      "representative_title": "충청권 주말 강한 겨울비… 세종·충남 북부 최대 120㎜ 내린다",
+      "representative_link": "https://n.news.naver.com/article/656/0000194554?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "[속보] 코스닥 5% 급락…매도 사이드카 발동",
-          "link": "https://n.news.naver.com/article/016/0002732712?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "“선생님이 늘 그리워요” 세종 흉기 난동범, 2년간 49차례 스토킹",
+          "link": "https://n.news.naver.com/article/023/0004013521?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
-          "link": "https://n.news.naver.com/article/081/0003706099?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-          "link": "https://n.news.naver.com/article/469/0000969538?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-          "link": "https://n.news.naver.com/article/469/0000969538?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "코스닥, 장중 5%대 급락…매도 사이드카 발동",
-          "link": "https://n.news.naver.com/article/001/0016481102?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "충청권 주말 강한 겨울비… 세종·충남 북부 최대 120㎜ 내린다",
+          "link": "https://n.news.naver.com/article/656/0000194554?ntype=RANKING",
+          "press": "대전일보"
         }
       ],
       "related_titles": [
-        "[속보] 코스닥 5% 급락…매도 사이드카 발동",
-        "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
-        "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-        "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-        "코스닥, 장중 5%대 급락…매도 사이드카 발동"
+        "“선생님이 늘 그리워요” 세종 흉기 난동범, 2년간 49차례 스토킹",
+        "충청권 주말 강한 겨울비… 세종·충남 북부 최대 120㎜ 내린다"
       ],
-      "category": "경제/투자"
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "공개",
+      "count": 15,
+      "representative_title": "젠슨황 “앨리스황과 올해 초까지 성관계”…中 칩 밀반입도 공개 인정",
+      "representative_link": "https://n.news.naver.com/article/024/0000110086?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "젠슨황 “앨리스황과 올해 초까지 성관계”…中 칩 밀반입도 공개 인정",
+          "link": "https://n.news.naver.com/article/024/0000110086?ntype=RANKING",
+          "press": "매경이코노미"
+        }
+      ],
+      "related_titles": [
+        "젠슨황 “앨리스황과 올해 초까지 성관계”…中 칩 밀반입도 공개 인정"
+      ],
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스닥",
-      "count": 15,
-      "representative_title": "코스닥 5% 급락…매도 사이드카 발동",
-      "representative_link": "https://n.news.naver.com/article/374/0000547685?ntype=RANKING",
-      "press": "SBS Biz",
+      "keyword": "코스피",
+      "count": 9,
+      "representative_title": "코스피 3% 오르다 5% 폭락…대체 어떤 기사 나왔길래",
+      "representative_link": "https://n.news.naver.com/article/215/0001275071?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "[속보] 코스닥 5% 급락…매도 사이드카 발동",
-          "link": "https://n.news.naver.com/article/016/0002732712?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "코스피 3% 오르다 5% 폭락…대체 어떤 기사 나왔길래",
+          "link": "https://n.news.naver.com/article/215/0001275071?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
-          "title": "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
-          "link": "https://n.news.naver.com/article/081/0003706099?ntype=RANKING",
-          "press": "서울신문"
+          "title": "6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고문에 팔지도 못했다",
+          "link": "https://n.news.naver.com/article/030/0003493455?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-          "link": "https://n.news.naver.com/article/469/0000969538?ntype=RANKING",
-          "press": "한국일보"
+          "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
+          "link": "https://n.news.naver.com/article/037/0000039262?ntype=RANKING",
+          "press": "주간동아"
         },
         {
-          "title": "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-          "link": "https://n.news.naver.com/article/469/0000969538?ntype=RANKING",
-          "press": "한국일보"
+          "title": "'오픈AI 매출 정체' 소식에 코스피 5% 급락…외국인 '팔자' 전환",
+          "link": "https://n.news.naver.com/article/648/0000053280?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
-          "title": "코스닥, 장중 5%대 급락…매도 사이드카 발동",
-          "link": "https://n.news.naver.com/article/001/0016481102?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "5700선 넘보던 코스피, 5300선까지 급락…코스닥 매도 사이드카 발동",
+          "link": "https://n.news.naver.com/article/138/0002251031?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "[속보] 코스닥 5% 급락…매도 사이드카 발동",
-        "코스닥 이어 코스피 매도 사이드카…‘삼전닉스’ -6%",
-        "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-        "[속보] 오픈AI발 충격에 코스피·코스닥 4%대 급락… 코스닥 매도 사이드카",
-        "코스닥, 장중 5%대 급락…매도 사이드카 발동"
+        "코스피 3% 오르다 5% 폭락…대체 어떤 기사 나왔길래",
+        "6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고문에 팔지도 못했다",
+        "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
+        "'오픈AI 매출 정체' 소식에 코스피 5% 급락…외국인 '팔자' 전환",
+        "5700선 넘보던 코스피, 5300선까지 급락…코스닥 매도 사이드카 발동"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "매도",
-      "count": 14,
-      "representative_title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-      "representative_link": "https://n.news.naver.com/article/008/0005450885?ntype=RANKING",
-      "press": "머니투데이",
-      "related_articles": [
-        {
-          "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-          "link": "https://n.news.naver.com/article/008/0005450885?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-          "link": "https://n.news.naver.com/article/008/0005450885?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-          "link": "https://n.news.naver.com/article/008/0005450885?ntype=RANKING",
-          "press": "머니투데이"
-        }
-      ],
-      "related_titles": [
-        "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-        "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-        "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "급락",
-      "count": 11,
-      "representative_title": "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-      "representative_link": "https://n.news.naver.com/article/243/0000106715?ntype=RANKING",
-      "press": "이코노미스트",
-      "related_articles": [
-        {
-          "title": "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-          "link": "https://n.news.naver.com/article/243/0000106715?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-          "link": "https://n.news.naver.com/article/243/0000106715?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-          "link": "https://n.news.naver.com/article/243/0000106715?ntype=RANKING",
-          "press": "이코노미스트"
-        }
-      ],
-      "related_titles": [
-        "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-        "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴",
-        "'암호 해독 우려에 급락' 국내 비트코인도 7000만선 붕괴"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "코스피",
-      "count": 8,
-      "representative_title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
-      "representative_link": "https://n.news.naver.com/article/648/0000053265?ntype=RANKING",
-      "press": "비즈워치",
-      "related_articles": [
-        {
-          "title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
-          "link": "https://n.news.naver.com/article/648/0000053265?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
-          "link": "https://n.news.naver.com/article/008/0005450851?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "\"이제 좀 살아나나 했더니\"…오픈AI 악재에 코스피 '휘청'",
-          "link": "https://n.news.naver.com/article/215/0001275020?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "“140만닉스 눈앞”…코스피 5600선 회복, 코스닥은 뒷걸음질",
-          "link": "https://n.news.naver.com/article/138/0002250953?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
-          "link": "https://n.news.naver.com/article/648/0000053265?ntype=RANKING",
-          "press": "비즈워치"
-        }
-      ],
-      "related_titles": [
-        "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
-        "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
-        "\"이제 좀 살아나나 했더니\"…오픈AI 악재에 코스피 '휘청'",
-        "“140만닉스 눈앞”…코스피 5600선 회복, 코스닥은 뒷걸음질",
-        "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
       "keyword": "비트코인",
-      "count": 4,
-      "representative_title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-      "representative_link": "https://n.news.naver.com/article/028/0002835412?ntype=RANKING",
-      "press": "한겨레",
+      "count": 8,
+      "representative_title": "[코인뉴스] 나스닥·금 오를 때…비트코인 왜 무너졌나",
+      "representative_link": "https://n.news.naver.com/article/119/0003162912?ntype=RANKING",
+      "press": "데일리안",
       "related_articles": [
         {
-          "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-          "link": "https://n.news.naver.com/article/028/0002835412?ntype=RANKING",
-          "press": "한겨레"
+          "title": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
+          "link": "https://n.news.naver.com/article/015/0005362164?ntype=RANKING",
+          "press": "한국경제"
         },
         {
-          "title": "간밤 미국서 날아든 날벼락…\"비트코인 폭락 와중에 이건 상한가\"",
-          "link": "https://n.news.naver.com/article/008/0005450828?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "“양자컴이 비트코인 뚫는 거 아냐?” 공포에 3.2조원 강제 청산하고 7000만원도 깨졌다[크립토360]",
+          "link": "https://n.news.naver.com/article/016/0002732824?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
           "title": "\"역사상 최대 폭락 시작\" \"비트코인 결국 0원\"…잇단 섬뜩 경고, 왜?",
@@ -394,22 +235,139 @@
           "press": "TV조선"
         },
         {
-          "title": "비트코인 폭락…AI발 '디지털 종말의 날' 공포, 암호체계 비상",
-          "link": "https://n.news.naver.com/article/665/0000008708?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "\"비트코인, 양자컴퓨팅 암호파괴 대응…내년 1월 개선안\"",
+          "link": "https://n.news.naver.com/article/092/0002448235?ntype=RANKING",
+          "press": "지디넷코리아"
         },
         {
-          "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-          "link": "https://n.news.naver.com/article/028/0002835412?ntype=RANKING",
-          "press": "한겨레"
+          "title": "[코인뉴스] 나스닥·금 오를 때…비트코인 왜 무너졌나",
+          "link": "https://n.news.naver.com/article/119/0003162912?ntype=RANKING",
+          "press": "데일리안"
         }
       ],
       "related_titles": [
-        "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-        "간밤 미국서 날아든 날벼락…\"비트코인 폭락 와중에 이건 상한가\"",
+        "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
+        "“양자컴이 비트코인 뚫는 거 아냐?” 공포에 3.2조원 강제 청산하고 7000만원도 깨졌다[크립토360]",
         "\"역사상 최대 폭락 시작\" \"비트코인 결국 0원\"…잇단 섬뜩 경고, 왜?",
-        "비트코인 폭락…AI발 '디지털 종말의 날' 공포, 암호체계 비상",
-        "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에"
+        "\"비트코인, 양자컴퓨팅 암호파괴 대응…내년 1월 개선안\"",
+        "[코인뉴스] 나스닥·금 오를 때…비트코인 왜 무너졌나"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "급락",
+      "count": 7,
+      "representative_title": "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+      "representative_link": "https://n.news.naver.com/article/029/0003062831?ntype=RANKING",
+      "press": "디지털타임스",
+      "related_articles": [
+        {
+          "title": "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+          "link": "https://n.news.naver.com/article/029/0003062831?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+          "link": "https://n.news.naver.com/article/029/0003062831?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+          "link": "https://n.news.naver.com/article/029/0003062831?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+        "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지",
+        "李지지율, 중도·50대 급락…‘반명’ 한동훈 17% 오세훈 13% 장동혁 7% 조국 6% 지지"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "엔비디아",
+      "count": 4,
+      "representative_title": "흔들리는 젠슨 황, 질주하는 엔비디아…삼성·SK 셈법은?",
+      "representative_link": "https://n.news.naver.com/article/648/0000053275?ntype=RANKING",
+      "press": "비즈워치",
+      "related_articles": [
+        {
+          "title": "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락",
+          "link": "https://n.news.naver.com/article/366/0001209566?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "급락장에 엔비디아 1조 쓸어 담은 서학개미…청문회 뒤에도 ‘안갯속’ [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002732828?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "흔들리는 젠슨 황, 질주하는 엔비디아…삼성·SK 셈법은?",
+          "link": "https://n.news.naver.com/article/648/0000053275?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "\"주식 줄게, 떠나지 마\" 젠슨황 복귀에도 불안한 엔비디아…인재 이탈 방어",
+          "link": "https://n.news.naver.com/article/243/0000106731?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락",
+          "link": "https://n.news.naver.com/article/366/0001209566?ntype=RANKING",
+          "press": "조선비즈"
+        }
+      ],
+      "related_titles": [
+        "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락",
+        "급락장에 엔비디아 1조 쓸어 담은 서학개미…청문회 뒤에도 ‘안갯속’ [투자360]",
+        "흔들리는 젠슨 황, 질주하는 엔비디아…삼성·SK 셈법은?",
+        "\"주식 줄게, 떠나지 마\" 젠슨황 복귀에도 불안한 엔비디아…인재 이탈 방어",
+        "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "주가",
+      "count": 3,
+      "representative_title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+      "representative_link": "https://n.news.naver.com/article/015/0005362233?ntype=RANKING",
+      "press": "한국경제",
+      "related_articles": [
+        {
+          "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+          "link": "https://n.news.naver.com/article/015/0005362233?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]",
+          "link": "https://n.news.naver.com/article/015/0005362226?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "신성델타테크 주가 ‘불기둥’...초전도체 테마 들썩 [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110088?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+          "link": "https://n.news.naver.com/article/015/0005362233?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]",
+          "link": "https://n.news.naver.com/article/015/0005362226?ntype=RANKING",
+          "press": "한국경제"
+        }
+      ],
+      "related_titles": [
+        "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+        "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]",
+        "신성델타테크 주가 ‘불기둥’...초전도체 테마 들썩 [오늘, 이 종목]",
+        "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+        "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]"
       ],
       "category": "주식/코인"
     }
@@ -419,29 +377,29 @@
       "rank": 1,
       "keyword": "지성",
       "series_title": "지성의 몰락",
-      "count": 21,
+      "count": 25,
       "representative_title": "“진보적 지성의 몰락”…윤호중, 유시민에 직격탄",
       "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMDQ3MDdkTTcwNWMwcDV3MlJtSXdaQ1k1bkpIdEJGV1lBMFNrRU1OT0lzTDZOTW5zd1JoMHdQMXBVZEltOFg4S2RmSnItWm0tRnNZdUcwZnU3cktwM2xsWXk0cTZMWWJUVE9iZUd3RdIBc0FVX3lxTFBVd2tnRlRQbzJmVlZuNnNYSlItVlVSTVItMXkwMGFtSHhsWUVITzlOTHlaNEcxRFZTclZ5eVlQck1QcGlHcjloRWFST3M5aDB3RkU3ZGZlYllra0tjTEVlU3c0WlJRZ1BzLUwzUFpoNDF5dlU?oc=5",
       "press": "",
       "related_articles": [
-        {
-          "title": "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1V0pXTnpGbEJWYXlmSmFfVjljUmw2Y2ZQMjFPZXoxYVJOS21LT19rVFVzRGI4ck9Lc1ZDNGxZWUNvdzlOQnJETFdIUmhIc0hfMGdnU0R1Vkg2RDdJRXc1VQ?oc=5",
-          "press": ""
-        },
         {
           "title": "유시민 40년 넘게 지켜봤다는 윤호중…\"진보적 지성의 몰락\"",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45YlNENVQtdk9fdnhZQk44VFVOYUsyeXhfR3JaMFpaTTEwX1FPQ3Y5anB1Rm5NX2ZYQ19ubGZtMGRCWXhWNVU2VjlCTk4tb1NuOXlFeQ?oc=5",
           "press": ""
         },
         {
-          "title": "퇴임 앞둔 윤호중 장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 발언",
+          "title": "“유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 퇴임 앞둔 윤호중 장관 ‘작심 발언’",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3Y3R3a2Roa0JpQzk2Z1FXUHk5R0dCTmhTUmI0R21VVEU2QXE2T0E3WTFHdHo0UDkyNmlGX1FhbFZMQ040YWhXTnBhcnI0Q0lLeVVLdU10bGhyUdIBX0FVX3lxTE8zTzZPeDNCdUgwbkVfMUt1V3VFbWd4YWg5THM5ZzNHTFdwcW9RRlZRYnV2emNsYktrenNucEQtcEZrc2QyT2ZjMXhrV0YzWktyeExEeEpxOW55aXhiVEdF?oc=5",
           "press": ""
         },
         {
-          "title": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdpOThJelVwZlZGV3c0R3UzejI5MkFocnNXTEx4ZFlhbmJuaXkybE1ubl9GZ0YyZ2xKckRZd1NzZVdGanVtSHFVUGhlWExJcnVvSjFhaTZrczZkQ0pyMmJ6RmxBWGlmSTlObXBDcS1JSjZ4TWhBU0tOdGlEejJ1Ml9ob05XTVJwa19SbnB1Vlg?oc=5",
+          "title": "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1V0pXTnpGbEJWYXlmSmFfVjljUmw2Y2ZQMjFPZXoxYVJOS21LT19rVFVzRGI4ck9Lc1ZDNGxZWUNvdzlOQnJETFdIUmhIc0hfMGdnU0R1Vkg2RDdJRXc1VQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "윤호중, 李대통령·민주당 비판한 유시민에 \"진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DUm5TR0FKU0RiUFlaSmpKN2ZfRzVaaVNVRTMzN1laUDNqNThHZ3lzTi1Rc1REb21TUWREYjBKS2J6YkVFRHd1cWlLQnJHdnVwMFJCR3g3dVhOVUnSAWBBVV95cUxOUnFDeWJkd2QxQ25fSV9qRnBmTjhHSE5KblBzdy1kV0FtYXI0SGhtY0FpVG5WTmJDa1hiYTBxaU5CX3RPeGFoTVhDOGQtTFE5MHZnN1NGY000Y0x3Nl9kbzM?oc=5",
           "press": ""
         },
         {
@@ -451,10 +409,10 @@
         }
       ],
       "related_titles": [
-        "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
         "유시민 40년 넘게 지켜봤다는 윤호중…\"진보적 지성의 몰락\"",
-        "퇴임 앞둔 윤호중 장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 발언",
-        "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+        "“유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 퇴임 앞둔 윤호중 장관 ‘작심 발언’",
+        "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
+        "윤호중, 李대통령·민주당 비판한 유시민에 \"진보적 지성의 몰락\"",
         "윤호중, 이 대통령 비판 유시민에 “진보 지성의 몰락 안타깝다”"
       ],
       "category": "몰락"
@@ -464,13 +422,13 @@
       "keyword": "진보지성",
       "series_title": "진보지성의 몰락",
       "count": 3,
-      "representative_title": "윤호중 “秋, 재정위기 과장 유감…유시민, 진보지성 몰락”",
-      "representative_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aM1JFUEtHN29NRGlzVzVNVGZUaTZxcTZ1bGJOQ1cySV8tVVB1bWFxWmlCbDdidS00c05HNjZfcGRvc3pDNjg5QnhqZGo1MnktNmtHYlB4aW03czNvYzU3S216bGg5eGs3QUNhbk5ac1g0VWxlZnfSAWZBVV95cUxPUlZ4b080THpIQU9TLTgyZE9TVzRQaldWVTRyTTQ1YmtOT1hOVUdSVHFEMWhkZGhZSDJMTjRIbnlEdFg0VnNqamtjV2V4U0J6V3BTc0FITDczMDFzNEtySUpHUW00b0E?oc=5",
+      "representative_title": "윤호중 \"추미애, 재정위기 과장 유감…유시민, 진보지성 몰락\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNXl1OVBRc3pCT0tDSVNzRS1MdUx3cTN2aGNXTXpEN0NzSFlqQUljR3RTZUVTOUR2ckE1eGJienRMemh3SVBKbG90Sm9SV2pyNk9SS2lqQ2NCbXppaURfd9IBeEFVX3lxTE1qeUpRa0diUEllcm56NFpuVnVaMUdCaGNDdlB1ZW1JWGVsV0I0S3BZUU9lMFBHMTBuXzE4ZFFsdkJYSFhuMXdKMkdmZEE4UWJ0WVY4eXBOTHhwZy1aYnJLVWhCNnQ1SFdEbkpVZzM1c094OE5ZVFVPMg?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "윤호중 “秋, 재정위기 과장 유감…유시민, 진보지성 몰락”",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aM1JFUEtHN29NRGlzVzVNVGZUaTZxcTZ1bGJOQ1cySV8tVVB1bWFxWmlCbDdidS00c05HNjZfcGRvc3pDNjg5QnhqZGo1MnktNmtHYlB4aW03czNvYzU3S216bGg5eGs3QUNhbk5ac1g0VWxlZnfSAWZBVV95cUxPUlZ4b080THpIQU9TLTgyZE9TVzRQaldWVTRyTTQ1YmtOT1hOVUdSVHFEMWhkZGhZSDJMTjRIbnlEdFg0VnNqamtjV2V4U0J6V3BTc0FITDczMDFzNEtySUpHUW00b0E?oc=5",
+          "title": "“경기도 재정위기 과장” “진보지성 몰락”… 추미애-유시민 동시에 직격한 윤호중",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XVTM0ZkdKWDhwY19EWGRCdXlqUG4xMnF6TnFUQ3RYODFYWmdOMzZfWXpPeEY0WndOTlk1cWFkY3NQajlQUXVjd0J5TS1PS1FUVGpaMnZ1bzVETE55cHpWTjI3M3VpU2x6MzR6Z016Q3dmSi01a1HSAWZBVV95cUxOaC0wbE8xQlhVRHEyZVQ3NHdjOWpDcm5Jazhld3ZJMFBQUXpyc054dGQySUxhTEJoSk5XUHFDZzJHSThNbHB3YlI0NlI0TXByX3lMWUVkQkZWdm94WlFHUERwMVVVVlE?oc=5",
           "press": ""
         },
         {
@@ -485,7 +443,7 @@
         }
       ],
       "related_titles": [
-        "윤호중 “秋, 재정위기 과장 유감…유시민, 진보지성 몰락”",
+        "“경기도 재정위기 과장” “진보지성 몰락”… 추미애-유시민 동시에 직격한 윤호중",
         "윤호중 \"추미애, 재정위기 과장 유감…유시민, 진보지성 몰락\"",
         "윤호중 유시민, 진보지성 몰락 안타까워…한준호는 행안장관 적임자"
       ],
@@ -506,51 +464,25 @@
           "press": ""
         },
         {
-          "title": "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bWN6RGpDSXJvS1dlQWFnd2UwWUVJbFN3OHY3QUFpTFJIV195OTJBdlcyb0RLdmVKbENtRngwM3J6aWpHMEEzRHdjdW1EeWxKM0ozczZ1LUt5ODRQb19xR2dURThHR09IdUVv0gFvQVVfeXFMTXhJbVlnYUc1aUh5bWVYLTN4NUJsWUJqM0QzVW5PSzNlZWJ3YmhtQ2ZmWVYxOTVGVW1IMjE5NDNZcU9Ick9MOWlkc1dMdW5OTk5oWVR2V3dqSlEwRXNWdHZHZFJ1ankwLU02NVpYWlln?oc=5",
+          "title": "[기자의 눈]심판받은 ‘산체스주의’, 유럽 중도좌파의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zbGo5S28yMzVGcXBUM256MmRxakFPNG14czBPRDRpMFd6NVBad0JQVlRwUVgwUkdtRFNVMWJmeGF2NGI5cHo0Uk5FZlEwd0MteFdKLUFwbGVKWWJMWGRvMWRzTG9MUnRSVkxiNF9B?oc=5",
           "press": ""
         },
         {
-          "title": "[기자의 눈]심판받은 ‘산체스주의’, 유럽 중도좌파의 몰락",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zbGo5S28yMzVGcXBUM256MmRxakFPNG14czBPRDRpMFd6NVBad0JQVlRwUVgwUkdtRFNVMWJmeGF2NGI5cHo0Uk5FZlEwd0MteFdKLUFwbGVKWWJMWGRvMWRzTG9MUnRSVkxiNF9B?oc=5",
+          "title": "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bWN6RGpDSXJvS1dlQWFnd2UwWUVJbFN3OHY3QUFpTFJIV195OTJBdlcyb0RLdmVKbENtRngwM3J6aWpHMEEzRHdjdW1EeWxKM0ozczZ1LUt5ODRQb19xR2dURThHR09IdUVv0gFvQVVfeXFMTXhJbVlnYUc1aUh5bWVYLTN4NUJsWUJqM0QzVW5PSzNlZWJ3YmhtQ2ZmWVYxOTVGVW1IMjE5NDNZcU9Ick9MOWlkc1dMdW5OTk5oWVR2V3dqSlEwRXNWdHZHZFJ1ankwLU02NVpYWlln?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
         "복지국가 일군 중도좌파의 몰락…유럽 사민주의 존립위기",
-        "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다",
-        "[기자의 눈]심판받은 ‘산체스주의’, 유럽 중도좌파의 몰락"
+        "[기자의 눈]심판받은 ‘산체스주의’, 유럽 중도좌파의 몰락",
+        "유럽 중도좌파의 몰락…고물가·생활비가 정치지형 바꿨다"
       ],
       "category": "몰락"
     },
     {
       "rank": 4,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
-      "count": 2,
-      "representative_title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
-      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
-          "press": ""
-        },
-        {
-          "title": "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUFBUdHR4Y055NmJHN0p6VmhNZVNFZWFmMlplTHR2bURDSEk3TDRPOHVZM29HZEhZN1pGRGJuYk9MY2UyRDEtOXRHQlZsS1lpTkFFdQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
-        "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
       "keyword": "좌파",
       "series_title": "좌파의 몰락",
       "count": 2,
@@ -574,11 +506,80 @@
         "참사에 무능 민낯 드러나 스페인 좌파의 몰락"
       ],
       "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "처참한",
+      "series_title": "처참한의 몰락",
+      "count": 2,
+      "representative_title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUFBUdHR4Y055NmJHN0p6VmhNZVNFZWFmMlplTHR2bURDSEk3TDRPOHVZM29HZEhZN1pGRGJuYk9MY2UyRDEtOXRHQlZsS1lpTkFFdQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
+        "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지"
+      ],
+      "category": "몰락"
     }
   ],
   "budongsan_topics": [
     {
       "rank": 1,
+      "keyword": "서울",
+      "count": 14,
+      "representative_title": "1년10개월만에…서울 집값 떨어졌다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zRWMwNS1QZnJmcnBhckhGNlc2TkRSRThyZDRKa0tCeC1yT0tqU09aZnJ3TGFJSUxhQTB1SlM3dWJDS2FOVlduUmhJRDROa1J2d090ZWJfajB4dXRpamdPMmRR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[통계로 보는 부동산] 서울 집값 하락 전환에 매수심리도 뚝…외곽은 여전히 강세",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scldpcS1PbE1KQnZ2VTdITXM4MjdWU0tkRW93NWVxMmtmajRQSzNoa3B4TkZyaHhQdTd0Q081NlZ2TEtQZ1RETjJZTGRjQmZVU095WmxSbl9hZ9IBWEFVX3lxTE9oeFcxcWhmczNlMkc5UURWYUFKTTdYOVpFQ19OQ3dBa0sxTnVVR1lDZk1HMFNIX2ZsdVAyNlB3Wk9BSTFvak50SElBbTlqUzdNRXVSVEtRU2Y?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qaDR3cmRYMUdoZmR5Qm12QkV0WTBQbmR2My1tTVhxUm5Cd3hMTFZBNWktRXEzblBMblFUU0VGdER1RGtYZXBEdHY1d2ExX296ekc5TFJB?oc=5",
+          "press": ""
+        },
+        {
+          "title": "\"서울 집값 하락\" 예상한 전문가도 \"경기는 오른다\"...반도체 훈풍에 '활활'",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wSEVnNGprak1GSEZaM2lKakRDQktPTHpKNkRPR3hldGVVeHN0b1BRNWxxcFNUMzZMcVllczBKLUxRaFVzRHFiZWhGZjg1WlVueDl2RDhwU2Z6aEVTXzhOZXZhYzVvenl2TWxqYi1XUdIBb0FVX3lxTE8wSEVnNGprak1GSEZaM2lKakRDQktPTHpKNkRPR3hldGVVeHN0b1BRNWxxcFNUMzZMcVllczBKLUxRaFVzRHFiZWhGZjg1WlVueDl2RDhwU2Z6aEVTXzhOZXZhYzVvenl2TWxqYi1XUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값, 2년 8개월 만에 하락 전환했다",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9McFBvZ2tWZHp6emRxV1NEaEpHSl96ZFNod3ZWNEk0X3cxd3ZwdW0yWUxKeWc2a1oxQWg5UlJvWER1b04yOVg4M1NsRV9UTU1nZjFCQnVGbVQ1Q2NaY0NqZkdzU3REWXpDV1kwQQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "1년10개월만에…서울 집값 떨어졌다",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zRWMwNS1QZnJmcnBhckhGNlc2TkRSRThyZDRKa0tCeC1yT0tqU09aZnJ3TGFJSUxhQTB1SlM3dWJDS2FOVlduUmhJRDROa1J2d090ZWJfajB4dXRpamdPMmRR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[통계로 보는 부동산] 서울 집값 하락 전환에 매수심리도 뚝…외곽은 여전히 강세",
+        "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
+        "\"서울 집값 하락\" 예상한 전문가도 \"경기는 오른다\"...반도체 훈풍에 '활활'",
+        "서울 집값, 2년 8개월 만에 하락 전환했다",
+        "1년10개월만에…서울 집값 떨어졌다"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
       "keyword": "띄우기",
       "count": 14,
       "representative_title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
@@ -601,13 +602,13 @@
           "press": ""
         },
         {
-          "title": "[집사랑픽 칼럼]국토부, ‘집값 띄우기’ 뿌리 뽑는다…미등기 아파트 1,518건 전수조사",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0OUxvb1YwMDB4YTVYV3hXeW5ldDljVFFhc2VZLVE2M0lRWThEOEVOV3dWMjhaNktFVlgzc1NPVTRRZU1NZlk4ZzZYSE9aWm1uZnFv?oc=5",
+          "title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFV3VHRFRzWnRJeThtOVBnNEdneENONURnZ2ZFNEo0OTVEV2ZTSHRRT0s3Nm5KTzB3TlVNOFFUeVJkamV1STJkdlRaUy1YZzg4LVJmeVRwRkNDeGtGSjZpYURHRzZpSl8zNWc?oc=5",
           "press": ""
         },
         {
-          "title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFV3VHRFRzWnRJeThtOVBnNEdneENONURnZ2ZFNEo0OTVEV2ZTSHRRT0s3Nm5KTzB3TlVNOFFUeVJkamV1STJkdlRaUy1YZzg4LVJmeVRwRkNDeGtGSjZpYURHRzZpSl8zNWc?oc=5",
+          "title": "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWTc5eERFSnVBaDdEWGlKcE5PdWlXNldWOUQ4enRUb1JFcFp2dmJBM0Jab0lhRVc2aXQ5cWRsRW5HRTRWV1hhZEN6WVNsVEhqLTcyTFlWX3dLcFpTMmFnQzdSMURncFpwMi1KUE8xTQ?oc=5",
           "press": ""
         }
       ],
@@ -615,58 +616,15 @@
         "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
         "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
         "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-        "[집사랑픽 칼럼]국토부, ‘집값 띄우기’ 뿌리 뽑는다…미등기 아파트 1,518건 전수조사",
-        "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 2,
-      "keyword": "서울",
-      "count": 11,
-      "representative_title": "1년10개월만에…서울 집값 떨어졌다",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zRWMwNS1QZnJmcnBhckhGNlc2TkRSRThyZDRKa0tCeC1yT0tqU09aZnJ3TGFJSUxhQTB1SlM3dWJDS2FOVlduUmhJRDROa1J2d090ZWJfajB4dXRpamdPMmRR?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qaDR3cmRYMUdoZmR5Qm12QkV0WTBQbmR2My1tTVhxUm5Cd3hMTFZBNWktRXEzblBMblFUU0VGdER1RGtYZXBEdHY1d2ExX296ekc5TFJB?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값, 1년 9개월 만에 하···강남 집주인 덮친 '이중 세금 부담'",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvLW5OajdPVHVpazBJNnoxVV9Mbk82YzFwMEF0ZjBORW1iSnJoWlRUbXQweG9rdzhiZTNKU3FoVjE1alhJaFR3UXdieEpMdXZIMzRYSzV5b3VPSUlMYTNULUJDZWVKZ2FrOVl0Xw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값, 2년 8개월 만에 하락 전환했다",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9McFBvZ2tWZHp6emRxV1NEaEpHSl96ZFNod3ZWNEk0X3cxd3ZwdW0yWUxKeWc2a1oxQWg5UlJvWER1b04yOVg4M1NsRV9UTU1nZjFCQnVGbVQ1Q2NaY0NqZkdzU3REWXpDV1kwQQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 동북권 집값 오름폭 둔화, 성동은 4주째 하락",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tTjBEZkF2WGo2SjMwcEk0dEtPaThkd0o0NW8xREJMZkJjcmZ5OVRCTVVoSnpJbkN4eGFYamNGajJlb2ItVTlnMDZKS0JNUnNjR1RPd3JsbEs3Y2N0dkg2X0lNbXg4TmxpZkZtOQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "1년10개월만에…서울 집값 떨어졌다",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zRWMwNS1QZnJmcnBhckhGNlc2TkRSRThyZDRKa0tCeC1yT0tqU09aZnJ3TGFJSUxhQTB1SlM3dWJDS2FOVlduUmhJRDROa1J2d090ZWJfajB4dXRpamdPMmRR?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
-        "서울 집값, 1년 9개월 만에 하···강남 집주인 덮친 '이중 세금 부담'",
-        "서울 집값, 2년 8개월 만에 하락 전환했다",
-        "서울 동북권 집값 오름폭 둔화, 성동은 4주째 하락",
-        "1년10개월만에…서울 집값 떨어졌다"
+        "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
+        "국토부, 아파트 미등기 거래 1518건 적발…집값 띄우기 조사"
       ],
       "category": "부동산"
     },
     {
       "rank": 3,
       "keyword": "강남",
-      "count": 6,
+      "count": 5,
       "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
       "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
       "press": "",
@@ -674,11 +632,6 @@
         {
           "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 고가 아파트 급매 확산…강북은 오름세 유지",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlR2VwUTNxeGNJYmlfV1ktVzNncDEySTJWZXBjYTRZVzJuRnNTU2tuNE4wVDc0NE5qWEoxNkc1X0pSVS1xSjJXZTVtOElIRVlDczdma2hKOTc1T2Jx?oc=5",
           "press": ""
         },
         {
@@ -694,7 +647,6 @@
       ],
       "related_titles": [
         "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-        "강남 고가 아파트 급매 확산…강북은 오름세 유지",
         "강남 3구 집값 동반↓ 하락장 초읽기 '전세가' 변수",
         "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?"
       ],
@@ -702,17 +654,12 @@
     },
     {
       "rank": 4,
-      "keyword": "만에",
+      "keyword": "개월",
       "count": 5,
       "representative_title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
       "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
       "press": "",
       "related_articles": [
-        {
-          "title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
-          "press": ""
-        },
         {
           "title": "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bmxIS0JadWtwc3o2ak9UUGNLalJJd1R4TDBzREVOY0VST1NxeUxoWTFnM1Rldl92U1F4TmQxRFdLWkZsRjB5bUVTS25GcklmM21uLWpVT0ZDY2M?oc=5",
@@ -720,27 +667,26 @@
         }
       ],
       "related_titles": [
-        "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
         "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓"
       ],
       "category": "부동산"
     },
     {
       "rank": 5,
-      "keyword": "온도차",
-      "count": 2,
-      "representative_title": "[2027년] 충청권 집값 향방은... 아파트 매매·전세시장 온도차",
-      "representative_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yaTlPNjVJcG5TUWNTUXlVcC1Cd1hhWEM0ZjlLY0pPZmRDcTRRYzhOYzZKRHluaERQR3NTY2kxV29KbnRWeUxzclFaazhBTWk0ZlY2ZHo4cnNrVzJfcFc0RGpBbWYwY0hWQ0NNaWhTZ1dYYzg?oc=5",
+      "keyword": "만에",
+      "count": 5,
+      "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "[2027년] 충청권 집값 향방은... 아파트 매매·전세시장 온도차",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yaTlPNjVJcG5TUWNTUXlVcC1Cd1hhWEM0ZjlLY0pPZmRDcTRRYzhOYzZKRHluaERQR3NTY2kxV29KbnRWeUxzclFaazhBTWk0ZlY2ZHo4cnNrVzJfcFc0RGpBbWYwY0hWQ0NNaWhTZ1dYYzg?oc=5",
+          "title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "[2027년] 충청권 집값 향방은... 아파트 매매·전세시장 온도차"
+        "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나"
       ],
       "category": "부동산"
     }
