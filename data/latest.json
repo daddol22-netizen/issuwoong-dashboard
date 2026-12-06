@@ -1,65 +1,113 @@
 {
   "date": "2026-12-06",
-  "hour": "10",
-  "slot": "2026-12-06_10",
-  "crawled_at": "2026-12-06 10:00:05",
-  "total_articles": 396,
+  "hour": "13",
+  "slot": "2026-12-06_13",
+  "crawled_at": "2026-12-06 13:00:02",
+  "total_articles": 398,
   "topics": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "count": 22,
-      "representative_title": "한준호 허위 이력 의혹 일파만파…결국 중수청에 고발",
-      "representative_link": "https://n.news.naver.com/article/057/0001981357?ntype=RANKING",
-      "press": "MBN",
+      "keyword": "정청래",
+      "count": 25,
+      "representative_title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼”",
+      "representative_link": "https://n.news.naver.com/article/016/0002733095?ntype=RANKING",
+      "press": "헤럴드경제",
       "related_articles": [
         {
-          "title": "\"싱가포르, 더러운 인종\"…현지도 보도한 한준호 발언",
-          "link": "https://n.news.naver.com/article/055/0001408337?ntype=RANKING",
-          "press": "SBS"
+          "title": "[속보] 반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
+          "link": "https://n.news.naver.com/article/028/0002835547?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "[속보] '원광보건대·연세대 원주캠' 학력 빠뜨린 한준호, 중수청에 피고발",
-          "link": "https://n.news.naver.com/article/002/0002469103?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "한준호 엄호 나선 민주…\"자랑스러운 동문\" \"본인 판결문이나 보라\"",
-          "link": "https://n.news.naver.com/article/002/0002469117?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "청문회 앞둔 한준호, 뜻밖의 '학력 복병'…과거 이력도 도마",
-          "link": "https://n.news.naver.com/article/003/0014365627?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\"",
-          "link": "https://n.news.naver.com/article/052/0002442628?ntype=RANKING",
+          "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]",
+          "link": "https://n.news.naver.com/article/052/0002442699?ntype=RANKING",
           "press": "YTN"
+        },
+        {
+          "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
+          "link": "https://n.news.naver.com/article/020/0003767661?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "[속보] 정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
+          "link": "https://n.news.naver.com/article/422/0000933474?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
+          "link": "https://n.news.naver.com/article/001/0016482518?ntype=RANKING",
+          "press": "연합뉴스"
         }
       ],
       "related_titles": [
-        "\"싱가포르, 더러운 인종\"…현지도 보도한 한준호 발언",
-        "[속보] '원광보건대·연세대 원주캠' 학력 빠뜨린 한준호, 중수청에 피고발",
-        "한준호 엄호 나선 민주…\"자랑스러운 동문\" \"본인 판결문이나 보라\"",
-        "청문회 앞둔 한준호, 뜻밖의 '학력 복병'…과거 이력도 도마",
-        "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\""
+        "[속보] 반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
+        "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]",
+        "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
+        "[속보] 정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
+        "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\""
       ],
-      "category": "정치"
+      "category": "사회/일반"
     },
     {
       "rank": 2,
+      "keyword": "한준호",
+      "count": 18,
+      "representative_title": "한준호 \"더러운 인종\" 외신 보도‥싱가포르 '발끈'",
+      "representative_link": "https://n.news.naver.com/article/214/0001540251?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "한준호 겨냥한 김건희 최측근…‘허위 이력’ 과거 재소환",
+          "link": "https://n.news.naver.com/article/028/0002835549?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "한준호 \"더러운 인종\" 외신 보도‥싱가포르 '발끈'",
+          "link": "https://n.news.naver.com/article/214/0001540251?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "\"동문이라 자랑스럽다\" \"김건희는?\"…한준호 사수 나선 與",
+          "link": "https://n.news.naver.com/article/586/0000143710?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "[단독] 한준호, 저서에도 학력 감춘 정황…'갓 제대' 뒤 사라진 3년",
+          "link": "https://n.news.naver.com/article/586/0000143707?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”",
+          "link": "https://n.news.naver.com/article/029/0003062879?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "한준호 겨냥한 김건희 최측근…‘허위 이력’ 과거 재소환",
+        "한준호 \"더러운 인종\" 외신 보도‥싱가포르 '발끈'",
+        "\"동문이라 자랑스럽다\" \"김건희는?\"…한준호 사수 나선 與",
+        "[단독] 한준호, 저서에도 학력 감춘 정황…'갓 제대' 뒤 사라진 3년",
+        "한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”"
+      ],
+      "category": "건강/의료"
+    },
+    {
+      "rank": 3,
       "keyword": "별세",
-      "count": 21,
+      "count": 16,
       "representative_title": "정치학자 장훈 중앙대 교수 별세",
       "representative_link": "https://n.news.naver.com/article/353/0000057512?ntype=RANKING",
       "press": "중앙SUNDAY",
       "related_articles": [
         {
-          "title": "생의 마지막까지 무대에 …원로배우 이호재 별세",
-          "link": "https://n.news.naver.com/article/032/0003487181?ntype=RANKING",
-          "press": "경향신문"
+          "title": "‘63년 현역’ 원로배우 이호재 별세…전날까지 무대 지켜",
+          "link": "https://n.news.naver.com/article/020/0003767651?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+          "link": "https://n.news.naver.com/article/001/0016482280?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
           "title": "韓 ‘연극계 거목’ 배우 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
@@ -67,156 +115,102 @@
           "press": "헤럴드경제"
         },
         {
-          "title": "‘한국 연극계 거목’ 원로배우 이호재 별세",
-          "link": "https://n.news.naver.com/article/005/0001889425?ntype=RANKING",
-          "press": "국민일보"
+          "title": "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한 현역",
+          "link": "https://n.news.naver.com/article/014/0005614721?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "‘63년 현역’ 원로배우 이호재 별세…전날까지 무대 지켜",
-          "link": "https://n.news.naver.com/article/020/0003767651?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "'미스터 션샤인' 고사홍 역 이호재 별세… 63년 연극 인생, 끝까지 무대에",
-          "link": "https://n.news.naver.com/article/469/0000969708?ntype=RANKING",
-          "press": "한국일보"
+          "title": "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한 현역",
+          "link": "https://n.news.naver.com/article/014/0005614721?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         }
       ],
       "related_titles": [
-        "생의 마지막까지 무대에 …원로배우 이호재 별세",
-        "韓 ‘연극계 거목’ 배우 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
-        "‘한국 연극계 거목’ 원로배우 이호재 별세",
         "‘63년 현역’ 원로배우 이호재 별세…전날까지 무대 지켜",
-        "'미스터 션샤인' 고사홍 역 이호재 별세… 63년 연극 인생, 끝까지 무대에"
+        "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+        "韓 ‘연극계 거목’ 배우 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
+        "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한 현역",
+        "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한 현역"
       ],
       "category": "연예/문화"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "keyword": "민주당",
+      "count": 13,
+      "representative_title": "도전도 희망도 없는 ‘늙은’ 민주당… 차라리 분당하라",
+      "representative_link": "https://n.news.naver.com/article/036/0000054554?ntype=RANKING",
+      "press": "한겨레21",
+      "related_articles": [
+        {
+          "title": "도전도 희망도 없는 ‘늙은’ 민주당… 차라리 분당하라",
+          "link": "https://n.news.naver.com/article/036/0000054554?ntype=RANKING",
+          "press": "한겨레21"
+        },
+        {
+          "title": "“탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”",
+          "link": "https://n.news.naver.com/article/056/0012307539?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "민주당, 전국법원장 '조희대 탄핵 반대'에 \"정치 중립 벗어난 집단행동\"",
+          "link": "https://n.news.naver.com/article/629/0000558735?ntype=RANKING",
+          "press": "더팩트"
+        },
+        {
+          "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?",
+          "link": "https://n.news.naver.com/article/119/0003163018?ntype=RANKING",
+          "press": "데일리안"
+        }
+      ],
+      "related_titles": [
+        "도전도 희망도 없는 ‘늙은’ 민주당… 차라리 분당하라",
+        "“탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”",
+        "민주당, 전국법원장 '조희대 탄핵 반대'에 \"정치 중립 벗어난 집단행동\"",
+        "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 5,
       "keyword": "만원",
-      "count": 16,
+      "count": 13,
       "representative_title": "토스트 굽는 영상 천만명이 봤다…알바생에 보너스 500만원",
       "representative_link": "https://n.news.naver.com/article/448/0000655518?ntype=RANKING",
       "press": "TV조선",
       "related_articles": [
         {
-          "title": "“월 1000만원 벌어도 저축은 0원”…맞벌이 부부 퇴직 앞두고 어쩌나 [퇴직금 들고 나왔습니다]",
-          "link": "https://n.news.naver.com/article/009/0005773799?ntype=RANKING",
+          "title": "이러니 돈을 못 모은다...20대 평균월급 203만원, 나홀로 실질임금 줄어",
+          "link": "https://n.news.naver.com/article/009/0005773845?ntype=RANKING",
           "press": "매일경제"
         },
         {
-          "title": "한국선 30만원, 중국선 6만원…대마도 막히자 마운자로 원정길 바뀌나",
-          "link": "https://n.news.naver.com/article/022/0004180731?ntype=RANKING",
-          "press": "세계일보"
+          "title": "\"사업해봐\" 13만원 쥐여 줬더니…AI가 10개월 만에 4억 벌어왔다",
+          "link": "https://n.news.naver.com/article/277/0005852420?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "한국선 30만원, 중국선 6만원…대마도 막히자 마운자로 원정길 바뀌나",
-          "link": "https://n.news.naver.com/article/022/0004180731?ntype=RANKING",
-          "press": "세계일보"
+          "title": "\"사토시 지갑에서 50개가 이동했다\" 루머에 '발칵'…6000만원 붕괴된 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005852471?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "K-양극화에 '1인당 15만원' 전망 솔솔…정부는 \"논의한 바 없어\" [국민배당 논쟁①]",
-          "link": "https://n.news.naver.com/article/003/0014365652?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "“다 쳐내줄게 얼마든지ㅋ”…이삭토스트 그 알바생, ‘500만원’ 포상",
-          "link": "https://n.news.naver.com/article/032/0003487156?ntype=RANKING",
-          "press": "경향신문"
-        }
-      ],
-      "related_titles": [
-        "“월 1000만원 벌어도 저축은 0원”…맞벌이 부부 퇴직 앞두고 어쩌나 [퇴직금 들고 나왔습니다]",
-        "한국선 30만원, 중국선 6만원…대마도 막히자 마운자로 원정길 바뀌나",
-        "한국선 30만원, 중국선 6만원…대마도 막히자 마운자로 원정길 바뀌나",
-        "K-양극화에 '1인당 15만원' 전망 솔솔…정부는 \"논의한 바 없어\" [국민배당 논쟁①]",
-        "“다 쳐내줄게 얼마든지ㅋ”…이삭토스트 그 알바생, ‘500만원’ 포상"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
-      "keyword": "만에",
-      "count": 10,
-      "representative_title": "비트코인 4만 달러 선 급락‥한 달 만에 반토막",
-      "representative_link": "https://n.news.naver.com/article/214/0001540250?ntype=RANKING",
-      "press": "MBC",
-      "related_articles": [
-        {
-          "title": "비트코인 4만 달러 선 급락‥한 달 만에 반토막",
-          "link": "https://n.news.naver.com/article/214/0001540250?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "'필로폰 실형' 1년 만에 남경필 아들 또 약물 의혹",
-          "link": "https://n.news.naver.com/article/052/0002442645?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달 만에 반토막",
-          "link": "https://n.news.naver.com/article/374/0000547808?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
-          "link": "https://n.news.naver.com/article/018/0006420739?ntype=RANKING",
+          "title": "아버지에 6000만원 빌려 창업…게임 역사를 바꾼 26세 청년[韓 IT열전]",
+          "link": "https://n.news.naver.com/article/018/0006420676?ntype=RANKING",
           "press": "이데일리"
         },
         {
-          "title": "AI가 내놓은 아이디어로 사업 시작…10개월 만에 4억 벌었다",
-          "link": "https://n.news.naver.com/article/057/0001981341?ntype=RANKING",
-          "press": "MBN"
+          "title": "토스트 굽는 영상이 '1200만뷰'…본사, 알바생에 500만원 쐈다",
+          "link": "https://n.news.naver.com/article/417/0001166854?ntype=RANKING",
+          "press": "시대신문"
         }
       ],
       "related_titles": [
-        "비트코인 4만 달러 선 급락‥한 달 만에 반토막",
-        "'필로폰 실형' 1년 만에 남경필 아들 또 약물 의혹",
-        "비트코인 4만달러선까지 급락…양자 공포에 한달 만에 반토막",
-        "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
-        "AI가 내놓은 아이디어로 사업 시작…10개월 만에 4억 벌었다"
-      ],
-      "category": "산업/테크"
-    },
-    {
-      "rank": 5,
-      "keyword": "최대",
-      "count": 10,
-      "representative_title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
-      "representative_link": "https://n.news.naver.com/article/422/0000933405?ntype=RANKING",
-      "press": "연합뉴스TV",
-      "related_articles": [
-        {
-          "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-          "link": "https://n.news.naver.com/article/008/0005451100?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
-          "link": "https://n.news.naver.com/article/422/0000933405?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "[내일날씨] 일요일도 전국 강한 비바람&#8943;최대 120mm 이상",
-          "link": "https://n.news.naver.com/article/031/0001081496?ntype=RANKING",
-          "press": "아이뉴스24"
-        },
-        {
-          "title": "\"관세 최대 300%\" 트럼프, 한국 콕 집어 경고...美 공장 생산 압박",
-          "link": "https://n.news.naver.com/article/243/0000106752?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
-          "link": "https://n.news.naver.com/article/030/0003493549?ntype=RANKING",
-          "press": "전자신문"
-        }
-      ],
-      "related_titles": [
-        "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-        "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
-        "[내일날씨] 일요일도 전국 강한 비바람&#8943;최대 120mm 이상",
-        "\"관세 최대 300%\" 트럼프, 한국 콕 집어 경고...美 공장 생산 압박",
-        "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지"
+        "이러니 돈을 못 모은다...20대 평균월급 203만원, 나홀로 실질임금 줄어",
+        "\"사업해봐\" 13만원 쥐여 줬더니…AI가 10개월 만에 4억 벌어왔다",
+        "\"사토시 지갑에서 50개가 이동했다\" 루머에 '발칵'…6000만원 붕괴된 비트코인",
+        "아버지에 6000만원 빌려 창업…게임 역사를 바꾼 26세 청년[韓 IT열전]",
+        "토스트 굽는 영상이 '1200만뷰'…본사, 알바생에 500만원 쐈다"
       ],
       "category": "산업/테크"
     }
@@ -224,74 +218,31 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
-      "count": 7,
-      "representative_title": "낮밤 안 가리고 미국 주식 산다…코스피 약세장 자금 이탈 우려",
-      "representative_link": "https://n.news.naver.com/article/421/0009328731?ntype=RANKING",
-      "press": "뉴스1",
-      "related_articles": [
-        {
-          "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
-          "link": "https://n.news.naver.com/article/015/0005362369?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "낮밤 안 가리고 미국 주식 산다…코스피 약세장 자금 이탈 우려",
-          "link": "https://n.news.naver.com/article/421/0009328731?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
-          "link": "https://n.news.naver.com/article/421/0009328744?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
-          "link": "https://n.news.naver.com/article/119/0003163006?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
-          "link": "https://n.news.naver.com/article/215/0001275135?ntype=RANKING",
-          "press": "한국경제TV"
-        }
-      ],
-      "related_titles": [
-        "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
-        "낮밤 안 가리고 미국 주식 산다…코스피 약세장 자금 이탈 우려",
-        "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
-        "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
-        "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
       "keyword": "비트코인",
-      "count": 6,
-      "representative_title": "비트코인, 급락 '충격'",
-      "representative_link": "https://n.news.naver.com/article/050/0000114173?ntype=RANKING",
+      "count": 10,
+      "representative_title": "“이건 공포다”...비트코인 투자자들 ‘비명’",
+      "representative_link": "https://n.news.naver.com/article/050/0000114193?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "비트코인 4만 달러 선 급락‥한 달 만에 반토막",
-          "link": "https://n.news.naver.com/article/214/0001540250?ntype=RANKING",
-          "press": "MBC"
+          "title": "오픈AI·앤트로픽 “기존 암호체계 취약점 발견” 공식 확인…비트코인 다시 급락",
+          "link": "https://n.news.naver.com/article/028/0002835535?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "\"사토시 지갑에서 50개가 이동했다\" 루머에 '발칵'…6000만원 붕괴된 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005852471?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
+          "link": "https://n.news.naver.com/article/437/0000524155?ntype=RANKING",
+          "press": "JTBC"
         },
         {
           "title": "비트코인 8만→4만달러, 한 달 새 반토막…투자자들 '덜덜'",
           "link": "https://n.news.naver.com/article/082/0001410497?ntype=RANKING",
           "press": "부산일보"
-        },
-        {
-          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달 만에 반토막",
-          "link": "https://n.news.naver.com/article/374/0000547808?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "비트코인 8만→4만달러, 한 달 새 반 토막…‘양자 공포’에 약점 된 탈중앙화",
-          "link": "https://n.news.naver.com/article/023/0004013668?ntype=RANKING",
-          "press": "조선일보"
         },
         {
           "title": "위기의 코인업계…빅딜 흔들리고, 양자컴 공포에 비트코인 대폭락",
@@ -300,85 +251,183 @@
         }
       ],
       "related_titles": [
-        "비트코인 4만 달러 선 급락‥한 달 만에 반토막",
+        "오픈AI·앤트로픽 “기존 암호체계 취약점 발견” 공식 확인…비트코인 다시 급락",
+        "\"사토시 지갑에서 50개가 이동했다\" 루머에 '발칵'…6000만원 붕괴된 비트코인",
+        "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
         "비트코인 8만→4만달러, 한 달 새 반토막…투자자들 '덜덜'",
-        "비트코인 4만달러선까지 급락…양자 공포에 한달 만에 반토막",
-        "비트코인 8만→4만달러, 한 달 새 반 토막…‘양자 공포’에 약점 된 탈중앙화",
         "위기의 코인업계…빅딜 흔들리고, 양자컴 공포에 비트코인 대폭락"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 3,
-      "keyword": "만에",
-      "count": 4,
-      "representative_title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-      "representative_link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
-      "press": "더스쿠프",
+      "rank": 2,
+      "keyword": "주가",
+      "count": 7,
+      "representative_title": "주가 치솟자 ‘10억 이상 부자’ 54.5만명…전체 인구 1% 넘어서",
+      "representative_link": "https://n.news.naver.com/article/138/0002251131?ntype=RANKING",
+      "press": "디지털데일리",
       "related_articles": [
         {
-          "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-          "link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "이 대통령, 임광현 '주가 누르기 독소조항 삭제' 게시글 재공유…\"국가 역량 총동원\"",
+          "link": "https://n.news.naver.com/article/437/0000524163?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-          "link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "‘주가 누르기 방지법’이 ‘촉진법’ 될라…李대통령 지시로 독소조항 뺐다",
+          "link": "https://n.news.naver.com/article/029/0003062938?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-          "link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "이 대통령 \"이건 좀 이상하다\"… 재경부, 주가 누르기 방지법 '독소조항' 삭제",
+          "link": "https://n.news.naver.com/article/469/0000969722?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "임광현 “이 대통령 지시로 ‘주가 누르기 방지법’ 독소 조항 삭제…추가 보완”",
+          "link": "https://n.news.naver.com/article/449/0000369783?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "주가 치솟자 ‘10억 이상 부자’ 54.5만명…전체 인구 1% 넘어서",
+          "link": "https://n.news.naver.com/article/138/0002251131?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-        "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-        "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]"
+        "이 대통령, 임광현 '주가 누르기 독소조항 삭제' 게시글 재공유…\"국가 역량 총동원\"",
+        "‘주가 누르기 방지법’이 ‘촉진법’ 될라…李대통령 지시로 독소조항 뺐다",
+        "이 대통령 \"이건 좀 이상하다\"… 재경부, 주가 누르기 방지법 '독소조항' 삭제",
+        "임광현 “이 대통령 지시로 ‘주가 누르기 방지법’ 독소 조항 삭제…추가 보완”",
+        "주가 치솟자 ‘10억 이상 부자’ 54.5만명…전체 인구 1% 넘어서"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "코스피",
+      "count": 7,
+      "representative_title": "예측불가 '코스피'...집 나가는 개미들",
+      "representative_link": "https://n.news.naver.com/article/050/0000114199?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+          "link": "https://n.news.naver.com/article/015/0005362369?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
+          "link": "https://n.news.naver.com/article/215/0001275135?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
+          "link": "https://n.news.naver.com/article/421/0009328841?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "코스피 출렁이는 사이 개미 돈 33조 원 미국으로…“반기 최대”",
+          "link": "https://n.news.naver.com/article/056/0012307651?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
+          "link": "https://n.news.naver.com/article/119/0003163006?ntype=RANKING",
+          "press": "데일리안"
+        }
+      ],
+      "related_titles": [
+        "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+        "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
+        "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
+        "코스피 출렁이는 사이 개미 돈 33조 원 미국으로…“반기 최대”",
+        "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "삼성전자",
-      "count": 4,
-      "representative_title": "이재용의 통 큰 베팅…삼성전자, 초대형 승부수 띄운다",
-      "representative_link": "https://n.news.naver.com/article/050/0000114175?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "만에",
+      "count": 6,
+      "representative_title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+      "representative_link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
+      "press": "더스쿠프",
       "related_articles": [
         {
-          "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-          "link": "https://n.news.naver.com/article/008/0005451100?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'",
+          "link": "https://n.news.naver.com/article/657/0000058202?ntype=RANKING",
+          "press": "대구MBC"
         },
         {
-          "title": "이재용의 통 큰 베팅…삼성전자, 초대형 승부수 띄운다",
-          "link": "https://n.news.naver.com/article/050/0000114175?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+          "link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
+          "press": "더스쿠프"
         },
         {
-          "title": "\"삼성전자, 美냉각업체 모덱서스 20조 인수 임박\"…역대 최대 M&A",
-          "link": "https://n.news.naver.com/article/092/0002448414?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'",
+          "link": "https://n.news.naver.com/article/657/0000058202?ntype=RANKING",
+          "press": "대구MBC"
         },
         {
-          "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
-          "link": "https://n.news.naver.com/article/053/0000063616?ntype=RANKING",
-          "press": "주간조선"
+          "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+          "link": "https://n.news.naver.com/article/665/0000008715?ntype=RANKING",
+          "press": "더스쿠프"
         },
         {
-          "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-          "link": "https://n.news.naver.com/article/008/0005451100?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'",
+          "link": "https://n.news.naver.com/article/657/0000058202?ntype=RANKING",
+          "press": "대구MBC"
         }
       ],
       "related_titles": [
-        "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-        "이재용의 통 큰 베팅…삼성전자, 초대형 승부수 띄운다",
-        "\"삼성전자, 美냉각업체 모덱서스 20조 인수 임박\"…역대 최대 M&A",
-        "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
-        "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수"
+        "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'",
+        "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+        "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'",
+        "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+        "[심층] 25년 만에 3분의 1로 줄어든 대구·경북 출생아···반짝 반등 뒤 가려진 '구조적 경고등'"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "부자",
+      "count": 5,
+      "representative_title": "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+      "representative_link": "https://n.news.naver.com/article/422/0000933473?ntype=RANKING",
+      "press": "연합뉴스TV",
+      "related_articles": [
+        {
+          "title": "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+          "link": "https://n.news.naver.com/article/422/0000933473?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "주식 덕에 '10억 부자' 얼마나 늘었길래…한국 '초유의 상황'",
+          "link": "https://n.news.naver.com/article/015/0005362391?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "\"주식·ETF로 돈 좀 만졌다\"…10억 부자 첫 50만명 넘어 \"금융자산 3436조\"",
+          "link": "https://n.news.naver.com/article/030/0003493623?ntype=RANKING",
+          "press": "전자신문"
+        },
+        {
+          "title": "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+          "link": "https://n.news.naver.com/article/422/0000933473?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "주식 덕에 '10억 부자' 얼마나 늘었길래…한국 '초유의 상황'",
+          "link": "https://n.news.naver.com/article/015/0005362391?ntype=RANKING",
+          "press": "한국경제"
+        }
+      ],
+      "related_titles": [
+        "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+        "주식 덕에 '10억 부자' 얼마나 늘었길래…한국 '초유의 상황'",
+        "\"주식·ETF로 돈 좀 만졌다\"…10억 부자 첫 50만명 넘어 \"금융자산 3436조\"",
+        "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+        "주식 덕에 '10억 부자' 얼마나 늘었길래…한국 '초유의 상황'"
       ],
       "category": "주식/코인"
     }
@@ -388,11 +437,16 @@
       "rank": 1,
       "keyword": "지성",
       "series_title": "지성의 몰락",
-      "count": 24,
+      "count": 27,
       "representative_title": "“진보적 지성의 몰락”…윤호중, 유시민에 직격탄",
       "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMDQ3MDdkTTcwNWMwcDV3MlJtSXdaQ1k1bkpIdEJGV1lBMFNrRU1OT0lzTDZOTW5zd1JoMHdQMXBVZEltOFg4S2RmSnItWm0tRnNZdUcwZnU3cktwM2xsWXk0cTZMWWJUVE9iZUd3RdIBc0FVX3lxTFBVd2tnRlRQbzJmVlZuNnNYSlItVlVSTVItMXkwMGFtSHhsWUVITzlOTHlaNEcxRFZTclZ5eVlQck1QcGlHcjloRWFST3M5aDB3RkU3ZGZlYllra0tjTEVlU3c0WlJRZ1BzLUwzUFpoNDF5dlU?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1V0pXTnpGbEJWYXlmSmFfVjljUmw2Y2ZQMjFPZXoxYVJOS21LT19rVFVzRGI4ck9Lc1ZDNGxZWUNvdzlOQnJETFdIUmhIc0hfMGdnU0R1Vkg2RDdJRXc1VQ?oc=5",
+          "press": ""
+        },
         {
           "title": "퇴임 앞둔 윤호중, 유시민 직격… “진보적 지성의 몰락 안타깝다” [이슈플러스]",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDNDJncjZaM2xfZ0U0YmdlTFNuMXhvSExLcUNsaVRMTklWYzNCekh4UEZiQ2M5amZicHlpOWNlOGxMQTZrZGk0WjZXVml4b0dDV2hPSENHNm7SAVRBVV95cUxPMEczTi1BWFdWdzBmWkY5bm41US03SUJ3bXJhQUlHZDNCQ1NVdFJoLVhmc21iMjZHdHRkeWtkZzd2Y1NjRy1wY3lxdVo4T21TMUpCbEI?oc=5",
@@ -409,21 +463,16 @@
           "press": ""
         },
         {
-          "title": "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1V0pXTnpGbEJWYXlmSmFfVjljUmw2Y2ZQMjFPZXoxYVJOS21LT19rVFVzRGI4ck9Lc1ZDNGxZWUNvdzlOQnJETFdIUmhIc0hfMGdnU0R1Vkg2RDdJRXc1VQ?oc=5",
-          "press": ""
-        },
-        {
           "title": "유시민 40년 넘게 지켜봤다는 윤호중…\"진보적 지성의 몰락\"",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45YlNENVQtdk9fdnhZQk44VFVOYUsyeXhfR3JaMFpaTTEwX1FPQ3Y5anB1Rm5NX2ZYQ19ubGZtMGRCWXhWNVU2VjlCTk4tb1NuOXlFeQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
+        "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
         "퇴임 앞둔 윤호중, 유시민 직격… “진보적 지성의 몰락 안타깝다” [이슈플러스]",
         "“유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 퇴임 앞둔 윤호중 장관 ‘작심 발언’",
         "윤호중, 李대통령·민주당 비판한 유시민에 \"진보적 지성의 몰락\"",
-        "윤호중, '李대통령, 尹 닮아가' 유시민에 \"진보적 지성의 몰락\"",
         "유시민 40년 넘게 지켜봤다는 윤호중…\"진보적 지성의 몰락\""
       ],
       "category": "몰락"
@@ -549,7 +598,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 15,
+      "count": 16,
       "representative_title": "서울 아파트값 안정세 계속되나",
       "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVmVMeWNtYmpJYkhBWU1tMVZXaWp2Mk5IMU9HS2F6QUpUdF9sbnptSjMzMlJYUnVEODBjYWNXSEpvSW9ia2VEUE1BYW1iVzFiWHJ6Q002eExodGRiSXJYYi1UNUc?oc=5",
       "press": "",
@@ -560,13 +609,13 @@
           "press": ""
         },
         {
-          "title": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOUhpTXU3UHlwdG5EVElwWUV6Uy1tTTV2RllTdE9zdVBrLW93N2otak02UTZZTUQyb0Rpc2tkVHVCMGphZjdJSTVhNFpMdGFXd1ZDRDdyY0psSlNuaGJTamFCQ2tLVkhjaUNjWnRTdnTSAXRBVV95cUxOVnkxQUh4dUhEZUVSVXp0S1ZERlNuRjdVNW0wNURtQjVyMnVWdHdVTS0xNDJTY2JNNDBNSURRajIxTmN6WFUyVl9LeHNWd0pyZ2xVWUtIaFltU3dOYmdyblI0RXlHQ3RVdVhzVWhtTFFBeUZmeQ?oc=5",
+          "title": "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OFhLMElNNXVuN0FjTHB2aFlLYkdtckVvSWF1c0FyVVFkVXVLeHdpWWp6VFlYak5BdG5udVVvZU9oMHFpbUx4SGFhWmRDTjJ2TVFSWDA1X3BGQQ?oc=5",
           "press": ""
         },
         {
-          "title": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOUhpTXU3UHlwdG5EVElwWUV6Uy1tTTV2RllTdE9zdVBrLW93N2otak02UTZZTUQyb0Rpc2tkVHVCMGphZjdJSTVhNFpMdGFXd1ZDRDdyY0psSlNuaGJTamFCQ2tLVkhjaUNjWnRTdnTSAXRBVV95cUxOVnkxQUh4dUhEZUVSVXp0S1ZERlNuRjdVNW0wNURtQjVyMnVWdHdVTS0xNDJTY2JNNDBNSURRajIxTmN6WFUyVl9LeHNWd0pyZ2xVWUtIaFltU3dOYmdyblI0RXlHQ3RVdVhzVWhtTFFBeUZmeQ?oc=5",
+          "title": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbENvQVQ5MTNwRDUtNkY3aGVSb20zaHU5b3ZZY1FTVFBfVkpmTF82MDlpSUt3b0VYYlRvR1owM2xqWnRoalRvM19URWJwSFZRVG43d3RaWkI5RzZabDlTTlBQRQ?oc=5",
           "press": ""
         },
         {
@@ -575,17 +624,17 @@
           "press": ""
         },
         {
-          "title": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbENvQVQ5MTNwRDUtNkY3aGVSb20zaHU5b3ZZY1FTVFBfVkpmTF82MDlpSUt3b0VYYlRvR1owM2xqWnRoalRvM19URWJwSFZRVG43d3RaWkI5RzZabDlTTlBQRQ?oc=5",
+          "title": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOUhpTXU3UHlwdG5EVElwWUV6Uy1tTTV2RllTdE9zdVBrLW93N2otak02UTZZTUQyb0Rpc2tkVHVCMGphZjdJSTVhNFpMdGFXd1ZDRDdyY0psSlNuaGJTamFCQ2tLVkhjaUNjWnRTdnTSAXRBVV95cUxOVnkxQUh4dUhEZUVSVXp0S1ZERlNuRjdVNW0wNURtQjVyMnVWdHdVTS0xNDJTY2JNNDBNSURRajIxTmN6WFUyVl9LeHNWd0pyZ2xVWUtIaFltU3dOYmdyblI0RXlHQ3RVdVhzVWhtTFFBeUZmeQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
         "서울 아파트값 안정세 계속되나",
-        "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
-        "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
+        "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
+        "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
         "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
-        "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나"
+        "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나"
       ],
       "category": "부동산"
     },
