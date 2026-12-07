@@ -1,244 +1,318 @@
 {
   "date": "2026-12-07",
-  "hour": "07",
-  "slot": "2026-12-07_07",
-  "crawled_at": "2026-12-07 07:00:01",
-  "total_articles": 391,
+  "hour": "10",
+  "slot": "2026-12-07_10",
+  "crawled_at": "2026-12-07 10:00:01",
+  "total_articles": 395,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 20,
-      "representative_title": "논란의 중심에 선 한준호... 실수인가, 거짓말인가",
-      "representative_link": "https://n.news.naver.com/article/047/0002538526?ntype=RANKING",
-      "press": "오마이뉴스",
+      "count": 16,
+      "representative_title": "\"인공위성 알고리즘 개발했다던 한준호, 또 거짓말\"",
+      "representative_link": "https://n.news.naver.com/article/057/0001981483?ntype=RANKING",
+      "press": "MBN",
       "related_articles": [
         {
-          "title": "한준호, 이번엔 석사 논문 논란…“거짓말과 뻥튀기로 점철”·“낙인찍기 멈춰야”",
-          "link": "https://n.news.naver.com/article/056/0012307735?ntype=RANKING",
-          "press": "KBS"
+          "title": "서울역 노숙했다는 1995년… 한준호 책엔 “가이드로 싱가포르 방문”",
+          "link": "https://n.news.naver.com/article/023/0004013811?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "[단독] 장학금 받은 한준호 석사논문…선행 보고서 '과다 인용' 의혹",
-          "link": "https://n.news.naver.com/article/422/0000933577?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "'학력·인종차별 논란' 한준호, 오늘 오전 입장 발표",
+          "link": "https://n.news.naver.com/article/052/0002442959?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "한준호 학력 누락 논란, ‘흙수저 서사’ 과장 의혹으로 확산",
-          "link": "https://n.news.naver.com/article/028/0002835636?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "'인종 비하 논란' 한준호 \"정제되지 않은 표현, 죄송\"",
-          "link": "https://n.news.naver.com/article/079/0004217392?ntype=RANKING",
-          "press": "노컷뉴스"
+          "title": "'연대 편입' 한준호 논란에 '고대 편입' 오세훈도 소환…홍준표 \"정계에 '학력 세탁자' 많아\"",
+          "link": "https://n.news.naver.com/article/002/0002469182?ntype=RANKING",
+          "press": "프레시안"
         },
         {
           "title": "“고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?&#8943;국힘, 李대통령에 한준호 지명 철회 촉구",
           "link": "https://n.news.naver.com/article/087/0001235777?ntype=RANKING",
           "press": "강원일보"
+        },
+        {
+          "title": "[단독] 한준호 석사논문, '과다인용' 의혹…계산 오류·영문 오기도",
+          "link": "https://n.news.naver.com/article/422/0000933617?ntype=RANKING",
+          "press": "연합뉴스TV"
         }
       ],
       "related_titles": [
-        "한준호, 이번엔 석사 논문 논란…“거짓말과 뻥튀기로 점철”·“낙인찍기 멈춰야”",
-        "[단독] 장학금 받은 한준호 석사논문…선행 보고서 '과다 인용' 의혹",
-        "한준호 학력 누락 논란, ‘흙수저 서사’ 과장 의혹으로 확산",
-        "'인종 비하 논란' 한준호 \"정제되지 않은 표현, 죄송\"",
-        "“고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?&#8943;국힘, 李대통령에 한준호 지명 철회 촉구"
+        "서울역 노숙했다는 1995년… 한준호 책엔 “가이드로 싱가포르 방문”",
+        "'학력·인종차별 논란' 한준호, 오늘 오전 입장 발표",
+        "'연대 편입' 한준호 논란에 '고대 편입' 오세훈도 소환…홍준표 \"정계에 '학력 세탁자' 많아\"",
+        "“고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?&#8943;국힘, 李대통령에 한준호 지명 철회 촉구",
+        "[단독] 한준호 석사논문, '과다인용' 의혹…계산 오류·영문 오기도"
       ],
       "category": "정치"
     },
     {
       "rank": 2,
       "keyword": "대통령",
-      "count": 15,
+      "count": 13,
       "representative_title": "이재명 대통령 부부, 청와대 관저 입주",
-      "representative_link": "https://n.news.naver.com/article/055/0001408501?ntype=RANKING",
-      "press": "SBS",
+      "representative_link": "https://n.news.naver.com/article/006/0000139140?ntype=RANKING",
+      "press": "미디어오늘",
       "related_articles": [
         {
-          "title": "이 대통령, 오늘 민주당 4선 의원 만찬...김민석·정청래 갈등 속 주목",
-          "link": "https://n.news.naver.com/article/052/0002442908?ntype=RANKING",
-          "press": "YTN"
+          "title": "[속보] 이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% [리얼미터]",
+          "link": "https://n.news.naver.com/article/009/0005774086?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "\"이 대통령 부부, 청와대 관저 입주\"…한남동 시대 마침표",
-          "link": "https://n.news.naver.com/article/437/0000524192?ntype=RANKING",
-          "press": "JTBC"
+          "title": "정청래, 친명에 전면전 칼 뽑아… 李대통령 향해 ‘개입 말라’ 메시지",
+          "link": "https://n.news.naver.com/article/023/0004013813?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "李 부부 청와대 관저로‥'용산 대통령 시대' 막 내렸다",
-          "link": "https://n.news.naver.com/article/214/0001540305?ntype=RANKING",
-          "press": "MBC"
+          "title": "이 대통령, 오늘 靑 관저서 첫 출근…김 여사가 출근길 배웅할 듯",
+          "link": "https://n.news.naver.com/article/003/0014366419?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "李대통령 \"국가 역량 총동원해 기업 저평가 요인 철저히 제거\"",
-          "link": "https://n.news.naver.com/article/374/0000547857?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”",
+          "link": "https://n.news.naver.com/article/056/0012307812?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "이재명 대통령 부부, 청와대 관저 입주",
-          "link": "https://n.news.naver.com/article/055/0001408501?ntype=RANKING",
-          "press": "SBS"
+          "title": "李대통령 \"이건 좀 이상하다\" 지시에 '주가누르기 방지법' 수정",
+          "link": "https://n.news.naver.com/article/002/0002469139?ntype=RANKING",
+          "press": "프레시안"
         }
       ],
       "related_titles": [
-        "이 대통령, 오늘 민주당 4선 의원 만찬...김민석·정청래 갈등 속 주목",
-        "\"이 대통령 부부, 청와대 관저 입주\"…한남동 시대 마침표",
-        "李 부부 청와대 관저로‥'용산 대통령 시대' 막 내렸다",
-        "李대통령 \"국가 역량 총동원해 기업 저평가 요인 철저히 제거\"",
-        "이재명 대통령 부부, 청와대 관저 입주"
+        "[속보] 이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% [리얼미터]",
+        "정청래, 친명에 전면전 칼 뽑아… 李대통령 향해 ‘개입 말라’ 메시지",
+        "이 대통령, 오늘 靑 관저서 첫 출근…김 여사가 출근길 배웅할 듯",
+        "청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”",
+        "李대통령 \"이건 좀 이상하다\" 지시에 '주가누르기 방지법' 수정"
       ],
       "category": "정치"
     },
     {
       "rank": 3,
-      "keyword": "정청래",
-      "count": 15,
-      "representative_title": "정청래, 靑 만찬 하루 전 反 김민석 깃발",
-      "representative_link": "https://n.news.naver.com/article/449/0000369821?ntype=RANKING",
-      "press": "채널A",
-      "related_articles": [
-        {
-          "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고",
-          "link": "https://n.news.naver.com/article/437/0000524191?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "靑 만찬 하루 앞두고 '반기'든 정청래‥\"무능·무책임\"",
-          "link": "https://n.news.naver.com/article/214/0001540309?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석",
-          "link": "https://n.news.naver.com/article/422/0000933581?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "추미애 아들, 논현동서 결혼…정청래·조국 등 참석",
-          "link": "https://n.news.naver.com/article/021/0002838018?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "李 만찬 하루 앞두고 정청래, 김민석에 공개 반기…계파 갈등 전면전 예고",
-          "link": "https://n.news.naver.com/article/421/0009329308?ntype=RANKING",
-          "press": "뉴스1"
-        }
-      ],
-      "related_titles": [
-        "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고",
-        "靑 만찬 하루 앞두고 '반기'든 정청래‥\"무능·무책임\"",
-        "추미애 경기지사 아들 결혼…정청래·조국 등 참석",
-        "추미애 아들, 논현동서 결혼…정청래·조국 등 참석",
-        "李 만찬 하루 앞두고 정청래, 김민석에 공개 반기…계파 갈등 전면전 예고"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 4,
-      "keyword": "아냐",
-      "count": 11,
-      "representative_title": "국보법 입장 바꾼 강금실 “폐지는 현명한 선택 아냐”",
-      "representative_link": "https://n.news.naver.com/article/023/0004013749?ntype=RANKING",
-      "press": "조선일보",
-      "related_articles": [
-        {
-          "title": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
-          "link": "https://n.news.naver.com/article/366/0001209736?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "'공수교대' 박홍근 \"예산 심사서 오래된 관행, 정당한 것 아냐\" 비판",
-          "link": "https://n.news.naver.com/article/374/0000547867?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "강금실 국정원장 후보자 \"국가보안법 폐지, 현명한 선택 아냐\"",
-          "link": "https://n.news.naver.com/article/008/0005451361?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
-          "link": "https://n.news.naver.com/article/028/0002835627?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "국보법 입장 바꾼 강금실 “폐지는 현명한 선택 아냐”",
-          "link": "https://n.news.naver.com/article/023/0004013749?ntype=RANKING",
-          "press": "조선일보"
-        }
-      ],
-      "related_titles": [
-        "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
-        "'공수교대' 박홍근 \"예산 심사서 오래된 관행, 정당한 것 아냐\" 비판",
-        "강금실 국정원장 후보자 \"국가보안법 폐지, 현명한 선택 아냐\"",
-        "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
-        "국보법 입장 바꾼 강금실 “폐지는 현명한 선택 아냐”"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 5,
       "keyword": "만에",
-      "count": 10,
+      "count": 13,
       "representative_title": "충장지하차도 개통 8개월 만에 누수…북항 일대 또 정체",
       "representative_link": "https://n.news.naver.com/article/658/0000163218?ntype=RANKING",
       "press": "국제신문",
       "related_articles": [
         {
-          "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
-          "link": "https://n.news.naver.com/article/052/0002442802?ntype=RANKING",
-          "press": "YTN"
+          "title": "입사 6일 만에 괴롭힘 18건 신고…\"업무 마비될 지경\" [사장님 고충백서]",
+          "link": "https://n.news.naver.com/article/015/0005362574?ntype=RANKING",
+          "press": "한국경제"
         },
         {
-          "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
-          "link": "https://n.news.naver.com/article/052/0002442929?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "'나는 절로' 3년 만에 100커플 돌파…해인사서 네 쌍 더",
-          "link": "https://n.news.naver.com/article/422/0000933573?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "AI에 13만원 쥐어주고 “사업해봐” 시켰더니…10개월 만에 4억 벌어왔다",
-          "link": "https://n.news.naver.com/article/030/0003493672?ntype=RANKING",
-          "press": "전자신문"
+          "title": "100엔당 820원 환율, 19년 만에 최저 “돈 쓰는 맛 나요”",
+          "link": "https://n.news.naver.com/article/023/0004013805?ntype=RANKING",
+          "press": "조선일보"
         },
         {
           "title": "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
           "link": "https://n.news.naver.com/article/018/0006420739?ntype=RANKING",
           "press": "이데일리"
+        },
+        {
+          "title": "\"73억 건물이 두 달 만에 52억\"…월세 보고 상가 투자했다 '난감'",
+          "link": "https://n.news.naver.com/article/003/0014366470?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"대출이자 못 버텨\" 두달 만에 20억 뚝...월세 꿈꾸던 건물주의 현실",
+          "link": "https://n.news.naver.com/article/008/0005451430?ntype=RANKING",
+          "press": "머니투데이"
         }
       ],
       "related_titles": [
-        "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
-        "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
-        "'나는 절로' 3년 만에 100커플 돌파…해인사서 네 쌍 더",
-        "AI에 13만원 쥐어주고 “사업해봐” 시켰더니…10개월 만에 4억 벌어왔다",
-        "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]"
+        "입사 6일 만에 괴롭힘 18건 신고…\"업무 마비될 지경\" [사장님 고충백서]",
+        "100엔당 820원 환율, 19년 만에 최저 “돈 쓰는 맛 나요”",
+        "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
+        "\"73억 건물이 두 달 만에 52억\"…월세 보고 상가 투자했다 '난감'",
+        "\"대출이자 못 버텨\" 두달 만에 20억 뚝...월세 꿈꾸던 건물주의 현실"
       ],
-      "category": "산업/테크"
+      "category": "경제/투자"
+    },
+    {
+      "rank": 4,
+      "keyword": "최대",
+      "count": 12,
+      "representative_title": "“전월세난 못 버텼나” 생애 최초 매수 역대 최대",
+      "representative_link": "https://n.news.naver.com/article/050/0000114208?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65%",
+          "link": "https://n.news.naver.com/article/001/0016483141?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "[오늘날씨] 절기상 대설(大雪)&#8943;전 지역에 '최대 100㎜' 폭우 쏟아진다",
+          "link": "https://n.news.naver.com/article/031/0001081591?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "\"공무원도 정년 늘려달라\"…최대 5년 '소득공백' 어쩌나[정년 65세 시대④]",
+          "link": "https://n.news.naver.com/article/003/0014366474?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "'조희대 탄핵'에 들끓는 법원…전국 최대 규모 서울중앙지법도 나선다",
+          "link": "https://n.news.naver.com/article/079/0004217424?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "노원구는 74% 성북구도 60%…서울 생애 첫 주택구입 비중 '역대 최대'",
+          "link": "https://n.news.naver.com/article/374/0000547909?ntype=RANKING",
+          "press": "SBS Biz"
+        }
+      ],
+      "related_titles": [
+        "올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65%",
+        "[오늘날씨] 절기상 대설(大雪)&#8943;전 지역에 '최대 100㎜' 폭우 쏟아진다",
+        "\"공무원도 정년 늘려달라\"…최대 5년 '소득공백' 어쩌나[정년 65세 시대④]",
+        "'조희대 탄핵'에 들끓는 법원…전국 최대 규모 서울중앙지법도 나선다",
+        "노원구는 74% 성북구도 60%…서울 생애 첫 주택구입 비중 '역대 최대'"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 5,
+      "keyword": "정부",
+      "count": 10,
+      "representative_title": "네타냐후 시대 막 내리나…이스라엘 야권 정부 구성 완료",
+      "representative_link": "https://n.news.naver.com/article/079/0004217432?ntype=RANKING",
+      "press": "노컷뉴스",
+      "related_articles": [
+        {
+          "title": "네타냐후 19년 집권 막 내리나…아이젠코트, 새 정부 구성 선언",
+          "link": "https://n.news.naver.com/article/437/0000524219?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "이스라엘 아이젠코트, '소수 정부' 선언‥네타냐후 실각 가시화",
+          "link": "https://n.news.naver.com/article/214/0001540339?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+          "link": "https://n.news.naver.com/article/001/0016483074?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "내년 세종 오는 1600명 어디에 앉히나…사무공간 ‘영끌’하는 정부[세종백블]",
+          "link": "https://n.news.naver.com/article/016/0002733204?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "네타냐후 시대 막 내리나…이스라엘 야권 정부 구성 완료",
+          "link": "https://n.news.naver.com/article/079/0004217432?ntype=RANKING",
+          "press": "노컷뉴스"
+        }
+      ],
+      "related_titles": [
+        "네타냐후 19년 집권 막 내리나…아이젠코트, 새 정부 구성 선언",
+        "이스라엘 아이젠코트, '소수 정부' 선언‥네타냐후 실각 가시화",
+        "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+        "내년 세종 오는 1600명 어디에 앉히나…사무공간 ‘영끌’하는 정부[세종백블]",
+        "네타냐후 시대 막 내리나…이스라엘 야권 정부 구성 완료"
+      ],
+      "category": "정치"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "예측불가 '코스피'...집 나가는 개미들",
-      "representative_link": "https://n.news.naver.com/article/050/0000114199?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "비트코인",
+      "count": 9,
+      "representative_title": "[외신 헤드라인] 비트코인 4만달러대 급락…한달새 반토막",
+      "representative_link": "https://n.news.naver.com/article/374/0000547888?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
-          "link": "https://n.news.naver.com/article/015/0005362546?ntype=RANKING",
-          "press": "한국경제"
+          "title": "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
+          "link": "https://n.news.naver.com/article/056/0012307851?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
-          "link": "https://n.news.naver.com/article/215/0001275135?ntype=RANKING",
+          "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
+          "link": "https://n.news.naver.com/article/020/0003767813?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데",
+          "link": "https://n.news.naver.com/article/009/0005774077?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "[외신 헤드라인] 비트코인 4만달러대 급락…한달새 반토막",
+          "link": "https://n.news.naver.com/article/374/0000547888?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "비트코인, 4만 달러까지 추락…디지털 둠스데이 [글로벌 머니플로우]",
+          "link": "https://n.news.naver.com/article/215/0001275201?ntype=RANKING",
           "press": "한국경제TV"
+        }
+      ],
+      "related_titles": [
+        "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
+        "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
+        "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데",
+        "[외신 헤드라인] 비트코인 4만달러대 급락…한달새 반토막",
+        "비트코인, 4만 달러까지 추락…디지털 둠스데이 [글로벌 머니플로우]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "반토막",
+      "count": 5,
+      "representative_title": "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+      "representative_link": "https://n.news.naver.com/article/366/0001209771?ntype=RANKING",
+      "press": "조선비즈",
+      "related_articles": [
+        {
+          "title": "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+          "link": "https://n.news.naver.com/article/366/0001209771?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+          "link": "https://n.news.naver.com/article/366/0001209771?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+          "link": "https://n.news.naver.com/article/366/0001209771?ntype=RANKING",
+          "press": "조선비즈"
+        }
+      ],
+      "related_titles": [
+        "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+        "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건",
+        "코스피 반토막 날 때 3%만 빠졌다…한국서 통하는 ‘버핏식 투자’ 조건"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "코스피",
+      "count": 5,
+      "representative_title": "다음주부터 밤낮없이 美주식 산다…코스피 수급은?",
+      "representative_link": "https://n.news.naver.com/article/024/0000110137?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "‘금융자산 10억’ 부자 첫 50만명… 코스피 8000선 돌파 후 돈 뺐다",
+          "link": "https://n.news.naver.com/article/081/0003706458?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'",
+          "link": "https://n.news.naver.com/article/421/0009329554?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
           "title": "다음주부터 밤낮없이 美주식 산다…코스피 수급은?",
@@ -246,182 +320,108 @@
           "press": "매경이코노미"
         },
         {
-          "title": "예측불가 '코스피'...집 나가는 개미들",
-          "link": "https://n.news.naver.com/article/050/0000114199?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "‘금융자산 10억’ 부자 첫 50만명… 코스피 8000선 돌파 후 돈 뺐다",
+          "link": "https://n.news.naver.com/article/081/0003706458?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
-          "link": "https://n.news.naver.com/article/015/0005362546?ntype=RANKING",
-          "press": "한국경제"
+          "title": "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'",
+          "link": "https://n.news.naver.com/article/421/0009329554?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
-        "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
+        "‘금융자산 10억’ 부자 첫 50만명… 코스피 8000선 돌파 후 돈 뺐다",
+        "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'",
         "다음주부터 밤낮없이 美주식 산다…코스피 수급은?",
-        "예측불가 '코스피'...집 나가는 개미들",
-        "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "비트코인",
-      "count": 4,
-      "representative_title": "양자컴퓨터 해킹 공포에 비트코인 존립 위기",
-      "representative_link": "https://n.news.naver.com/article/417/0001166898?ntype=RANKING",
-      "press": "시대신문",
-      "related_articles": [
-        {
-          "title": "비트코인, 1년전 최고가 대비 3분의1토막…이유가 뭐길래?",
-          "link": "https://n.news.naver.com/article/662/0000110048?ntype=RANKING",
-          "press": "농민신문"
-        },
-        {
-          "title": "비트코인 반등 도중 일론 머스크의 한마디 \"True\"…4만5천달러 돌파",
-          "link": "https://n.news.naver.com/article/088/0001044273?ntype=RANKING",
-          "press": "매일신문"
-        },
-        {
-          "title": "\"비트코인, 어쩌면 좋냐\"...투자자들 '비명'",
-          "link": "https://n.news.naver.com/article/050/0000114193?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "양자컴퓨터 해킹 공포에 비트코인 존립 위기",
-          "link": "https://n.news.naver.com/article/417/0001166898?ntype=RANKING",
-          "press": "시대신문"
-        },
-        {
-          "title": "비트코인, 1년전 최고가 대비 3분의1토막…이유가 뭐길래?",
-          "link": "https://n.news.naver.com/article/662/0000110048?ntype=RANKING",
-          "press": "농민신문"
-        }
-      ],
-      "related_titles": [
-        "비트코인, 1년전 최고가 대비 3분의1토막…이유가 뭐길래?",
-        "비트코인 반등 도중 일론 머스크의 한마디 \"True\"…4만5천달러 돌파",
-        "\"비트코인, 어쩌면 좋냐\"...투자자들 '비명'",
-        "양자컴퓨터 해킹 공포에 비트코인 존립 위기",
-        "비트코인, 1년전 최고가 대비 3분의1토막…이유가 뭐길래?"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "주식",
-      "count": 4,
-      "representative_title": "[속보]주식 덕에 '10억 부자' 급증",
-      "representative_link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "주가 뛰자 1년 새 부자 7만 명 늘었다…내년에도 '주식'",
-          "link": "https://n.news.naver.com/article/586/0000143721?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "'너도 잃었어?' 주식·코인 손실 인증하면 '반값'…이색 마케팅, 정체는",
-          "link": "https://n.news.naver.com/article/243/0000106764?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "[속보]주식 덕에 '10억 부자' 급증",
-          "link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "주가 뛰자 1년 새 부자 7만 명 늘었다…내년에도 '주식'",
-          "link": "https://n.news.naver.com/article/586/0000143721?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "[속보]주식 덕에 '10억 부자' 급증",
-          "link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
-          "press": "한경비즈니스"
-        }
-      ],
-      "related_titles": [
-        "주가 뛰자 1년 새 부자 7만 명 늘었다…내년에도 '주식'",
-        "'너도 잃었어?' 주식·코인 손실 인증하면 '반값'…이색 마케팅, 정체는",
-        "[속보]주식 덕에 '10억 부자' 급증",
-        "주가 뛰자 1년 새 부자 7만 명 늘었다…내년에도 '주식'",
-        "[속보]주식 덕에 '10억 부자' 급증"
+        "‘금융자산 10억’ 부자 첫 50만명… 코스피 8000선 돌파 후 돈 뺐다",
+        "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "금리",
+      "keyword": "주식",
       "count": 3,
-      "representative_title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-      "representative_link": "https://n.news.naver.com/article/018/0006420974?ntype=RANKING",
-      "press": "이데일리",
+      "representative_title": "주식 덕에 '10억 부자' 급증",
+      "representative_link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-          "link": "https://n.news.naver.com/article/018/0006420974?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-          "link": "https://n.news.naver.com/article/016/0002733179?ntype=RANKING",
+          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
           "press": "헤럴드경제"
         },
         {
-          "title": "820원대 '역대급' 엔저 끝나나…일본 은행, 금리 1.5%로 상승 방침",
-          "link": "https://n.news.naver.com/article/002/0002469165?ntype=RANKING",
-          "press": "프레시안"
+          "title": "주식 덕에 '10억 부자' 급증",
+          "link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
-          "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-          "link": "https://n.news.naver.com/article/016/0002733179?ntype=RANKING",
+          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
           "press": "헤럴드경제"
         },
         {
-          "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-          "link": "https://n.news.naver.com/article/018/0006420974?ntype=RANKING",
-          "press": "이데일리"
+          "title": "주식 덕에 '10억 부자' 급증",
+          "link": "https://n.news.naver.com/article/050/0000114205?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
+          "press": "헤럴드경제"
         }
       ],
       "related_titles": [
-        "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-        "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-        "820원대 '역대급' 엔저 끝나나…일본 은행, 금리 1.5%로 상승 방침",
-        "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-        "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%"
+        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+        "주식 덕에 '10억 부자' 급증",
+        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+        "주식 덕에 '10억 부자' 급증",
+        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "개미들",
+      "keyword": "삼성전자",
       "count": 3,
-      "representative_title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-      "representative_link": "https://n.news.naver.com/article/015/0005362545?ntype=RANKING",
-      "press": "한국경제",
+      "representative_title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
+      "representative_link": "https://n.news.naver.com/article/092/0002448414?ntype=RANKING",
+      "press": "지디넷코리아",
       "related_articles": [
         {
-          "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-          "link": "https://n.news.naver.com/article/015/0005362545?ntype=RANKING",
-          "press": "한국경제"
+          "title": "[단독] \"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+          "link": "https://n.news.naver.com/article/469/0000969832?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-          "link": "https://n.news.naver.com/article/015/0005362545?ntype=RANKING",
-          "press": "한국경제"
+          "title": "삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+          "link": "https://n.news.naver.com/article/022/0004180936?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-          "link": "https://n.news.naver.com/article/015/0005362545?ntype=RANKING",
-          "press": "한국경제"
+          "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
+          "link": "https://n.news.naver.com/article/092/0002448414?ntype=RANKING",
+          "press": "지디넷코리아"
+        },
+        {
+          "title": "[단독] \"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+          "link": "https://n.news.naver.com/article/469/0000969832?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+          "link": "https://n.news.naver.com/article/022/0004180936?ntype=RANKING",
+          "press": "세계일보"
         }
       ],
       "related_titles": [
-        "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-        "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-        "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]"
+        "[단독] \"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+        "삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+        "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
+        "[단독] \"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+        "삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지"
       ],
       "category": "주식/코인"
     }
@@ -586,7 +586,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 16,
+      "count": 10,
       "representative_title": "서울 아파트값 안정세 계속되나",
       "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVmVMeWNtYmpJYkhBWU1tMVZXaWp2Mk5IMU9HS2F6QUpUdF9sbnptSjMzMlJYUnVEODBjYWNXSEpvSW9ia2VEUE1BYW1iVzFiWHJ6Q002eExodGRiSXJYYi1UNUc?oc=5",
       "press": "",
@@ -629,16 +629,11 @@
     {
       "rank": 2,
       "keyword": "띄우기",
-      "count": 9,
+      "count": 7,
       "representative_title": "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFV3VHRFRzWnRJeThtOVBnNEdneENONURnZ2ZFNEo0OTVEV2ZTSHRRT0s3Nm5KTzB3TlVNOFFUeVJkamV1STJkdlRaUy1YZzg4LVJmeVRwRkNDeGtGSjZpYURHRzZpSl8zNWc?oc=5",
       "press": "",
       "related_articles": [
-        {
-          "title": "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeW5YTEVTcjQ5bVg1SE42eGZWOWJyeWVhZjRiUTVtZUhyMGE3VU9LVUVxWEdPVFZmUGQ0UkNNcDlKZjc1NDRpVWpRMGNwSXg1V1F3QUVhcUNDSWVIaDZLN1l1SEdNVkZxODZpeVFn?oc=5",
-          "press": ""
-        },
         {
           "title": "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVzAtMHN6d09zX3lzUmlQRmFvSFJ6ZWFnNGE3SHVXN0dUcHhwNGFGX3hYa20xNHdlYks3bW03VnR6VUc0azJGUmRlSWVTZWkyZGJBU3dmSzNCYUN4OGVFeWMwQ2tNR3pDTmZDdnFEaEI?oc=5",
@@ -658,21 +653,45 @@
           "title": "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5",
           "press": ""
+        },
+        {
+          "title": "아파트 미등기 거래 1518건 전수조사…정부, 집값 띄우기 잡는다",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53eVIxMkUzNTVDUWt3aHk0RjVmOTZzcFBnWk9tdHF4ZjNQa1gzNk9JVldxWmF6OGZfd1FRc3dsVnN4QmFNVk8wbEx1X013YWRuMTF5S3ZIdzdMNlp1M0RYZjZpT2FjMUp2djIzOQ?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
-        "아파트 팔렸다더니 미등기…집값 띄우기 의심 거래 1518건",
         "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
         "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
         "‘집값 띄우기’ 의심 미등기 아파트 1518건 전수조사",
-        "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}"
+        "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}",
+        "아파트 미등기 거래 1518건 전수조사…정부, 집값 띄우기 잡는다"
       ],
       "category": "부동산"
     },
     {
       "rank": 3,
+      "keyword": "정부",
+      "count": 3,
+      "representative_title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[부동산 책임론] 정부-오세훈, 네 탓 공방"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "만에",
-      "count": 5,
+      "count": 3,
       "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
       "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcm1tYU1NMlQ4Smw1ZTRmb1hXalQ5U1J2UXlfdEllb3FIYWJXZ1FvMW9EWnQwa282bWFGMTdORkxGUVdpRlVDd2NPVnJUTmlmM0ZzcmsxUkpVb0pf?oc=5",
       "press": "",
@@ -689,52 +708,21 @@
       "category": "부동산"
     },
     {
-      "rank": 4,
-      "keyword": "강남",
-      "count": 5,
-      "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[세모경] 강남3구 집값 ‘주춤’ 전월세는 ‘불안’…엇갈린 부동산 시장",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ydWVGdnNlTmZ0ZF96YWVqZXFpNzlrZGQ5NVJMaUJadDZUMDhWOEF4WmJVMjdjSG5NOEVESXAyX0tJekhpSHN1MzZUVjd4b2VweWc?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95UngzdUZwNTNmZnRHUjM4TlZzb2pFeG5sd2tsb21YZUlNV0tfTUZEUEJlYl9LaElDMWdjbmFHb0VBZnlMOG5ySVdGNTdoQkpJbTc3ME9MUkxNSWZLb19LU1VZYw?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-        "[세모경] 강남3구 집값 ‘주춤’ 전월세는 ‘불안’…엇갈린 부동산 시장",
-        "강남3구 집값 떨어질 때 동탄/수원은 급등… 11월 아파트 시장 무슨 일이?"
-      ],
-      "category": "부동산"
-    },
-    {
       "rank": 5,
-      "keyword": "정부",
-      "count": 3,
-      "representative_title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
+      "keyword": "집값은",
+      "count": 2,
+      "representative_title": "[기획] 집값은 떨어지는데…전셋값 계속 고공행진 할까?",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BWTNmR1lBUWV0WGFjQW82eUMyeGR2R09LZ0dWUEtqU29DUzMtQm9fNkNkYmk1SnNXLUpBaU9ZQUZTZlI3aXlKdkVFVTg5SW1mUF9WWTJTd250aFBoNG5XaThURkQ?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
+          "title": "[기획] 집값은 떨어지는데…전셋값 계속 고공행진 할까?",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BWTNmR1lBUWV0WGFjQW82eUMyeGR2R09LZ0dWUEtqU29DUzMtQm9fNkNkYmk1SnNXLUpBaU9ZQUZTZlI3aXlKdkVFVTg5SW1mUF9WWTJTd250aFBoNG5XaThURkQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "[부동산 책임론] 정부-오세훈, 네 탓 공방"
+        "[기획] 집값은 떨어지는데…전셋값 계속 고공행진 할까?"
       ],
       "category": "부동산"
     }
