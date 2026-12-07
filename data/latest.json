@@ -1,174 +1,198 @@
 {
   "date": "2026-12-07",
-  "hour": "13",
-  "slot": "2026-12-07_13",
-  "crawled_at": "2026-12-07 13:00:01",
-  "total_articles": 401,
+  "hour": "16",
+  "slot": "2026-12-07_16",
+  "crawled_at": "2026-12-07 16:00:04",
+  "total_articles": 402,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 53,
-      "representative_title": "한준호 \"학벌사회서 자유롭지 못했다...진심으로 송구\"",
-      "representative_link": "https://n.news.naver.com/article/660/0000123036?ntype=RANKING",
-      "press": "kbc광주방송",
+      "count": 46,
+      "representative_title": "“조종사 합격”…한준호, 또 거짓말",
+      "representative_link": "https://n.news.naver.com/article/021/0002838191?ntype=RANKING",
+      "press": "문화일보",
       "related_articles": [
-        {
-          "title": "고개 숙인 한준호 “내가 걸어온 길 정확히 말하지 못했다”",
-          "link": "https://n.news.naver.com/article/005/0001889632?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "학력 부풀리기 논란 한준호 “국민께 실망 안겨드려 송구”",
-          "link": "https://n.news.naver.com/article/023/0004013851?ntype=RANKING",
-          "press": "조선일보"
-        },
         {
           "title": "한준호, 학력 부풀리기 사과…\"학벌사회서 자유롭지 못했다\"(종합)",
           "link": "https://n.news.naver.com/article/001/0016483892?ntype=RANKING",
           "press": "연합뉴스"
         },
         {
-          "title": "한준호, 학력 부풀리기 사과…\"학벌사회서 자유롭지 못했다\"",
-          "link": "https://n.news.naver.com/article/001/0016483681?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전",
+          "link": "https://n.news.naver.com/article/437/0000524285?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "한준호 “학벌로 평가하는 사회서 자유롭지 못했다”…학력 누락 사과",
-          "link": "https://n.news.naver.com/article/028/0002835671?ntype=RANKING",
-          "press": "한겨레"
+          "title": "한준호, 계속 나오는 거짓 논란... ‘조종훈련생 합격’도 말 바꾸기",
+          "link": "https://n.news.naver.com/article/023/0004013870?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "고개 숙인 한준호 \"학벌로 사람 평가하는 사회서 자유롭지 못했다\" [바로이뉴스]",
+          "link": "https://n.news.naver.com/article/055/0001408603?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "\"서사 조작의 달인\" \"전문가 상담 받아야\"…'파묘' 한준호 낙마 벼르는 野",
+          "link": "https://n.news.naver.com/article/586/0000143767?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "고개 숙인 한준호 “내가 걸어온 길 정확히 말하지 못했다”",
-        "학력 부풀리기 논란 한준호 “국민께 실망 안겨드려 송구”",
         "한준호, 학력 부풀리기 사과…\"학벌사회서 자유롭지 못했다\"(종합)",
-        "한준호, 학력 부풀리기 사과…\"학벌사회서 자유롭지 못했다\"",
-        "한준호 “학벌로 평가하는 사회서 자유롭지 못했다”…학력 누락 사과"
+        "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전",
+        "한준호, 계속 나오는 거짓 논란... ‘조종훈련생 합격’도 말 바꾸기",
+        "고개 숙인 한준호 \"학벌로 사람 평가하는 사회서 자유롭지 못했다\" [바로이뉴스]",
+        "\"서사 조작의 달인\" \"전문가 상담 받아야\"…'파묘' 한준호 낙마 벼르는 野"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "못했다",
-      "count": 21,
-      "representative_title": "[단독] 보호자 없어 수면마취 못했다…‘나혼산’ 암환자 사각지대",
-      "representative_link": "https://n.news.naver.com/article/025/0003570528?ntype=RANKING",
-      "press": "중앙일보",
-      "related_articles": [
-        {
-          "title": "[단독] 보호자 없어 수면마취 못했다…‘나혼산’ 암환자 사각지대",
-          "link": "https://n.news.naver.com/article/025/0003570528?ntype=RANKING",
-          "press": "중앙일보"
-        }
-      ],
-      "related_titles": [
-        "[단독] 보호자 없어 수면마취 못했다…‘나혼산’ 암환자 사각지대"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 3,
-      "keyword": "대통령",
-      "count": 17,
-      "representative_title": "이 대통령, 靑 관저서 첫 출근…김혜경 여사 배웅",
-      "representative_link": "https://n.news.naver.com/article/003/0014366974?ntype=RANKING",
-      "press": "뉴시스",
-      "related_articles": [
-        {
-          "title": "李대통령, 빗속 '靑 관저'에서 첫 출근…金여사가 배웅",
-          "link": "https://n.news.naver.com/article/001/0016483650?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "李대통령 지지율 두 주 연속 하락한 35.3%…15주째 30%대 횡보[리얼미터](종합)",
-          "link": "https://n.news.naver.com/article/001/0016483334?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "李대통령, 김혜경 여사 손 꼭 잡고 ‘우산 배웅’…청와대 관저서 첫 출근",
-          "link": "https://n.news.naver.com/article/009/0005774191?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "李대통령 “세계 최고 자본시장 지향해야”… 코스피·비트코인 가격은 ‘흔들’ [한강로 경제브리핑]",
-          "link": "https://n.news.naver.com/article/022/0004180983?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "이 대통령, 관저에서 첫 출근...김혜경 여사가 배웅",
-          "link": "https://n.news.naver.com/article/052/0002443064?ntype=RANKING",
-          "press": "YTN"
-        }
-      ],
-      "related_titles": [
-        "李대통령, 빗속 '靑 관저'에서 첫 출근…金여사가 배웅",
-        "李대통령 지지율 두 주 연속 하락한 35.3%…15주째 30%대 횡보[리얼미터](종합)",
-        "李대통령, 김혜경 여사 손 꼭 잡고 ‘우산 배웅’…청와대 관저서 첫 출근",
-        "李대통령 “세계 최고 자본시장 지향해야”… 코스피·비트코인 가격은 ‘흔들’ [한강로 경제브리핑]",
-        "이 대통령, 관저에서 첫 출근...김혜경 여사가 배웅"
-      ],
-      "category": "경제/투자"
-    },
-    {
-      "rank": 4,
-      "keyword": "학력",
+      "keyword": "탄핵",
       "count": 15,
-      "representative_title": "'세무냥이'에 학력 논란까지…예민한 한국 사회, '이 영화'가 온다",
-      "representative_link": "https://n.news.naver.com/article/006/0000139143?ntype=RANKING",
-      "press": "미디어오늘",
+      "representative_title": "조희대 탄핵, 민주당과 법원 누가 먼저 선 넘을까",
+      "representative_link": "https://n.news.naver.com/article/308/0000039068?ntype=RANKING",
+      "press": "시사IN",
       "related_articles": [
         {
-          "title": "'세무냥이'에 학력 논란까지…예민한 한국 사회, '이 영화'가 온다",
-          "link": "https://n.news.naver.com/article/006/0000139143?ntype=RANKING",
-          "press": "미디어오늘"
-        }
-      ],
-      "related_titles": [
-        "'세무냥이'에 학력 논란까지…예민한 한국 사회, '이 영화'가 온다"
-      ],
-      "category": "연예/문화"
-    },
-    {
-      "rank": 5,
-      "keyword": "엔솔",
-      "count": 11,
-      "representative_title": "LG엔솔, 글로벌 생산 중단…해킹 피해 확산 방지",
-      "representative_link": "https://n.news.naver.com/article/092/0002448496?ntype=RANKING",
-      "press": "지디넷코리아",
-      "related_articles": [
+          "title": "\"'조희대 탄핵 반대' 동의한 법관만 실명 발표해야\"... 입장 공개 두고 법원 내 이견",
+          "link": "https://n.news.naver.com/article/469/0000969926?ntype=RANKING",
+          "press": "한국일보"
+        },
         {
-          "title": "LG엔솔, 사이버 공격에 “국내외 생산시설 가동 중단”",
-          "link": "https://n.news.naver.com/article/005/0001889636?ntype=RANKING",
+          "title": "[속보] '탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
+          "link": "https://n.news.naver.com/article/001/0016484396?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "[속보] '曺탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
+          "link": "https://n.news.naver.com/article/277/0005852967?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "[속보] 서울중앙지법 단독판사들 “재판독립 흔드는 탄핵 반대”",
+          "link": "https://n.news.naver.com/article/005/0001889672?ntype=RANKING",
           "press": "국민일보"
         },
         {
-          "title": "LG엔솔 사이버공격 받아... 대기업 사상 첫 생산중단",
-          "link": "https://n.news.naver.com/article/023/0004013853?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "LG엔솔, 랜섬웨어 추정 사이버공격에 글로벌 생산 중단(종합)",
-          "link": "https://n.news.naver.com/article/001/0016483851?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
-          "link": "https://n.news.naver.com/article/028/0002835674?ntype=RANKING",
+          "title": "서울중앙지법 단독판사회의 시작…‘조희대 탄핵’ 대응 논의",
+          "link": "https://n.news.naver.com/article/028/0002835692?ntype=RANKING",
           "press": "한겨레"
-        },
-        {
-          "title": "LG엔솔, 사이버 공격에 전세계 생산 중단…“생산 순차 재개”",
-          "link": "https://n.news.naver.com/article/056/0012307943?ntype=RANKING",
-          "press": "KBS"
         }
       ],
       "related_titles": [
-        "LG엔솔, 사이버 공격에 “국내외 생산시설 가동 중단”",
-        "LG엔솔 사이버공격 받아... 대기업 사상 첫 생산중단",
-        "LG엔솔, 랜섬웨어 추정 사이버공격에 글로벌 생산 중단(종합)",
-        "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
-        "LG엔솔, 사이버 공격에 전세계 생산 중단…“생산 순차 재개”"
+        "\"'조희대 탄핵 반대' 동의한 법관만 실명 발표해야\"... 입장 공개 두고 법원 내 이견",
+        "[속보] '탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
+        "[속보] '曺탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
+        "[속보] 서울중앙지법 단독판사들 “재판독립 흔드는 탄핵 반대”",
+        "서울중앙지법 단독판사회의 시작…‘조희대 탄핵’ 대응 논의"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "젠슨",
+      "count": 12,
+      "representative_title": "젠슨 황, 청문회서 포착된 검은 손톱…건강이상설 제기",
+      "representative_link": "https://n.news.naver.com/article/417/0001166923?ntype=RANKING",
+      "press": "시대신문",
+      "related_articles": [
+        {
+          "title": "“젠슨 황 검은 손톱, 피부암?”… 전문가들 “흑색조갑증 대부분 양성”",
+          "link": "https://n.news.naver.com/article/469/0000969916?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "젠슨 황, 거무스름한 손톱에 건강 이상설 확산…피부암 우려까지",
+          "link": "https://n.news.naver.com/article/003/0014366712?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"무좀 아니야?\"...청문회서 이슈로 떠오른 '젠슨 황의 손톱' [나우쇼츠]",
+          "link": "https://n.news.naver.com/article/052/0002443133?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "젠슨 황 '검은색 손톱' 건강 이상설 확산…지난 5월에도 외신서 화제",
+          "link": "https://n.news.naver.com/article/243/0000106823?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "젠슨 황 또 짐 싼다?…20년 만에 벌어진 일에 서학개미 '초긴장'",
+          "link": "https://n.news.naver.com/article/015/0005362752?ntype=RANKING",
+          "press": "한국경제"
+        }
+      ],
+      "related_titles": [
+        "“젠슨 황 검은 손톱, 피부암?”… 전문가들 “흑색조갑증 대부분 양성”",
+        "젠슨 황, 거무스름한 손톱에 건강 이상설 확산…피부암 우려까지",
+        "\"무좀 아니야?\"...청문회서 이슈로 떠오른 '젠슨 황의 손톱' [나우쇼츠]",
+        "젠슨 황 '검은색 손톱' 건강 이상설 확산…지난 5월에도 외신서 화제",
+        "젠슨 황 또 짐 싼다?…20년 만에 벌어진 일에 서학개미 '초긴장'"
+      ],
+      "category": "건강/의료"
+    },
+    {
+      "rank": 4,
+      "keyword": "대통령",
+      "count": 12,
+      "representative_title": "[속보]‘꽃’ 전화면접조사…지지율 최저 李대통령",
+      "representative_link": "https://n.news.naver.com/article/021/0002838221?ntype=RANKING",
+      "press": "문화일보",
+      "related_articles": [
+        {
+          "title": "김 여사 손 꼭 잡은 이 대통령, 靑 관저 첫 출근… 빗속 우산 씌워주며 배웅길",
+          "link": "https://n.news.naver.com/article/469/0000969882?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "이 대통령, 靑관저서 첫 출근…靑 \"관저 정비·이사에 총 51억\"(종합)",
+          "link": "https://n.news.naver.com/article/003/0014367597?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "이 대통령, 청와대 관저에서 첫 출근...김혜경 여사가 배웅",
+          "link": "https://n.news.naver.com/article/052/0002443125?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "李대통령, 관저→집무실 첫 출근…靑 \"정비·이사 비용 51억원\"",
+          "link": "https://n.news.naver.com/article/008/0005451656?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "靑 “李대통령 관저 정비·이전에 총 51억원 소요\"",
+          "link": "https://n.news.naver.com/article/366/0001209879?ntype=RANKING",
+          "press": "조선비즈"
+        }
+      ],
+      "related_titles": [
+        "김 여사 손 꼭 잡은 이 대통령, 靑 관저 첫 출근… 빗속 우산 씌워주며 배웅길",
+        "이 대통령, 靑관저서 첫 출근…靑 \"관저 정비·이사에 총 51억\"(종합)",
+        "이 대통령, 청와대 관저에서 첫 출근...김혜경 여사가 배웅",
+        "李대통령, 관저→집무실 첫 출근…靑 \"정비·이사 비용 51억원\"",
+        "靑 “李대통령 관저 정비·이전에 총 51억원 소요\""
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 5,
+      "keyword": "사과",
+      "count": 11,
+      "representative_title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
+      "representative_link": "https://n.news.naver.com/article/214/0001540415?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
+          "link": "https://n.news.naver.com/article/214/0001540415?ntype=RANKING",
+          "press": "MBC"
+        }
+      ],
+      "related_titles": [
+        "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'"
       ],
       "category": "사회/일반"
     }
@@ -176,59 +200,143 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
+      "keyword": "주식",
       "count": 6,
-      "representative_title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
-      "representative_link": "https://n.news.naver.com/article/003/0014367227?ntype=RANKING",
-      "press": "뉴시스",
+      "representative_title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
+      "representative_link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
+      "press": "한국경제",
       "related_articles": [
         {
-          "title": "李대통령 “세계 최고 자본시장 지향해야”… 코스피·비트코인 가격은 ‘흔들’ [한강로 경제브리핑]",
-          "link": "https://n.news.naver.com/article/022/0004180983?ntype=RANKING",
-          "press": "세계일보"
+          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
-          "link": "https://n.news.naver.com/article/008/0005451563?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
+          "link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
+          "press": "한국경제"
         },
         {
-          "title": "2% 오르더니 돌연 ‘빨간불’ 켠 삼전닉스…코스피 5200 깨졌다",
-          "link": "https://n.news.naver.com/article/081/0003706520?ntype=RANKING",
-          "press": "서울신문"
+          "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+          "link": "https://n.news.naver.com/article/009/0005774262?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "엔비디아에 또 발목 잡힌 코스피…외국인 반도체 팔자에 하락",
-          "link": "https://n.news.naver.com/article/648/0000053326?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
+          "link": "https://n.news.naver.com/article/011/0004690115?ntype=RANKING",
+          "press": "서울경제"
         },
         {
-          "title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
-          "link": "https://n.news.naver.com/article/003/0014367227?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "\"20일 만에 수익률 600%\"…가짜 주식 앱에 노후자금 날린 5060",
+          "link": "https://n.news.naver.com/article/374/0000547978?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "李대통령 “세계 최고 자본시장 지향해야”… 코스피·비트코인 가격은 ‘흔들’ [한강로 경제브리핑]",
-        "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
-        "2% 오르더니 돌연 ‘빨간불’ 켠 삼전닉스…코스피 5200 깨졌다",
-        "엔비디아에 또 발목 잡힌 코스피…외국인 반도체 팔자에 하락",
-        "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야"
+        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
+        "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
+        "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+        "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
+        "\"20일 만에 수익률 600%\"…가짜 주식 앱에 노후자금 날린 5060"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "비트코인",
+      "keyword": "코인",
       "count": 5,
-      "representative_title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-      "representative_link": "https://n.news.naver.com/article/020/0003767813?ntype=RANKING",
-      "press": "동아일보",
+      "representative_title": "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
+      "representative_link": "https://n.news.naver.com/article/215/0001275222?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "\"비트코인 100% 전량매도\"...대폭락기 경고한 '부자아빠' \"다들 몸조심하라\"",
-          "link": "https://n.news.naver.com/article/014/0005615046?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "\"코인 100% 다 팔았다\"…비트코인 4만 달러대로 추락, '부자 아빠'는 왜?",
+          "link": "https://n.news.naver.com/article/437/0000524296?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "“난 코인 다 팔았다, 몸조심하라”…‘부자 아빠’ 심상찮은 경고 왜",
+          "link": "https://n.news.naver.com/article/025/0003570603?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
+          "link": "https://n.news.naver.com/article/215/0001275222?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "“가난한 사람은 폭락장서 판다”던 ‘부자 아빠’…나흘 만에 “코인 다 팔았다”",
+          "link": "https://n.news.naver.com/article/138/0002251217?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "'부자아빠' 코인 모두 팔았다…기요사키 \"AI 해킹 가능성\" 투자자들 분노, 왜?",
+          "link": "https://n.news.naver.com/article/243/0000106826?ntype=RANKING",
+          "press": "이코노미스트"
+        }
+      ],
+      "related_titles": [
+        "\"코인 100% 다 팔았다\"…비트코인 4만 달러대로 추락, '부자 아빠'는 왜?",
+        "“난 코인 다 팔았다, 몸조심하라”…‘부자 아빠’ 심상찮은 경고 왜",
+        "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
+        "“가난한 사람은 폭락장서 판다”던 ‘부자 아빠’…나흘 만에 “코인 다 팔았다”",
+        "'부자아빠' 코인 모두 팔았다…기요사키 \"AI 해킹 가능성\" 투자자들 분노, 왜?"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "부자",
+      "count": 5,
+      "representative_title": "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+      "representative_link": "https://n.news.naver.com/article/119/0003163181?ntype=RANKING",
+      "press": "데일리안",
+      "related_articles": [
+        {
+          "title": "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+          "link": "https://n.news.naver.com/article/119/0003163181?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+          "link": "https://n.news.naver.com/article/119/0003163181?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+          "link": "https://n.news.naver.com/article/119/0003163181?ntype=RANKING",
+          "press": "데일리안"
+        }
+      ],
+      "related_titles": [
+        "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+        "'부자 아빠'도 가상화폐 손 털었다...매도 이유는",
+        "'부자 아빠'도 가상화폐 손 털었다...매도 이유는"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "비트코인",
+      "count": 4,
+      "representative_title": "비트코인 예찬하더니, 돌연 전량 매도…이유는",
+      "representative_link": "https://n.news.naver.com/article/050/0000114234?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
+          "link": "https://n.news.naver.com/article/056/0012307851?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "[크립토하나] 양자컴퓨터 위협, 한숨 돌린 비트코인…다음 고비는 美 연준",
+          "link": "https://n.news.naver.com/article/092/0002448482?ntype=RANKING",
+          "press": "지디넷코리아"
+        },
+        {
+          "title": "비트코인 예찬하더니, 돌연 전량 매도…이유는",
+          "link": "https://n.news.naver.com/article/050/0000114234?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
           "title": "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
@@ -236,144 +344,60 @@
           "press": "KBS"
         },
         {
-          "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-          "link": "https://n.news.naver.com/article/020/0003767813?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "\"바닥인 줄 알았는데\" 비트코인 '반토막' 철렁…4만달러도 무너지나",
-          "link": "https://n.news.naver.com/article/243/0000106808?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "\"비트코인 100% 전량매도\"...대폭락기 경고한 '부자아빠' \"다들 몸조심하라\"",
-          "link": "https://n.news.naver.com/article/014/0005615046?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "[크립토하나] 양자컴퓨터 위협, 한숨 돌린 비트코인…다음 고비는 美 연준",
+          "link": "https://n.news.naver.com/article/092/0002448482?ntype=RANKING",
+          "press": "지디넷코리아"
         }
       ],
       "related_titles": [
-        "\"비트코인 100% 전량매도\"...대폭락기 경고한 '부자아빠' \"다들 몸조심하라\"",
         "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
-        "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-        "\"바닥인 줄 알았는데\" 비트코인 '반토막' 철렁…4만달러도 무너지나",
-        "\"비트코인 100% 전량매도\"...대폭락기 경고한 '부자아빠' \"다들 몸조심하라\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "테슬라",
-      "count": 4,
-      "representative_title": "中 BYD, 세계 전기차시장 테슬라 제치고 1위 눈앞",
-      "representative_link": "https://n.news.naver.com/article/374/0000547943?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "“안 팔았는데 세금 내라고?”…테슬라 주주들이 뿔난 이유 [잇슈 머니]",
-          "link": "https://n.news.naver.com/article/056/0012307850?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "스쿨존 법 지킨 테슬라 FSD 라이트에 경적 울린 오토바이 [카미경]",
-          "link": "https://n.news.naver.com/article/293/0000094345?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "中판매량 아예 뺐는데… 테슬라 제치고 1위 넘보는 회사",
-          "link": "https://n.news.naver.com/article/215/0001275246?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "中 BYD, 세계 전기차시장 테슬라 제치고 1위 눈앞",
-          "link": "https://n.news.naver.com/article/374/0000547943?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "“안 팔았는데 세금 내라고?”…테슬라 주주들이 뿔난 이유 [잇슈 머니]",
-          "link": "https://n.news.naver.com/article/056/0012307850?ntype=RANKING",
-          "press": "KBS"
-        }
-      ],
-      "related_titles": [
-        "“안 팔았는데 세금 내라고?”…테슬라 주주들이 뿔난 이유 [잇슈 머니]",
-        "스쿨존 법 지킨 테슬라 FSD 라이트에 경적 울린 오토바이 [카미경]",
-        "中판매량 아예 뺐는데… 테슬라 제치고 1위 넘보는 회사",
-        "中 BYD, 세계 전기차시장 테슬라 제치고 1위 눈앞",
-        "“안 팔았는데 세금 내라고?”…테슬라 주주들이 뿔난 이유 [잇슈 머니]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "김치로",
-      "count": 3,
-      "representative_title": "홍진경, 김치로 3100억 벌었는데…\"10년째 못 팔고 보유\" 반전 투자 근황",
-      "representative_link": "https://n.news.naver.com/article/215/0001275245?ntype=RANKING",
-      "press": "한국경제TV",
-      "related_articles": [
-        {
-          "title": "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
-          "link": "https://n.news.naver.com/article/011/0004690115?ntype=RANKING",
-          "press": "서울경제"
-        },
-        {
-          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
-          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "홍진경, 김치로 3100억 벌었는데…\"10년째 못 팔고 보유\" 반전 투자 근황",
-          "link": "https://n.news.naver.com/article/215/0001275245?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
-          "link": "https://n.news.naver.com/article/011/0004690115?ntype=RANKING",
-          "press": "서울경제"
-        },
-        {
-          "title": "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
-          "link": "https://n.news.naver.com/article/016/0002733241?ntype=RANKING",
-          "press": "헤럴드경제"
-        }
-      ],
-      "related_titles": [
-        "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
-        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백",
-        "홍진경, 김치로 3100억 벌었는데…\"10년째 못 팔고 보유\" 반전 투자 근황",
-        "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
-        "홍진경, 김치로 3100억 벌었는데…“주식 투자로 -97% 손실, 10년째 못 팔아” 고백"
+        "[크립토하나] 양자컴퓨터 위협, 한숨 돌린 비트코인…다음 고비는 美 연준",
+        "비트코인 예찬하더니, 돌연 전량 매도…이유는",
+        "“비트코인 이러다 0원 된다?”…한 달 새 ‘반토막’ 난 이유 [잇슈 머니]",
+        "[크립토하나] 양자컴퓨터 위협, 한숨 돌린 비트코인…다음 고비는 美 연준"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "주식",
+      "keyword": "코스피",
       "count": 3,
-      "representative_title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-      "representative_link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
-      "press": "한국경제",
+      "representative_title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
+      "representative_link": "https://n.news.naver.com/article/003/0014367227?ntype=RANKING",
+      "press": "뉴시스",
       "related_articles": [
         {
-          "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-          "link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
-          "press": "한국경제"
+          "title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
+          "link": "https://n.news.naver.com/article/003/0014367227?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-          "link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
-          "press": "한국경제"
+          "title": "코스피, 장중 2%대 하락 딛고 보합권…외인 6400억 ‘팔자’",
+          "link": "https://n.news.naver.com/article/018/0006421307?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-          "link": "https://n.news.naver.com/article/015/0005362680?ntype=RANKING",
-          "press": "한국경제"
+          "title": "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담”",
+          "link": "https://n.news.naver.com/article/138/0002251199?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
+          "link": "https://n.news.naver.com/article/003/0014367227?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "코스피, 장중 2%대 하락 딛고 보합권…외인 6400억 ‘팔자’",
+          "link": "https://n.news.naver.com/article/018/0006421307?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-        "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-        "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백"
+        "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
+        "코스피, 장중 2%대 하락 딛고 보합권…외인 6400억 ‘팔자’",
+        "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담”",
+        "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
+        "코스피, 장중 2%대 하락 딛고 보합권…외인 6400억 ‘팔자’"
       ],
       "category": "주식/코인"
     }
@@ -554,11 +578,6 @@
           "press": ""
         },
         {
-          "title": "서울 아파트값 안정세 계속되나",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVmVMeWNtYmpJYkhBWU1tMVZXaWp2Mk5IMU9HS2F6QUpUdF9sbnptSjMzMlJYUnVEODBjYWNXSEpvSW9ia2VEUE1BYW1iVzFiWHJ6Q002eExodGRiSXJYYi1UNUc?oc=5",
-          "press": ""
-        },
-        {
           "title": "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OFhLMElNNXVuN0FjTHB2aFlLYkdtckVvSWF1c0FyVVFkVXVLeHdpWWp6VFlYak5BdG5udVVvZU9oMHFpbUx4SGFhWmRDTjJ2TVFSWDA1X3BGQQ?oc=5",
           "press": ""
@@ -567,62 +586,24 @@
           "title": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbENvQVQ5MTNwRDUtNkY3aGVSb20zaHU5b3ZZY1FTVFBfVkpmTF82MDlpSUt3b0VYYlRvR1owM2xqWnRoalRvM19URWJwSFZRVG43d3RaWkI5RzZabDlTTlBQRQ?oc=5",
           "press": ""
+        },
+        {
+          "title": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOUhpTXU3UHlwdG5EVElwWUV6Uy1tTTV2RllTdE9zdVBrLW93N2otak02UTZZTUQyb0Rpc2tkVHVCMGphZjdJSTVhNFpMdGFXd1ZDRDdyY0psSlNuaGJTamFCQ2tLVkhjaUNjWnRTdnTSAXRBVV95cUxOVnkxQUh4dUhEZUVSVXp0S1ZERlNuRjdVNW0wNURtQjVyMnVWdHdVTS0xNDJTY2JNNDBNSURRajIxTmN6WFUyVl9LeHNWd0pyZ2xVWUtIaFltU3dOYmdyblI0RXlHQ3RVdVhzVWhtTFFBeUZmeQ?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
         "[초점] 집값은 꺾였는데 전셋값은 뛴다…서울 부동산 ‘엇박자’ 심화",
         "95주 만에 꺾인 서울 집값... 부동산 민심, 달라질 조짐 보인다",
-        "서울 아파트값 안정세 계속되나",
         "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
-        "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나"
+        "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
+        "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
-      "keyword": "띄우기",
-      "count": 5,
-      "representative_title": "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVzAtMHN6d09zX3lzUmlQRmFvSFJ6ZWFnNGE3SHVXN0dUcHhwNGFGX3hYa20xNHdlYks3bW03VnR6VUc0azJGUmRlSWVTZWkyZGJBU3dmSzNCYUN4OGVFeWMwQ2tNR3pDTmZDdnFEaEI?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVzAtMHN6d09zX3lzUmlQRmFvSFJ6ZWFnNGE3SHVXN0dUcHhwNGFGX3hYa20xNHdlYks3bW03VnR6VUc0azJGUmRlSWVTZWkyZGJBU3dmSzNCYUN4OGVFeWMwQ2tNR3pDTmZDdnFEaEI?oc=5",
-          "press": ""
-        },
-        {
-          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UmhEOEV0ZEJaSTZ6T1EtTTBEYV9WRHk3LWRyQmZIc3FuenUwbTFsUnhEZnJwYk9lSHNnSHRWRnlkbW1WMUhoVXlNYVVZeDhyVV9aSUlIbDE3QmNjY2Nfb29YTWgtWkk2MHc?oc=5",
-          "press": ""
-        },
-        {
-          "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RbjZTNUVoUC1DRndVWGdzRndCdWR5aWJZVzg0V0xuUmxDeXpUbGVjSGxNSkdJM1V6aEhmSUpSNGRFRmVQWEcyZ2FGbjhmeTNUV2Nnam43M0FTVXgzQ3liclIzNHlJb05mMUE?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
-        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
-        "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}",
-        "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
-        "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 3,
       "keyword": "만에",
       "count": 4,
       "representative_title": "李대통령 \"주간 집값 통계 의미 있나\"…14년 만에 월간 공표 전환하나",
@@ -641,7 +622,7 @@
       "category": "부동산"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "아파트값",
       "count": 4,
       "representative_title": "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷",
@@ -656,6 +637,43 @@
       ],
       "related_titles": [
         "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
+      "keyword": "띄우기",
+      "count": 4,
+      "representative_title": "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVzAtMHN6d09zX3lzUmlQRmFvSFJ6ZWFnNGE3SHVXN0dUcHhwNGFGX3hYa20xNHdlYks3bW03VnR6VUc0azJGUmRlSWVTZWkyZGJBU3dmSzNCYUN4OGVFeWMwQ2tNR3pDTmZDdnFEaEI?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVzAtMHN6d09zX3lzUmlQRmFvSFJ6ZWFnNGE3SHVXN0dUcHhwNGFGX3hYa20xNHdlYks3bW03VnR6VUc0azJGUmRlSWVTZWkyZGJBU3dmSzNCYUN4OGVFeWMwQ2tNR3pDTmZDdnFEaEI?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2VtMHJrT01tTjlrRkxieUZpLUZDT1JWNkVLbldOU2pDeldxc0g5ZlZkYzVxb216d2ppTEdDaG9rNkwzWHFVVFFJLVFtTWZKVjJYaDlrUDZzUlMzQVRSLUVuNE9henI3SXozSlJ6Y0NnUzc4LVNDel9qdV9BRHpOQUhBN3Juci1x?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UmhEOEV0ZEJaSTZ6T1EtTTBEYV9WRHk3LWRyQmZIc3FuenUwbTFsUnhEZnJwYk9lSHNnSHRWRnlkbW1WMUhoVXlNYVVZeDhyVV9aSUlIbDE3QmNjY2Nfb29YTWgtWkk2MHc?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RbjZTNUVoUC1DRndVWGdzRndCdWR5aWJZVzg0V0xuUmxDeXpUbGVjSGxNSkdJM1V6aEhmSUpSNGRFRmVQWEcyZ2FGbjhmeTNUV2Nnam43M0FTVXgzQ3liclIzNHlJb05mMUE?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "국토부, ‘집값 띄우기’ 의심 아파트 거래 1518건 전수조사",
+        "국토부, 미등기 아파트 1518건 전수 조사... 허위 ‘집값 띄우기’ 의심",
+        "[아유경제_부동산] ‘집값 띄우기’ 의심 미등기 거래 1518건 전수 조사",
+        "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사"
       ],
       "category": "부동산"
     },
