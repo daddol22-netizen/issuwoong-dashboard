@@ -1,108 +1,65 @@
 {
   "date": "2026-12-09",
-  "hour": "13",
-  "slot": "2026-12-09_13",
-  "crawled_at": "2026-12-09 13:00:04",
-  "total_articles": 405,
+  "hour": "16",
+  "slot": "2026-12-09_16",
+  "crawled_at": "2026-12-09 16:00:03",
+  "total_articles": 404,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 38,
-      "representative_title": "한준호 후보자 임명 찬성 24.5%-반대 53.9%",
-      "representative_link": "https://n.news.naver.com/article/047/0002538866?ntype=RANKING",
-      "press": "오마이뉴스",
+      "count": 36,
+      "representative_title": "한준호, ‘법카 의혹’으로도 경찰에 고발돼",
+      "representative_link": "https://n.news.naver.com/article/449/0000370122?ntype=RANKING",
+      "press": "채널A",
       "related_articles": [
         {
-          "title": "[단독] “재난 쪽에 주로 치중했다”는 한준호… MBC 자료상 해외 재난 현장 취재 2건",
-          "link": "https://n.news.naver.com/article/022/0004181578?ntype=RANKING",
-          "press": "세계일보"
+          "title": "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+          "link": "https://n.news.naver.com/article/052/0002444300?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "한준호 “장모 앞에서 아내 모유 먹어”…과거 출산 저서도 논란",
-          "link": "https://n.news.naver.com/article/025/0003571163?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+          "link": "https://n.news.naver.com/article/052/0002444332?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "“투포환 전북 1위” “한중FTA 직접협상”…한준호 거짓말에 與서도 “심각 수준”",
-          "link": "https://n.news.naver.com/article/020/0003768400?ntype=RANKING",
-          "press": "동아일보"
+          "title": "한준호 임명 찬성 24.5%뿐…민주 지지층도 등 돌렸다 [KSOI]",
+          "link": "https://n.news.naver.com/article/586/0000143922?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "“아들 낳으려면 새끼발가락에 힘”…한준호 쓴 출산책도 논란",
-          "link": "https://n.news.naver.com/article/020/0003768436?ntype=RANKING",
-          "press": "동아일보"
+          "title": "한준호, '490만원 후원' 보좌진 채용 논란…韓측 \"전액 반환\"",
+          "link": "https://n.news.naver.com/article/586/0000143945?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "‘아들 낳는 비법은 새끼발가락에?’…한준호 16년 전 출산 저서 보니",
-          "link": "https://n.news.naver.com/article/018/0006422601?ntype=RANKING",
-          "press": "이데일리"
+          "title": "한준호 임명 찬성 24.5%·반대 53.9%…20대 '찬성' 9.8%",
+          "link": "https://n.news.naver.com/article/437/0000524677?ntype=RANKING",
+          "press": "JTBC"
         }
       ],
       "related_titles": [
-        "[단독] “재난 쪽에 주로 치중했다”는 한준호… MBC 자료상 해외 재난 현장 취재 2건",
-        "한준호 “장모 앞에서 아내 모유 먹어”…과거 출산 저서도 논란",
-        "“투포환 전북 1위” “한중FTA 직접협상”…한준호 거짓말에 與서도 “심각 수준”",
-        "“아들 낳으려면 새끼발가락에 힘”…한준호 쓴 출산책도 논란",
-        "‘아들 낳는 비법은 새끼발가락에?’…한준호 16년 전 출산 저서 보니"
+        "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+        "한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+        "한준호 임명 찬성 24.5%뿐…민주 지지층도 등 돌렸다 [KSOI]",
+        "한준호, '490만원 후원' 보좌진 채용 논란…韓측 \"전액 반환\"",
+        "한준호 임명 찬성 24.5%·반대 53.9%…20대 '찬성' 9.8%"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "조희대",
-      "count": 28,
-      "representative_title": "[속보] 민주당, 조희대 대법원장 탄핵안 발의",
-      "representative_link": "https://n.news.naver.com/article/005/0001890151?ntype=RANKING",
-      "press": "국민일보",
-      "related_articles": [
-        {
-          "title": "범여권 5당 ‘조희대 탄핵안’ 발의…국회 통과 땐 직무 정지",
-          "link": "https://n.news.naver.com/article/025/0003571212?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "민주, 조희대 대법원장 탄핵안 발의…야4당과 제출",
-          "link": "https://n.news.naver.com/article/437/0000524676?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "[속보] 민주당, 야4당과 조희대 대법원장 탄핵소추안 공동 발의",
-          "link": "https://n.news.naver.com/article/018/0006422627?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "[속보]민주당 등 범여권 5당, 조희대 대법원장 탄핵소추안 발의",
-          "link": "https://n.news.naver.com/article/008/0005452795?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "[속보] 범여권 5당, 조희대 대법원장 탄핵소추안 공동발의…오후 국회 본회의 보고 뒤 이르면 내일 표결",
-          "link": "https://n.news.naver.com/article/087/0001236586?ntype=RANKING",
-          "press": "강원일보"
-        }
-      ],
-      "related_titles": [
-        "범여권 5당 ‘조희대 탄핵안’ 발의…국회 통과 땐 직무 정지",
-        "민주, 조희대 대법원장 탄핵안 발의…야4당과 제출",
-        "[속보] 민주당, 야4당과 조희대 대법원장 탄핵소추안 공동 발의",
-        "[속보]민주당 등 범여권 5당, 조희대 대법원장 탄핵소추안 발의",
-        "[속보] 범여권 5당, 조희대 대법원장 탄핵소추안 공동발의…오후 국회 본회의 보고 뒤 이르면 내일 표결"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 3,
       "keyword": "만원",
-      "count": 15,
-      "representative_title": "\"최대 17만원 할인 떴다\"...10일 자정부터 선착순 판매",
-      "representative_link": "https://n.news.naver.com/article/215/0001275516?ntype=RANKING",
-      "press": "한국경제TV",
+      "count": 18,
+      "representative_title": "\"싸게 팔지마\" 크라운제과, 대리점에 갑질…과징금 9800만원",
+      "representative_link": "https://n.news.naver.com/article/374/0000548421?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "‘30대 여성 강도살인’ 지성오, 복싱 유튜버였다… “월수입 2000만원 넘긴 적 있다고”",
-          "link": "https://n.news.naver.com/article/081/0003707294?ntype=RANKING",
-          "press": "서울신문"
+          "title": "‘대전 강도살인’ 지성오, ‘10만 유튜버’였다?…“월 2000만원 벌기도”",
+          "link": "https://n.news.naver.com/article/016/0002734483?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
           "title": "대학 안 가고 기술 배운 25세…\"월 900만원 번다\" 몸값 오른 이 직업",
@@ -110,283 +67,221 @@
           "press": "이데일리"
         },
         {
-          "title": "출산휴가 갔지만 “1600만원 보너스까지 다 받겠다”…일본 시장에 민심 갈린 이유 [이윤정 기자의 소소월드]",
-          "link": "https://n.news.naver.com/article/032/0003487873?ntype=RANKING",
-          "press": "경향신문"
+          "title": "“묻지도 따지지도 않고 40만원”…내년부터 전 군민에 기본소득 지급하는 ‘이곳’",
+          "link": "https://n.news.naver.com/article/009/0005775269?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "'대전 강도살인' 지성오, 복싱 유튜버였다...\"한때 월 2000만원 벌어\"",
-          "link": "https://n.news.naver.com/article/008/0005452645?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "내일부터 온누리상품권 10% 할인…200만원 상품권을 183만원에",
+          "link": "https://n.news.naver.com/article/666/0000135808?ntype=RANKING",
+          "press": "경기일보"
         },
         {
-          "title": "‘대전 강도살인’ 지성오, ‘10만 유튜버’였다?…“월 2000만원 벌기도”",
-          "link": "https://n.news.naver.com/article/016/0002734483?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "\"싸게 팔지마\" 크라운제과, 대리점에 갑질…과징금 9800만원",
+          "link": "https://n.news.naver.com/article/374/0000548421?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "‘30대 여성 강도살인’ 지성오, 복싱 유튜버였다… “월수입 2000만원 넘긴 적 있다고”",
+        "‘대전 강도살인’ 지성오, ‘10만 유튜버’였다?…“월 2000만원 벌기도”",
         "대학 안 가고 기술 배운 25세…\"월 900만원 번다\" 몸값 오른 이 직업",
-        "출산휴가 갔지만 “1600만원 보너스까지 다 받겠다”…일본 시장에 민심 갈린 이유 [이윤정 기자의 소소월드]",
-        "'대전 강도살인' 지성오, 복싱 유튜버였다...\"한때 월 2000만원 벌어\"",
-        "‘대전 강도살인’ 지성오, ‘10만 유튜버’였다?…“월 2000만원 벌기도”"
+        "“묻지도 따지지도 않고 40만원”…내년부터 전 군민에 기본소득 지급하는 ‘이곳’",
+        "내일부터 온누리상품권 10% 할인…200만원 상품권을 183만원에",
+        "\"싸게 팔지마\" 크라운제과, 대리점에 갑질…과징금 9800만원"
       ],
       "category": "산업/테크"
     },
     {
-      "rank": 4,
-      "keyword": "대법원장",
-      "count": 14,
-      "representative_title": "[속보] 국힘-개혁신당 “반헌법적 부당한 대법원장 탄핵 즉각 철회해야”",
-      "representative_link": "https://n.news.naver.com/article/024/0000110186?ntype=RANKING",
-      "press": "매경이코노미",
+      "rank": 3,
+      "keyword": "조희대",
+      "count": 16,
+      "representative_title": "'헌정사상 초유' 조희대 대법원장 탄핵안 발의",
+      "representative_link": "https://n.news.naver.com/article/655/0000033874?ntype=RANKING",
+      "press": "CJB청주방송",
       "related_articles": [
         {
-          "title": "[속보] 국힘-개혁신당 “반헌법적 부당한 대법원장 탄핵 즉각 철회해야”",
-          "link": "https://n.news.naver.com/article/024/0000110186?ntype=RANKING",
-          "press": "매경이코노미"
-        }
-      ],
-      "related_titles": [
-        "[속보] 국힘-개혁신당 “반헌법적 부당한 대법원장 탄핵 즉각 철회해야”"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 5,
-      "keyword": "정청래",
-      "count": 12,
-      "representative_title": "김어준 만난 정청래, 김민석 사과에 “소도 웃을 일”",
-      "representative_link": "https://n.news.naver.com/article/005/0001890122?ntype=RANKING",
-      "press": "국민일보",
-      "related_articles": [
-        {
-          "title": "김어준 유튜브 나온 정청래 “김민석, 사과의 3원칙 맞게 하면 될 일”",
-          "link": "https://n.news.naver.com/article/032/0003487867?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "정청래, 김민석 ‘반·분·신’ 해명에 “소도 웃을 일…공개 사과해야”",
-          "link": "https://n.news.naver.com/article/087/0001236560?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나”",
-          "link": "https://n.news.naver.com/article/028/0002836007?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "정청래, 김민석 해명에 “소도 웃을 일... 공개 사과해야”",
-          "link": "https://n.news.naver.com/article/023/0004014288?ntype=RANKING",
+          "title": "與, 조희대 탄핵소추안 발의… 초유의 사법부 수장 몰아내기",
+          "link": "https://n.news.naver.com/article/023/0004014317?ntype=RANKING",
           "press": "조선일보"
         },
         {
-          "title": "김어준 만난 정청래, 김민석 사과에 “소도 웃을 일”",
-          "link": "https://n.news.naver.com/article/005/0001890122?ntype=RANKING",
-          "press": "국민일보"
+          "title": "조희대 탄핵안서 '임성근 판례' 13차례 인용‥\"전혀 맞지 않는 사례\" 비판도",
+          "link": "https://n.news.naver.com/article/214/0001540970?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "법원노조 \"조희대, 국회 탄핵소추 전 스스로 사퇴하라\"",
+          "link": "https://n.news.naver.com/article/214/0001540966?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "조희대 탄핵안, 법조계는 고개 젓는 이유... 무혐의에도 재고발되면 재판 손 떼라?",
+          "link": "https://n.news.naver.com/article/469/0000970344?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "'조희대 탄핵에 격앙' 국힘 \"쓰레기 탄핵안…국회 전면 보이콧 검토\"",
+          "link": "https://n.news.naver.com/article/002/0002469636?ntype=RANKING",
+          "press": "프레시안"
         }
       ],
       "related_titles": [
-        "김어준 유튜브 나온 정청래 “김민석, 사과의 3원칙 맞게 하면 될 일”",
-        "정청래, 김민석 ‘반·분·신’ 해명에 “소도 웃을 일…공개 사과해야”",
-        "정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나”",
-        "정청래, 김민석 해명에 “소도 웃을 일... 공개 사과해야”",
-        "김어준 만난 정청래, 김민석 사과에 “소도 웃을 일”"
+        "與, 조희대 탄핵소추안 발의… 초유의 사법부 수장 몰아내기",
+        "조희대 탄핵안서 '임성근 판례' 13차례 인용‥\"전혀 맞지 않는 사례\" 비판도",
+        "법원노조 \"조희대, 국회 탄핵소추 전 스스로 사퇴하라\"",
+        "조희대 탄핵안, 법조계는 고개 젓는 이유... 무혐의에도 재고발되면 재판 손 떼라?",
+        "'조희대 탄핵에 격앙' 국힘 \"쓰레기 탄핵안…국회 전면 보이콧 검토\""
+      ],
+      "category": "노동/파업"
+    },
+    {
+      "rank": 4,
+      "keyword": "김건학",
+      "count": 14,
+      "representative_title": "[속보] 세종 학교 흉기난동 김건학 구속적부심 기각",
+      "representative_link": "https://n.news.naver.com/article/422/0000934548?ntype=RANKING",
+      "press": "연합뉴스TV",
+      "related_articles": [
+        {
+          "title": "[속보] “파면에 화 치밀어”…‘교직원 살해’ 前교육청 공무원 김건학, 구속적부심 기각",
+          "link": "https://n.news.naver.com/article/009/0005775435?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "[속보] 법원, 세종 흉기 살해 김건학 구속적부심 청구 기각",
+          "link": "https://n.news.naver.com/article/052/0002444311?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "세종 중학교 흉기 살해 김건학 “일방적 파면에 화나 범행”",
+          "link": "https://n.news.naver.com/article/666/0000135806?ntype=RANKING",
+          "press": "경기일보"
+        },
+        {
+          "title": "심문 앞두고도 궤변 늘어놓은 김건학…구속적부심은 '기각'",
+          "link": "https://n.news.naver.com/article/437/0000524700?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "김건학, 다른 교직원 왜 찔렀냐 묻자 스토킹 피해자 탓…숨진 직원 유족엔 \"죄송\"",
+          "link": "https://n.news.naver.com/article/437/0000524667?ntype=RANKING",
+          "press": "JTBC"
+        }
+      ],
+      "related_titles": [
+        "[속보] “파면에 화 치밀어”…‘교직원 살해’ 前교육청 공무원 김건학, 구속적부심 기각",
+        "[속보] 법원, 세종 흉기 살해 김건학 구속적부심 청구 기각",
+        "세종 중학교 흉기 살해 김건학 “일방적 파면에 화나 범행”",
+        "심문 앞두고도 궤변 늘어놓은 김건학…구속적부심은 '기각'",
+        "김건학, 다른 교직원 왜 찔렀냐 묻자 스토킹 피해자 탓…숨진 직원 유족엔 \"죄송\""
       ],
       "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "만에",
+      "count": 11,
+      "representative_title": "현대차, 호불호 갈린 싼타페 '뒷모습' 3년 만에 손봤다",
+      "representative_link": "https://n.news.naver.com/article/374/0000548407?ntype=RANKING",
+      "press": "SBS Biz",
+      "related_articles": [
+        {
+          "title": "현대차, 호불호 갈린 싼타페 '뒷모습' 3년 만에 손봤다",
+          "link": "https://n.news.naver.com/article/374/0000548407?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "[속보] 'AI 부정' 때문?…'요식행위' 노무사 3차 면접서 15년 만에 최다 탈락자 발생",
+          "link": "https://n.news.naver.com/article/002/0002469676?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "3년 만에 바뀐 현대차 싼타페… 앞뒤 ‘H’자 조명, 실내엔 대형 화면",
+          "link": "https://n.news.naver.com/article/366/0001210348?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "靑 만찬 이틀 만에…정청래 “김민석 해명, 소도 웃을 일”",
+          "link": "https://n.news.naver.com/article/029/0003063583?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "“싼타페, 3년 만에 더 강인해져 돌아왔다”…현대차, 더 뉴 싼타페 디자인 공개",
+          "link": "https://n.news.naver.com/article/032/0003487908?ntype=RANKING",
+          "press": "경향신문"
+        }
+      ],
+      "related_titles": [
+        "현대차, 호불호 갈린 싼타페 '뒷모습' 3년 만에 손봤다",
+        "[속보] 'AI 부정' 때문?…'요식행위' 노무사 3차 면접서 15년 만에 최다 탈락자 발생",
+        "3년 만에 바뀐 현대차 싼타페… 앞뒤 ‘H’자 조명, 실내엔 대형 화면",
+        "靑 만찬 이틀 만에…정청래 “김민석 해명, 소도 웃을 일”",
+        "“싼타페, 3년 만에 더 강인해져 돌아왔다”…현대차, 더 뉴 싼타페 디자인 공개"
+      ],
+      "category": "산업/테크"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "삼성전자",
-      "count": 7,
-      "representative_title": "삼성전자, 19조원에 미 데이터센터 냉각업체 품는다",
-      "representative_link": "https://n.news.naver.com/article/417/0001167234?ntype=RANKING",
-      "press": "시대신문",
+      "keyword": "한준호",
+      "count": 4,
+      "representative_title": "한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+      "representative_link": "https://n.news.naver.com/article/052/0002444332?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "삼성전자 '19조' 빅딜에 車 부품주가 불기둥?…증권가 \"묻지마 투자 안돼\"",
-          "link": "https://n.news.naver.com/article/008/0005452797?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+          "link": "https://n.news.naver.com/article/052/0002444300?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
-          "link": "https://n.news.naver.com/article/056/0012309556?ntype=RANKING",
-          "press": "KBS"
+          "title": "한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+          "link": "https://n.news.naver.com/article/052/0002444332?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-          "link": "https://n.news.naver.com/article/277/0005853751?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "한준호 '지인회사 법인카드 사용 의혹' 사건 영등포서 배당(종합)",
+          "link": "https://n.news.naver.com/article/001/0016488993?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A",
-          "link": "https://n.news.naver.com/article/138/0002251414?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "[속보] 李지지율, 30대·남성·중도·TK 급락…‘한준호 반대’ 54% ‘법관 의견 적절’ 44%",
+          "link": "https://n.news.naver.com/article/029/0003063601?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "삼성전자, 19조원에 미 데이터센터 냉각업체 품는다",
-          "link": "https://n.news.naver.com/article/417/0001167234?ntype=RANKING",
-          "press": "시대신문"
+          "title": "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+          "link": "https://n.news.naver.com/article/052/0002444300?ntype=RANKING",
+          "press": "YTN"
         }
       ],
       "related_titles": [
-        "삼성전자 '19조' 빅딜에 車 부품주가 불기둥?…증권가 \"묻지마 투자 안돼\"",
-        "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
-        "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-        "삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A",
-        "삼성전자, 19조원에 미 데이터센터 냉각업체 품는다"
+        "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+        "한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당",
+        "한준호 '지인회사 법인카드 사용 의혹' 사건 영등포서 배당(종합)",
+        "[속보] 李지지율, 30대·남성·중도·TK 급락…‘한준호 반대’ 54% ‘법관 의견 적절’ 44%",
+        "[속보] 한준호 뇌물수수 혐의 고발 사건, 서울 영등포서 배당"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "비트코인",
-      "count": 6,
-      "representative_title": "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
-      "representative_link": "https://n.news.naver.com/article/024/0000110175?ntype=RANKING",
+      "keyword": "내년",
+      "count": 4,
+      "representative_title": "1만2500피 어디 가고...JP모건, “내년 코스피 7200”",
+      "representative_link": "https://n.news.naver.com/article/024/0000110191?ntype=RANKING",
       "press": "매경이코노미",
       "related_articles": [
-        {
-          "title": "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
-          "link": "https://n.news.naver.com/article/138/0002251424?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
-          "link": "https://n.news.naver.com/article/654/0000216010?ntype=RANKING",
-          "press": "강원도민일보"
-        },
-        {
-          "title": "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
-          "link": "https://n.news.naver.com/article/024/0000110175?ntype=RANKING",
-          "press": "매경이코노미"
-        },
-        {
-          "title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
-          "link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
-          "press": "더스쿠프"
-        },
-        {
-          "title": "비트코인 덮친 양자컴퓨터 공포…암호체계 붕괴 가능성은",
-          "link": "https://n.news.naver.com/article/629/0000559700?ntype=RANKING",
-          "press": "더팩트"
-        }
-      ],
-      "related_titles": [
-        "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
-        "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
-        "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
-        "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
-        "비트코인 덮친 양자컴퓨터 공포…암호체계 붕괴 가능성은"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 4,
-      "representative_title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-      "representative_link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-      "press": "신동아",
-      "related_articles": [
-        {
-          "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-          "link": "https://n.news.naver.com/article/056/0012309548?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-          "link": "https://n.news.naver.com/article/293/0000094470?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-          "link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-          "press": "신동아"
-        },
-        {
-          "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-          "link": "https://n.news.naver.com/article/056/0012309548?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-          "link": "https://n.news.naver.com/article/293/0000094470?ntype=RANKING",
-          "press": "블로터"
-        }
-      ],
-      "related_titles": [
-        "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-        "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-        "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-        "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-        "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "금리",
-      "count": 4,
-      "representative_title": "트럼프 \"美금리, 세계 최저여야…20∼25% 성장\"",
-      "representative_link": "https://n.news.naver.com/article/374/0000548385?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "이미 금리 3번 올린 한은…신현송 \"물가 2% 확신까지 긴축\"",
-          "link": "https://n.news.naver.com/article/374/0000548329?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "트럼프 \"美금리, 세계 최저여야…20∼25% 성장\"",
-          "link": "https://n.news.naver.com/article/374/0000548385?ntype=RANKING",
-          "press": "SBS Biz"
-        },
         {
           "title": "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
           "link": "https://n.news.naver.com/article/021/0002838662?ntype=RANKING",
           "press": "문화일보"
         },
         {
-          "title": "[속보] 코스피, 미국 금리 결정 앞두고 1% 가까이 하락…삼전·닉스 약세",
-          "link": "https://n.news.naver.com/article/654/0000216018?ntype=RANKING",
-          "press": "강원도민일보"
-        },
-        {
-          "title": "이미 금리 3번 올린 한은…신현송 \"물가 2% 확신까지 긴축\"",
-          "link": "https://n.news.naver.com/article/374/0000548329?ntype=RANKING",
-          "press": "SBS Biz"
-        }
-      ],
-      "related_titles": [
-        "이미 금리 3번 올린 한은…신현송 \"물가 2% 확신까지 긴축\"",
-        "트럼프 \"美금리, 세계 최저여야…20∼25% 성장\"",
-        "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
-        "[속보] 코스피, 미국 금리 결정 앞두고 1% 가까이 하락…삼전·닉스 약세",
-        "이미 금리 3번 올린 한은…신현송 \"물가 2% 확신까지 긴축\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "내년",
-      "count": 4,
-      "representative_title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
-      "representative_link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
           "title": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향",
           "link": "https://n.news.naver.com/article/138/0002251467?ntype=RANKING",
           "press": "디지털데일리"
-        },
-        {
-          "title": "코스피, 1만2500 간다더니...내년 전망치는 7200으로 낮춘 이유는?",
-          "link": "https://n.news.naver.com/article/123/0002395755?ntype=RANKING",
-          "press": "조세일보"
         },
         {
           "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
@@ -394,22 +289,151 @@
           "press": "한경비즈니스"
         },
         {
-          "title": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향",
-          "link": "https://n.news.naver.com/article/138/0002251467?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "1만2500피 어디 가고...JP모건, “내년 코스피 7200”",
+          "link": "https://n.news.naver.com/article/024/0000110191?ntype=RANKING",
+          "press": "매경이코노미"
         },
         {
-          "title": "코스피, 1만2500 간다더니...내년 전망치는 7200으로 낮춘 이유는?",
-          "link": "https://n.news.naver.com/article/123/0002395755?ntype=RANKING",
-          "press": "조세일보"
+          "title": "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
+          "link": "https://n.news.naver.com/article/021/0002838662?ntype=RANKING",
+          "press": "문화일보"
         }
       ],
       "related_titles": [
+        "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
         "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향",
-        "코스피, 1만2500 간다더니...내년 전망치는 7200으로 낮춘 이유는?",
         "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
-        "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향",
-        "코스피, 1만2500 간다더니...내년 전망치는 7200으로 낮춘 이유는?"
+        "1만2500피 어디 가고...JP모건, “내년 코스피 7200”",
+        "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "연속",
+      "count": 3,
+      "representative_title": "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
+      "representative_link": "https://n.news.naver.com/article/654/0000216010?ntype=RANKING",
+      "press": "강원도민일보",
+      "related_articles": [
+        {
+          "title": "삼전 떨어지자 또 사는 고수들…4거래일 연속 순매수 1위 [주식 초고수는 지금]",
+          "link": "https://n.news.naver.com/article/011/0004691011?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+          "link": "https://n.news.naver.com/article/277/0005853751?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
+          "link": "https://n.news.naver.com/article/654/0000216010?ntype=RANKING",
+          "press": "강원도민일보"
+        },
+        {
+          "title": "삼전 떨어지자 또 사는 고수들…4거래일 연속 순매수 1위 [주식 초고수는 지금]",
+          "link": "https://n.news.naver.com/article/011/0004691011?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+          "link": "https://n.news.naver.com/article/277/0005853751?ntype=RANKING",
+          "press": "아시아경제"
+        }
+      ],
+      "related_titles": [
+        "삼전 떨어지자 또 사는 고수들…4거래일 연속 순매수 1위 [주식 초고수는 지금]",
+        "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+        "비트코인 68% 폭락에 9주 연속 하락 '역대 최장 약세장'",
+        "삼전 떨어지자 또 사는 고수들…4거래일 연속 순매수 1위 [주식 초고수는 지금]",
+        "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+      "representative_link": "https://n.news.naver.com/article/374/0000548401?ntype=RANKING",
+      "press": "SBS Biz",
+      "related_articles": [
+        {
+          "title": "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+          "link": "https://n.news.naver.com/article/374/0000548401?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 결정",
+          "link": "https://n.news.naver.com/article/655/0000033872?ntype=RANKING",
+          "press": "CJB청주방송"
+        },
+        {
+          "title": "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+          "link": "https://n.news.naver.com/article/374/0000548401?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 결정",
+          "link": "https://n.news.naver.com/article/655/0000033872?ntype=RANKING",
+          "press": "CJB청주방송"
+        },
+        {
+          "title": "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+          "link": "https://n.news.naver.com/article/374/0000548401?ntype=RANKING",
+          "press": "SBS Biz"
+        }
+      ],
+      "related_titles": [
+        "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+        "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 결정",
+        "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래",
+        "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 결정",
+        "삼성전자, 19조원에 모덱서스 인수…냉각이 뭐길래"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "비트코인",
+      "count": 3,
+      "representative_title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+      "representative_link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+      "press": "더스쿠프",
+      "related_articles": [
+        {
+          "title": "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
+          "link": "https://n.news.naver.com/article/138/0002251424?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+          "link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+          "press": "더스쿠프"
+        },
+        {
+          "title": "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
+          "link": "https://n.news.naver.com/article/138/0002251424?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+          "link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+          "press": "더스쿠프"
+        },
+        {
+          "title": "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
+          "link": "https://n.news.naver.com/article/138/0002251424?ntype=RANKING",
+          "press": "디지털데일리"
+        }
+      ],
+      "related_titles": [
+        "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
+        "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+        "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”",
+        "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+        "유안타證 “비트코인 15% 반등했지만, 본격 상승 판단은 일러”"
       ],
       "category": "주식/코인"
     }
@@ -419,7 +443,7 @@
       "rank": 1,
       "keyword": "지성",
       "series_title": "지성의 몰락",
-      "count": 26,
+      "count": 27,
       "representative_title": "“진보적 지성의 몰락”…윤호중, 유시민에 직격탄",
       "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMDQ3MDdkTTcwNWMwcDV3MlJtSXdaQ1k1bkpIdEJGV1lBMFNrRU1OT0lzTDZOTW5zd1JoMHdQMXBVZEltOFg4S2RmSnItWm0tRnNZdUcwZnU3cktwM2xsWXk0cTZMWWJUVE9iZUd3RdIBc0FVX3lxTFBVd2tnRlRQbzJmVlZuNnNYSlItVlVSTVItMXkwMGFtSHhsWUVITzlOTHlaNEcxRFZTclZ5eVlQck1QcGlHcjloRWFST3M5aDB3RkU3ZGZlYllra0tjTEVlU3c0WlJRZ1BzLUwzUFpoNDF5dlU?oc=5",
       "press": "",
@@ -568,7 +592,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 11,
+      "count": 10,
       "representative_title": "서울 아파트값 안정세 계속되나",
       "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVmVMeWNtYmpJYkhBWU1tMVZXaWp2Mk5IMU9HS2F6QUpUdF9sbnptSjMzMlJYUnVEODBjYWNXSEpvSW9ia2VEUE1BYW1iVzFiWHJ6Q002eExodGRiSXJYYi1UNUc?oc=5",
       "press": "",
@@ -594,8 +618,8 @@
           "press": ""
         },
         {
-          "title": "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbENvQVQ5MTNwRDUtNkY3aGVSb20zaHU5b3ZZY1FTVFBfVkpmTF82MDlpSUt3b0VYYlRvR1owM2xqWnRoalRvM19URWJwSFZRVG43d3RaWkI5RzZabDlTTlBQRQ?oc=5",
+          "title": "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qaDR3cmRYMUdoZmR5Qm12QkV0WTBQbmR2My1tTVhxUm5Cd3hMTFZBNWktRXEzblBMblFUU0VGdER1RGtYZXBEdHY1d2ExX296ekc5TFJB?oc=5",
           "press": ""
         }
       ],
@@ -604,14 +628,14 @@
         "95주 만에 꺾인 서울 집값... 부동산 민심, 달라질 조짐 보인다",
         "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
         "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
-        "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나"
+        "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "아파트값",
-      "count": 4,
+      "count": 3,
       "representative_title": "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷",
       "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZTdrbVdPQ1BZMEhpUzgwTXo5M2diYlJiOVhUT3BIcTR2aENkYnBDOXNLNWhOZVI4TXlEbHBNNTBpNmJlY2RNaXlTR2NSbDQ0cVRuUC11eHhTUmxfYjFxMGhMWDJ1U1BkWkdFRtIBcEFVX3lxTE5ZYVVXZWxidU1EQ0hVRFd5OEV0dFFIeWh4b3ZySkprR1doMmJ2UHhrTWdteFh1ajZVTzY3bGJ1WFlSQ3BUQzVoUzVSLXduU1Fxd25mNW10blNpSFRPWDN6MzBtMzlOeko0OER3b1dZSFE?oc=5",
       "press": "",
@@ -629,25 +653,6 @@
     },
     {
       "rank": 3,
-      "keyword": "정부",
-      "count": 3,
-      "representative_title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[부동산 책임론] 정부-오세훈, 네 탓 공방"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
       "keyword": "내년",
       "count": 2,
       "representative_title": "15억 아파트가 7억으로?... 내년 집값 정상화될까",
@@ -672,7 +677,7 @@
       "category": "부동산"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "집값은",
       "count": 2,
       "representative_title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]",
@@ -687,6 +692,31 @@
       ],
       "related_titles": [
         "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
+      "keyword": "수도권",
+      "count": 2,
+      "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
+      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ocEVHM3RfVGxMV2QzeXpMRU8wNDNBeTRTejFSTHlDdXBMLUNEZUF1aU1Fa2pYSkdmWk4wVUZ2Sm5pb3JhaUFzR2VUc0Fuai1xN3hpeWFCTjc3LU15UGZnMjRJbmE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
+        "강남 지고 강북·경기 떴다…수도권 집값 혼조세"
       ],
       "category": "부동산"
     }
