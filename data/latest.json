@@ -1,32 +1,32 @@
 {
   "date": "2026-12-09",
-  "hour": "07",
-  "slot": "2026-12-09_07",
-  "crawled_at": "2026-12-09 07:00:04",
+  "hour": "10",
+  "slot": "2026-12-09_10",
+  "crawled_at": "2026-12-09 10:00:04",
   "total_articles": 407,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 27,
-      "representative_title": "커지는 한준호 논란에 청와대 \"상황 예의주시 중\"",
-      "representative_link": "https://n.news.naver.com/article/057/0001981774?ntype=RANKING",
-      "press": "MBN",
+      "count": 38,
+      "representative_title": "한준호 의혹 학창시절 번졌다…'1등' 했다는데 기록 반전",
+      "representative_link": "https://n.news.naver.com/article/055/0001409019?ntype=RANKING",
+      "press": "SBS",
       "related_articles": [
         {
-          "title": "커지는 한준호 논란에 청와대 \"상황 예의주시 중\"",
-          "link": "https://n.news.naver.com/article/057/0001981774?ntype=RANKING",
-          "press": "MBN"
+          "title": "한준호 \"자연분만 아이가, 제왕절개 애보다 지능 높다\"… 2010년 '임신출산 책' 논란",
+          "link": "https://n.news.naver.com/article/014/0005616329?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "한준호, '육아휴직 중 유학'에 \"급여 반납 신속히 조치… 국민들께 사과\"",
-          "link": "https://n.news.naver.com/article/469/0000970239?ntype=RANKING",
-          "press": "한국일보"
+          "title": "한준호, 전문대 졸업증명서 1일 발급…與 \"실수\" 野 \"사퇴\"",
+          "link": "https://n.news.naver.com/article/422/0000934349?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "한준호, 행안장관 후보자 지명 후에도 도로교통법 위반",
-          "link": "https://n.news.naver.com/article/366/0001210281?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "한준호 '육아휴직 중 유학' 사과…\"급여 반납 등 신속 조치\"",
+          "link": "https://n.news.naver.com/article/422/0000934402?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
           "title": "한준호, 육아휴직 도중 해외유학 사과‥\"휴직급여 반납할 것\"",
@@ -34,206 +34,279 @@
           "press": "MBC"
         },
         {
-          "title": "7개월 육휴 중 4개월 유학…한준호 “일주일 귀국해 육아”",
-          "link": "https://n.news.naver.com/article/005/0001890041?ntype=RANKING",
-          "press": "국민일보"
+          "title": "고양시 교사가 제주서 감귤농사?…한준호 \"배우자 평균 30일 영농\"(종합2보)",
+          "link": "https://n.news.naver.com/article/421/0009333928?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "커지는 한준호 논란에 청와대 \"상황 예의주시 중\"",
-        "한준호, '육아휴직 중 유학'에 \"급여 반납 신속히 조치… 국민들께 사과\"",
-        "한준호, 행안장관 후보자 지명 후에도 도로교통법 위반",
+        "한준호 \"자연분만 아이가, 제왕절개 애보다 지능 높다\"… 2010년 '임신출산 책' 논란",
+        "한준호, 전문대 졸업증명서 1일 발급…與 \"실수\" 野 \"사퇴\"",
+        "한준호 '육아휴직 중 유학' 사과…\"급여 반납 등 신속 조치\"",
         "한준호, 육아휴직 도중 해외유학 사과‥\"휴직급여 반납할 것\"",
-        "7개월 육휴 중 4개월 유학…한준호 “일주일 귀국해 육아”"
+        "고양시 교사가 제주서 감귤농사?…한준호 \"배우자 평균 30일 영농\"(종합2보)"
       ],
-      "category": "정치"
+      "category": "연예/문화"
     },
     {
       "rank": 2,
+      "keyword": "삼성전자",
+      "count": 18,
+      "representative_title": "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수",
+      "representative_link": "https://n.news.naver.com/article/081/0003707249?ntype=RANKING",
+      "press": "서울신문",
+      "related_articles": [
+        {
+          "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "link": "https://n.news.naver.com/article/009/0005775214?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+          "link": "https://n.news.naver.com/article/437/0000524621?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "[속보]삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "link": "https://n.news.naver.com/article/277/0005853784?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "[속보] 삼성전자, 美 공조기업 모덱서스 19조 원에 인수",
+          "link": "https://n.news.naver.com/article/421/0009334149?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수",
+          "link": "https://n.news.naver.com/article/081/0003707249?ntype=RANKING",
+          "press": "서울신문"
+        }
+      ],
+      "related_titles": [
+        "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+        "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+        "[속보]삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+        "[속보] 삼성전자, 美 공조기업 모덱서스 19조 원에 인수",
+        "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수"
+      ],
+      "category": "산업/테크"
+    },
+    {
+      "rank": 3,
+      "keyword": "인수",
+      "count": 17,
+      "representative_title": "한화의 KAI 인수, 창과 방패 논리 따져보니…",
+      "representative_link": "https://n.news.naver.com/article/262/0000019910?ntype=RANKING",
+      "press": "신동아",
+      "related_articles": [
+        {
+          "title": "삼전, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "link": "https://n.news.naver.com/article/374/0000548346?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "한화의 KAI 인수, 창과 방패 논리 따져보니…",
+          "link": "https://n.news.naver.com/article/262/0000019910?ntype=RANKING",
+          "press": "신동아"
+        }
+      ],
+      "related_titles": [
+        "삼전, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+        "한화의 KAI 인수, 창과 방패 논리 따져보니…"
+      ],
+      "category": "산업/테크"
+    },
+    {
+      "rank": 4,
       "keyword": "사망",
-      "count": 13,
+      "count": 12,
       "representative_title": "9살 아이까지‥'채무' 시달리던 일가족 3명 사망",
       "representative_link": "https://n.news.naver.com/article/214/0001540797?ntype=RANKING",
       "press": "MBC",
       "related_articles": [
-        {
-          "title": "'맨손 싸움꾼' 조창조 사망…전국 조폭 집결 우려에 경찰 투입",
-          "link": "https://n.news.naver.com/article/008/0005452560?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "'맨손 싸움 1인자' 조직폭력계 원로 조창조 사망... 경찰, 빈소에 형사팀 투입",
-          "link": "https://n.news.naver.com/article/469/0000970240?ntype=RANKING",
-          "press": "한국일보"
-        },
         {
           "title": "9살 아이까지‥'채무' 시달리던 일가족 3명 사망",
           "link": "https://n.news.naver.com/article/214/0001540797?ntype=RANKING",
           "press": "MBC"
         },
         {
-          "title": "'한국인 9명 사망' 네팔 대홍수...100일 지나도 복구는 '제자리'",
-          "link": "https://n.news.naver.com/article/052/0002444041?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로",
-          "link": "https://n.news.naver.com/article/020/0003768266?ntype=RANKING",
+          "title": "시라소니 잇는 ‘주먹’ 조창조 사망, 빈소에 경찰 배치",
+          "link": "https://n.news.naver.com/article/020/0003768364?ntype=RANKING",
           "press": "동아일보"
+        },
+        {
+          "title": "울산서 사육곰 3마리 탈출→주인 부부 사망…예견된 비극이었다 [오늘의 그날]",
+          "link": "https://n.news.naver.com/article/011/0004690821?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "‘반도체 기술 유출’ 알렸다 中 구금된 한국인… 배우자는 구명 운동중 사망",
+          "link": "https://n.news.naver.com/article/023/0004014251?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "\"이 아이는 짐승\" 중국인 사망 사건에 트럼프 격노...불붙은 소년 처벌 논쟁 [앵커리포트]",
+          "link": "https://n.news.naver.com/article/052/0002444110?ntype=RANKING",
+          "press": "YTN"
         }
       ],
       "related_titles": [
-        "'맨손 싸움꾼' 조창조 사망…전국 조폭 집결 우려에 경찰 투입",
-        "'맨손 싸움 1인자' 조직폭력계 원로 조창조 사망... 경찰, 빈소에 형사팀 투입",
         "9살 아이까지‥'채무' 시달리던 일가족 3명 사망",
-        "'한국인 9명 사망' 네팔 대홍수...100일 지나도 복구는 '제자리'",
-        "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로"
+        "시라소니 잇는 ‘주먹’ 조창조 사망, 빈소에 경찰 배치",
+        "울산서 사육곰 3마리 탈출→주인 부부 사망…예견된 비극이었다 [오늘의 그날]",
+        "‘반도체 기술 유출’ 알렸다 中 구금된 한국인… 배우자는 구명 운동중 사망",
+        "\"이 아이는 짐승\" 중국인 사망 사건에 트럼프 격노...불붙은 소년 처벌 논쟁 [앵커리포트]"
       ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 3,
-      "keyword": "조희대",
-      "count": 13,
-      "representative_title": "조희대 탄핵안 생중계에…한동훈, 생방송 반박",
-      "representative_link": "https://n.news.naver.com/article/449/0000370063?ntype=RANKING",
-      "press": "채널A",
-      "related_articles": [
-        {
-          "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법 독립 위협\"…한국 정부에 우려 전달",
-          "link": "https://n.news.naver.com/article/055/0001409046?ntype=RANKING",
-          "press": "SBS"
-        },
-        {
-          "title": "與, 생중계로 조희대 탄핵안 공개… 野 “초유의 인민재판”",
-          "link": "https://n.news.naver.com/article/082/0001410927?ntype=RANKING",
-          "press": "부산일보"
-        },
-        {
-          "title": "\"탄핵은 상소심 대체 수단 아냐\"…유엔 특별보고관, 조희대 탄핵 경고",
-          "link": "https://n.news.naver.com/article/586/0000143909?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "조희대 \"해고는 가족 전체에 타격\"…회사 징계위, 변호사 동석 허용해야 할까",
-          "link": "https://n.news.naver.com/article/586/0000143905?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌",
-          "link": "https://n.news.naver.com/article/607/0000003637?ntype=RANKING",
-          "press": "뉴스타파"
-        }
-      ],
-      "related_titles": [
-        "유엔 특별보고관 \"조희대 탄핵 추진, 사법 독립 위협\"…한국 정부에 우려 전달",
-        "與, 생중계로 조희대 탄핵안 공개… 野 “초유의 인민재판”",
-        "\"탄핵은 상소심 대체 수단 아냐\"…유엔 특별보고관, 조희대 탄핵 경고",
-        "조희대 \"해고는 가족 전체에 타격\"…회사 징계위, 변호사 동석 허용해야 할까",
-        "대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
-      "keyword": "경찰",
-      "count": 11,
-      "representative_title": "제주서 9살 아들 포함 일가족 3명 숨진 채 발견…경찰 수사",
-      "representative_link": "https://n.news.naver.com/article/087/0001236329?ntype=RANKING",
-      "press": "강원일보",
-      "related_articles": [
-        {
-          "title": "제주서 9살 아들 포함 일가족 3명 숨진 채 발견…경찰 수사",
-          "link": "https://n.news.naver.com/article/087/0001236329?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "[단독] BBQ ‘티켓 명단’, 국세청·경찰 수십명…경찰청, 정식 수사 전환",
-          "link": "https://n.news.naver.com/article/056/0012309296?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "“수학 빼고 다 1등급”…경찰 찾아낸 ‘내신냥이’ 글쓴이 정체",
-          "link": "https://n.news.naver.com/article/025/0003571135?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "청사 매점서 ‘카드깡’으로 공금 1억원 빼돌린 서울시 공무원…경찰 수사",
-          "link": "https://n.news.naver.com/article/666/0000135743?ntype=RANKING",
-          "press": "경기일보"
-        },
-        {
-          "title": "12세 초등생이 부모 차 몰고 인천서 수원까지 45㎞ ‘아찔한 무면허 운전’···경찰 검거",
-          "link": "https://n.news.naver.com/article/032/0003487838?ntype=RANKING",
-          "press": "경향신문"
-        }
-      ],
-      "related_titles": [
-        "제주서 9살 아들 포함 일가족 3명 숨진 채 발견…경찰 수사",
-        "[단독] BBQ ‘티켓 명단’, 국세청·경찰 수십명…경찰청, 정식 수사 전환",
-        "“수학 빼고 다 1등급”…경찰 찾아낸 ‘내신냥이’ 글쓴이 정체",
-        "청사 매점서 ‘카드깡’으로 공금 1억원 빼돌린 서울시 공무원…경찰 수사",
-        "12세 초등생이 부모 차 몰고 인천서 수원까지 45㎞ ‘아찔한 무면허 운전’···경찰 검거"
-      ],
-      "category": "사건/사고"
+      "category": "산업/테크"
     },
     {
       "rank": 5,
-      "keyword": "탄핵",
+      "keyword": "최대",
       "count": 11,
-      "representative_title": "'탄핵 반대'엔 뜻 모았지만… 판사들 내부선 자성론도",
-      "representative_link": "https://n.news.naver.com/article/417/0001167162?ntype=RANKING",
-      "press": "시대신문",
+      "representative_title": "9년 만에 최대 M&A 기록 깬 삼성…이번엔 美 AI 냉각기업",
+      "representative_link": "https://n.news.naver.com/article/648/0000053376?ntype=RANKING",
+      "press": "비즈워치",
       "related_articles": [
         {
-          "title": "\"유신 전야 연상\" 탄핵 반발 확산...집단행동 '신중론'도",
-          "link": "https://n.news.naver.com/article/052/0002444008?ntype=RANKING",
-          "press": "YTN"
+          "title": "\"평생 없던 일\" 겨울 폭우가 '물 먹은 눈'으로…최대 30cm 비상",
+          "link": "https://n.news.naver.com/article/437/0000524566?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "金, 曺 탄핵 추진에 \"의원들의 공감대·확신에 기초한 결정\"",
-          "link": "https://n.news.naver.com/article/656/0000194946?ntype=RANKING",
-          "press": "대전일보"
+          "title": "9년 만에 최대 M&A 기록 깬 삼성…이번엔 美 AI 냉각기업",
+          "link": "https://n.news.naver.com/article/648/0000053376?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
-          "title": "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\"",
-          "link": "https://n.news.naver.com/article/123/0002395702?ntype=RANKING",
-          "press": "조세일보"
+          "title": "의약품 허가 비용 최대 6배 인상 추진…제약사 개발 부담 가중",
+          "link": "https://n.news.naver.com/article/648/0000053372?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
-          "title": "대구지방법원 부장판사 회의···\"재판 이유로 한 탄핵 반대\"",
-          "link": "https://n.news.naver.com/article/657/0000058301?ntype=RANKING",
-          "press": "대구MBC"
+          "title": "[단독]아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
+          "link": "https://n.news.naver.com/article/020/0003768353?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "'탄핵 반대'엔 뜻 모았지만… 판사들 내부선 자성론도",
-          "link": "https://n.news.naver.com/article/417/0001167162?ntype=RANKING",
-          "press": "시대신문"
+          "title": "3400만 직장인들 좋겠네…“먹고 살기 빠듯하다”더니 1인당 최대 82만 원 주겠다는 日",
+          "link": "https://n.news.naver.com/article/011/0004690793?ntype=RANKING",
+          "press": "서울경제"
         }
       ],
       "related_titles": [
-        "\"유신 전야 연상\" 탄핵 반발 확산...집단행동 '신중론'도",
-        "金, 曺 탄핵 추진에 \"의원들의 공감대·확신에 기초한 결정\"",
-        "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\"",
-        "대구지방법원 부장판사 회의···\"재판 이유로 한 탄핵 반대\"",
-        "'탄핵 반대'엔 뜻 모았지만… 판사들 내부선 자성론도"
+        "\"평생 없던 일\" 겨울 폭우가 '물 먹은 눈'으로…최대 30cm 비상",
+        "9년 만에 최대 M&A 기록 깬 삼성…이번엔 美 AI 냉각기업",
+        "의약품 허가 비용 최대 6배 인상 추진…제약사 개발 부담 가중",
+        "[단독]아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
+        "3400만 직장인들 좋겠네…“먹고 살기 빠듯하다”더니 1인당 최대 82만 원 주겠다는 日"
       ],
-      "category": "국제"
+      "category": "산업/테크"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
+      "keyword": "삼성전자",
+      "count": 18,
+      "representative_title": "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수",
+      "representative_link": "https://n.news.naver.com/article/081/0003707249?ntype=RANKING",
+      "press": "서울신문",
+      "related_articles": [
+        {
+          "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "link": "https://n.news.naver.com/article/009/0005775214?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+          "link": "https://n.news.naver.com/article/437/0000524621?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "[속보]삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "link": "https://n.news.naver.com/article/277/0005853784?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "[속보] 삼성전자, 美 공조기업 모덱서스 19조 원에 인수",
+          "link": "https://n.news.naver.com/article/421/0009334149?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수",
+          "link": "https://n.news.naver.com/article/081/0003707249?ntype=RANKING",
+          "press": "서울신문"
+        }
+      ],
+      "related_titles": [
+        "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+        "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
+        "[속보]삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수",
+        "[속보] 삼성전자, 美 공조기업 모덱서스 19조 원에 인수",
+        "삼성전자, 19조원 ‘빅딜’…美 데이터센터 냉각업체 인수"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "비트코인",
+      "count": 5,
+      "representative_title": "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
+      "representative_link": "https://n.news.naver.com/article/024/0000110175?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "클라우드플레어 CEO “비트코인 암호, 양자컴퓨터 없이도 뚫릴 수 있어”",
+          "link": "https://n.news.naver.com/article/138/0002251394?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "비트코인 급락에 앤트로픽, AI 암호해독 금지…4만7000달러선 회복",
+          "link": "https://n.news.naver.com/article/448/0000656169?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "비트코인 덮친 양자컴퓨터 공포…암호체계 붕괴 가능성은",
+          "link": "https://n.news.naver.com/article/629/0000559700?ntype=RANKING",
+          "press": "더팩트"
+        },
+        {
+          "title": "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
+          "link": "https://n.news.naver.com/article/024/0000110175?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+          "link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+          "press": "더스쿠프"
+        }
+      ],
+      "related_titles": [
+        "클라우드플레어 CEO “비트코인 암호, 양자컴퓨터 없이도 뚫릴 수 있어”",
+        "비트코인 급락에 앤트로픽, AI 암호해독 금지…4만7000달러선 회복",
+        "비트코인 덮친 양자컴퓨터 공포…암호체계 붕괴 가능성은",
+        "비트코인 폭락에도…두 배 넘게 뛴 양자내성코인",
+        "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
       "keyword": "주식",
       "count": 4,
-      "representative_title": "정부 \"주식 투자 손실, 세금으로 보전…사실 아냐\"",
-      "representative_link": "https://n.news.naver.com/article/374/0000548300?ntype=RANKING",
-      "press": "SBS Biz",
+      "representative_title": "연말에 해외 주식 손익 점검하면 인당 55만 원 아낀다",
+      "representative_link": "https://n.news.naver.com/article/037/0000039282?ntype=RANKING",
+      "press": "주간동아",
       "related_articles": [
         {
           "title": "\"하이닉스 7만원 시절 주식 시작\" 국장 투자해 80% 손실 본 개미에 전문가 한 말",
           "link": "https://n.news.naver.com/article/277/0005853707?ntype=RANKING",
           "press": "아시아경제"
+        },
+        {
+          "title": "\"이번엔 다르다\"…재평가 호재 타고 12% '쑥' 모처럼 웃은 종목 [주식R]",
+          "link": "https://n.news.naver.com/article/215/0001275508?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
           "title": "\"3천만원 잃고 10년 뒤 보려고 했는데\"...주식 폭락에 뜻밖 '조언'",
@@ -241,144 +314,65 @@
           "press": "이데일리"
         },
         {
-          "title": "\"알바 좀 뛰고 오겠다\"…'전재산' 주식 투자 실패 고백한 장현승",
-          "link": "https://n.news.naver.com/article/014/0005616258?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "연말에 해외 주식 손익 점검하면 인당 55만 원 아낀다",
+          "link": "https://n.news.naver.com/article/037/0000039282?ntype=RANKING",
+          "press": "주간동아"
         },
         {
-          "title": "정부 \"주식 투자 손실, 세금으로 보전…사실 아냐\"",
-          "link": "https://n.news.naver.com/article/374/0000548300?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "\"하이닉스 7만원 시절 주식 시작\" 국장 투자해 80% 손실 본 개미에 전문가 한 말",
-          "link": "https://n.news.naver.com/article/277/0005853707?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "\"3천만원 잃고 10년 뒤 보려고 했는데\"...주식 폭락에 뜻밖 '조언'",
+          "link": "https://n.news.naver.com/article/018/0006422095?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
         "\"하이닉스 7만원 시절 주식 시작\" 국장 투자해 80% 손실 본 개미에 전문가 한 말",
+        "\"이번엔 다르다\"…재평가 호재 타고 12% '쑥' 모처럼 웃은 종목 [주식R]",
         "\"3천만원 잃고 10년 뒤 보려고 했는데\"...주식 폭락에 뜻밖 '조언'",
-        "\"알바 좀 뛰고 오겠다\"…'전재산' 주식 투자 실패 고백한 장현승",
-        "정부 \"주식 투자 손실, 세금으로 보전…사실 아냐\"",
-        "\"하이닉스 7만원 시절 주식 시작\" 국장 투자해 80% 손실 본 개미에 전문가 한 말"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "\"코스피 내년에 1만2500 간다\"더니…돌변한 JP모건",
-      "representative_link": "https://n.news.naver.com/article/215/0001275488?ntype=RANKING",
-      "press": "한국경제TV",
-      "related_articles": [
-        {
-          "title": "'만오천피'도 가능하다더니…내년 코스피 전망치 대폭 하향한 JP모건",
-          "link": "https://n.news.naver.com/article/277/0005853703?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "모건스탠리 낮추더니 JP모건도…코스피 1만2500→7200 하향",
-          "link": "https://n.news.naver.com/article/031/0001082319?ntype=RANKING",
-          "press": "아이뉴스24"
-        },
-        {
-          "title": "코스피 9000서 5000으로 빠질때…눈치 빠른 개미들 '33조', 어디로 향했나 봤더니",
-          "link": "https://n.news.naver.com/article/030/0003494128?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "\"코스피 내년에 1만2500 간다\"더니…돌변한 JP모건",
-          "link": "https://n.news.naver.com/article/215/0001275488?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "'만오천피'도 가능하다더니…내년 코스피 전망치 대폭 하향한 JP모건",
-          "link": "https://n.news.naver.com/article/277/0005853703?ntype=RANKING",
-          "press": "아시아경제"
-        }
-      ],
-      "related_titles": [
-        "'만오천피'도 가능하다더니…내년 코스피 전망치 대폭 하향한 JP모건",
-        "모건스탠리 낮추더니 JP모건도…코스피 1만2500→7200 하향",
-        "코스피 9000서 5000으로 빠질때…눈치 빠른 개미들 '33조', 어디로 향했나 봤더니",
-        "\"코스피 내년에 1만2500 간다\"더니…돌변한 JP모건",
-        "'만오천피'도 가능하다더니…내년 코스피 전망치 대폭 하향한 JP모건"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 3,
-      "representative_title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-      "representative_link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-      "press": "신동아",
-      "related_articles": [
-        {
-          "title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-          "link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-          "press": "신동아"
-        },
-        {
-          "title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-          "link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-          "press": "신동아"
-        },
-        {
-          "title": "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-          "link": "https://n.news.naver.com/article/262/0000019911?ntype=RANKING",
-          "press": "신동아"
-        }
-      ],
-      "related_titles": [
-        "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-        "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단",
-        "“증시 하락이 오히려 다행?”…투자 거장이 내놓은 의외 진단"
+        "연말에 해외 주식 손익 점검하면 인당 55만 원 아낀다",
+        "\"3천만원 잃고 10년 뒤 보려고 했는데\"...주식 폭락에 뜻밖 '조언'"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "삼성전자",
+      "keyword": "내년",
       "count": 3,
-      "representative_title": "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니",
-      "representative_link": "https://n.news.naver.com/article/629/0000559697?ntype=RANKING",
-      "press": "더팩트",
+      "representative_title": "1만2500까지 간다더니…JP모건 \"내년 코스피 눈높이 7200\"",
+      "representative_link": "https://n.news.naver.com/article/374/0000548323?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB",
-          "link": "https://n.news.naver.com/article/014/0005615944?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "내년 코스피 1만2500 간다더니… JP모건, 전망치 확 낮춘 이유",
+          "link": "https://n.news.naver.com/article/469/0000970283?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니",
-          "link": "https://n.news.naver.com/article/629/0000559697?ntype=RANKING",
-          "press": "더팩트"
+          "title": "1만2500까지 간다더니…JP모건 \"내년 코스피 눈높이 7200\"",
+          "link": "https://n.news.naver.com/article/374/0000548323?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "[삼성전자 소각의 셈법]&#12966; 1월 이사회만 보는 삼성생명…보통주 소각되면 또 '조 단위' 블록딜",
-          "link": "https://n.news.naver.com/article/293/0000094418?ntype=RANKING",
-          "press": "블로터"
+          "title": "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
+          "link": "https://n.news.naver.com/article/021/0002838662?ntype=RANKING",
+          "press": "문화일보"
         },
         {
-          "title": "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB",
-          "link": "https://n.news.naver.com/article/014/0005615944?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
+          "link": "https://n.news.naver.com/article/021/0002838662?ntype=RANKING",
+          "press": "문화일보"
         },
         {
-          "title": "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니",
-          "link": "https://n.news.naver.com/article/629/0000559697?ntype=RANKING",
-          "press": "더팩트"
+          "title": "내년 코스피 1만2500 간다더니… JP모건, 전망치 확 낮춘 이유",
+          "link": "https://n.news.naver.com/article/469/0000970283?ntype=RANKING",
+          "press": "한국일보"
         }
       ],
       "related_titles": [
-        "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB",
-        "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니",
-        "[삼성전자 소각의 셈법]&#12966; 1월 이사회만 보는 삼성생명…보통주 소각되면 또 '조 단위' 블록딜",
-        "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB",
-        "외국어 메뉴판 읽고 동시 통역까지 해결…삼성전자 'AI 안경' 써보니"
+        "내년 코스피 1만2500 간다더니… JP모건, 전망치 확 낮춘 이유",
+        "1만2500까지 간다더니…JP모건 \"내년 코스피 눈높이 7200\"",
+        "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
+        "“집값 100% 폭락, 15억짜리 7억 될 것”…“내년 경기 침체에 금리 인상까지”",
+        "내년 코스피 1만2500 간다더니… JP모건, 전망치 확 낮춘 이유"
       ],
       "category": "주식/코인"
     }
@@ -388,7 +382,7 @@
       "rank": 1,
       "keyword": "지성",
       "series_title": "지성의 몰락",
-      "count": 27,
+      "count": 26,
       "representative_title": "“진보적 지성의 몰락”…윤호중, 유시민에 직격탄",
       "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMDQ3MDdkTTcwNWMwcDV3MlJtSXdaQ1k1bkpIdEJGV1lBMFNrRU1OT0lzTDZOTW5zd1JoMHdQMXBVZEltOFg4S2RmSnItWm0tRnNZdUcwZnU3cktwM2xsWXk0cTZMWWJUVE9iZUd3RdIBc0FVX3lxTFBVd2tnRlRQbzJmVlZuNnNYSlItVlVSTVItMXkwMGFtSHhsWUVITzlOTHlaNEcxRFZTclZ5eVlQck1QcGlHcjloRWFST3M5aDB3RkU3ZGZlYllra0tjTEVlU3c0WlJRZ1BzLUwzUFpoNDF5dlU?oc=5",
       "press": "",
@@ -462,38 +456,6 @@
     },
     {
       "rank": 3,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
-      "count": 3,
-      "representative_title": "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaW9NaVdXcUdUMmtEcWszRmw2UXpmMWZoSGJvcUpQWWFMX2lwSmlKVzBTbzNOOElOQlRrSXVlR0ZnMmJ2MjA5TElwa3Y3cnRURVJhbGgxZlVXQVFNT1hfSm1BZHlBMnIwMGVZVmxSSzk?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaW9NaVdXcUdUMmtEcWszRmw2UXpmMWZoSGJvcUpQWWFMX2lwSmlKVzBTbzNOOElOQlRrSXVlR0ZnMmJ2MjA5TElwa3Y3cnRURVJhbGgxZlVXQVFNT1hfSm1BZHlBMnIwMGVZVmxSSzk?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
-          "press": ""
-        },
-        {
-          "title": "'대한민국 상대로 춤까지 추던 감독이 어쩌다가!'…치치의 처참한 몰락, 11위 팀 맡아 강등 엔딩→결국 지휘봉 내려놓는다",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIcEh6cno3cUJ1bXRTaU15blVaa0l4ZHBrb2NTZUdpM0tNbFJwUlFhdkExc0h2eHNMREpkYW5OTWI5ZTNZTnN6VURJMi01MlhQRWcxRFg5dGhFRmxpNy1nM1hScjFfbUJwb3VfRTRIdENfUQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
-        "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
-        "'대한민국 상대로 춤까지 추던 감독이 어쩌다가!'…치치의 처참한 몰락, 11위 팀 맡아 강등 엔딩→결국 지휘봉 내려놓는다"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
       "keyword": "정권",
       "series_title": "정권의 몰락",
       "count": 2,
@@ -519,22 +481,48 @@
       "category": "몰락"
     },
     {
-      "rank": 5,
-      "keyword": "패권",
-      "series_title": "패권의 몰락",
-      "count": 1,
-      "representative_title": "트럼프 만날 이유 없다?… 美 패권 몰락에 베팅한 김정은",
-      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkY2toNlZZNlp6OHNaSENsbzdZbTZSWHlsTXZ2MWg3WGRiQW1mM3c4cklFUDVfRlNUSHZGUklsczFvajZFT2daeVgyYlNkdXh0cXZiZ2ppR0p0dmRQckdBSEdOQVF5LWRIQ2RpdA?oc=5",
+      "rank": 4,
+      "keyword": "처참한",
+      "series_title": "처참한의 몰락",
+      "count": 2,
+      "representative_title": "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaW9NaVdXcUdUMmtEcWszRmw2UXpmMWZoSGJvcUpQWWFMX2lwSmlKVzBTbzNOOElOQlRrSXVlR0ZnMmJ2MjA5TElwa3Y3cnRURVJhbGgxZlVXQVFNT1hfSm1BZHlBMnIwMGVZVmxSSzk?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "트럼프 만날 이유 없다?… 美 패권 몰락에 베팅한 김정은",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkY2toNlZZNlp6OHNaSENsbzdZbTZSWHlsTXZ2MWg3WGRiQW1mM3c4cklFUDVfRlNUSHZGUklsczFvajZFT2daeVgyYlNkdXh0cXZiZ2ppR0p0dmRQckdBSEdOQVF5LWRIQ2RpdA?oc=5",
+          "title": "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaW9NaVdXcUdUMmtEcWszRmw2UXpmMWZoSGJvcUpQWWFMX2lwSmlKVzBTbzNOOElOQlRrSXVlR0ZnMmJ2MjA5TElwa3Y3cnRURVJhbGgxZlVXQVFNT1hfSm1BZHlBMnIwMGVZVmxSSzk?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cW1tWTQyTnhJb05aY2VlSHl5WlZtZnMzb2dFUF9QcHAtdE9WZ0E3d3dNM3lkYTJTZjRyaUszQkxBT3lmZVFINlZkdlR6OUhKTmtvRTB3bGVtUkF1RFZURkl3Szl1akVUbzFV0gFvQVVfeXFMTUNvbFFiSTk2d2dMYV9KWFR4MnJFaVFscmtWaGM0bnB2MnpXZUtZaDhWbWJjNUpuMG5BNXNWSjZyQU9sS1FDMDhWQnFuRFJRZ2p1SldrcHdLTW9GY29CZTVxN2JQbmp2TmUtTmlrRHZV?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "트럼프 만날 이유 없다?… 美 패권 몰락에 베팅한 김정은"
+        "'최대 징역 65년' 올스타 3회→승부조작 유죄…'171억' 벌었던 MLB 특급 마무리 처참한 몰락",
+        "서정욱 “조국에게 대패한 김민석의 처참한 몰락”… 진보층 차기 적합도 조국 25.5% vs 김민석 13.9%"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "해남절임배추",
+      "series_title": "해남절임배추의 몰락",
+      "count": 1,
+      "representative_title": "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tT0VfdUJZY3ZpN01jeDA1S2xlblJkRWRtV1pEcjRGN0lxcG5YUEJsWDNOV3UzQWpzUVhUYkdQekgxR3VwN0hfYkppWGJpaUd2THZKMElnX2JKY2E0cmhtdkIxallIN1l0R3c?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tT0VfdUJZY3ZpN01jeDA1S2xlblJkRWRtV1pEcjRGN0lxcG5YUEJsWDNOV3UzQWpzUVhUYkdQekgxR3VwN0hfYkppWGJpaUd2THZKMElnX2JKY2E0cmhtdkIxallIN1l0R3c?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응"
       ],
       "category": "몰락"
     }
@@ -559,13 +547,13 @@
           "press": ""
         },
         {
-          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kWVc4bDJVSFR6V2diRXA3ZVlKSFFlaE1LZXQ1RmRjaEtiOGVUMGxDbEpDNU9nOGFBbjNBSXAwc3YwUVNqNGNFLVRuZlBNNm1hUVVBakRra0c?oc=5",
+          "title": "95주 만에 꺾인 서울 집값... 부동산 민심, 달라질 조짐 보인다",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uWU1tX3VyaTd6TkpQR3NFd1RtMENLTTVXcGtLN2lmMWRCa2VDNXlOcGswcTRlSGRES19ITlMwZWpycGVpc2tMTXE1NVh6UVNqUlAtZllBbGhadXI4UU1rMnJyMlpOUWl4alE0b1kzcHNKcmd1ZnJZ0gF0QVVfeXFMT0pKMk00b3F6WEVIbWpEcl9ueUhkV2w2MF90LUtKMUtvX0JlNGxDSGRIUjIzS0pmYzJlRHd4eUlkVWVETDhOcF9jSXB2RXlHbm1UbTE2UEphbnBrRXZhUWZmUWRFR1VLeG9XRHEyS0djNC1VMXc?oc=5",
           "press": ""
         },
         {
-          "title": "95주 만에 꺾인 서울 집값... 부동산 민심, 달라질 조짐 보인다",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uWU1tX3VyaTd6TkpQR3NFd1RtMENLTTVXcGtLN2lmMWRCa2VDNXlOcGswcTRlSGRES19ITlMwZWpycGVpc2tMTXE1NVh6UVNqUlAtZllBbGhadXI4UU1rMnJyMlpOUWl4alE0b1kzcHNKcmd1ZnJZ0gF0QVVfeXFMT0pKMk00b3F6WEVIbWpEcl9ueUhkV2w2MF90LUtKMUtvX0JlNGxDSGRIUjIzS0pmYzJlRHd4eUlkVWVETDhOcF9jSXB2RXlHbm1UbTE2UEphbnBrRXZhUWZmUWRFR1VLeG9XRHEyS0djNC1VMXc?oc=5",
+          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kWVc4bDJVSFR6V2diRXA3ZVlKSFFlaE1LZXQ1RmRjaEtiOGVUMGxDbEpDNU9nOGFBbjNBSXAwc3YwUVNqNGNFLVRuZlBNNm1hUVVBakRra0c?oc=5",
           "press": ""
         },
         {
@@ -577,8 +565,8 @@
       "related_titles": [
         "[초점] 집값은 꺾였는데 전셋값은 뛴다…서울 부동산 ‘엇박자’ 심화",
         "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
-        "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
         "95주 만에 꺾인 서울 집값... 부동산 민심, 달라질 조짐 보인다",
+        "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
         "서울 아파트값 95주 만에 하락…이재명 정부 부동산 정책 효과 나타나나"
       ],
       "category": "부동산"
