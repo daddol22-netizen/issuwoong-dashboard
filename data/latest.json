@@ -1,65 +1,151 @@
 {
   "date": "2026-12-10",
-  "hour": "13",
-  "slot": "2026-12-10_13",
-  "crawled_at": "2026-12-10 13:00:01",
-  "total_articles": 408,
+  "hour": "16",
+  "slot": "2026-12-10_16",
+  "crawled_at": "2026-12-10 16:00:01",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 71,
+      "count": 78,
       "representative_title": "한준호, '김병기 비리 보도 무마' 청탁",
       "representative_link": "https://n.news.naver.com/article/607/0000003639?ntype=RANKING",
       "press": "뉴스타파",
       "related_articles": [
         {
-          "title": "주호영 \"순경 바로 위 계급은?\" 묻자 한준호 \"경위, 경감, 경정…\"",
-          "link": "https://n.news.naver.com/article/008/0005453501?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "윤건영 \"한준호, 콩으로 메주 쑨다 해도 안 믿는 형국\"",
-          "link": "https://n.news.naver.com/article/214/0001541202?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "한준호, 청문회장서 사과‥\"학력·경력 충실히 말씀 못 드려\"",
-          "link": "https://n.news.naver.com/article/214/0001541207?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "[속보] 한준호 \"육아휴직 수당 잘못 사용, 죄송\"",
-          "link": "https://n.news.naver.com/article/448/0000656486?ntype=RANKING",
+          "title": "한준호 손목에 포착된 '李대통령 시계'…왜 하필 청문회에?",
+          "link": "https://n.news.naver.com/article/448/0000656489?ntype=RANKING",
           "press": "TV조선"
         },
         {
           "title": "경찰 계급도 모르는 한준호…\"순경 다음은, 경위?\"",
           "link": "https://n.news.naver.com/article/448/0000656483?ntype=RANKING",
           "press": "TV조선"
+        },
+        {
+          "title": "\"긴장 푸셨죠?\"...한준호, 사과도 안 통하자 '진땀'",
+          "link": "https://n.news.naver.com/article/018/0006423406?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "李가 그만두라 하냐 물으니…한준호 \"이 자리서 할 말 아냐\"",
+          "link": "https://n.news.naver.com/article/018/0006423344?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "\"김병기 비리 덮어달라\"…한준호 '청탁 전화' 폭로한 선배의 말",
+          "link": "https://n.news.naver.com/article/018/0006423328?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "주호영 \"순경 바로 위 계급은?\" 묻자 한준호 \"경위, 경감, 경정…\"",
-        "윤건영 \"한준호, 콩으로 메주 쑨다 해도 안 믿는 형국\"",
-        "한준호, 청문회장서 사과‥\"학력·경력 충실히 말씀 못 드려\"",
-        "[속보] 한준호 \"육아휴직 수당 잘못 사용, 죄송\"",
-        "경찰 계급도 모르는 한준호…\"순경 다음은, 경위?\""
+        "한준호 손목에 포착된 '李대통령 시계'…왜 하필 청문회에?",
+        "경찰 계급도 모르는 한준호…\"순경 다음은, 경위?\"",
+        "\"긴장 푸셨죠?\"...한준호, 사과도 안 통하자 '진땀'",
+        "李가 그만두라 하냐 물으니…한준호 \"이 자리서 할 말 아냐\"",
+        "\"김병기 비리 덮어달라\"…한준호 '청탁 전화' 폭로한 선배의 말"
       ],
       "category": "사건/사고"
     },
     {
       "rank": 2,
-      "keyword": "대통령",
-      "count": 21,
-      "representative_title": "李 대통령, 방위사업청장에 김일동 차장 임명",
-      "representative_link": "https://n.news.naver.com/article/656/0000195098?ntype=RANKING",
-      "press": "대전일보",
+      "keyword": "국회",
+      "count": 38,
+      "representative_title": "[속보]국회 정문 앞 차량 화재…분신 추정",
+      "representative_link": "https://n.news.naver.com/article/021/0002839124?ntype=RANKING",
+      "press": "문화일보",
       "related_articles": [
         {
-          "title": "李대통령 \"강남 중심 집값 하락세 확산…전월세 우려, 긴장 끈 놓지 말아야\"",
-          "link": "https://n.news.naver.com/article/008/0005453458?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "[속보] 국회 앞 차량서 분신 시도…50대 운전자, 조희대 탄핵 반대 주장",
+          "link": "https://n.news.naver.com/article/025/0003571567?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "[속보] ‘탄핵 정국’ 국회 정문앞 차량 폭발, 불탔다…‘분신 추정’ 50대 운전자 심정지",
+          "link": "https://n.news.naver.com/article/029/0003063871?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "[속보] 李지지율 30-50-60 급락·40-70 폭등…‘탄핵왕’ 국회 신뢰도, 법원의 반토막 돼",
+          "link": "https://n.news.naver.com/article/029/0003063858?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "국회 정문 앞 폭발음과 함께 차량 화재…50대 운전자 의식 없는 상태로 병원",
+          "link": "https://n.news.naver.com/article/437/0000524912?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "조 대법원장 탄핵안 표결 현실화…국회 오늘 오후 4시 본회의 개의",
+          "link": "https://n.news.naver.com/article/056/0012310625?ntype=RANKING",
+          "press": "KBS"
+        }
+      ],
+      "related_titles": [
+        "[속보] 국회 앞 차량서 분신 시도…50대 운전자, 조희대 탄핵 반대 주장",
+        "[속보] ‘탄핵 정국’ 국회 정문앞 차량 폭발, 불탔다…‘분신 추정’ 50대 운전자 심정지",
+        "[속보] 李지지율 30-50-60 급락·40-70 폭등…‘탄핵왕’ 국회 신뢰도, 법원의 반토막 돼",
+        "국회 정문 앞 폭발음과 함께 차량 화재…50대 운전자 의식 없는 상태로 병원",
+        "조 대법원장 탄핵안 표결 현실화…국회 오늘 오후 4시 본회의 개의"
+      ],
+      "category": "산업/테크"
+    },
+    {
+      "rank": 3,
+      "keyword": "탄핵",
+      "count": 23,
+      "representative_title": "선고 날짜가 탄핵 사유? 법조계 \"재판을 탄핵하는 것\"",
+      "representative_link": "https://n.news.naver.com/article/417/0001167367?ntype=RANKING",
+      "press": "시대신문",
+      "related_articles": [
+        {
+          "title": "'조희대 탄핵' 고려했나…이상민 내란 혐의 상고심 12월14일 선고",
+          "link": "https://n.news.naver.com/article/586/0000144036?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "윤석열 탄핵 국회측 변호사 \"조희대 탄핵, 헌법 중대한 침해\"",
+          "link": "https://n.news.naver.com/article/047/0002539044?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "윤석열 탄핵 국회측 변호사 \"조희대 탄핵, 헌법 중대한 침해\"",
+          "link": "https://n.news.naver.com/article/047/0002539044?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "[속보] 민주당원 출신 尹 지지자, 국회서 분신 시도…\"조희대 탄핵 멈추라\" 쪽지도",
+          "link": "https://n.news.naver.com/article/002/0002469870?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "[속보]국민 55.8% “조희대 대법원장 탄핵 반대”…38.8% “찬성” [코리아정보리서치]",
+          "link": "https://n.news.naver.com/article/024/0000110208?ntype=RANKING",
+          "press": "매경이코노미"
+        }
+      ],
+      "related_titles": [
+        "'조희대 탄핵' 고려했나…이상민 내란 혐의 상고심 12월14일 선고",
+        "윤석열 탄핵 국회측 변호사 \"조희대 탄핵, 헌법 중대한 침해\"",
+        "윤석열 탄핵 국회측 변호사 \"조희대 탄핵, 헌법 중대한 침해\"",
+        "[속보] 민주당원 출신 尹 지지자, 국회서 분신 시도…\"조희대 탄핵 멈추라\" 쪽지도",
+        "[속보]국민 55.8% “조희대 대법원장 탄핵 반대”…38.8% “찬성” [코리아정보리서치]"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "대통령",
+      "count": 18,
+      "representative_title": "이 대통령 지지율, 2주째 43%…부정평가는 3%p 늘어",
+      "representative_link": "https://n.news.naver.com/article/057/0001982058?ntype=RANKING",
+      "press": "MBN",
+      "related_articles": [
+        {
+          "title": "40·50대 빼고 모두 부정평가 우세…李대통령 지지율 43% [NBS]",
+          "link": "https://n.news.naver.com/article/448/0000656488?ntype=RANKING",
+          "press": "TV조선"
         },
         {
           "title": "대북송금 수사 지휘한 前 수원지검장 \"대통령 재판 없애려 꼬투리 잡는다면 내게 책임 물으라\"",
@@ -67,325 +153,63 @@
           "press": "TV조선"
         },
         {
-          "title": "방위사업 20여 년 맡아온 김일동…이 대통령, 방사청장에 임명",
-          "link": "https://n.news.naver.com/article/437/0000524882?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
           "title": "이 대통령 “강남 등 집값 하락세 확산…시장 급격한 변동성 유의해야”",
-          "link": "https://n.news.naver.com/article/056/0012310466?ntype=RANKING",
+          "link": "https://n.news.naver.com/article/056/0012310627?ntype=RANKING",
           "press": "KBS"
         },
         {
           "title": "이 대통령 ‘일본식 버블 붕괴’ 언급하며 “집값 하락세 다행이지만…”",
           "link": "https://n.news.naver.com/article/028/0002836204?ntype=RANKING",
           "press": "한겨레"
+        },
+        {
+          "title": "이 대통령 지지율, 2주째 43%…부정평가는 3%p 늘어",
+          "link": "https://n.news.naver.com/article/057/0001982058?ntype=RANKING",
+          "press": "MBN"
         }
       ],
       "related_titles": [
-        "李대통령 \"강남 중심 집값 하락세 확산…전월세 우려, 긴장 끈 놓지 말아야\"",
+        "40·50대 빼고 모두 부정평가 우세…李대통령 지지율 43% [NBS]",
         "대북송금 수사 지휘한 前 수원지검장 \"대통령 재판 없애려 꼬투리 잡는다면 내게 책임 물으라\"",
-        "방위사업 20여 년 맡아온 김일동…이 대통령, 방사청장에 임명",
         "이 대통령 “강남 등 집값 하락세 확산…시장 급격한 변동성 유의해야”",
-        "이 대통령 ‘일본식 버블 붕괴’ 언급하며 “집값 하락세 다행이지만…”"
+        "이 대통령 ‘일본식 버블 붕괴’ 언급하며 “집값 하락세 다행이지만…”",
+        "이 대통령 지지율, 2주째 43%…부정평가는 3%p 늘어"
       ],
       "category": "정치"
     },
     {
-      "rank": 3,
-      "keyword": "여성",
-      "count": 19,
-      "representative_title": "경찰, 10대 여성 다리 아래로 던진 20대 남성 체포",
-      "representative_link": "https://n.news.naver.com/article/023/0004014547?ntype=RANKING",
-      "press": "조선일보",
-      "related_articles": [
-        {
-          "title": "[단독] 10대 여성 다리 아래로 던진 20대 남성 검거",
-          "link": "https://n.news.naver.com/article/214/0001541177?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "10대 여성 안아 들고 다리 아래로 던진 20대, 살인미수로 긴급 체포",
-          "link": "https://n.news.naver.com/article/437/0000524883?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "[속보] 10대 여성 다리 밑으로 던진 20대 '살인미수' 체포…피해 여성은 '중환자실'",
-          "link": "https://n.news.naver.com/article/002/0002469813?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "10대 여성 다리 밑으로 떨어뜨린 20대 '살인미수' 체포",
-          "link": "https://n.news.naver.com/article/001/0016490570?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "\"여자는 20분 만에 남자 셋 보내\"&#8943;20대 日 여성 성희롱한 택시 기사, 황당 주장까지",
-          "link": "https://n.news.naver.com/article/031/0001082760?ntype=RANKING",
-          "press": "아이뉴스24"
-        }
-      ],
-      "related_titles": [
-        "[단독] 10대 여성 다리 아래로 던진 20대 남성 검거",
-        "10대 여성 안아 들고 다리 아래로 던진 20대, 살인미수로 긴급 체포",
-        "[속보] 10대 여성 다리 밑으로 던진 20대 '살인미수' 체포…피해 여성은 '중환자실'",
-        "10대 여성 다리 밑으로 떨어뜨린 20대 '살인미수' 체포",
-        "\"여자는 20분 만에 남자 셋 보내\"&#8943;20대 日 여성 성희롱한 택시 기사, 황당 주장까지"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 4,
-      "keyword": "다리",
-      "count": 18,
-      "representative_title": "[단독]술취해 10대女 다리 밑으로 떨어뜨려 ‘중태’…20대男 체포",
-      "representative_link": "https://n.news.naver.com/article/020/0003768733?ntype=RANKING",
-      "press": "동아일보",
-      "related_articles": [
-        {
-          "title": "[단독]술취해 10대女 다리 밑으로 떨어뜨려 ‘중태’…20대男 체포",
-          "link": "https://n.news.naver.com/article/020/0003768733?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "술 취한 20대 男, 10대 女 들어 다리 아래로 던져…피해자 중태",
-          "link": "https://n.news.naver.com/article/469/0000970556?ntype=RANKING",
-          "press": "한국일보"
-        }
-      ],
-      "related_titles": [
-        "[단독]술취해 10대女 다리 밑으로 떨어뜨려 ‘중태’…20대男 체포",
-        "술 취한 20대 男, 10대 女 들어 다리 아래로 던져…피해자 중태"
-      ],
-      "category": "사회/일반"
-    },
-    {
       "rank": 5,
-      "keyword": "조희대",
-      "count": 15,
-      "representative_title": "윤상현 \"조희대 탄핵에 의원직 총사퇴로 맞서자\"",
-      "representative_link": "https://n.news.naver.com/article/586/0000144009?ntype=RANKING",
-      "press": "시사저널",
+      "keyword": "차량",
+      "count": 18,
+      "representative_title": "'붕 날아서 꽝'..주택에 거꾸로 쳐박힌 차량",
+      "representative_link": "https://n.news.naver.com/article/659/0000049442?ntype=RANKING",
+      "press": "전주MBC",
       "related_articles": [
         {
-          "title": "곽상언 \"조희대 탄핵 옳은가 의문‥찬성 의원들 책임져야\"",
-          "link": "https://n.news.naver.com/article/214/0001541179?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "법원노조 \"조희대, 정치적 입지 높일 생각 말고 사퇴해야\"",
-          "link": "https://n.news.naver.com/article/002/0002469750?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "국민 55.8% \"조희대 대법원장 탄핵 반대\"…38.8%는 \"찬성\" [코리아정보리서치]",
-          "link": "https://n.news.naver.com/article/014/0005617165?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "윤상현 \"조희대 탄핵에 의원직 총사퇴로 맞서자\"",
-          "link": "https://n.news.naver.com/article/586/0000144009?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "[속보]국민 55.8% “조희대 대법원장 탄핵 반대”…38.8% “찬성”-코리아정보리서치",
-          "link": "https://n.news.naver.com/article/021/0002838975?ntype=RANKING",
-          "press": "문화일보"
+          "title": "'붕 날아서 꽝'..주택에 거꾸로 쳐박힌 차량",
+          "link": "https://n.news.naver.com/article/659/0000049442?ntype=RANKING",
+          "press": "전주MBC"
         }
       ],
       "related_titles": [
-        "곽상언 \"조희대 탄핵 옳은가 의문‥찬성 의원들 책임져야\"",
-        "법원노조 \"조희대, 정치적 입지 높일 생각 말고 사퇴해야\"",
-        "국민 55.8% \"조희대 대법원장 탄핵 반대\"…38.8%는 \"찬성\" [코리아정보리서치]",
-        "윤상현 \"조희대 탄핵에 의원직 총사퇴로 맞서자\"",
-        "[속보]국민 55.8% “조희대 대법원장 탄핵 반대”…38.8% “찬성”-코리아정보리서치"
+        "'붕 날아서 꽝'..주택에 거꾸로 쳐박힌 차량"
       ],
-      "category": "노동/파업"
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "연봉",
-      "count": 6,
-      "representative_title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기",
-      "representative_link": "https://n.news.naver.com/article/092/0002449001?ntype=RANKING",
-      "press": "지디넷코리아",
-      "related_articles": [
-        {
-          "title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기",
-          "link": "https://n.news.naver.com/article/092/0002449001?ntype=RANKING",
-          "press": "지디넷코리아"
-        },
-        {
-          "title": "불륜 파문 끝에 복귀한 젠슨 황, 연봉 1달러로 삭감… 2490억원 주식 보상도 박탈",
-          "link": "https://n.news.naver.com/article/366/0001210637?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "‘불륜’ 젠슨황, 연봉 1300원으로 삭감…2500억 주식 보상도 몰수",
-          "link": "https://n.news.naver.com/article/449/0000370234?ntype=RANKING",
-          "press": "채널A"
-        },
-        {
-          "title": "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
-          "link": "https://n.news.naver.com/article/310/0000142528?ntype=RANKING",
-          "press": "여성신문"
-        },
-        {
-          "title": "불륜 파문 젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 박탈",
-          "link": "https://n.news.naver.com/article/053/0000063736?ntype=RANKING",
-          "press": "주간조선"
-        }
-      ],
-      "related_titles": [
-        "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기",
-        "불륜 파문 끝에 복귀한 젠슨 황, 연봉 1달러로 삭감… 2490억원 주식 보상도 박탈",
-        "‘불륜’ 젠슨황, 연봉 1300원으로 삭감…2500억 주식 보상도 몰수",
-        "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
-        "불륜 파문 젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 박탈"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "주식",
-      "count": 6,
-      "representative_title": "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
-      "representative_link": "https://n.news.naver.com/article/215/0001275686?ntype=RANKING",
-      "press": "한국경제TV",
-      "related_articles": [
-        {
-          "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
-          "link": "https://n.news.naver.com/article/009/0005775955?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
-          "link": "https://n.news.naver.com/article/215/0001275686?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
-          "link": "https://n.news.naver.com/article/009/0005775955?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
-          "link": "https://n.news.naver.com/article/215/0001275686?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
-          "link": "https://n.news.naver.com/article/009/0005775955?ntype=RANKING",
-          "press": "매일경제"
-        }
-      ],
-      "related_titles": [
-        "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
-        "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
-        "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
-        "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
-        "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "금리",
-      "count": 4,
-      "representative_title": "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
-      "representative_link": "https://n.news.naver.com/article/050/0000114349?ntype=RANKING",
+      "keyword": "내년",
+      "count": 5,
+      "representative_title": "[속보]쿠팡에 도전장...네이버 \"내년 서울 전역 새벽배송\"",
+      "representative_link": "https://n.news.naver.com/article/050/0000114363?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
-        {
-          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "link": "https://n.news.naver.com/article/052/0002444713?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
-          "link": "https://n.news.naver.com/article/050/0000114349?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
-          "link": "https://n.news.naver.com/article/123/0002395842?ntype=RANKING",
-          "press": "조세일보"
-        },
         {
           "title": "미 연준 0.25%p 금리 인상, 내년 추가 인상 예고에도 뉴욕증시 선방",
           "link": "https://n.news.naver.com/article/037/0000039294?ntype=RANKING",
           "press": "주간동아"
-        },
-        {
-          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "link": "https://n.news.naver.com/article/052/0002444713?ntype=RANKING",
-          "press": "YTN"
-        }
-      ],
-      "related_titles": [
-        "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-        "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
-        "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
-        "미 연준 0.25%p 금리 인상, 내년 추가 인상 예고에도 뉴욕증시 선방",
-        "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "억원",
-      "count": 4,
-      "representative_title": "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-      "representative_link": "https://n.news.naver.com/article/374/0000548615?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-          "link": "https://n.news.naver.com/article/374/0000548615?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-          "link": "https://n.news.naver.com/article/374/0000548615?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-          "link": "https://n.news.naver.com/article/374/0000548615?ntype=RANKING",
-          "press": "SBS Biz"
-        }
-      ],
-      "related_titles": [
-        "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-        "젠슨황은 1달러, 임원 2명은 200억원 보너스",
-        "젠슨황은 1달러, 임원 2명은 200억원 보너스"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "네이버",
-      "count": 4,
-      "representative_title": "‘1조원 물류 승부수’ 꺼낸 네이버…내년 서울 전역 새벽배송",
-      "representative_link": "https://n.news.naver.com/article/138/0002251625?ntype=RANKING",
-      "press": "디지털데일리",
-      "related_articles": [
-        {
-          "title": "네이버, 대형 물류센터 10여곳 구축하고 새벽배송…쿠팡과 배송 경쟁 본격화",
-          "link": "https://n.news.naver.com/article/032/0003488147?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
-          "link": "https://n.news.naver.com/article/127/0000040182?ntype=RANKING",
-          "press": "기자협회보"
-        },
-        {
-          "title": "‘1조원 물류 승부수’ 꺼낸 네이버…내년 서울 전역 새벽배송",
-          "link": "https://n.news.naver.com/article/138/0002251625?ntype=RANKING",
-          "press": "디지털데일리"
         },
         {
           "title": "[속보]쿠팡에 도전장...네이버 \"내년 서울 전역 새벽배송\"",
@@ -393,17 +217,199 @@
           "press": "한경비즈니스"
         },
         {
-          "title": "네이버, 대형 물류센터 10여곳 구축하고 새벽배송…쿠팡과 배송 경쟁 본격화",
-          "link": "https://n.news.naver.com/article/032/0003488147?ntype=RANKING",
+          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
+          "link": "https://n.news.naver.com/article/050/0000114349?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "[속보] 네이버, 내년 말까지 서울 전역에 새벽배송 시작한다",
+          "link": "https://n.news.naver.com/article/658/0000163600?ntype=RANKING",
+          "press": "국제신문"
+        }
+      ],
+      "related_titles": [
+        "미 연준 0.25%p 금리 인상, 내년 추가 인상 예고에도 뉴욕증시 선방",
+        "[속보]쿠팡에 도전장...네이버 \"내년 서울 전역 새벽배송\"",
+        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+        "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
+        "[속보] 네이버, 내년 말까지 서울 전역에 새벽배송 시작한다"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "주식",
+      "count": 4,
+      "representative_title": "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
+      "representative_link": "https://n.news.naver.com/article/215/0001275686?ntype=RANKING",
+      "press": "한국경제TV",
+      "related_articles": [
+        {
+          "title": "한준호 “축구용품 업체 주식 5만주, 친구에 빌려준 돈 담보···아직 못 받았다”",
+          "link": "https://n.news.naver.com/article/032/0003488182?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "연봉 1300원 된 젠슨 황…2500억원 주식 보상도 박탈",
+          "link": "https://n.news.naver.com/article/374/0000548652?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
+          "link": "https://n.news.naver.com/article/009/0005775955?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
+          "link": "https://n.news.naver.com/article/215/0001275686?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "한준호 “축구용품 업체 주식 5만주, 친구에 빌려준 돈 담보···아직 못 받았다”",
+          "link": "https://n.news.naver.com/article/032/0003488182?ntype=RANKING",
           "press": "경향신문"
         }
       ],
       "related_titles": [
-        "네이버, 대형 물류센터 10여곳 구축하고 새벽배송…쿠팡과 배송 경쟁 본격화",
+        "한준호 “축구용품 업체 주식 5만주, 친구에 빌려준 돈 담보···아직 못 받았다”",
+        "연봉 1300원 된 젠슨 황…2500억원 주식 보상도 박탈",
+        "“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들",
+        "삼성전자 목표가 줄줄이 낮아졌다더니…의외의 분석[주식R]",
+        "한준호 “축구용품 업체 주식 5만주, 친구에 빌려준 돈 담보···아직 못 받았다”"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "금리",
+      "count": 4,
+      "representative_title": "예견된 美금리 인상, 코스피·삼전닉스 반색",
+      "representative_link": "https://n.news.naver.com/article/016/0002735222?ntype=RANKING",
+      "press": "헤럴드경제",
+      "related_articles": [
+        {
+          "title": "예견된 美금리 인상, 코스피·삼전닉스 반색",
+          "link": "https://n.news.naver.com/article/016/0002735222?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
+          "link": "https://n.news.naver.com/article/123/0002395842?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "예견된 美금리 인상, 코스피·삼전닉스 반색",
+          "link": "https://n.news.naver.com/article/016/0002735222?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
+          "link": "https://n.news.naver.com/article/123/0002395842?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "예견된 美금리 인상, 코스피·삼전닉스 반색",
+          "link": "https://n.news.naver.com/article/016/0002735222?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "예견된 美금리 인상, 코스피·삼전닉스 반색",
+        "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
+        "예견된 美금리 인상, 코스피·삼전닉스 반색",
+        "금리 인상에도 삼성전자·SK하이닉스 동반 급등...증권가 전망은? [주가동향]",
+        "예견된 美금리 인상, 코스피·삼전닉스 반색"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "네이버",
+      "count": 4,
+      "representative_title": "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
+      "representative_link": "https://n.news.naver.com/article/127/0000040182?ntype=RANKING",
+      "press": "기자협회보",
+      "related_articles": [
+        {
+          "title": "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)",
+          "link": "https://n.news.naver.com/article/138/0002251669?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
+          "link": "https://n.news.naver.com/article/127/0000040182?ntype=RANKING",
+          "press": "기자협회보"
+        },
+        {
+          "title": "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)",
+          "link": "https://n.news.naver.com/article/138/0002251669?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
+          "link": "https://n.news.naver.com/article/127/0000040182?ntype=RANKING",
+          "press": "기자협회보"
+        },
+        {
+          "title": "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)",
+          "link": "https://n.news.naver.com/article/138/0002251669?ntype=RANKING",
+          "press": "디지털데일리"
+        }
+      ],
+      "related_titles": [
+        "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)",
         "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
-        "‘1조원 물류 승부수’ 꺼낸 네이버…내년 서울 전역 새벽배송",
-        "[속보]쿠팡에 도전장...네이버 \"내년 서울 전역 새벽배송\"",
-        "네이버, 대형 물류센터 10여곳 구축하고 새벽배송…쿠팡과 배송 경쟁 본격화"
+        "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)",
+        "\"네이버, 최소 2개 매체 뽑겠다는데… 정말 뽑을 생각 있을까\"",
+        "배송 때문에 쿠팡 썼다면…네이버 ‘1조원 승부수’에 달라질 쇼핑 공식(종합)"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "연봉",
+      "count": 3,
+      "representative_title": "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
+      "representative_link": "https://n.news.naver.com/article/310/0000142528?ntype=RANKING",
+      "press": "여성신문",
+      "related_articles": [
+        {
+          "title": "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?",
+          "link": "https://n.news.naver.com/article/662/0000110377?ntype=RANKING",
+          "press": "농민신문"
+        },
+        {
+          "title": "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
+          "link": "https://n.news.naver.com/article/310/0000142528?ntype=RANKING",
+          "press": "여성신문"
+        },
+        {
+          "title": "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?",
+          "link": "https://n.news.naver.com/article/662/0000110377?ntype=RANKING",
+          "press": "농민신문"
+        },
+        {
+          "title": "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
+          "link": "https://n.news.naver.com/article/310/0000142528?ntype=RANKING",
+          "press": "여성신문"
+        },
+        {
+          "title": "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?",
+          "link": "https://n.news.naver.com/article/662/0000110377?ntype=RANKING",
+          "press": "농민신문"
+        }
+      ],
+      "related_titles": [
+        "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?",
+        "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
+        "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?",
+        "'불륜추문' 젠슨 황 연봉 1달러...성과급 2490억원도 몰수",
+        "“1년 일해도 1달러”…젠슨 황의 파격적인 복귀 조건, 이전엔 연봉 얼마?"
       ],
       "category": "주식/코인"
     }
@@ -513,6 +519,26 @@
     },
     {
       "rank": 4,
+      "keyword": "참혹한",
+      "series_title": "참혹한의 몰락",
+      "count": 1,
+      "representative_title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
       "keyword": "수석",
       "series_title": "수석의 몰락",
       "count": 1,
@@ -528,32 +554,6 @@
       ],
       "related_titles": [
         "AI 꼼수 수석의 몰락… 국세청, ‘세무냥이’ 합격 취소 및 5년 응시 제한"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "좌파",
-      "series_title": "좌파의 몰락",
-      "count": 1,
-      "representative_title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMU4wUDVKeGFnNGdNWUpkTThDbGMwN1VDUTdIc0pwazZQQ1pjelVBeHFXVEFmNkphX3hZR0xmUThYcVBnRGJLVnhkWmRDMUFpNmtockRocE15NknSAWBBVV95cUxQVjFhSUtUa1prLVFTZ1FRMHhYeEQxSElBbUU5ai1Yclk5QUtqank3anoxekFYVzhBckpSTy1RY3Jqb3VWRU9WajN1YmxyaGZsLU9xRGZjb3IyNkI4M3d1ZHY?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMU4wUDVKeGFnNGdNWUpkTThDbGMwN1VDUTdIc0pwazZQQ1pjelVBeHFXVEFmNkphX3hZR0xmUThYcVBnRGJLVnhkWmRDMUFpNmtockRocE15NknSAWBBVV95cUxQVjFhSUtUa1prLVFTZ1FRMHhYeEQxSElBbUU5ai1Yclk5QUtqank3anoxekFYVzhBckpSTy1RY3Jqb3VWRU9WajN1YmxyaGZsLU9xRGZjb3IyNkI4M3d1ZHY?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3VkRodGFsRTMxOXRIakcyMWhjd0xCUzZROG41OWRuejJQdW90T2JiS1RFdUxfUFRZVm9JSXN1Sk04RDZIOW5uWWl0TGd6b3cyb2Y1ZFVEUkU4OExfc0RiOS0wNE1lZC13SGhGeUpCNWpaMDZt?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-        "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)"
       ],
       "category": "몰락"
     }
@@ -623,6 +623,31 @@
     },
     {
       "rank": 3,
+      "keyword": "내년",
+      "count": 2,
+      "representative_title": "15억 아파트가 7억으로?... 내년 집값 정상화될까",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxVUxiS2VYWU1QemlZY3h6VUFJMER1VEdvQkVqOHlZZHlPeDc2VzI3Z0VoQmZiTnloWjRFR3JnYWliU3dGcW5hNTNMMFNQV3dxSHdoUUVPYVhXWG10akxka1ZybG0?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "15억 아파트가 7억으로?... 내년 집값 정상화될까",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxVUxiS2VYWU1QemlZY3h6VUFJMER1VEdvQkVqOHlZZHlPeDc2VzI3Z0VoQmZiTnloWjRFR3JnYWliU3dGcW5hNTNMMFNQV3dxSHdoUUVPYVhXWG10akxka1ZybG0?oc=5",
+          "press": ""
+        },
+        {
+          "title": "내년 집값 '파멸적 하락' 전망…15억 아파트 7억까지 떨어질 수도",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUXRlXy1PT05uQTY4VHNYeXQ5Rl9UaU1lbHhkSVpkOW8tNy0yUGZsSms4b1AzLWV1VDJjNTc2aWVaWFpoWnpPa1Q5Ty1MNXVTVGJOVGZkV0xqa05HY3czc9IBeEFVX3lxTE1CWGJ4Rms4cUpjOU5fSDhQek5FRTg3a3ZXQjUxdjFSTlFpeWxNRnJJSDR3YXVXNHVNN19qSG54UkNMQ3hiNllsN21ISlY5WUU4OUl1d0hmRlF2QktxNDVKUFJMVkVMWGctQlYzbTY4U1BzTFdmWS1WYg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "15억 아파트가 7억으로?... 내년 집값 정상화될까",
+        "내년 집값 '파멸적 하락' 전망…15억 아파트 7억까지 떨어질 수도"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "집값은",
       "count": 2,
       "representative_title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]",
@@ -641,7 +666,7 @@
       "category": "부동산"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "꺾였는데",
       "count": 2,
       "representative_title": "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷",
@@ -656,31 +681,6 @@
       ],
       "related_titles": [
         "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 5,
-      "keyword": "수도권",
-      "count": 2,
-      "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ocEVHM3RfVGxMV2QzeXpMRU8wNDNBeTRTejFSTHlDdXBMLUNEZUF1aU1Fa2pYSkdmWk4wVUZ2Sm5pb3JhaUFzR2VUc0Fuai1xN3hpeWFCTjc3LU15UGZnMjRJbmE?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWEo2dXVlWXRTQm5OWVRfS1lzUkZCRlhEV3ZheGkxNkdFak42cVM1LVhCRXJXNmJCTjRxTEJLYl9TS3dkQ0p6bmtEVjYwYnFuRlB4VFNMOUZMZ3MwTlgyRjJWYXRncE5k?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
-        "강남 지고 강북·경기 떴다…수도권 집값 혼조세"
       ],
       "category": "부동산"
     }
