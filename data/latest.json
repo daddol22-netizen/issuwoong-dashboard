@@ -1,27 +1,32 @@
 {
   "date": "2026-12-10",
-  "hour": "07",
-  "slot": "2026-12-10_07",
-  "crawled_at": "2026-12-10 07:00:03",
-  "total_articles": 405,
+  "hour": "10",
+  "slot": "2026-12-10_10",
+  "crawled_at": "2026-12-10 10:00:05",
+  "total_articles": 404,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 33,
-      "representative_title": "한준호 후보자님, 서사 없이 살아도 괜찮습니다",
-      "representative_link": "https://n.news.naver.com/article/047/0002538960?ntype=RANKING",
-      "press": "오마이뉴스",
+      "count": 22,
+      "representative_title": "'역린 건드렸나' 한준호 임명, 국민 1000명에 물었더니…",
+      "representative_link": "https://n.news.naver.com/article/437/0000524773?ntype=RANKING",
+      "press": "JTBC",
       "related_articles": [
         {
-          "title": "\"임신 중 관계, 태아 지능 높아져\"… 한준호 저서 내용도 논란",
-          "link": "https://n.news.naver.com/article/469/0000970404?ntype=RANKING",
-          "press": "한국일보"
+          "title": "'역린 건드렸나' 한준호 임명, 국민 1000명에 물었더니…",
+          "link": "https://n.news.naver.com/article/437/0000524773?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "[단독] 한준호, GTX-A 창릉역 '착공'이라더니… 의정보고서도 사실과 달랐다",
-          "link": "https://n.news.naver.com/article/469/0000970522?ntype=RANKING",
-          "press": "한국일보"
+          "title": "[백브RE핑] '인사 참사' 책임 강훈식 사퇴했는데…한준호 '줄줄이' 의혹들, 검색만 해봤어도",
+          "link": "https://n.news.naver.com/article/437/0000524756?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "\"I am 멘사예요\" \"여의도 전청조\" \"스펙냥이\"…한준호 풍자 밈 봇물",
+          "link": "https://n.news.naver.com/article/421/0009336394?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
           "title": "[단독] 한준호, 6년 전 인터뷰선 ‘풍남초 출신’…학적 기록엔 없었다",
@@ -29,42 +34,42 @@
           "press": "세계일보"
         },
         {
-          "title": "\"까도 까도 거짓말 나와 걱정\" 민주당도 한숨... 한준호, 생존 가능할까",
-          "link": "https://n.news.naver.com/article/047/0002538961?ntype=RANKING",
-          "press": "오마이뉴스"
-        },
-        {
-          "title": "국기원 \"한준호 태권도 품·단증 이력 없어\"... 청문준비단 \"확인 중\"",
-          "link": "https://n.news.naver.com/article/047/0002538946?ntype=RANKING",
-          "press": "오마이뉴스"
+          "title": "[단독]한준호 배우자, 영농경력 '0년'인데 농업인 분류…제주시도 근거 확인 못해",
+          "link": "https://n.news.naver.com/article/014/0005616996?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         }
       ],
       "related_titles": [
-        "\"임신 중 관계, 태아 지능 높아져\"… 한준호 저서 내용도 논란",
-        "[단독] 한준호, GTX-A 창릉역 '착공'이라더니… 의정보고서도 사실과 달랐다",
+        "'역린 건드렸나' 한준호 임명, 국민 1000명에 물었더니…",
+        "[백브RE핑] '인사 참사' 책임 강훈식 사퇴했는데…한준호 '줄줄이' 의혹들, 검색만 해봤어도",
+        "\"I am 멘사예요\" \"여의도 전청조\" \"스펙냥이\"…한준호 풍자 밈 봇물",
         "[단독] 한준호, 6년 전 인터뷰선 ‘풍남초 출신’…학적 기록엔 없었다",
-        "\"까도 까도 거짓말 나와 걱정\" 민주당도 한숨... 한준호, 생존 가능할까",
-        "국기원 \"한준호 태권도 품·단증 이력 없어\"... 청문준비단 \"확인 중\""
+        "[단독]한준호 배우자, 영농경력 '0년'인데 농업인 분류…제주시도 근거 확인 못해"
       ],
-      "category": "사회/일반"
+      "category": "연예/문화"
     },
     {
       "rank": 2,
-      "keyword": "탄핵",
-      "count": 21,
-      "representative_title": "\"탄핵 반대\" 구호 뚫고 나온 김태규 돌출 발언",
-      "representative_link": "https://n.news.naver.com/article/079/0004218713?ntype=RANKING",
-      "press": "노컷뉴스",
+      "keyword": "조희대",
+      "count": 19,
+      "representative_title": "6개월 남은 조희대 임기‥실제 파면 가능할까",
+      "representative_link": "https://n.news.naver.com/article/214/0001541133?ntype=RANKING",
+      "press": "MBC",
       "related_articles": [
         {
-          "title": "\"아스팔트 눕자·의원직 던져\" 국힘 '탄핵 반대' 총공세",
-          "link": "https://n.news.naver.com/article/214/0001541068?ntype=RANKING",
+          "title": "‘인용’ 가능성 낮고, 여론 반대도 높은데…與 ‘무리수 탄핵’ 왜? [조희대 탄핵 발의]",
+          "link": "https://n.news.naver.com/article/082/0001411102?ntype=RANKING",
+          "press": "부산일보"
+        },
+        {
+          "title": "6개월 남은 조희대 임기‥실제 파면 가능할까",
+          "link": "https://n.news.naver.com/article/214/0001541133?ntype=RANKING",
           "press": "MBC"
         },
         {
-          "title": "곽상언, 與 단체방에 “曺 탄핵 찬성 의원, 정치적 책임져야”",
-          "link": "https://n.news.naver.com/article/023/0004014403?ntype=RANKING",
-          "press": "조선일보"
+          "title": "‘조희대 탄핵 저지’ 단식 이기인, 10일 만에 중단 “앉아서 죽기보다 서서 싸울 것”",
+          "link": "https://n.news.naver.com/article/449/0000370152?ntype=RANKING",
+          "press": "채널A"
         },
         {
           "title": "한동훈, '조희대 탄핵' 추진단장과 붙는다…'생방송 토론' 성사",
@@ -75,87 +80,103 @@
           "title": "조희대 탄핵 표결 초읽기…조갑제 \"국회 통과하면 국민 저항권 행사해야\"",
           "link": "https://n.news.naver.com/article/586/0000143981?ntype=RANKING",
           "press": "시사저널"
-        },
-        {
-          "title": "'대법원장 탄핵 반대' 결의한 부장판사들…이번엔 '사법부 성찰' 논의",
-          "link": "https://n.news.naver.com/article/586/0000143983?ntype=RANKING",
-          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "\"아스팔트 눕자·의원직 던져\" 국힘 '탄핵 반대' 총공세",
-        "곽상언, 與 단체방에 “曺 탄핵 찬성 의원, 정치적 책임져야”",
+        "‘인용’ 가능성 낮고, 여론 반대도 높은데…與 ‘무리수 탄핵’ 왜? [조희대 탄핵 발의]",
+        "6개월 남은 조희대 임기‥실제 파면 가능할까",
+        "‘조희대 탄핵 저지’ 단식 이기인, 10일 만에 중단 “앉아서 죽기보다 서서 싸울 것”",
         "한동훈, '조희대 탄핵' 추진단장과 붙는다…'생방송 토론' 성사",
-        "조희대 탄핵 표결 초읽기…조갑제 \"국회 통과하면 국민 저항권 행사해야\"",
-        "'대법원장 탄핵 반대' 결의한 부장판사들…이번엔 '사법부 성찰' 논의"
+        "조희대 탄핵 표결 초읽기…조갑제 \"국회 통과하면 국민 저항권 행사해야\""
       ],
       "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "조희대",
-      "count": 20,
-      "representative_title": "조희대 탄핵안 보고 순간 박수·고성…\"목요일 표결 처리\"",
-      "representative_link": "https://n.news.naver.com/article/055/0001409341?ntype=RANKING",
-      "press": "SBS",
+      "keyword": "탄핵",
+      "count": 15,
+      "representative_title": "선고 날짜가 탄핵 사유? 법조계 \"재판을 탄핵하는 것\"",
+      "representative_link": "https://n.news.naver.com/article/417/0001167367?ntype=RANKING",
+      "press": "시대신문",
       "related_articles": [
         {
-          "title": "송달 즉시 조희대 '직무정지'…국힘 책상 쾅쾅 \"탄핵중단\"",
-          "link": "https://n.news.naver.com/article/437/0000524770?ntype=RANKING",
-          "press": "JTBC"
+          "title": "'대법원장 탄핵 반대' 결의한 부장판사들…이번엔 '사법부 성찰' 논의",
+          "link": "https://n.news.naver.com/article/586/0000143983?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "조희대 탄핵안, 오늘 본회의 처리 유력…통과되면 즉시 직무정지",
-          "link": "https://n.news.naver.com/article/028/0002836127?ntype=RANKING",
-          "press": "한겨레"
+          "title": "곽상언, 與 단체방에 “曺 탄핵 찬성 의원, 정치적 책임져야”",
+          "link": "https://n.news.naver.com/article/023/0004014403?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "조희대 탄핵안 보고 순간 박수·고성…\"목요일 표결 처리\"",
-          "link": "https://n.news.naver.com/article/055/0001409341?ntype=RANKING",
-          "press": "SBS"
-        },
-        {
-          "title": "국회 정기회 종료…국힘 필리버스터 중단, 조희대 탄핵안 처리 수순",
-          "link": "https://n.news.naver.com/article/008/0005453221?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "조희대 탄핵안 헌재 가면…재판관 9명중 4명이 여권 추천·지명",
-          "link": "https://n.news.naver.com/article/020/0003768586?ntype=RANKING",
-          "press": "동아일보"
+          "title": "선고 날짜가 탄핵 사유? 법조계 \"재판을 탄핵하는 것\"",
+          "link": "https://n.news.naver.com/article/417/0001167367?ntype=RANKING",
+          "press": "시대신문"
         }
       ],
       "related_titles": [
-        "송달 즉시 조희대 '직무정지'…국힘 책상 쾅쾅 \"탄핵중단\"",
-        "조희대 탄핵안, 오늘 본회의 처리 유력…통과되면 즉시 직무정지",
-        "조희대 탄핵안 보고 순간 박수·고성…\"목요일 표결 처리\"",
-        "국회 정기회 종료…국힘 필리버스터 중단, 조희대 탄핵안 처리 수순",
-        "조희대 탄핵안 헌재 가면…재판관 9명중 4명이 여권 추천·지명"
+        "'대법원장 탄핵 반대' 결의한 부장판사들…이번엔 '사법부 성찰' 논의",
+        "곽상언, 與 단체방에 “曺 탄핵 찬성 의원, 정치적 책임져야”",
+        "선고 날짜가 탄핵 사유? 법조계 \"재판을 탄핵하는 것\""
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "사망",
-      "count": 18,
-      "representative_title": "日치과서 총격으로 2명 사망…용의자는 한국 국적 남성",
-      "representative_link": "https://n.news.naver.com/article/422/0000934717?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "keyword": "연준",
+      "count": 12,
+      "representative_title": "美연준, 기준금리 0.25%p 인상…4.00~4.25%로",
+      "representative_link": "https://n.news.naver.com/article/374/0000548532?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "'2명 사망' 日 치과 총격 용의자는 한국 국적 85세 남성",
-          "link": "https://n.news.naver.com/article/469/0000970502?ntype=RANKING",
-          "press": "한국일보"
+          "title": "美 연준, 트럼프 압박에도 만장일치 금리인상…트럼프 “미국 경제 죽이나” 비난",
+          "link": "https://n.news.naver.com/article/005/0001890379?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "트럼프, ‘중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-          "link": "https://n.news.naver.com/article/023/0004014320?ntype=RANKING",
-          "press": "조선일보"
+          "title": "연준 '매파 인상'에 출렁인 뉴욕증시…워시 한마디에 진정[월스트리트in]",
+          "link": "https://n.news.naver.com/article/018/0006423113?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "[단독] “결혼 앞둔 아들, 쓰레기더미서 사망”…동료도 안전바도 없었다",
-          "link": "https://n.news.naver.com/article/025/0003571202?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "美 연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합2보)",
+          "link": "https://n.news.naver.com/article/421/0009336468?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+          "link": "https://n.news.naver.com/article/001/0016490204?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
+          "link": "https://n.news.naver.com/article/056/0012310387?ntype=RANKING",
+          "press": "KBS"
+        }
+      ],
+      "related_titles": [
+        "美 연준, 트럼프 압박에도 만장일치 금리인상…트럼프 “미국 경제 죽이나” 비난",
+        "연준 '매파 인상'에 출렁인 뉴욕증시…워시 한마디에 진정[월스트리트in]",
+        "美 연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합2보)",
+        "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+        "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”"
+      ],
+      "category": "경제/투자"
+    },
+    {
+      "rank": 5,
+      "keyword": "사망",
+      "count": 12,
+      "representative_title": "日히로시마 치과서 2명 총격 사망…용의자는 85세 한국인 남성",
+      "representative_link": "https://n.news.naver.com/article/421/0009336350?ntype=RANKING",
+      "press": "뉴스1",
+      "related_articles": [
+        {
+          "title": "“여자의 비명, 아이의 울음” 2000명 결국 사망…모든 게 완전히 뒤집혔다[화담:畵談]",
+          "link": "https://n.news.naver.com/article/016/0002734946?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
           "title": "日히로시마 치과서 2명 총격 사망…용의자는 85세 한국인 남성",
@@ -163,48 +184,27 @@
           "press": "뉴스1"
         },
         {
-          "title": "\"용의자 85세 한국 남성\"...日 치과 총격 사건, 2명 사망",
-          "link": "https://n.news.naver.com/article/008/0005453213?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "일본 치과서 총격, 2명 사망…용의자는 한국 국적 85세 남성",
+          "link": "https://n.news.naver.com/article/029/0003063753?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "日 히로시마 치과서 총격으로 2명 사망…용의자는 85세 한국인 남성",
+          "link": "https://n.news.naver.com/article/014/0005616928?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "예비 며느리가 건넨 물 마시고 사망?…30대 여성에 '무기징역' 구형",
+          "link": "https://n.news.naver.com/article/057/0001982011?ntype=RANKING",
+          "press": "MBN"
         }
       ],
       "related_titles": [
-        "'2명 사망' 日 치과 총격 용의자는 한국 국적 85세 남성",
-        "트럼프, ‘중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-        "[단독] “결혼 앞둔 아들, 쓰레기더미서 사망”…동료도 안전바도 없었다",
+        "“여자의 비명, 아이의 울음” 2000명 결국 사망…모든 게 완전히 뒤집혔다[화담:畵談]",
         "日히로시마 치과서 2명 총격 사망…용의자는 85세 한국인 남성",
-        "\"용의자 85세 한국 남성\"...日 치과 총격 사건, 2명 사망"
-      ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 5,
-      "keyword": "남성",
-      "count": 14,
-      "representative_title": "춘천 모텔서 80대 남성 숨진 채 발견…경찰, 아내 긴급체포",
-      "representative_link": "https://n.news.naver.com/article/666/0000135948?ntype=RANKING",
-      "press": "경기일보",
-      "related_articles": [
-        {
-          "title": "60대男, 흉기 휘두른 50대 남성 '휙휙' 피하더니 맨주먹으로 제압",
-          "link": "https://n.news.naver.com/article/088/0001045021?ntype=RANKING",
-          "press": "매일신문"
-        },
-        {
-          "title": "[속보]춘천 모텔서 남성 숨진 채 발견…아내 긴급체포, ‘살인 혹은 사고사 가능성 수사’",
-          "link": "https://n.news.naver.com/article/021/0002838834?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "춘천 모텔서 80대 남성 숨진 채 발견…경찰, 아내 긴급체포",
-          "link": "https://n.news.naver.com/article/666/0000135948?ntype=RANKING",
-          "press": "경기일보"
-        }
-      ],
-      "related_titles": [
-        "60대男, 흉기 휘두른 50대 남성 '휙휙' 피하더니 맨주먹으로 제압",
-        "[속보]춘천 모텔서 남성 숨진 채 발견…아내 긴급체포, ‘살인 혹은 사고사 가능성 수사’",
-        "춘천 모텔서 80대 남성 숨진 채 발견…경찰, 아내 긴급체포"
+        "일본 치과서 총격, 2명 사망…용의자는 한국 국적 85세 남성",
+        "日 히로시마 치과서 총격으로 2명 사망…용의자는 85세 한국인 남성",
+        "예비 며느리가 건넨 물 마시고 사망?…30대 여성에 '무기징역' 구형"
       ],
       "category": "사건/사고"
     }
@@ -212,204 +212,204 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "투자",
-      "count": 6,
-      "representative_title": "투자 실패 40대 딸에 살해된 父 시신, 2주 넘게 방치돼",
-      "representative_link": "https://n.news.naver.com/article/656/0000195024?ntype=RANKING",
-      "press": "대전일보",
+      "keyword": "연봉",
+      "count": 9,
+      "representative_title": "엔비디아 \"젠슨 황 연봉 1달러로 삭감\"",
+      "representative_link": "https://n.news.naver.com/article/422/0000934787?ntype=RANKING",
+      "press": "연합뉴스TV",
       "related_articles": [
         {
-          "title": "“믿었던 SK하이닉스마저” 자사주 물량 벌써 80% 소진…다음주면 끝난다[투자360]",
-          "link": "https://n.news.naver.com/article/016/0002734870?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "'불륜추문' 젠슨황 연봉 1달러…2천500억원 주식보상 포기(종합)",
+          "link": "https://n.news.naver.com/article/001/0016490262?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "투자 실패 40대 딸에 살해된 父 시신, 2주 넘게 방치돼",
-          "link": "https://n.news.naver.com/article/656/0000195024?ntype=RANKING",
-          "press": "대전일보"
+          "title": "엔비디아 \"젠슨 황 연봉 1달러로 삭감\"",
+          "link": "https://n.news.naver.com/article/422/0000934787?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "스타벅스 노조, 정용진 향해 “야구선수에 308억 투자…노동자엔 참담함 안겨”",
-          "link": "https://n.news.naver.com/article/028/0002836129?ntype=RANKING",
+          "title": "[속보] 젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+          "link": "https://n.news.naver.com/article/028/0002836191?ntype=RANKING",
           "press": "한겨레"
         },
         {
-          "title": "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-          "link": "https://n.news.naver.com/article/293/0000094470?ntype=RANKING",
-          "press": "블로터"
+          "title": "불륜 파문 끝에 복귀한 젠슨 황, 연봉 1달러로 삭감… 2490억원 주식 보상도 박탈",
+          "link": "https://n.news.naver.com/article/366/0001210637?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "美 연준, 내년 1월 추가 인상 논의…AI 투자 열풍에 물가 압력(종합)",
-          "link": "https://n.news.naver.com/article/003/0014374014?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "‘불륜’ 젠슨 황 연봉 1300원 됐다… 2500억원 주식 보상도 박탈당해",
+          "link": "https://n.news.naver.com/article/081/0003707631?ntype=RANKING",
+          "press": "서울신문"
         }
       ],
       "related_titles": [
-        "“믿었던 SK하이닉스마저” 자사주 물량 벌써 80% 소진…다음주면 끝난다[투자360]",
-        "투자 실패 40대 딸에 살해된 父 시신, 2주 넘게 방치돼",
-        "스타벅스 노조, 정용진 향해 “야구선수에 308억 투자…노동자엔 참담함 안겨”",
-        "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-        "美 연준, 내년 1월 추가 인상 논의…AI 투자 열풍에 물가 압력(종합)"
+        "'불륜추문' 젠슨황 연봉 1달러…2천500억원 주식보상 포기(종합)",
+        "엔비디아 \"젠슨 황 연봉 1달러로 삭감\"",
+        "[속보] 젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+        "불륜 파문 끝에 복귀한 젠슨 황, 연봉 1달러로 삭감… 2490억원 주식 보상도 박탈",
+        "‘불륜’ 젠슨 황 연봉 1300원 됐다… 2500억원 주식 보상도 박탈당해"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "내년",
-      "count": 4,
-      "representative_title": "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-      "representative_link": "https://n.news.naver.com/article/018/0006423063?ntype=RANKING",
-      "press": "이데일리",
+      "keyword": "금리",
+      "count": 7,
+      "representative_title": "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
+      "representative_link": "https://n.news.naver.com/article/050/0000114349?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-          "link": "https://n.news.naver.com/article/018/0006423063?ntype=RANKING",
-          "press": "이데일리"
+          "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+          "link": "https://n.news.naver.com/article/001/0016490204?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
-          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "美 연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합2보)",
+          "link": "https://n.news.naver.com/article/421/0009336468?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "美연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-          "link": "https://n.news.naver.com/article/020/0003768639?ntype=RANKING",
-          "press": "동아일보"
+          "title": "“美 경제 강하다고 죽이려 한다”… 트럼프, 연준 금리 인상 맹비난",
+          "link": "https://n.news.naver.com/article/366/0001210633?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-          "link": "https://n.news.naver.com/article/018/0006423063?ntype=RANKING",
-          "press": "이데일리"
+          "title": "뉴욕증시, 연준 금리 인상에도 보합권 마감…엔비디아 2.3% 상승",
+          "link": "https://n.news.naver.com/article/629/0000560209?ntype=RANKING",
+          "press": "더팩트"
         },
         {
-          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
-          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+          "title": "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다",
+          "link": "https://n.news.naver.com/article/050/0000114349?ntype=RANKING",
           "press": "한경비즈니스"
         }
       ],
       "related_titles": [
-        "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
-        "美연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-        "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유"
+        "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+        "美 연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합2보)",
+        "“美 경제 강하다고 죽이려 한다”… 트럼프, 연준 금리 인상 맹비난",
+        "뉴욕증시, 연준 금리 인상에도 보합권 마감…엔비디아 2.3% 상승",
+        "\"물가 너무 높아\" Fed, 금리 인상…내년 두 차례 더 올린다"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "인상",
-      "count": 4,
-      "representative_title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-      "representative_link": "https://n.news.naver.com/article/138/0002251543?ntype=RANKING",
-      "press": "디지털데일리",
+      "keyword": "엔비디아",
+      "count": 7,
+      "representative_title": "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+      "representative_link": "https://n.news.naver.com/article/374/0000548577?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-          "link": "https://n.news.naver.com/article/138/0002251543?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+          "link": "https://n.news.naver.com/article/374/0000548577?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-          "link": "https://n.news.naver.com/article/138/0002251543?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "엔비디아, SEC 보고서 시한 임박…지연 시 자금조달 차질 가능",
+          "link": "https://n.news.naver.com/article/293/0000094530?ntype=RANKING",
+          "press": "블로터"
         },
         {
-          "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-          "link": "https://n.news.naver.com/article/138/0002251543?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+          "link": "https://n.news.naver.com/article/374/0000548577?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "엔비디아, SEC 보고서 시한 임박…지연 시 자금조달 차질 가능",
+          "link": "https://n.news.naver.com/article/293/0000094530?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+          "link": "https://n.news.naver.com/article/374/0000548577?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-        "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
-        "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘"
+        "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+        "엔비디아, SEC 보고서 시한 임박…지연 시 자금조달 차질 가능",
+        "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출",
+        "엔비디아, SEC 보고서 시한 임박…지연 시 자금조달 차질 가능",
+        "엔비디아, 마감 어겼던 분기보고서 뒤늦게 제출"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "삼성전자",
+      "keyword": "내년",
       "count": 4,
-      "representative_title": "플랙트 품었던 삼성전자, 1년 만에 19조원 모덱서스 인수...왜?",
-      "representative_link": "https://n.news.naver.com/article/092/0002448935?ntype=RANKING",
-      "press": "지디넷코리아",
+      "representative_title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+      "representative_link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-          "link": "https://n.news.naver.com/article/277/0005853751?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
-          "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
-          "link": "https://n.news.naver.com/article/015/0005363968?ntype=RANKING",
-          "press": "한국경제"
+          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
-          "title": "플랙트 품었던 삼성전자, 1년 만에 19조원 모덱서스 인수...왜?",
-          "link": "https://n.news.naver.com/article/092/0002448935?ntype=RANKING",
-          "press": "지디넷코리아"
-        },
-        {
-          "title": "“삼성전자 배당금 더 늘어날 수 있다”…한국투자證, 연말 매수세 유입 기대",
-          "link": "https://n.news.naver.com/article/138/0002251407?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-          "link": "https://n.news.naver.com/article/277/0005853751?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+          "link": "https://n.news.naver.com/article/050/0000114307?ntype=RANKING",
+          "press": "한경비즈니스"
         }
       ],
       "related_titles": [
-        "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
-        "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
-        "플랙트 품었던 삼성전자, 1년 만에 19조원 모덱서스 인수...왜?",
-        "“삼성전자 배당금 더 늘어날 수 있다”…한국투자證, 연말 매수세 유입 기대",
-        "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]"
+        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유",
+        "\"내년 코스피 1만2500 간다더니\"...낙관론 '쑥' 들어간 이유"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "코스피",
+      "keyword": "비트코인",
       "count": 4,
-      "representative_title": "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-      "representative_link": "https://n.news.naver.com/article/374/0000548506?ntype=RANKING",
-      "press": "SBS Biz",
+      "representative_title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+      "representative_link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+      "press": "더스쿠프",
       "related_articles": [
         {
-          "title": "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-          "link": "https://n.news.naver.com/article/374/0000548506?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "비트코인 뉴욕장중 6.5% 급등…양자컴퓨터 암호 해독 공포 완화",
+          "link": "https://n.news.naver.com/article/421/0009336414?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자'",
-          "link": "https://n.news.naver.com/article/654/0000216067?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "\"비트코인 급락, 과도한 패닉셀 때문…문제는 사토시 시대 물량\"",
+          "link": "https://n.news.naver.com/article/092/0002448843?ntype=RANKING",
+          "press": "지디넷코리아"
         },
         {
-          "title": "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-          "link": "https://n.news.naver.com/article/374/0000548506?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+          "link": "https://n.news.naver.com/article/665/0000008736?ntype=RANKING",
+          "press": "더스쿠프"
         },
         {
-          "title": "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자'",
-          "link": "https://n.news.naver.com/article/654/0000216067?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "구글 \"비트코인 키 해독엔 미개발 양자컴 13대 필요\"…비트코인 5만달러 회복",
+          "link": "https://n.news.naver.com/article/138/0002251590?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-          "link": "https://n.news.naver.com/article/374/0000548506?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "구글 \"비트코인 키 해독엔 미개발 양자컴 13대 필요\"…비트코인 5만달러 회복",
+          "link": "https://n.news.naver.com/article/138/0002251590?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-        "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자'",
-        "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납",
-        "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자'",
-        "'슈퍼 목요일' 폭풍전야…코스피 하루 만에 5300선 반납"
+        "비트코인 뉴욕장중 6.5% 급등…양자컴퓨터 암호 해독 공포 완화",
+        "\"비트코인 급락, 과도한 패닉셀 때문…문제는 사토시 시대 물량\"",
+        "비트코인 폭락의 이면: 클로드는 정말 암호체계 무너뜨렸나",
+        "구글 \"비트코인 키 해독엔 미개발 양자컴 13대 필요\"…비트코인 5만달러 회복",
+        "구글 \"비트코인 키 해독엔 미개발 양자컴 13대 필요\"…비트코인 5만달러 회복"
       ],
       "category": "주식/코인"
     }
@@ -419,7 +419,7 @@
       "rank": 1,
       "keyword": "지성",
       "series_title": "지성의 몰락",
-      "count": 26,
+      "count": 21,
       "representative_title": "“진보적 지성의 몰락”…윤호중, 유시민에 직격탄",
       "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMDQ3MDdkTTcwNWMwcDV3MlJtSXdaQ1k1bkpIdEJGV1lBMFNrRU1OT0lzTDZOTW5zd1JoMHdQMXBVZEltOFg4S2RmSnItWm0tRnNZdUcwZnU3cktwM2xsWXk0cTZMWWJUVE9iZUd3RdIBc0FVX3lxTFBVd2tnRlRQbzJmVlZuNnNYSlItVlVSTVItMXkwMGFtSHhsWUVITzlOTHlaNEcxRFZTclZ5eVlQck1QcGlHcjloRWFST3M5aDB3RkU3ZGZlYllra0tjTEVlU3c0WlJRZ1BzLUwzUFpoNDF5dlU?oc=5",
       "press": "",
@@ -523,17 +523,17 @@
       "series_title": "좌파의 몰락",
       "count": 1,
       "representative_title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-      "representative_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3VkRodGFsRTMxOXRIakcyMWhjd0xCUzZROG41OWRuejJQdW90T2JiS1RFdUxfUFRZVm9JSXN1Sk04RDZIOW5uWWl0TGd6b3cyb2Y1ZFVEUkU4OExfc0RiOS0wNE1lZC13SGhGeUpCNWpaMDZt?oc=5",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMU4wUDVKeGFnNGdNWUpkTThDbGMwN1VDUTdIc0pwazZQQ1pjelVBeHFXVEFmNkphX3hZR0xmUThYcVBnRGJLVnhkWmRDMUFpNmtockRocE15NknSAWBBVV95cUxQVjFhSUtUa1prLVFTZ1FRMHhYeEQxSElBbUU5ai1Yclk5QUtqank3anoxekFYVzhBckpSTy1RY3Jqb3VWRU9WajN1YmxyaGZsLU9xRGZjb3IyNkI4M3d1ZHY?oc=5",
       "press": "",
       "related_articles": [
         {
           "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3VkRodGFsRTMxOXRIakcyMWhjd0xCUzZROG41OWRuejJQdW90T2JiS1RFdUxfUFRZVm9JSXN1Sk04RDZIOW5uWWl0TGd6b3cyb2Y1ZFVEUkU4OExfc0RiOS0wNE1lZC13SGhGeUpCNWpaMDZt?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMU4wUDVKeGFnNGdNWUpkTThDbGMwN1VDUTdIc0pwazZQQ1pjelVBeHFXVEFmNkphX3hZR0xmUThYcVBnRGJLVnhkWmRDMUFpNmtockRocE15NknSAWBBVV95cUxQVjFhSUtUa1prLVFTZ1FRMHhYeEQxSElBbUU5ai1Yclk5QUtqank3anoxekFYVzhBckpSTy1RY3Jqb3VWRU9WajN1YmxyaGZsLU9xRGZjb3IyNkI4M3d1ZHY?oc=5",
           "press": ""
         },
         {
           "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MMU4wUDVKeGFnNGdNWUpkTThDbGMwN1VDUTdIc0pwazZQQ1pjelVBeHFXVEFmNkphX3hZR0xmUThYcVBnRGJLVnhkWmRDMUFpNmtockRocE15NknSAWBBVV95cUxQVjFhSUtUa1prLVFTZ1FRMHhYeEQxSElBbUU5ai1Yclk5QUtqank3anoxekFYVzhBckpSTy1RY3Jqb3VWRU9WajN1YmxyaGZsLU9xRGZjb3IyNkI4M3d1ZHY?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3VkRodGFsRTMxOXRIakcyMWhjd0xCUzZROG41OWRuejJQdW90T2JiS1RFdUxfUFRZVm9JSXN1Sk04RDZIOW5uWWl0TGd6b3cyb2Y1ZFVEUkU4OExfc0RiOS0wNE1lZC13SGhGeUpCNWpaMDZt?oc=5",
           "press": ""
         }
       ],
@@ -545,21 +545,21 @@
     },
     {
       "rank": 5,
-      "keyword": "해남절임배추",
-      "series_title": "해남절임배추의 몰락",
+      "keyword": "수석",
+      "series_title": "수석의 몰락",
       "count": 1,
-      "representative_title": "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응",
-      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tT0VfdUJZY3ZpN01jeDA1S2xlblJkRWRtV1pEcjRGN0lxcG5YUEJsWDNOV3UzQWpzUVhUYkdQekgxR3VwN0hfYkppWGJpaUd2THZKMElnX2JKY2E0cmhtdkIxallIN1l0R3c?oc=5",
+      "representative_title": "AI 꼼수 수석의 몰락… 국세청, ‘세무냥이’ 합격 취소 및 5년 응시 제한",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HYVhIMVVEX1RMNmM1UWYtSDlZRnE3YUZYX0NoSWVjaVpKNlZ1RGlJcWhnZk1WMV84UUc1djk4bHV3N0t0aWtCSzJEMGtlYjZESjZNQ0VpVndYZGZj?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tT0VfdUJZY3ZpN01jeDA1S2xlblJkRWRtV1pEcjRGN0lxcG5YUEJsWDNOV3UzQWpzUVhUYkdQekgxR3VwN0hfYkppWGJpaUd2THZKMElnX2JKY2E0cmhtdkIxallIN1l0R3c?oc=5",
+          "title": "AI 꼼수 수석의 몰락… 국세청, ‘세무냥이’ 합격 취소 및 5년 응시 제한",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HYVhIMVVEX1RMNmM1UWYtSDlZRnE3YUZYX0NoSWVjaVpKNlZ1RGlJcWhnZk1WMV84UUc1djk4bHV3N0t0aWtCSzJEMGtlYjZESjZNQ0VpVndYZGZj?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "명현관 해남군수, ‘해남절임배추의 몰락’ 유튜브 영상에 강경 대응"
+        "AI 꼼수 수석의 몰락… 국세청, ‘세무냥이’ 합격 취소 및 5년 응시 제한"
       ],
       "category": "몰락"
     }
@@ -610,6 +610,25 @@
     },
     {
       "rank": 2,
+      "keyword": "토허제",
+      "count": 2,
+      "representative_title": "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상",
+      "representative_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iel9iWXJBQ2dwdnllcURNNlpMTkEwblA0WXVQa1RsQ0hEangyR2w4Q0lrX0o5YWg4dkxCb2taWW40MTBlcy1uZUU3Z09CMXZ4bE9mMDR5alNkSnhNRUdfNEZheEQ3c3VXN2JYNmZVMA?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iel9iWXJBQ2dwdnllcURNNlpMTkEwblA0WXVQa1RsQ0hEangyR2w4Q0lrX0o5YWg4dkxCb2taWW40MTBlcy1uZUU3Z09CMXZ4bE9mMDR5alNkSnhNRUdfNEZheEQ3c3VXN2JYNmZVMA?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[요즘 부동산+/㊱]집값 잡겠다더니 풍선효과만…'규제의 역설' 토허제, 폐지론 부상"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
       "keyword": "집값은",
       "count": 2,
       "representative_title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]",
@@ -628,7 +647,7 @@
       "category": "부동산"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "꺾였는데",
       "count": 2,
       "representative_title": "서울은 꺾였는데…경기도 아파트값, 지역별 '온도차' 뚜렷",
@@ -647,7 +666,7 @@
       "category": "부동산"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "수도권",
       "count": 2,
       "representative_title": "강남 지고 강북·경기 떴다…수도권 집값 혼조세",
@@ -668,25 +687,6 @@
       "related_titles": [
         "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
         "강남 지고 강북·경기 떴다…수도권 집값 혼조세"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 5,
-      "keyword": "정부",
-      "count": 2,
-      "representative_title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[부동산 책임론] 정부-오세훈, 네 탓 공방",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBab1hjTVppRE1qOFd6b19IMHExMWViSVUzYzd6UlRwanhNNmtVMWZuNGVRYlBtRzhPelB3X2g1cHZqbzY3MVNRdzMwR0F6ZXdpMW1BTlh4azRHSExVd0NjNjNHU3NHUEdCeDA40gFvQVVfeXFMTXhpR3JXZkpydEpkdHZ5RGszNnBCODFMb1VFMWdBREZBeWZ6NW1FVWVFR1VlWDh2WHIwanlKMWNpRmR1Ti1IUFZjLU02eUZUbUptM1lDTVB4OXZkRmNYZW1ib3pQd29PU1J3VmQybVRJ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[부동산 책임론] 정부-오세훈, 네 탓 공방"
       ],
       "category": "부동산"
     }
