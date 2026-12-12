@@ -1,239 +1,220 @@
 {
   "date": "2026-12-12",
-  "hour": "13",
-  "slot": "2026-12-12_13",
-  "crawled_at": "2026-12-12 13:00:04",
-  "total_articles": 403,
+  "hour": "16",
+  "slot": "2026-12-12_16",
+  "crawled_at": "2026-12-12 16:00:05",
+  "total_articles": 398,
   "topics": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "count": 33,
-      "representative_title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
-      "representative_link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
-      "press": "디지털타임스",
-      "related_articles": [
-        {
-          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
-          "link": "https://n.news.naver.com/article/028/0002836522?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
-          "link": "https://n.news.naver.com/article/020/0003769240?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
-          "link": "https://n.news.naver.com/article/215/0001275955?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은",
-          "link": "https://n.news.naver.com/article/469/0000970974?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
-          "link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
-          "press": "디지털타임스"
-        }
-      ],
-      "related_titles": [
-        "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
-        "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
-        "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
-        "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은",
-        "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 2,
       "keyword": "이재용",
-      "count": 26,
+      "count": 39,
       "representative_title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
       "representative_link": "https://n.news.naver.com/article/421/0009341314?ntype=RANKING",
       "press": "뉴스1",
       "related_articles": [
+        {
+          "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 사이언티스트로 입사",
+          "link": "https://n.news.naver.com/article/020/0003769286?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "이재용 장녀 이원주, 구글 입사‥미국 실리콘밸리서 근무",
+          "link": "https://n.news.naver.com/article/214/0001541706?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "이재용 딸 이원주, 구글 입사…데이터 사이언티스트로",
+          "link": "https://n.news.naver.com/article/028/0002836565?ntype=RANKING",
+          "press": "한겨레"
+        },
         {
           "title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
           "link": "https://n.news.naver.com/article/421/0009341314?ntype=RANKING",
           "press": "뉴스1"
         },
         {
-          "title": "이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무",
-          "link": "https://n.news.naver.com/article/001/0016495190?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "이재용 회장 장녀 구글 택했다…이번 주부터 본사 출근",
-          "link": "https://n.news.naver.com/article/025/0003572012?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
-          "link": "https://n.news.naver.com/article/366/0001211199?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "[속보] 이재용 장녀 이원주, 구글 입사…미국 실리콘밸리",
-          "link": "https://n.news.naver.com/article/029/0003064094?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "이재용 딸 이원주, 삼성 아닌 구글 입사…미국 본사서 데이터 과학자로",
+          "link": "https://n.news.naver.com/article/088/0001045430?ntype=RANKING",
+          "press": "매일신문"
         }
       ],
       "related_titles": [
+        "이재용 장녀 이원주, 첫 직장은 구글…데이터 사이언티스트로 입사",
+        "이재용 장녀 이원주, 구글 입사‥미국 실리콘밸리서 근무",
+        "이재용 딸 이원주, 구글 입사…데이터 사이언티스트로",
         "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
-        "이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무",
-        "이재용 회장 장녀 구글 택했다…이번 주부터 본사 출근",
-        "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
-        "[속보] 이재용 장녀 이원주, 구글 입사…미국 실리콘밸리"
+        "이재용 딸 이원주, 삼성 아닌 구글 입사…미국 본사서 데이터 과학자로"
       ],
-      "category": "국제"
+      "category": "산업/테크"
     },
     {
-      "rank": 3,
-      "keyword": "탄핵",
-      "count": 24,
-      "representative_title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
-      "representative_link": "https://n.news.naver.com/article/366/0001211162?ntype=RANKING",
-      "press": "조선비즈",
-      "related_articles": [
-        {
-          "title": "SKY 포함 15개大 대표 “曺탄핵 규탄, 전국 차원 공동행동 계획”",
-          "link": "https://n.news.naver.com/article/020/0003769197?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대",
-          "link": "https://n.news.naver.com/article/001/0016495239?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
-          "link": "https://n.news.naver.com/article/366/0001211162?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "\"진짜 내란당은 민주당\"…野, 중도층 '曺 탄핵 반대' 여론 업고 공세",
-          "link": "https://n.news.naver.com/article/469/0000970969?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "‘조희대 탄핵’ 들불로…고교생 동참에 대학 ‘공동행동’ 나선다",
-          "link": "https://n.news.naver.com/article/029/0003064092?ntype=RANKING",
-          "press": "디지털타임스"
-        }
-      ],
-      "related_titles": [
-        "SKY 포함 15개大 대표 “曺탄핵 규탄, 전국 차원 공동행동 계획”",
-        "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대",
-        "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
-        "\"진짜 내란당은 민주당\"…野, 중도층 '曺 탄핵 반대' 여론 업고 공세",
-        "‘조희대 탄핵’ 들불로…고교생 동참에 대학 ‘공동행동’ 나선다"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "keyword": "조희대",
-      "count": 24,
-      "representative_title": "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
-      "representative_link": "https://n.news.naver.com/article/422/0000935576?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "count": 38,
+      "representative_title": "대학교 이어 고등학교도 '조희대 탄핵' 시국선언",
+      "representative_link": "https://n.news.naver.com/article/052/0002445792?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
-          "link": "https://n.news.naver.com/article/025/0003571980?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "전국 15개 대학교, '조희대 탄핵' 공동행동 돌입",
+          "link": "https://n.news.naver.com/article/214/0001541709?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "대학가에도 조희대 탄핵소추 파장…시국선언 잇따라",
-          "link": "https://n.news.naver.com/article/422/0000935522?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임”",
+          "link": "https://n.news.naver.com/article/028/0002836569?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
-          "link": "https://n.news.naver.com/article/422/0000935576?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "조희대 탄핵에 들끓는 대학가...시국선언 잇따라",
-          "link": "https://n.news.naver.com/article/052/0002445752?ntype=RANKING",
-          "press": "YTN"
+          "title": "대학가 넘어 고교까지…대구과학고 '조희대 탄핵' 시국선언",
+          "link": "https://n.news.naver.com/article/421/0009341357?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
           "title": "국힘 \"조희대 탄핵에 국제위상 추락\"…민주 \"외신 여론전 부끄럽지 않나\"",
           "link": "https://n.news.naver.com/article/055/0001410018?ntype=RANKING",
           "press": "SBS"
+        },
+        {
+          "title": "조국 \"제2, 제3의 조희대 등장할 수 있다\"…민주당에 법원행정처 폐지 촉구",
+          "link": "https://n.news.naver.com/article/088/0001045437?ntype=RANKING",
+          "press": "매일신문"
         }
       ],
       "related_titles": [
-        "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
-        "대학가에도 조희대 탄핵소추 파장…시국선언 잇따라",
-        "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
-        "조희대 탄핵에 들끓는 대학가...시국선언 잇따라",
-        "국힘 \"조희대 탄핵에 국제위상 추락\"…민주 \"외신 여론전 부끄럽지 않나\""
+        "전국 15개 대학교, '조희대 탄핵' 공동행동 돌입",
+        "조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임”",
+        "대학가 넘어 고교까지…대구과학고 '조희대 탄핵' 시국선언",
+        "국힘 \"조희대 탄핵에 국제위상 추락\"…민주 \"외신 여론전 부끄럽지 않나\"",
+        "조국 \"제2, 제3의 조희대 등장할 수 있다\"…민주당에 법원행정처 폐지 촉구"
       ],
       "category": "사건/사고"
     },
     {
-      "rank": 5,
-      "keyword": "민주당",
-      "count": 14,
-      "representative_title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
-      "representative_link": "https://n.news.naver.com/article/020/0003769278?ntype=RANKING",
-      "press": "동아일보",
+      "rank": 3,
+      "keyword": "탄핵",
+      "count": 37,
+      "representative_title": "曺 탄핵 비판 대학생 성명에…韓-김경주 SNS서 설전",
+      "representative_link": "https://n.news.naver.com/article/586/0000144223?ntype=RANKING",
+      "press": "시사저널",
       "related_articles": [
         {
-          "title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
-          "link": "https://n.news.naver.com/article/020/0003769278?ntype=RANKING",
-          "press": "동아일보"
+          "title": "조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\"",
+          "link": "https://n.news.naver.com/article/214/0001541717?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "진중권 \"학생들, 민주당 정권에 비판의 칼…독재정권 시절에 보던 장면\"",
-          "link": "https://n.news.naver.com/article/003/0014379299?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "고등학생들도 나섰다…대구과학고, 대법원장 탄핵 관련 고교 첫 시국선언인 듯",
+          "link": "https://n.news.naver.com/article/437/0000525263?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "[뉴스 즉설]李 지지율 다음 주 '2자' 찍나? 호랑이 등에 올라탄 민주당",
-          "link": "https://n.news.naver.com/article/656/0000195270?ntype=RANKING",
-          "press": "대전일보"
+          "title": "曺 탄핵 비판 대학생 성명에…韓-김경주 SNS서 설전",
+          "link": "https://n.news.naver.com/article/586/0000144223?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "'조어게인' 판 깔아준 민주당, '검찰총장 윤석열'이 자꾸 떠오른다[박세열 칼럼]",
-          "link": "https://n.news.naver.com/article/002/0002470168?ntype=RANKING",
-          "press": "프레시안"
+          "title": "나경원 \"李대통령, G20 뒤 숨지 말고 曺탄핵 입장 직접 밝혀라\"",
+          "link": "https://n.news.naver.com/article/586/0000144222?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "한동훈 \"민주당 추천 재판관 주심 공정한가… 서영교가 주심이라도 즉시 기각해야\"",
-          "link": "https://n.news.naver.com/article/655/0000033915?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "국힘, 곧 탄핵 규탄대회...민주 내부 \"한준호 결단해야\"",
+          "link": "https://n.news.naver.com/article/052/0002445819?ntype=RANKING",
+          "press": "YTN"
         }
       ],
       "related_titles": [
-        "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
-        "진중권 \"학생들, 민주당 정권에 비판의 칼…독재정권 시절에 보던 장면\"",
-        "[뉴스 즉설]李 지지율 다음 주 '2자' 찍나? 호랑이 등에 올라탄 민주당",
-        "'조어게인' 판 깔아준 민주당, '검찰총장 윤석열'이 자꾸 떠오른다[박세열 칼럼]",
-        "한동훈 \"민주당 추천 재판관 주심 공정한가… 서영교가 주심이라도 즉시 기각해야\""
+        "조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\"",
+        "고등학생들도 나섰다…대구과학고, 대법원장 탄핵 관련 고교 첫 시국선언인 듯",
+        "曺 탄핵 비판 대학생 성명에…韓-김경주 SNS서 설전",
+        "나경원 \"李대통령, G20 뒤 숨지 말고 曺탄핵 입장 직접 밝혀라\"",
+        "국힘, 곧 탄핵 규탄대회...민주 내부 \"한준호 결단해야\""
       ],
-      "category": "사회/일반"
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "입사",
+      "count": 31,
+      "representative_title": "‘입사 1년차’ 금호타이어 직원, 회사서 숨져…‘직장 내 괴롭힘’ 호소",
+      "representative_link": "https://n.news.naver.com/article/020/0003769291?ntype=RANKING",
+      "press": "동아일보",
+      "related_articles": [
+        {
+          "title": "‘입사 1년차’ 금호타이어 직원, 회사서 숨져…‘직장 내 괴롭힘’ 호소",
+          "link": "https://n.news.naver.com/article/020/0003769291?ntype=RANKING",
+          "press": "동아일보"
+        }
+      ],
+      "related_titles": [
+        "‘입사 1년차’ 금호타이어 직원, 회사서 숨져…‘직장 내 괴롭힘’ 호소"
+      ],
+      "category": "노동/파업"
+    },
+    {
+      "rank": 5,
+      "keyword": "한준호",
+      "count": 23,
+      "representative_title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
+      "representative_link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
+      "press": "디지털타임스",
+      "related_articles": [
+        {
+          "title": "국힘 \"한준호, '형님 문자'로 자리 구걸‥지명 즉각 철회해야\"",
+          "link": "https://n.news.naver.com/article/214/0001541694?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "한준호 허언증 논란에…“거짓말은 습관이죠” 이재명 과거글 소환",
+          "link": "https://n.news.naver.com/article/009/0005776855?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "野 \"한준호, '형님 문자'로 자리 구걸…李대통령은 즉시 지명 철회하라\"",
+          "link": "https://n.news.naver.com/article/586/0000144220?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
+          "link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은",
+          "link": "https://n.news.naver.com/article/469/0000970974?ntype=RANKING",
+          "press": "한국일보"
+        }
+      ],
+      "related_titles": [
+        "국힘 \"한준호, '형님 문자'로 자리 구걸‥지명 즉각 철회해야\"",
+        "한준호 허언증 논란에…“거짓말은 습관이죠” 이재명 과거글 소환",
+        "野 \"한준호, '형님 문자'로 자리 구걸…李대통령은 즉시 지명 철회하라\"",
+        "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
+        "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은"
+      ],
+      "category": "정치"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "비트코인",
-      "count": 4,
-      "representative_title": "\"비트코인 3만달러 초반 하락도 가능\"",
-      "representative_link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
-      "press": "연합뉴스",
+      "count": 3,
+      "representative_title": "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
+      "representative_link": "https://n.news.naver.com/article/648/0000053477?ntype=RANKING",
+      "press": "비즈워치",
       "related_articles": [
         {
-          "title": "\"비트코인 3만달러 초반 하락도 가능\"",
-          "link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\"",
+          "link": "https://n.news.naver.com/article/008/0005454409?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
+          "link": "https://n.news.naver.com/article/648/0000053477?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
           "title": "\"여기서 더 폭락할 수도\"...비트코인 투자자들 '충격'",
@@ -246,65 +227,17 @@
           "press": "비즈워치"
         },
         {
-          "title": "비트코인 빨리 풀려면 양자컴 13대 필요, 이마저도 없는 기술",
-          "link": "https://n.news.naver.com/article/353/0000057616?ntype=RANKING",
-          "press": "중앙SUNDAY"
-        },
-        {
-          "title": "\"비트코인 3만달러 초반 하락도 가능\"",
-          "link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\"",
+          "link": "https://n.news.naver.com/article/008/0005454409?ntype=RANKING",
+          "press": "머니투데이"
         }
       ],
       "related_titles": [
-        "\"비트코인 3만달러 초반 하락도 가능\"",
+        "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\"",
+        "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
         "\"여기서 더 폭락할 수도\"...비트코인 투자자들 '충격'",
         "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
-        "비트코인 빨리 풀려면 양자컴 13대 필요, 이마저도 없는 기술",
-        "\"비트코인 3만달러 초반 하락도 가능\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "급락",
-      "count": 3,
-      "representative_title": "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
-      "representative_link": "https://n.news.naver.com/article/374/0000548987?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
-          "link": "https://n.news.naver.com/article/214/0001541627?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
-          "link": "https://n.news.naver.com/article/448/0000656897?ntype=RANKING",
-          "press": "TV조선"
-        },
-        {
-          "title": "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
-          "link": "https://n.news.naver.com/article/374/0000548987?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
-          "link": "https://n.news.naver.com/article/214/0001541627?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
-          "link": "https://n.news.naver.com/article/448/0000656897?ntype=RANKING",
-          "press": "TV조선"
-        }
-      ],
-      "related_titles": [
-        "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
-        "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
-        "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
-        "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
-        "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%"
+        "코인개미 눈물 난다...\"비트코인, 3만달러대까지 밀릴수도\""
       ],
       "category": "주식/코인"
     }
@@ -320,37 +253,37 @@
       "press": "",
       "related_articles": [
         {
-          "title": "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZi1jV1FlVEstdEhsNnVkMXNTcERJSVRHcUtidGlLQ2FySEFBT25FQlBqTGpocERfLVFqZlhuQ082NnhIWF9DZ09uMHFVamNfM1huUkxOcmRsNDZGNEFFNmVoOEZiQV8yR0NsaV9DQ08?oc=5",
-          "press": ""
-        },
-        {
-          "title": "cpbc News : 오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
-          "press": ""
-        },
-        {
           "title": "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44M3ZpWTJHN3pzZmdxSm9sZ1R6NzZ4djFyOWVNazhIenE2T2hGbzZ5b2JFZkQ5UUJVblhlT181SmJmdnJMYnRQeU8tZWNJM0FKNUhRdGV0OEU4Nm8?oc=5",
           "press": ""
         },
         {
-          "title": "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RUN1eDJvWUM1MFExNmt3YmNrcUhmUTlZOHFPUEpwZml2MmNPWFlTeGV2c0JzQ18wTDcxT1dPN1dXX0lRdmpteVVWUC15ck5OWksxZ1p2Wjl0OWVmc2lYemc4UUdRN1R2?oc=5",
+          "title": "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZi1jV1FlVEstdEhsNnVkMXNTcERJSVRHcUtidGlLQ2FySEFBT25FQlBqTGpocERfLVFqZlhuQ082NnhIWF9DZ09uMHFVamNfM1huUkxOcmRsNDZGNEFFNmVoOEZiQV8yR0NsaV9DQ08?oc=5",
+          "press": ""
+        },
+        {
+          "title": "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
           "press": ""
         },
         {
           "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BM3Z1R2ZTVzdEMWtkOG1ZUTJiRk5VaE56LWRaQkhsS05kNzgtUzZFZ1FGY3NLMDhyOEFPdVFzb1VXMGJUTmJKcEkwaVZYVUxa?oc=5",
           "press": ""
+        },
+        {
+          "title": "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RUN1eDJvWUM1MFExNmt3YmNrcUhmUTlZOHFPUEpwZml2MmNPWFlTeGV2c0JzQ18wTDcxT1dPN1dXX0lRdmpteVVWUC15ck5OWksxZ1p2Wjl0OWVmc2lYemc4UUdRN1R2?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
-        "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
-        "cpbc News : 오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
         "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
-        "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
-        "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”"
+        "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
+        "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+        "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”",
+        "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다"
       ],
       "category": "몰락"
     },
@@ -382,27 +315,21 @@
     },
     {
       "rank": 3,
-      "keyword": "마무리",
-      "series_title": "마무리의 몰락",
-      "count": 2,
-      "representative_title": "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-      "representative_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16LVVOWUh6ZDA2UkZDRUhTQkQwLVBnZzBybkVwTFB1TkE0MVlIY1NNTW9vXzZ3VEtkTmZWZUxySW96SHdfVWVYTzZsb1BtWXl2Z0hnY2xwNUdSa29pMmdZTWJSNU1ianNyV1ZWMEhsaFZIZw?oc=5",
+      "keyword": "좌파",
+      "series_title": "좌파의 몰락",
+      "count": 1,
+      "representative_title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16LVVOWUh6ZDA2UkZDRUhTQkQwLVBnZzBybkVwTFB1TkE0MVlIY1NNTW9vXzZ3VEtkTmZWZUxySW96SHdfVWVYTzZsb1BtWXl2Z0hnY2xwNUdSa29pMmdZTWJSNU1ianNyV1ZWMEhsaFZIZw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "“현대야구 최초” 승부조작 관련 4개 혐의 유죄판결 받은 클라세, 182SV 마무리의 몰락",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dWpGWGd2cnJScVk4VnBYNFVuTmx1MU9WOTdqMlNURG5KaERfNnAycHh3bGxoamRhT1dZS3A4VFhzNlp0c2NsVnpvNF8tcW0yOVl0VHdGMDdUMTBkR0E4bTZiZjN4b2M0ek9SRFg5bm1zZw?oc=5",
+          "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-        "“현대야구 최초” 승부조작 관련 4개 혐의 유죄판결 받은 클라세, 182SV 마무리의 몰락"
+        "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)"
       ],
       "category": "몰락"
     },
@@ -428,21 +355,21 @@
     },
     {
       "rank": 5,
-      "keyword": "좌파",
-      "series_title": "좌파의 몰락",
+      "keyword": "참혹한",
+      "series_title": "참혹한의 몰락",
       "count": 1,
-      "representative_title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
+      "representative_title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
+          "title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)"
+        "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]"
       ],
       "category": "몰락"
     }
