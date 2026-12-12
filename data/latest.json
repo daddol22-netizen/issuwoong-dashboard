@@ -1,118 +1,118 @@
 {
   "date": "2026-12-12",
-  "hour": "10",
-  "slot": "2026-12-12_10",
-  "crawled_at": "2026-12-12 10:00:04",
-  "total_articles": 400,
+  "hour": "13",
+  "slot": "2026-12-12_13",
+  "crawled_at": "2026-12-12 13:00:04",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 28,
-      "representative_title": "'한준호 적합' 17% 그쳐‥청와대 임명 강행하나",
-      "representative_link": "https://n.news.naver.com/article/214/0001541667?ntype=RANKING",
-      "press": "MBC",
+      "count": 33,
+      "representative_title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
+      "representative_link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
+      "press": "디지털타임스",
       "related_articles": [
         {
-          "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이터]",
-          "link": "https://n.news.naver.com/article/015/0005364949?ntype=RANKING",
-          "press": "한국경제"
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+          "link": "https://n.news.naver.com/article/028/0002836522?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "“라면 끓이기는 ‘면 조직 연화 공정’”…한준호 논란에 풍자 밈 확산",
-          "link": "https://n.news.naver.com/article/009/0005776865?ntype=RANKING",
-          "press": "매일경제"
+          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
+          "link": "https://n.news.naver.com/article/020/0003769240?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "'잘하고 계셔요♥' 한준호 문자 논란 일파만파…野 \"靑 관계자 경질하라\"",
-          "link": "https://n.news.naver.com/article/586/0000144201?ntype=RANKING",
-          "press": "시사저널"
+          "title": "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
+          "link": "https://n.news.naver.com/article/215/0001275955?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
-          "title": "'한준호 적합' 17% 그쳐‥청와대 임명 강행하나",
-          "link": "https://n.news.naver.com/article/214/0001541667?ntype=RANKING",
-          "press": "MBC"
+          "title": "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은",
+          "link": "https://n.news.naver.com/article/469/0000970974?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "[단독] '김남국 논란' 전인데…한준호 의문의 재산신고서",
-          "link": "https://n.news.naver.com/article/055/0001409944?ntype=RANKING",
-          "press": "SBS"
+          "title": "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”",
+          "link": "https://n.news.naver.com/article/029/0003064091?ntype=RANKING",
+          "press": "디지털타임스"
         }
       ],
       "related_titles": [
-        "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이터]",
-        "“라면 끓이기는 ‘면 조직 연화 공정’”…한준호 논란에 풍자 밈 확산",
-        "'잘하고 계셔요♥' 한준호 문자 논란 일파만파…野 \"靑 관계자 경질하라\"",
-        "'한준호 적합' 17% 그쳐‥청와대 임명 강행하나",
-        "[단독] '김남국 논란' 전인데…한준호 의문의 재산신고서"
+        "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+        "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
+        "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
+        "'측근' 한준호 임명할까 말까… '지지율 최저' 이 대통령 선택은",
+        "한준호 ‘형님 문자’ 역풍…국힘 “구걸 문자”"
       ],
-      "category": "사회/일반"
+      "category": "정치"
     },
     {
       "rank": 2,
-      "keyword": "조희대",
-      "count": 19,
-      "representative_title": "조희대 탄핵에 뭉치는 범보수…국회 안팎서 총공세",
-      "representative_link": "https://n.news.naver.com/article/417/0001167665?ntype=RANKING",
-      "press": "시대신문",
+      "keyword": "이재용",
+      "count": 26,
+      "representative_title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
+      "representative_link": "https://n.news.naver.com/article/421/0009341314?ntype=RANKING",
+      "press": "뉴스1",
       "related_articles": [
         {
-          "title": "'조희대 탄핵사유' 부작위, 격려금…헌재도 자유롭지 않다",
-          "link": "https://n.news.naver.com/article/437/0000525187?ntype=RANKING",
-          "press": "JTBC"
+          "title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
+          "link": "https://n.news.naver.com/article/421/0009341314?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
-          "link": "https://n.news.naver.com/article/025/0003571980?ntype=RANKING",
+          "title": "이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무",
+          "link": "https://n.news.naver.com/article/001/0016495190?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "이재용 회장 장녀 구글 택했다…이번 주부터 본사 출근",
+          "link": "https://n.news.naver.com/article/025/0003572012?ntype=RANKING",
           "press": "중앙일보"
         },
         {
-          "title": "[르포] \"정치 후진국\" \"국민저항권 발동해야\"…조희대 탄핵에 성난 민심",
-          "link": "https://n.news.naver.com/article/119/0003165659?ntype=RANKING",
-          "press": "데일리안"
+          "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
+          "link": "https://n.news.naver.com/article/366/0001211199?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "'조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정",
-          "link": "https://n.news.naver.com/article/079/0004219525?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "김형연-한동훈, 조희대 탄핵 격돌…“친위 쿠데타 부역” “어불성설”",
-          "link": "https://n.news.naver.com/article/028/0002836541?ntype=RANKING",
-          "press": "한겨레"
+          "title": "[속보] 이재용 장녀 이원주, 구글 입사…미국 실리콘밸리",
+          "link": "https://n.news.naver.com/article/029/0003064094?ntype=RANKING",
+          "press": "디지털타임스"
         }
       ],
       "related_titles": [
-        "'조희대 탄핵사유' 부작위, 격려금…헌재도 자유롭지 않다",
-        "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
-        "[르포] \"정치 후진국\" \"국민저항권 발동해야\"…조희대 탄핵에 성난 민심",
-        "'조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정",
-        "김형연-한동훈, 조희대 탄핵 격돌…“친위 쿠데타 부역” “어불성설”"
+        "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
+        "이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무",
+        "이재용 회장 장녀 구글 택했다…이번 주부터 본사 출근",
+        "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
+        "[속보] 이재용 장녀 이원주, 구글 입사…미국 실리콘밸리"
       ],
       "category": "국제"
     },
     {
       "rank": 3,
       "keyword": "탄핵",
-      "count": 18,
+      "count": 24,
       "representative_title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
       "representative_link": "https://n.news.naver.com/article/366/0001211162?ntype=RANKING",
       "press": "조선비즈",
       "related_articles": [
         {
-          "title": "김형연 \"李 무죄였다면 탄핵 안 했을 것\"…한동훈 \"그게 본질\"",
-          "link": "https://n.news.naver.com/article/586/0000144206?ntype=RANKING",
-          "press": "시사저널"
+          "title": "SKY 포함 15개大 대표 “曺탄핵 규탄, 전국 차원 공동행동 계획”",
+          "link": "https://n.news.naver.com/article/020/0003769197?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”",
-          "link": "https://n.news.naver.com/article/037/0000039302?ntype=RANKING",
-          "press": "주간동아"
+          "title": "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대",
+          "link": "https://n.news.naver.com/article/001/0016495239?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”",
-          "link": "https://n.news.naver.com/article/037/0000039302?ntype=RANKING",
-          "press": "주간동아"
+          "title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
+          "link": "https://n.news.naver.com/article/366/0001211162?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
           "title": "\"진짜 내란당은 민주당\"…野, 중도층 '曺 탄핵 반대' 여론 업고 공세",
@@ -120,37 +120,80 @@
           "press": "한국일보"
         },
         {
-          "title": "흔들리는 MZ 표심, ‘曺 탄핵’ 역풍 불까…여야 엇갈린 지지율[數싸움]",
-          "link": "https://n.news.naver.com/article/016/0002736048?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "‘조희대 탄핵’ 들불로…고교생 동참에 대학 ‘공동행동’ 나선다",
+          "link": "https://n.news.naver.com/article/029/0003064092?ntype=RANKING",
+          "press": "디지털타임스"
         }
       ],
       "related_titles": [
-        "김형연 \"李 무죄였다면 탄핵 안 했을 것\"…한동훈 \"그게 본질\"",
-        "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”",
-        "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”",
+        "SKY 포함 15개大 대표 “曺탄핵 규탄, 전국 차원 공동행동 계획”",
+        "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대",
+        "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
         "\"진짜 내란당은 민주당\"…野, 중도층 '曺 탄핵 반대' 여론 업고 공세",
-        "흔들리는 MZ 표심, ‘曺 탄핵’ 역풍 불까…여야 엇갈린 지지율[數싸움]"
+        "‘조희대 탄핵’ 들불로…고교생 동참에 대학 ‘공동행동’ 나선다"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "민주당",
-      "count": 13,
-      "representative_title": "30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율",
-      "representative_link": "https://n.news.naver.com/article/053/0000063792?ntype=RANKING",
-      "press": "주간조선",
+      "keyword": "조희대",
+      "count": 24,
+      "representative_title": "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
+      "representative_link": "https://n.news.naver.com/article/422/0000935576?ntype=RANKING",
+      "press": "연합뉴스TV",
       "related_articles": [
         {
-          "title": "李 '화합 당부'에도…정청래 \"민주당, 뭔가 잘못돼 있으니 바꿔야\"",
-          "link": "https://n.news.naver.com/article/586/0000144205?ntype=RANKING",
-          "press": "시사저널"
+          "title": "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
+          "link": "https://n.news.naver.com/article/025/0003571980?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "‘공화당 텃밭’ 루이지애나 결선투표… 민주당 또 이변 일으킬까",
-          "link": "https://n.news.naver.com/article/366/0001211185?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "대학가에도 조희대 탄핵소추 파장…시국선언 잇따라",
+          "link": "https://n.news.naver.com/article/422/0000935522?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
+          "link": "https://n.news.naver.com/article/422/0000935576?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "조희대 탄핵에 들끓는 대학가...시국선언 잇따라",
+          "link": "https://n.news.naver.com/article/052/0002445752?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "국힘 \"조희대 탄핵에 국제위상 추락\"…민주 \"외신 여론전 부끄럽지 않나\"",
+          "link": "https://n.news.naver.com/article/055/0001410018?ntype=RANKING",
+          "press": "SBS"
+        }
+      ],
+      "related_titles": [
+        "존 햄리 “조희대 탄핵은 큰 실수…한국을 소국으로 보이게 한다”",
+        "대학가에도 조희대 탄핵소추 파장…시국선언 잇따라",
+        "헌재, 조희대 탄핵심판 쟁점 검토…후폭풍 계속",
+        "조희대 탄핵에 들끓는 대학가...시국선언 잇따라",
+        "국힘 \"조희대 탄핵에 국제위상 추락\"…민주 \"외신 여론전 부끄럽지 않나\""
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 5,
+      "keyword": "민주당",
+      "count": 14,
+      "representative_title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
+      "representative_link": "https://n.news.naver.com/article/020/0003769278?ntype=RANKING",
+      "press": "동아일보",
+      "related_articles": [
+        {
+          "title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
+          "link": "https://n.news.naver.com/article/020/0003769278?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "진중권 \"학생들, 민주당 정권에 비판의 칼…독재정권 시절에 보던 장면\"",
+          "link": "https://n.news.naver.com/article/003/0014379299?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
           "title": "[뉴스 즉설]李 지지율 다음 주 '2자' 찍나? 호랑이 등에 올라탄 민주당",
@@ -158,53 +201,22 @@
           "press": "대전일보"
         },
         {
-          "title": "\"나는 반대표 던졌다\" 소신 밝힌 민주당 곽상언… \"대법원장 목 따는 행위·역사 앞에 책임져야\"",
-          "link": "https://n.news.naver.com/article/655/0000033907?ntype=RANKING",
-          "press": "CJB청주방송"
-        },
-        {
           "title": "'조어게인' 판 깔아준 민주당, '검찰총장 윤석열'이 자꾸 떠오른다[박세열 칼럼]",
           "link": "https://n.news.naver.com/article/002/0002470168?ntype=RANKING",
           "press": "프레시안"
+        },
+        {
+          "title": "한동훈 \"민주당 추천 재판관 주심 공정한가… 서영교가 주심이라도 즉시 기각해야\"",
+          "link": "https://n.news.naver.com/article/655/0000033915?ntype=RANKING",
+          "press": "CJB청주방송"
         }
       ],
       "related_titles": [
-        "李 '화합 당부'에도…정청래 \"민주당, 뭔가 잘못돼 있으니 바꿔야\"",
-        "‘공화당 텃밭’ 루이지애나 결선투표… 민주당 또 이변 일으킬까",
+        "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
+        "진중권 \"학생들, 민주당 정권에 비판의 칼…독재정권 시절에 보던 장면\"",
         "[뉴스 즉설]李 지지율 다음 주 '2자' 찍나? 호랑이 등에 올라탄 민주당",
-        "\"나는 반대표 던졌다\" 소신 밝힌 민주당 곽상언… \"대법원장 목 따는 행위·역사 앞에 책임져야\"",
-        "'조어게인' 판 깔아준 민주당, '검찰총장 윤석열'이 자꾸 떠오른다[박세열 칼럼]"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 5,
-      "keyword": "문자",
-      "count": 12,
-      "representative_title": "한준호에 “잘하고 계셔요”…‘하트 문자’ 후폭풍",
-      "representative_link": "https://n.news.naver.com/article/449/0000370472?ntype=RANKING",
-      "press": "채널A",
-      "related_articles": [
-        {
-          "title": "“형님, 한준호입니다”…청문회 뒤 동료 의원들에 ‘사과 문자’",
-          "link": "https://n.news.naver.com/article/016/0002735987?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "한준호에 “잘하고 계셔요”…‘하트 문자’ 후폭풍",
-          "link": "https://n.news.naver.com/article/449/0000370472?ntype=RANKING",
-          "press": "채널A"
-        },
-        {
-          "title": "\"형님, 한준호입니다\"…與 의원들에 돌린 사과 문자",
-          "link": "https://n.news.naver.com/article/053/0000063785?ntype=RANKING",
-          "press": "주간조선"
-        }
-      ],
-      "related_titles": [
-        "“형님, 한준호입니다”…청문회 뒤 동료 의원들에 ‘사과 문자’",
-        "한준호에 “잘하고 계셔요”…‘하트 문자’ 후폭풍",
-        "\"형님, 한준호입니다\"…與 의원들에 돌린 사과 문자"
+        "'조어게인' 판 깔아준 민주당, '검찰총장 윤석열'이 자꾸 떠오른다[박세열 칼럼]",
+        "한동훈 \"민주당 추천 재판관 주심 공정한가… 서영교가 주심이라도 즉시 기각해야\""
       ],
       "category": "사회/일반"
     }
@@ -212,17 +224,55 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "급락",
-      "count": 5,
-      "representative_title": "머스크 “부채 위기 이미 왔다”…美 증시 일제히 급락",
-      "representative_link": "https://n.news.naver.com/article/050/0000114396?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "비트코인",
+      "count": 4,
+      "representative_title": "\"비트코인 3만달러 초반 하락도 가능\"",
+      "representative_link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
+      "press": "연합뉴스",
       "related_articles": [
         {
-          "title": "네타냐후 퇴진에 유가 6% 급락...나스닥, 반발매수에 1% ↑ [데일리국제금융]",
-          "link": "https://n.news.naver.com/article/011/0004692088?ntype=RANKING",
-          "press": "서울경제"
+          "title": "\"비트코인 3만달러 초반 하락도 가능\"",
+          "link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
+          "press": "연합뉴스"
         },
+        {
+          "title": "\"여기서 더 폭락할 수도\"...비트코인 투자자들 '충격'",
+          "link": "https://n.news.naver.com/article/050/0000114448?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
+          "link": "https://n.news.naver.com/article/648/0000053477?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "비트코인 빨리 풀려면 양자컴 13대 필요, 이마저도 없는 기술",
+          "link": "https://n.news.naver.com/article/353/0000057616?ntype=RANKING",
+          "press": "중앙SUNDAY"
+        },
+        {
+          "title": "\"비트코인 3만달러 초반 하락도 가능\"",
+          "link": "https://n.news.naver.com/article/001/0016495184?ntype=RANKING",
+          "press": "연합뉴스"
+        }
+      ],
+      "related_titles": [
+        "\"비트코인 3만달러 초반 하락도 가능\"",
+        "\"여기서 더 폭락할 수도\"...비트코인 투자자들 '충격'",
+        "양자컴 공포에 비트코인 '반토막'…보안위협 비상",
+        "비트코인 빨리 풀려면 양자컴 13대 필요, 이마저도 없는 기술",
+        "\"비트코인 3만달러 초반 하락도 가능\""
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "급락",
+      "count": 3,
+      "representative_title": "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
+      "representative_link": "https://n.news.naver.com/article/374/0000548987?ntype=RANKING",
+      "press": "SBS Biz",
+      "related_articles": [
         {
           "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
           "link": "https://n.news.naver.com/article/214/0001541627?ntype=RANKING",
@@ -234,170 +284,27 @@
           "press": "TV조선"
         },
         {
-          "title": "머스크 “부채 위기 이미 왔다”…美 증시 일제히 급락",
-          "link": "https://n.news.naver.com/article/050/0000114396?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "뉴욕증시 3%대 급락 마감…AI 투자 불안, 금리 인상 우려까지",
-          "link": "https://n.news.naver.com/article/657/0000058377?ntype=RANKING",
-          "press": "대구MBC"
-        }
-      ],
-      "related_titles": [
-        "네타냐후 퇴진에 유가 6% 급락...나스닥, 반발매수에 1% ↑ [데일리국제금융]",
-        "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
-        "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
-        "머스크 “부채 위기 이미 왔다”…美 증시 일제히 급락",
-        "뉴욕증시 3%대 급락 마감…AI 투자 불안, 금리 인상 우려까지"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "나스닥",
-      "count": 5,
-      "representative_title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-      "representative_link": "https://n.news.naver.com/article/422/0000935513?ntype=RANKING",
-      "press": "연합뉴스TV",
-      "related_articles": [
-        {
-          "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-          "link": "https://n.news.naver.com/article/422/0000935513?ntype=RANKING",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
-          "link": "https://n.news.naver.com/article/374/0000548953?ntype=RANKING",
+          "title": "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
+          "link": "https://n.news.naver.com/article/374/0000548987?ntype=RANKING",
           "press": "SBS Biz"
         },
         {
-          "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 'AI 반도체 임대' 전환 주목",
-          "link": "https://n.news.naver.com/article/138/0002251874?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
+          "link": "https://n.news.naver.com/article/214/0001541627?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "반도체 저가 매수에 나스닥 1%대 상승…유나이티드 10%·브로드컴 8%↑",
-          "link": "https://n.news.naver.com/article/123/0002396014?ntype=RANKING",
-          "press": "조세일보"
-        },
-        {
-          "title": "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-          "link": "https://n.news.naver.com/article/422/0000935513?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
+          "link": "https://n.news.naver.com/article/448/0000656897?ntype=RANKING",
+          "press": "TV조선"
         }
       ],
       "related_titles": [
-        "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-        "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
-        "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 'AI 반도체 임대' 전환 주목",
-        "반도체 저가 매수에 나스닥 1%대 상승…유나이티드 10%·브로드컴 8%↑",
-        "뉴욕증시 혼조 마감…기술주 반등에 나스닥 1%대 상승"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 5,
-      "representative_title": "더벤처스, 중기부 장관 표창…AI로 투자 검토 하루 만에",
-      "representative_link": "https://n.news.naver.com/article/293/0000094669?ntype=RANKING",
-      "press": "블로터",
-      "related_articles": [
-        {
-          "title": "딸 주식 계좌 7년 만에 6억6000만원으로…아버지가 공개한 투자 비결",
-          "link": "https://n.news.naver.com/article/014/0005617681?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "\"제발 본전만 와라\" 덥석 팔았다간 후회?...내년 투자 전략은[부꾸미]",
-          "link": "https://n.news.naver.com/article/008/0005454329?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "“딸에게 5000만원 쥐여줬더니 7년 뒤 6.6억 됐다”…아버지의 남다른 투자 비법",
-          "link": "https://n.news.naver.com/article/030/0003495933?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "더벤처스, 중기부 장관 표창…AI로 투자 검토 하루 만에",
-          "link": "https://n.news.naver.com/article/293/0000094669?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "\"제발 본전만 와라\" 덥석 팔았다간 후회?...내년 투자 전략은[부꾸미]",
-          "link": "https://n.news.naver.com/article/008/0005454329?ntype=RANKING",
-          "press": "머니투데이"
-        }
-      ],
-      "related_titles": [
-        "딸 주식 계좌 7년 만에 6억6000만원으로…아버지가 공개한 투자 비결",
-        "\"제발 본전만 와라\" 덥석 팔았다간 후회?...내년 투자 전략은[부꾸미]",
-        "“딸에게 5000만원 쥐여줬더니 7년 뒤 6.6억 됐다”…아버지의 남다른 투자 비법",
-        "더벤처스, 중기부 장관 표창…AI로 투자 검토 하루 만에",
-        "\"제발 본전만 와라\" 덥석 팔았다간 후회?...내년 투자 전략은[부꾸미]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "마감",
-      "count": 4,
-      "representative_title": "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-      "representative_link": "https://n.news.naver.com/article/657/0000058433?ntype=RANKING",
-      "press": "대구MBC",
-      "related_articles": [
-        {
-          "title": "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-          "link": "https://n.news.naver.com/article/657/0000058433?ntype=RANKING",
-          "press": "대구MBC"
-        },
-        {
-          "title": "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-          "link": "https://n.news.naver.com/article/657/0000058433?ntype=RANKING",
-          "press": "대구MBC"
-        },
-        {
-          "title": "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-          "link": "https://n.news.naver.com/article/657/0000058433?ntype=RANKING",
-          "press": "대구MBC"
-        }
-      ],
-      "related_titles": [
-        "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-        "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려",
-        "복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "상승",
-      "count": 3,
-      "representative_title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-      "representative_link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-      "press": "주간동아",
-      "related_articles": [
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        }
-      ],
-      "related_titles": [
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”"
+        "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
+        "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
+        "네타냐후 퇴진에 국제유가 6% 급락…4개월 만에 최저",
+        "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나",
+        "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%"
       ],
       "category": "주식/코인"
     }
@@ -418,7 +325,7 @@
           "press": ""
         },
         {
-          "title": "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+          "title": "cpbc News : 오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
           "press": ""
         },
@@ -440,7 +347,7 @@
       ],
       "related_titles": [
         "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
-        "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+        "cpbc News : 오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
         "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
         "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
         "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”"
@@ -449,6 +356,32 @@
     },
     {
       "rank": 2,
+      "keyword": "네타냐후",
+      "series_title": "네타냐후의 몰락",
+      "count": 2,
+      "representative_title": "[세계현안] 19년 네타냐후의 몰락 — 이스라엘 과연 바뀔까",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMeXlKa3c3eEJQb1JqQ0dLUEZqNDA5MWR0MDV5SW5RZjVZd25HTUVPTk1HVEVtWjBqMTNzalEtN3Q1MGdkallYT3pXQUJpaUNMOTZObU1INkdNbFU4d1BpbnAtd3J0dnBReHNJRA?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[세계현안] 19년 네타냐후의 몰락 — 이스라엘 과연 바뀔까",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMeXlKa3c3eEJQb1JqQ0dLUEZqNDA5MWR0MDV5SW5RZjVZd25HTUVPTk1HVEVtWjBqMTNzalEtN3Q1MGdkallYT3pXQUJpaUNMOTZObU1INkdNbFU4d1BpbnAtd3J0dnBReHNJRA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[세계현안] 가디 에이젠코트는 누구인가: 네타냐후의 몰락. 무엇이 바뀌나",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2N3gzNXNBZ3hYMVRlbEdfVGF5djV0ZG5ONXNNaklSTVlmQ1NqenlfMEpMRV9Pa0djOWZvR3VTV2tyMmtkc2JOalNtSWFXWHI1Nko3Tk5DMFc4ejlDZEl1T0JtcGpZRWpNTm40dg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[세계현안] 19년 네타냐후의 몰락 — 이스라엘 과연 바뀔까",
+        "[세계현안] 가디 에이젠코트는 누구인가: 네타냐후의 몰락. 무엇이 바뀌나"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
       "keyword": "마무리",
       "series_title": "마무리의 몰락",
       "count": 2,
@@ -474,7 +407,7 @@
       "category": "몰락"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "사이판",
       "series_title": "사이판의 몰락",
       "count": 1,
@@ -494,7 +427,7 @@
       "category": "몰락"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "좌파",
       "series_title": "좌파의 몰락",
       "count": 1,
@@ -512,35 +445,15 @@
         "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)"
       ],
       "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "참혹한",
-      "series_title": "참혹한의 몰락",
-      "count": 1,
-      "representative_title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1VqWUVkMkhWN1RXdnVjbk93c2ZrUWVqaWpiaElnRFU1NFppM214dVY4OXZpOXpqeDQ0ZnQ5VXc3R01NVUlLWVhoRGRzTUdqMC1lZXVDSmphbFJoQ0E?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "젠슨 황 '연봉 1,300원' 됐다…엔비디아 수장의 참혹한 몰락 [지금이뉴스]"
-      ],
-      "category": "몰락"
     }
   ],
   "budongsan_topics": [
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 9,
-      "representative_title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
+      "count": 10,
+      "representative_title": "서울 아파트값 안정세 계속되나",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVmVMeWNtYmpJYkhBWU1tMVZXaWp2Mk5IMU9HS2F6QUpUdF9sbnptSjMzMlJYUnVEODBjYWNXSEpvSW9ia2VEUE1BYW1iVzFiWHJ6Q002eExodGRiSXJYYi1UNUc?oc=5",
       "press": "",
       "related_articles": [
         {
@@ -605,7 +518,32 @@
     },
     {
       "rank": 3,
-      "keyword": "확산",
+      "keyword": "매매가",
+      "count": 2,
+      "representative_title": "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ocEVHM3RfVGxMV2QzeXpMRU8wNDNBeTRTejFSTHlDdXBMLUNEZUF1aU1Fa2pYSkdmWk4wVUZ2Sm5pb3JhaUFzR2VUc0Fuai1xN3hpeWFCTjc3LU15UGZnMjRJbmE?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "부산 집값 제자린데 전세가만 고공행진… 매매가 90% 아파트도",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rdkVLT29rNEtMNDB1YlAzVHZqWF9JeVpuVkZSU0gzZndFaEtKcE9FZENMQjh1STRGVExvcnZSMURfNUJ1SnhmTWRYUmNMblJ0Rmt6dUFPSjYzTTBoaHNyV1I2cW0xWThQTE1zblVWcEdLdW9UVkZTZQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ocEVHM3RfVGxMV2QzeXpMRU8wNDNBeTRTejFSTHlDdXBMLUNEZUF1aU1Fa2pYSkdmWk4wVUZ2Sm5pb3JhaUFzR2VUc0Fuai1xN3hpeWFCTjc3LU15UGZnMjRJbmE?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "부산 집값 제자린데 전세가만 고공행진… 매매가 90% 아파트도",
+        "11월 수도권 아파트 평균 매매가 첫 ‘9억’ 돌파"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
+      "keyword": "수도권",
       "count": 2,
       "representative_title": "정부 “수도권 집값 안정세 확산”…전셋값 상승 부담 여전",
       "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2U3E1Tmp6NTd1LXloUjI0c0QwZmFwWkpVWEpTQkV2YUV6VWZ0ZU1WR19fSXJiNFNObXJWbXNPZ3dycXk1UWtvRGROV2drWmtCMVY4Z3NyVGJuZHNFVnhjWXpsOUlxYUVIWUxObF90QlnSAXRBVV95cUxPcThITkNTV0JnbmdUSEo3RUZGcWFhVWpuZ3U3NC03djAyVy03MGlmR3V6czlXSFdXckdScE02RGdNdGNtTWtUcVpmTS1Sa29mLXZKRE1MZGMwUVZEcVdmb0JDbkRVOVdqTndpMEIteEg5S2c0dQ?oc=5",
