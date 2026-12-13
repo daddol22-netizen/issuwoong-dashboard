@@ -1,315 +1,229 @@
 {
-  "date": "2026-12-13",
-  "hour": "16",
-  "slot": "2026-12-13_16",
-  "crawled_at": "2026-12-13 16:00:01",
-  "total_articles": 392,
+  "date": "2026-12-14",
+  "hour": "07",
+  "slot": "2026-12-14_07",
+  "crawled_at": "2026-12-14 07:00:00",
+  "total_articles": 383,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 38,
-      "representative_title": "이재명·한준호, 나란히 ‘허위 선동’에 경고글",
-      "representative_link": "https://n.news.naver.com/article/005/0001890867?ntype=RANKING",
-      "press": "국민일보",
+      "count": 35,
+      "representative_title": "청 \"어느 누구도 한준호 후보자와 문자 없었다\"",
+      "representative_link": "https://n.news.naver.com/article/047/0002539353?ntype=RANKING",
+      "press": "오마이뉴스",
       "related_articles": [
         {
-          "title": "李 “허위사실 엄벌” 26분 뒤…한준호 “유흥업소 영상, 책임 묻겠다”",
-          "link": "https://n.news.naver.com/article/025/0003572073?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "청문회 중 여론 묻던 한준호…“靑 아닌 사적으로 돕는 인사”",
+          "link": "https://n.news.naver.com/article/005/0001890958?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "한준호 “유흥업소 동영상·스폰서 의혹 사실무근… 책임 묻겠다”",
-          "link": "https://n.news.naver.com/article/366/0001211281?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "李 “허위 선동 사회악” 26분 뒤…한준호 “허위사실 유포 책임 묻겠다”",
-          "link": "https://n.news.naver.com/article/020/0003769336?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "한준호 “피부과·스폰서 의혹 등 사실무근…책임 반드시 물을 것”",
-          "link": "https://n.news.naver.com/article/056/0012312191?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "한준호 \"유흥업소 동영상·스폰서 의혹 모두 사실무근…반드시 책임 묻겠다\"",
-          "link": "https://n.news.naver.com/article/660/0000123500?ntype=RANKING",
-          "press": "kbc광주방송"
-        }
-      ],
-      "related_titles": [
-        "李 “허위사실 엄벌” 26분 뒤…한준호 “유흥업소 영상, 책임 묻겠다”",
-        "한준호 “유흥업소 동영상·스폰서 의혹 사실무근… 책임 묻겠다”",
-        "李 “허위 선동 사회악” 26분 뒤…한준호 “허위사실 유포 책임 묻겠다”",
-        "한준호 “피부과·스폰서 의혹 등 사실무근…책임 반드시 물을 것”",
-        "한준호 \"유흥업소 동영상·스폰서 의혹 모두 사실무근…반드시 책임 묻겠다\""
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 2,
-      "keyword": "책임",
-      "count": 30,
-      "representative_title": "탄핵반대 1인시위 오세훈 “찬성 의원 169명, 부역 책임”",
-      "representative_link": "https://n.news.naver.com/article/028/0002836609?ntype=RANKING",
-      "press": "한겨레",
-      "related_articles": [
-        {
-          "title": "오세훈, 조희대 탄핵 찬성 의원 169명에 “내란 부역 책임 면할 수 없을 것”",
-          "link": "https://n.news.naver.com/article/366/0001211293?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "탄핵반대 1인시위 오세훈 “찬성 의원 169명, 부역 책임”",
-          "link": "https://n.news.naver.com/article/028/0002836609?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "'조희대 탄핵' 여5당 \"탄핵 않는 게 책임 방기‥내란 당일 뭐했나\"",
-          "link": "https://n.news.naver.com/article/214/0001541786?ntype=RANKING",
+          "title": "\"허위사실 책임 묻겠다\" 한준호 임명 수순‥\"국민 우습게 여기나\"",
+          "link": "https://n.news.naver.com/article/214/0001541819?ntype=RANKING",
           "press": "MBC"
         },
         {
-          "title": "1인 시위 나선 오세훈 \"조희대 탄핵 찬성 169명, 내란 부역 책임 못 면할 것\"",
-          "link": "https://n.news.naver.com/article/053/0000063825?ntype=RANKING",
-          "press": "주간조선"
+          "title": "“여론 최악” 지지율 20% 찍을까…청문회 후 더 나빠진 한준호 여론에 여당 내에서도 비토론",
+          "link": "https://n.news.naver.com/article/032/0003488670?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "조희대 탄핵 사흘 만에 “설명 부족했다”… 범여 5당, 기각 땐 “선거로 책임”",
-          "link": "https://n.news.naver.com/article/661/0000087957?ntype=RANKING",
-          "press": "JIBS"
+          "title": "[단독]민주당 초선 일부, ‘한준호 임명 촉구 연명’ 초안 올렸다가 반대 의견에 삭제",
+          "link": "https://n.news.naver.com/article/032/0003488662?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "靑 \"한준호 문자, 청와대관계자 아냐\"…韓 \"사적으로 돕는 인사\"(종합)",
+          "link": "https://n.news.naver.com/article/001/0016496459?ntype=RANKING",
+          "press": "연합뉴스"
         }
       ],
       "related_titles": [
-        "오세훈, 조희대 탄핵 찬성 의원 169명에 “내란 부역 책임 면할 수 없을 것”",
-        "탄핵반대 1인시위 오세훈 “찬성 의원 169명, 부역 책임”",
-        "'조희대 탄핵' 여5당 \"탄핵 않는 게 책임 방기‥내란 당일 뭐했나\"",
-        "1인 시위 나선 오세훈 \"조희대 탄핵 찬성 169명, 내란 부역 책임 못 면할 것\"",
-        "조희대 탄핵 사흘 만에 “설명 부족했다”… 범여 5당, 기각 땐 “선거로 책임”"
+        "청문회 중 여론 묻던 한준호…“靑 아닌 사적으로 돕는 인사”",
+        "\"허위사실 책임 묻겠다\" 한준호 임명 수순‥\"국민 우습게 여기나\"",
+        "“여론 최악” 지지율 20% 찍을까…청문회 후 더 나빠진 한준호 여론에 여당 내에서도 비토론",
+        "[단독]민주당 초선 일부, ‘한준호 임명 촉구 연명’ 초안 올렸다가 반대 의견에 삭제",
+        "靑 \"한준호 문자, 청와대관계자 아냐\"…韓 \"사적으로 돕는 인사\"(종합)"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 2,
+      "keyword": "탄핵",
+      "count": 29,
+      "representative_title": "대자보도 찢겼다…'조희대 탄핵' 놓고 갈라진 대학가",
+      "representative_link": "https://n.news.naver.com/article/437/0000525343?ntype=RANKING",
+      "press": "JTBC",
+      "related_articles": [
+        {
+          "title": "대학가 ‘탄핵 규탄’ 시국선언에 여당 당혹…“당론은 당론” 내부 입단속 나선 김민석",
+          "link": "https://n.news.naver.com/article/032/0003488683?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "'曺탄핵 규탄' 번지는 대학가 시국선언…\"사법부 독립 우려\"(종합)",
+          "link": "https://n.news.naver.com/article/001/0016496463?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "'탄핵 역풍 막아라' 대학들 시국선언에 바빠진 범여권...&#160;\"탄핵 사유, 2년 연구했다\"",
+          "link": "https://n.news.naver.com/article/469/0000971151?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "'탄핵 역풍 막아라' 대학들 시국선언에 바빠진 범여권...&#160;\"탄핵 사유, 2년 연구했다\"",
+          "link": "https://n.news.naver.com/article/469/0000971151?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "서울대도 '탄핵 비판' 시국선언…대학 100여 곳 동참",
+          "link": "https://n.news.naver.com/article/055/0001410195?ntype=RANKING",
+          "press": "SBS"
+        }
+      ],
+      "related_titles": [
+        "대학가 ‘탄핵 규탄’ 시국선언에 여당 당혹…“당론은 당론” 내부 입단속 나선 김민석",
+        "'曺탄핵 규탄' 번지는 대학가 시국선언…\"사법부 독립 우려\"(종합)",
+        "'탄핵 역풍 막아라' 대학들 시국선언에 바빠진 범여권...&#160;\"탄핵 사유, 2년 연구했다\"",
+        "'탄핵 역풍 막아라' 대학들 시국선언에 바빠진 범여권...&#160;\"탄핵 사유, 2년 연구했다\"",
+        "서울대도 '탄핵 비판' 시국선언…대학 100여 곳 동참"
       ],
       "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "탄핵",
-      "count": 29,
-      "representative_title": "국힘, ‘조희대 탄핵 반대’ 범국민 서명운동 돌입",
-      "representative_link": "https://n.news.naver.com/article/658/0000163793?ntype=RANKING",
-      "press": "국제신문",
+      "keyword": "조희대",
+      "count": 22,
+      "representative_title": "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
+      "representative_link": "https://n.news.naver.com/article/052/0002446213?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "“민주주의는 절제 위에 선다”…曺탄핵 시국선언 ‘실시간 지도’까지 등장",
-          "link": "https://n.news.naver.com/article/020/0003769321?ntype=RANKING",
-          "press": "동아일보"
+          "title": "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론전",
+          "link": "https://n.news.naver.com/article/214/0001541821?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "‘독재 타도’ 팻말 든 오세훈, 광화문서 1인 시위…“탄핵 신속 기각”",
-          "link": "https://n.news.naver.com/article/020/0003769318?ntype=RANKING",
-          "press": "동아일보"
+          "title": "'조희대 탄핵소추' 여진 대학가로…고려대선 찬반 대자보 훼손",
+          "link": "https://n.news.naver.com/article/003/0014380602?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "1인 시위 나선 오세훈 “탄핵 찬성한 169명···독재 부역 책임져야”",
-          "link": "https://n.news.naver.com/article/032/0003488636?ntype=RANKING",
-          "press": "경향신문"
+          "title": "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
+          "link": "https://n.news.naver.com/article/052/0002446213?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "오세훈, 대법원장 탄핵 규탄 1인 시위…\"대한민국은 李대통령 한 사람 위한 나라 아냐\"",
-          "link": "https://n.news.naver.com/article/660/0000123506?ntype=RANKING",
-          "press": "kbc광주방송"
+          "title": "‘조희대 탄핵심판’ 헌재 전체 회의…잇단 판사회의 ‘유감’ 나오나?",
+          "link": "https://n.news.naver.com/article/056/0012312272?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "'曺탄핵 공개 반대' 목소리 나오자 김민석 \"지켜야 할 선 있어\"",
-          "link": "https://n.news.naver.com/article/014/0005618283?ntype=RANKING",
-          "press": "파이낸셜뉴스"
+          "title": "경기 고등학생들 조희대 탄핵에 시국선언 “더 이상 침묵 않을 것” [자막뉴스]",
+          "link": "https://n.news.naver.com/article/449/0000370579?ntype=RANKING",
+          "press": "채널A"
         }
       ],
       "related_titles": [
-        "“민주주의는 절제 위에 선다”…曺탄핵 시국선언 ‘실시간 지도’까지 등장",
-        "‘독재 타도’ 팻말 든 오세훈, 광화문서 1인 시위…“탄핵 신속 기각”",
-        "1인 시위 나선 오세훈 “탄핵 찬성한 169명···독재 부역 책임져야”",
-        "오세훈, 대법원장 탄핵 규탄 1인 시위…\"대한민국은 李대통령 한 사람 위한 나라 아냐\"",
-        "'曺탄핵 공개 반대' 목소리 나오자 김민석 \"지켜야 할 선 있어\""
+        "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론전",
+        "'조희대 탄핵소추' 여진 대학가로…고려대선 찬반 대자보 훼손",
+        "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
+        "‘조희대 탄핵심판’ 헌재 전체 회의…잇단 판사회의 ‘유감’ 나오나?",
+        "경기 고등학생들 조희대 탄핵에 시국선언 “더 이상 침묵 않을 것” [자막뉴스]"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
       "keyword": "대통령",
-      "count": 23,
-      "representative_title": "이 대통령 \"허위 사실 기초 선동 행위, 엄벌해야\"",
-      "representative_link": "https://n.news.naver.com/article/214/0001541775?ntype=RANKING",
-      "press": "MBC",
+      "count": 15,
+      "representative_title": "장동혁, 李대통령 순방에 \"버킷리스트 채우러 다니나\"",
+      "representative_link": "https://n.news.naver.com/article/656/0000195319?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
-          "link": "https://n.news.naver.com/article/056/0012312188?ntype=RANKING",
-          "press": "KBS"
+          "title": "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\"",
+          "link": "https://n.news.naver.com/article/437/0000525349?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "이 대통령 \"분당주택 근저당권 설정, 정상 시장 거래\"",
-          "link": "https://n.news.naver.com/article/057/0001982440?ntype=RANKING",
-          "press": "MBN"
+          "title": "장동혁, 李대통령 순방에 \"버킷리스트 채우러 다니나\"",
+          "link": "https://n.news.naver.com/article/656/0000195319?ntype=RANKING",
+          "press": "대전일보"
         },
         {
-          "title": "이 대통령 “진영에 매달려 허위사실 퍼트려 선동…중대 사회악”",
-          "link": "https://n.news.naver.com/article/028/0002836593?ntype=RANKING",
-          "press": "한겨레"
+          "title": "李대통령 \"분당 집 저당권 말소…잔금담보는 투기와 달라\"",
+          "link": "https://n.news.naver.com/article/123/0002396044?ntype=RANKING",
+          "press": "조세일보"
         },
         {
-          "title": "이 대통령, G20 참석차 출국…청문보고서 채택 무산에 외교장관 수행 없이 순방",
-          "link": "https://n.news.naver.com/article/448/0000657096?ntype=RANKING",
-          "press": "TV조선"
+          "title": "이 대통령 \"허위적시 엄벌\" 정청래 겨냥? 한준호도 \"허위책임묻겠다\"",
+          "link": "https://n.news.naver.com/article/006/0000139257?ntype=RANKING",
+          "press": "미디어오늘"
         },
         {
-          "title": "이 대통령 \"허위 사실 기초 선동 행위, 엄벌해야\"",
-          "link": "https://n.news.naver.com/article/214/0001541775?ntype=RANKING",
-          "press": "MBC"
+          "title": "이 대통령 “서울 주요지역 내년도 종부세 줄어들 것…집값 반드시 정상화”",
+          "link": "https://n.news.naver.com/article/310/0000142615?ntype=RANKING",
+          "press": "여성신문"
         }
       ],
       "related_titles": [
-        "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
-        "이 대통령 \"분당주택 근저당권 설정, 정상 시장 거래\"",
-        "이 대통령 “진영에 매달려 허위사실 퍼트려 선동…중대 사회악”",
-        "이 대통령, G20 참석차 출국…청문보고서 채택 무산에 외교장관 수행 없이 순방",
-        "이 대통령 \"허위 사실 기초 선동 행위, 엄벌해야\""
+        "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\"",
+        "장동혁, 李대통령 순방에 \"버킷리스트 채우러 다니나\"",
+        "李대통령 \"분당 집 저당권 말소…잔금담보는 투기와 달라\"",
+        "이 대통령 \"허위적시 엄벌\" 정청래 겨냥? 한준호도 \"허위책임묻겠다\"",
+        "이 대통령 “서울 주요지역 내년도 종부세 줄어들 것…집값 반드시 정상화”"
       ],
-      "category": "국제"
+      "category": "정치"
     },
     {
       "rank": 5,
-      "keyword": "조희대",
-      "count": 19,
-      "representative_title": "조희대 탄핵심판 쟁점 검토 착수한 헌재…'신속 진행'이 관건",
-      "representative_link": "https://n.news.naver.com/article/422/0000935707?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "keyword": "만원",
+      "count": 13,
+      "representative_title": "27만원→15만원대…금값, 올해 최대 낙폭 전망",
+      "representative_link": "https://n.news.naver.com/article/629/0000561162?ntype=RANKING",
+      "press": "더팩트",
       "related_articles": [
         {
-          "title": "조희대 탄핵심판 쟁점 검토 착수한 헌재…'신속 진행'이 관건",
-          "link": "https://n.news.naver.com/article/422/0000935707?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "구인사이트 ‘월 500만원’ 검증에… 499만9999원 수두룩",
+          "link": "https://n.news.naver.com/article/005/0001890965?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "조희대 탄핵에 ‘대학 시국선언’ 실시간 지도까지…사흘새 87곳 선언문",
-          "link": "https://n.news.naver.com/article/028/0002836604?ntype=RANKING",
-          "press": "한겨레"
+          "title": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
+          "link": "https://n.news.naver.com/article/009/0005777071?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "경기 고등학생들 조희대 탄핵에 시국선언 “더 이상 침묵 않을 것” [자막뉴스]",
-          "link": "https://n.news.naver.com/article/449/0000370579?ntype=RANKING",
-          "press": "채널A"
+          "title": "\"절대 누르지 마세요\"…택배비 4000원 내려다 덜컥 270만원 결제 피해",
+          "link": "https://n.news.naver.com/article/277/0005855596?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "[속보]조희대 탄핵에 대학생들 거리로…영남대, 대학가 첫 가두집회 예고",
-          "link": "https://n.news.naver.com/article/021/0002839640?ntype=RANKING",
-          "press": "문화일보"
+          "title": "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야",
+          "link": "https://n.news.naver.com/article/003/0014380237?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "서울대 총학도 조희대 탄핵에 시국선언…\"민주주의는 절제 위에 선다\"",
-          "link": "https://n.news.naver.com/article/088/0001045567?ntype=RANKING",
-          "press": "매일신문"
+          "title": "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야",
+          "link": "https://n.news.naver.com/article/003/0014380237?ntype=RANKING",
+          "press": "뉴시스"
         }
       ],
       "related_titles": [
-        "조희대 탄핵심판 쟁점 검토 착수한 헌재…'신속 진행'이 관건",
-        "조희대 탄핵에 ‘대학 시국선언’ 실시간 지도까지…사흘새 87곳 선언문",
-        "경기 고등학생들 조희대 탄핵에 시국선언 “더 이상 침묵 않을 것” [자막뉴스]",
-        "[속보]조희대 탄핵에 대학생들 거리로…영남대, 대학가 첫 가두집회 예고",
-        "서울대 총학도 조희대 탄핵에 시국선언…\"민주주의는 절제 위에 선다\""
+        "구인사이트 ‘월 500만원’ 검증에… 499만9999원 수두룩",
+        "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
+        "\"절대 누르지 마세요\"…택배비 4000원 내려다 덜컥 270만원 결제 피해",
+        "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야",
+        "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야"
       ],
-      "category": "국제"
+      "category": "노동/파업"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "만에",
-      "count": 4,
-      "representative_title": "삼전닉스 시총, 코스피 절반 이하로‥7개월 만에 최저",
-      "representative_link": "https://n.news.naver.com/article/214/0001541783?ntype=RANKING",
-      "press": "MBC",
-      "related_articles": [
-        {
-          "title": "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
-          "link": "https://n.news.naver.com/article/277/0005855582?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "삼전닉스 시총, 코스피 절반 이하로‥7개월 만에 최저",
-          "link": "https://n.news.naver.com/article/214/0001541783?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "삼전닉스 시총, 코스피 절반 이하로…7개월 만에 최저",
-          "link": "https://n.news.naver.com/article/374/0000549045?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
-          "link": "https://n.news.naver.com/article/123/0002396040?ntype=RANKING",
-          "press": "조세일보"
-        },
-        {
-          "title": "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
-          "link": "https://n.news.naver.com/article/277/0005855582?ntype=RANKING",
-          "press": "아시아경제"
-        }
-      ],
-      "related_titles": [
-        "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
-        "삼전닉스 시총, 코스피 절반 이하로‥7개월 만에 최저",
-        "삼전닉스 시총, 코스피 절반 이하로…7개월 만에 최저",
-        "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
-        "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "12월 코스피 10년간 6차례 올라도…문턱 높은 '산타랠리'",
-      "representative_link": "https://n.news.naver.com/article/293/0000094692?ntype=RANKING",
-      "press": "블로터",
-      "related_articles": [
-        {
-          "title": "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-          "link": "https://n.news.naver.com/article/119/0003165744?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "12월 코스피 10년간 6차례 올라도…문턱 높은 '산타랠리'",
-          "link": "https://n.news.naver.com/article/293/0000094692?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-          "link": "https://n.news.naver.com/article/119/0003165744?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "12월 코스피 10년간 6차례 올라도…문턱 높은 '산타랠리'",
-          "link": "https://n.news.naver.com/article/293/0000094692?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-          "link": "https://n.news.naver.com/article/119/0003165744?ntype=RANKING",
-          "press": "데일리안"
-        }
-      ],
-      "related_titles": [
-        "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-        "12월 코스피 10년간 6차례 올라도…문턱 높은 '산타랠리'",
-        "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-        "12월 코스피 10년간 6차례 올라도…문턱 높은 '산타랠리'",
-        "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
       "keyword": "주식",
       "count": 3,
       "representative_title": "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
@@ -317,13 +231,13 @@
       "press": "YTN",
       "related_articles": [
         {
-          "title": "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
-          "link": "https://n.news.naver.com/article/052/0002445969?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
           "title": "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
           "link": "https://n.news.naver.com/article/277/0005855547?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
+          "link": "https://n.news.naver.com/article/277/0005855582?ntype=RANKING",
           "press": "아시아경제"
         },
         {
@@ -337,236 +251,84 @@
           "press": "아시아경제"
         },
         {
-          "title": "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
-          "link": "https://n.news.naver.com/article/052/0002445969?ntype=RANKING",
-          "press": "YTN"
+          "title": "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
+          "link": "https://n.news.naver.com/article/277/0005855582?ntype=RANKING",
+          "press": "아시아경제"
         }
       ],
       "related_titles": [
+        "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
+        "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다",
         "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
         "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
-        "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
-        "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
-        "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?"
+        "\"주식 투자로 16억 모았는데\" 두 달 만에 날린 70대, '이 수법'에 당했다"
       ],
       "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "절반",
-      "count": 3,
-      "representative_title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-      "representative_link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-      "press": "주간동아",
-      "related_articles": [
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-          "link": "https://n.news.naver.com/article/037/0000039303?ntype=RANKING",
-          "press": "주간동아"
-        }
-      ],
-      "related_titles": [
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
-        "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "삼성전자",
-      "count": 3,
-      "representative_title": "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-      "representative_link": "https://n.news.naver.com/article/050/0000114468?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-          "link": "https://n.news.naver.com/article/050/0000114468?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "SK하이닉스, HBM 독주 ‘흔들’…삼성전자 점유율 35% ‘한자릿수 격차’ 추격",
-          "link": "https://n.news.naver.com/article/029/0003064165?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-          "link": "https://n.news.naver.com/article/050/0000114468?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "SK하이닉스, HBM 독주 ‘흔들’…삼성전자 점유율 35% ‘한자릿수 격차’ 추격",
-          "link": "https://n.news.naver.com/article/029/0003064165?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-          "link": "https://n.news.naver.com/article/050/0000114468?ntype=RANKING",
-          "press": "한경비즈니스"
-        }
-      ],
-      "related_titles": [
-        "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-        "SK하이닉스, HBM 독주 ‘흔들’…삼성전자 점유율 35% ‘한자릿수 격차’ 추격",
-        "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
-        "SK하이닉스, HBM 독주 ‘흔들’…삼성전자 점유율 35% ‘한자릿수 격차’ 추격",
-        "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나"
-      ],
-      "category": "주식/코인"
-    }
-  ],
-  "moljak_topics": [
-    {
-      "rank": 1,
-      "keyword": "정권",
-      "series_title": "정권의 몰락",
-      "count": 13,
-      "representative_title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BM3Z1R2ZTVzdEMWtkOG1ZUTJiRk5VaE56LWRaQkhsS05kNzgtUzZFZ1FGY3NLMDhyOEFPdVFzb1VXMGJUTmJKcEkwaVZYVUxa?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibmFEaDlCVmFwd1Q3WGVkV29kTjFDZ255Wklka3ZTZDJ5VTJyOXFUdGgzYW1iMEk4MzV6S1g5aGtjTUVxeXVZX3hIamZDUkxZ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdGNoOHBFcGU2QVp1MXM2VTJqajM3YXFfVm9EdjhXNVJsSkk2YjFfaExxRVlIZ1BvRGd0cXVTcXRWUUlkWUhpekhGVXZRUktzMXpwc0xpRkpSdw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hU3Rhbm1Fb05SRG9VdFp3NXlIN0NzbzYwcFJFOWpTQ3NvbU1fVDc0QlQ5SmdwcHpOSkNfd0ptRzQ3eUN2QXE2ZkdlUXozTW15dk8yakNOekpLcnPSAWBBVV95cUxOWnlaNzB3VzVMdHplclZON0dtWkloWEtyVy1fNE51bnVfdGNWQ3JIZmdKRTBlbzlzbkVGU0pHWElVRkx6NmRya3NFWE5QWHpTcmNTc0d4blR5ZUl5ejRnZl8?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 “조희대 탄핵, 헌법 유린하는 내란⋯李정권 몰락 시작”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZkxzMVdmdVphUVFLVTFEbG5LYnR5WGd6d3kzMF96c1F3dnJuSHNadFNKdFhYMGFoZHhlWXJiUXNBSm1kTmJDNnFieHpvQ3F1U3NoUG5DeVM?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 “대법원장 탄핵은 사실상 내란…이재명 정권 몰락 시작됐다”",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CX0ljRjVsdWZLSi1LSDN3Y3BpX0ZjQldiM2FMNF9SV3dGM3VsNjF2Ym5sdDBseGd1LXYweU16ZHI3bUt0eTUzNmR3bVVVYnJ6cGfSAVNBVV95cUxOczhDN1dobGZBYTA4Ni1pcTBwT3lWTzdSbDAyVnpqWE9kSXJlLUFLSEhRMlNkWDlHbUlIUHZNTTlKb3VvUTl4dk5aQmFhaUpKb05JSQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
-        "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
-        "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
-        "오세훈 “조희대 탄핵, 헌법 유린하는 내란⋯李정권 몰락 시작”",
-        "오세훈 “대법원장 탄핵은 사실상 내란…이재명 정권 몰락 시작됐다”"
-      ],
-      "category": "몰락"
     },
     {
       "rank": 2,
-      "keyword": "마무리",
-      "series_title": "마무리의 몰락",
-      "count": 2,
-      "representative_title": "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-      "representative_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16LVVOWUh6ZDA2UkZDRUhTQkQwLVBnZzBybkVwTFB1TkE0MVlIY1NNTW9vXzZ3VEtkTmZWZUxySW96SHdfVWVYTzZsb1BtWXl2Z0hnY2xwNUdSa29pMmdZTWJSNU1ianNyV1ZWMEhsaFZIZw?oc=5",
-      "press": "",
+      "keyword": "비트코인",
+      "count": 3,
+      "representative_title": "비트코인 폭락에 줍줍…'대량보유' 스트래티지 등에 자금유입",
+      "representative_link": "https://n.news.naver.com/article/374/0000549044?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16LVVOWUh6ZDA2UkZDRUhTQkQwLVBnZzBybkVwTFB1TkE0MVlIY1NNTW9vXzZ3VEtkTmZWZUxySW96SHdfVWVYTzZsb1BtWXl2Z0hnY2xwNUdSa29pMmdZTWJSNU1ianNyV1ZWMEhsaFZIZw?oc=5",
-          "press": ""
+          "title": "비트코인 6500만원대 회복…9주 만의 반등에도 ‘바닥론’ 신중",
+          "link": "https://n.news.naver.com/article/138/0002251928?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "“현대야구 최초” 승부조작 관련 4개 혐의 유죄판결 받은 클라세, 182SV 마무리의 몰락",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dWpGWGd2cnJScVk4VnBYNFVuTmx1MU9WOTdqMlNURG5KaERfNnAycHh3bGxoamRhT1dZS3A4VFhzNlp0c2NsVnpvNF8tcW0yOVl0VHdGMDdUMTBkR0E4bTZiZjN4b2M0ek9SRFg5bm1zZw?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "‘승부조작’ 최고 마무리의 몰락 ‘유죄 확정→최대 징역 65년 형 위기’",
-        "“현대야구 최초” 승부조작 관련 4개 혐의 유죄판결 받은 클라세, 182SV 마무리의 몰락"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 3,
-      "keyword": "왕국",
-      "series_title": "왕국의 몰락",
-      "count": 1,
-      "representative_title": "독일 자동차 왕국의 몰락…벤츠 노조도 백기든 이유[시사쇼]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mN0ppRGR6M2xNSG42NVJWZFlsenl6Q0FkZXZFeWx0aWFJTzV1UXBTY01ZMFZGVS1JUVlqNUliNzRNTVpUUjlGQzVxT0JjVVlDNFkxNXNsVkFYQWhEaU1LWQ?oc=5",
-      "press": "",
-      "related_articles": [
+          "title": "[코인이담] '양자 공포'에 휘청인 비트코인…내 지갑은 안전할까",
+          "link": "https://n.news.naver.com/article/293/0000094686?ntype=RANKING",
+          "press": "블로터"
+        },
         {
-          "title": "독일 자동차 왕국의 몰락…벤츠 노조도 백기든 이유[시사쇼]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mN0ppRGR6M2xNSG42NVJWZFlsenl6Q0FkZXZFeWx0aWFJTzV1UXBTY01ZMFZGVS1JUVlqNUliNzRNTVpUUjlGQzVxT0JjVVlDNFkxNXNsVkFYQWhEaU1LWQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "독일 자동차 왕국의 몰락…벤츠 노조도 백기든 이유[시사쇼]"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
-      "keyword": "영국이",
-      "series_title": "영국이의 몰락",
-      "count": 1,
-      "representative_title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
-      "press": "",
-      "related_articles": [
+          "title": "비트코인 폭락에 줍줍…'대량보유' 스트래티지 등에 자금유입",
+          "link": "https://n.news.naver.com/article/374/0000549044?ntype=RANKING",
+          "press": "SBS Biz"
+        },
         {
-          "title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
-      "keyword": "이재명",
-      "series_title": "이재명의 몰락",
-      "count": 1,
-      "representative_title": "[종합]오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\" [초유의 대법원장 탄핵]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HV012MGx1Rkg5TUhmeFFKQUtXUmViMUFaWVU5OUo4S1FZU3BXRHQ0cW5aNTFnYWx0TndycG5sal9WMWRVMGFvY3RfaE9adlZDdGs3a2VDN0FsQQ?oc=5",
-      "press": "",
-      "related_articles": [
+          "title": "비트코인 6500만원대 회복…9주 만의 반등에도 ‘바닥론’ 신중",
+          "link": "https://n.news.naver.com/article/138/0002251928?ntype=RANKING",
+          "press": "디지털데일리"
+        },
         {
-          "title": "[종합]오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\" [초유의 대법원장 탄핵]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HV012MGx1Rkg5TUhmeFFKQUtXUmViMUFaWVU5OUo4S1FZU3BXRHQ0cW5aNTFnYWx0TndycG5sal9WMWRVMGFvY3RfaE9adlZDdGs3a2VDN0FsQQ?oc=5",
-          "press": ""
+          "title": "[코인이담] '양자 공포'에 휘청인 비트코인…내 지갑은 안전할까",
+          "link": "https://n.news.naver.com/article/293/0000094686?ntype=RANKING",
+          "press": "블로터"
         }
       ],
       "related_titles": [
-        "[종합]오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\" [초유의 대법원장 탄핵]"
+        "비트코인 6500만원대 회복…9주 만의 반등에도 ‘바닥론’ 신중",
+        "[코인이담] '양자 공포'에 휘청인 비트코인…내 지갑은 안전할까",
+        "비트코인 폭락에 줍줍…'대량보유' 스트래티지 등에 자금유입",
+        "비트코인 6500만원대 회복…9주 만의 반등에도 ‘바닥론’ 신중",
+        "[코인이담] '양자 공포'에 휘청인 비트코인…내 지갑은 안전할까"
       ],
-      "category": "몰락"
+      "category": "주식/코인"
     }
   ],
+  "moljak_topics": [],
   "budongsan_topics": [
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 8,
+      "count": 7,
       "representative_title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
       "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "\"서울 집값 뭘 믿어야 해?\"…여긴 \"하락\" 저긴 \"상승\" 통계 엇박자",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzbXkwb05yN29wM3BTWmpOeXRFeEhwUnE1ZFFXZzVzanJjOEdudXBOWGhTa3pualhoOUVUT3A5RFNiMkFzSHJvaUotcnp2cjF0b3BId2NSVjFMNVRjSW4zSUxza3oyQ2JKVmfSAW9BVV95cUxNcVViZ2xfbGNrUjVCUncxNFhjbExuQktqYnItMmlhMGhuUkpBOVpfMG5tX0ZhVXZGTk5HNk1KaU9yQy1lLTM2NWNUYlF3YWtWclJUSmtnalBRTzdndnVtb2dKZ1FvUldQdFpDdWlKLWs?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
+          "press": ""
+        },
         {
           "title": "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSVRaVm45OFZ2ZjAzbTR5QzMtcHRFV2ZDRUFHNnQ1ZFZiRnp5em1jbUJyRGxtenpyWGJmanBidTF2NUZsLWFfYm1pVnFYX1plUTM2a19hX0VNbFlIR0Q5TkdMQ0Nwb3RHZm55Y3dVYUY2Z9IBdkFVX3lxTE53NGU4MWJjNVJRV2ttQnNCVDJuVy0wTjJHdFZqa0F2YThvSHpQOGtaaDNQSGtCLWtxLURGWGJTc3BuSFpBWXlWeGVhZnppZ3RWbWNXWHN0NXNlaHZtdTV0dkVaNC0zUk84TDdUSXZid0IyOG93VXc?oc=5",
@@ -581,29 +343,69 @@
           "title": "[통계로 보는 부동산] 부동산원은 서울 집값 2주째 하락 vs KB는 134주째 상승…2주째 엇박자, 왜?",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MVNFcWVqeVJKMkFMQ09qSHE0UXo1ZlJ5NXFQWVlqb3FYZUwxWXo0Y2M2Q0xGZ3ZjVkg1OF9QU2NBLV9fQ2IyQVpaUjRsZ2JYY2s2LU9KLVU3Z9IBWEFVX3lxTE9Yd2ZXN2FQVkVkWFNmSktFZktEZlRMQmlDQ1FKbzFrT01GUTJLQzdfX2pMOTdYQVl6dEdmSllGNHNyMWhsUnhrZkRweHRLS3ZQWmxNR2tpdEw?oc=5",
           "press": ""
-        },
-        {
-          "title": "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pVDcwTHBRei1rb1RLN0ZBWjh0dmVfcFk1dVV0Vm13WWtYaHExckpoakJhTTdWbktiYUhfRGxGM3ZVUUdVTk5uMVBPT2c4LWhyOER1SGZtTTJqTnNxTWJ3YUdubw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "같은 시장·다른 통계…서울 집값을 읽는 법[김효선의 부동산 바로보기]",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOENTZ2NYcHJvbnp2b0Y0VWh1VlJ0ZUpqOEVKRnlrRUNfZlVBN1BNRGRFWWFSZWZfd084SmpFYVdHX0p6YThmWWhzTmhLcE1MbGNCSW1vRGNtSk81Sjc1U19feUVNX2U3QlJVYmdNQTlBeTJFTDFGZ3JpS2RtZDZEeA?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
+        "\"서울 집값 뭘 믿어야 해?\"…여긴 \"하락\" 저긴 \"상승\" 통계 엇박자",
+        "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
         "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
         "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
-        "[통계로 보는 부동산] 부동산원은 서울 집값 2주째 하락 vs KB는 134주째 상승…2주째 엇박자, 왜?",
-        "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어",
-        "같은 시장·다른 통계…서울 집값을 읽는 법[김효선의 부동산 바로보기]"
+        "[통계로 보는 부동산] 부동산원은 서울 집값 2주째 하락 vs KB는 134주째 상승…2주째 엇박자, 왜?"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
+      "keyword": "아파트값",
+      "count": 3,
+      "representative_title": "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등",
+      "representative_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQW8tTWhqTHlVOWF1Ql9uUUs4Y0Rqd0ZWOUZvd3VvZjFsUFlGam5wX202MEtsX2p0aE45YnZQNUJnbGVCb1ZnYU9EX2pNdklneHVqUmlRVVlNanVnVTNac3d0WDRxNERlMUFFRklZVm5QNW8?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQW8tTWhqTHlVOWF1Ql9uUUs4Y0Rqd0ZWOUZvd3VvZjFsUFlGam5wX202MEtsX2p0aE45YnZQNUJnbGVCb1ZnYU9EX2pNdklneHVqUmlRVVlNanVnVTNac3d0WDRxNERlMUFFRklZVm5QNW8?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "내년",
+      "count": 3,
+      "representative_title": "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DRkJmZGdQeWJvT1VuUTl2WlJVZ2lqNTdZT0liOTE4U1ZXamJnR2cwcWtaSC1oNHhLR09XMGtvTlhEQ3dpNGxrazdpOG5NSERCQVFyZ0FVbXlGTFdlYlpwa9IBeEFVX3lxTE03aC1VbzVjQUZIVURKNHZQQWJ3WU9QdnhpdkNSVHM5R25nMzFid3F4cFBidm5OV0FtVDFIcHdTNUo1ZEsxdFpPNWZDZERoc00tZEp5SzhaSXVEVF9CUW52UDlmRjdTa2YyWFVQWXgwbWM3aElJSnRjbg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DRkJmZGdQeWJvT1VuUTl2WlJVZ2lqNTdZT0liOTE4U1ZXamJnR2cwcWtaSC1oNHhLR09XMGtvTlhEQ3dpNGxrazdpOG5NSERCQVFyZ0FVbXlGTFdlYlpwa9IBeEFVX3lxTE03aC1VbzVjQUZIVURKNHZQQWJ3WU9QdnhpdkNSVHM5R25nMzFid3F4cFBidm5OV0FtVDFIcHdTNUo1ZEsxdFpPNWZDZERoc00tZEp5SzhaSXVEVF9CUW52UDlmRjdTa2YyWFVQWXgwbWM3aElJSnRjbg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "잡히지 않는 전셋값, 줄어드는 입주 물량…내년 세입자들 '비상'[2027 부동산 전망③]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kRlIzOGV1M0dWbnozX092YXVuMGJmMlJqMVlOQXdEY1NUTk1EUHhLVDdLQTVkRFduSHdEY2ZsVC1HZVowX3Vvdzc5eERrdVdfV2hsSFR0dlN5NEh5SXdhV9IBeEFVX3lxTE8zaGNMNWtyRkdKako5OEd2My16dnNCaXYwRmNnUkVfTW43QklwTmtmUEJHQ3FWWTBQS0xZcmlYb3JvdnI4VXJBQmtZWnBlUVV4WkhLdUNfVERSeFNHVWFLdWdSRTNLdkV4UG1aVC1LeE9RQ2Fnd1Z3Zw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRWVxaWxGVXhOdFdQcnhieWtReXBtV3NDQVhzNWJfb3RvRlBuSkxpQlhyX2pxNzk3Y1VoUno4OFpyMXFtSzBhaXNnYmFuUWdkTk0xTFdTT1UzTl9zUHNQMdIBeEFVX3lxTFBtcnNMTHdMdklTd3R6NlA2QlNDSWN1YkdqaWF3WjNGSkM2cFZoS0J0cVRsWkEwZHJLR1NkZENjc2NkVW5OS1JxMlliWjZTOVBBb29SY3JPZGNRNjNjNmhIb0lYajE3WURqTl9VRklsbk5hajVkRkYzMg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
+        "잡히지 않는 전셋값, 줄어드는 입주 물량…내년 세입자들 '비상'[2027 부동산 전망③]",
+        "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "강남",
       "count": 2,
       "representative_title": "강남 집값 낮추자 한강벨트도 ‘흔들’…아파트 ‘급매’ 도미노",
@@ -628,46 +430,21 @@
       "category": "부동산"
     },
     {
-      "rank": 3,
-      "keyword": "내년",
+      "rank": 5,
+      "keyword": "전셋값",
       "count": 2,
-      "representative_title": "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DRkJmZGdQeWJvT1VuUTl2WlJVZ2lqNTdZT0liOTE4U1ZXamJnR2cwcWtaSC1oNHhLR09XMGtvTlhEQ3dpNGxrazdpOG5NSERCQVFyZ0FVbXlGTFdlYlpwa9IBeEFVX3lxTE03aC1VbzVjQUZIVURKNHZQQWJ3WU9QdnhpdkNSVHM5R25nMzFid3F4cFBidm5OV0FtVDFIcHdTNUo1ZEsxdFpPNWZDZERoc00tZEp5SzhaSXVEVF9CUW52UDlmRjdTa2YyWFVQWXgwbWM3aElJSnRjbg?oc=5",
+      "representative_title": "정부 “수도권 집값 안정세 확산”…전셋값 상승 부담 여전",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2U3E1Tmp6NTd1LXloUjI0c0QwZmFwWkpVWEpTQkV2YUV6VWZ0ZU1WR19fSXJiNFNObXJWbXNPZ3dycXk1UWtvRGROV2drWmtCMVY4Z3NyVGJuZHNFVnhjWXpsOUlxYUVIWUxObF90QlnSAXRBVV95cUxPcThITkNTV0JnbmdUSEo3RUZGcWFhVWpuZ3U3NC03djAyVy03MGlmR3V6czlXSFdXckdScE02RGdNdGNtTWtUcVpmTS1Sa29mLXZKRE1MZGMwUVZEcVdmb0JDbkRVOVdqTndpMEIteEg5S2c0dQ?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DRkJmZGdQeWJvT1VuUTl2WlJVZ2lqNTdZT0liOTE4U1ZXamJnR2cwcWtaSC1oNHhLR09XMGtvTlhEQ3dpNGxrazdpOG5NSERCQVFyZ0FVbXlGTFdlYlpwa9IBeEFVX3lxTE03aC1VbzVjQUZIVURKNHZQQWJ3WU9QdnhpdkNSVHM5R25nMzFid3F4cFBidm5OV0FtVDFIcHdTNUo1ZEsxdFpPNWZDZERoc00tZEp5SzhaSXVEVF9CUW52UDlmRjdTa2YyWFVQWXgwbWM3aElJSnRjbg?oc=5",
-          "press": ""
-        },
-        {
-          "title": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRWVxaWxGVXhOdFdQcnhieWtReXBtV3NDQVhzNWJfb3RvRlBuSkxpQlhyX2pxNzk3Y1VoUno4OFpyMXFtSzBhaXNnYmFuUWdkTk0xTFdTT1UzTl9zUHNQMdIBeEFVX3lxTFBtcnNMTHdMdklTd3R6NlA2QlNDSWN1YkdqaWF3WjNGSkM2cFZoS0J0cVRsWkEwZHJLR1NkZENjc2NkVW5OS1JxMlliWjZTOVBBb29SY3JPZGNRNjNjNmhIb0lYajE3WURqTl9VRklsbk5hajVkRkYzMg?oc=5",
+          "title": "정부 “수도권 집값 안정세 확산”…전셋값 상승 부담 여전",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2U3E1Tmp6NTd1LXloUjI0c0QwZmFwWkpVWEpTQkV2YUV6VWZ0ZU1WR19fSXJiNFNObXJWbXNPZ3dycXk1UWtvRGROV2drWmtCMVY4Z3NyVGJuZHNFVnhjWXpsOUlxYUVIWUxObF90QlnSAXRBVV95cUxPcThITkNTV0JnbmdUSEo3RUZGcWFhVWpuZ3U3NC03djAyVy03MGlmR3V6czlXSFdXckdScE02RGdNdGNtTWtUcVpmTS1Sa29mLXZKRE1MZGMwUVZEcVdmb0JDbkRVOVdqTndpMEIteEg5S2c0dQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "강남권 냉기, 외곽·경기 남부 온기…내년 집값 차별화 계속되나[2027 부동산 전망②]",
-        "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①]"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
-      "keyword": "아파트값",
-      "count": 2,
-      "representative_title": "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등",
-      "representative_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQW8tTWhqTHlVOWF1Ql9uUUs4Y0Rqd0ZWOUZvd3VvZjFsUFlGam5wX202MEtsX2p0aE45YnZQNUJnbGVCb1ZnYU9EX2pNdklneHVqUmlRVVlNanVnVTNac3d0WDRxNERlMUFFRklZVm5QNW8?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQW8tTWhqTHlVOWF1Ql9uUUs4Y0Rqd0ZWOUZvd3VvZjFsUFlGam5wX202MEtsX2p0aE45YnZQNUJnbGVCb1ZnYU9EX2pNdklneHVqUmlRVVlNanVnVTNac3d0WDRxNERlMUFFRklZVm5QNW8?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "인구 줄면 집값 떨어진다?... 대전 인구 6만명 감소에도 아파트값 69% 급등"
+        "정부 “수도권 집값 안정세 확산”…전셋값 상승 부담 여전"
       ],
       "category": "부동산"
     }
