@@ -1,231 +1,202 @@
 {
   "date": "2026-12-13",
-  "hour": "10",
-  "slot": "2026-12-13_10",
-  "crawled_at": "2026-12-13 10:08:55",
-  "total_articles": 392,
+  "hour": "13",
+  "slot": "2026-12-13_13",
+  "crawled_at": "2026-12-13 13:00:01",
+  "total_articles": 390,
   "topics": [
     {
       "rank": 1,
-      "keyword": "조희대",
-      "count": 22,
-      "representative_title": "조희대 탄핵에 대학가 '시국선언 지도'까지",
-      "representative_link": "https://n.news.naver.com/article/079/0004219600?ntype=RANKING",
-      "press": "노컷뉴스",
+      "keyword": "한준호",
+      "count": 38,
+      "representative_title": "한준호 \"스폰서 의혹·유흥업소 주장 모두 사실무근\"",
+      "representative_link": "https://n.news.naver.com/article/586/0000144246?ntype=RANKING",
+      "press": "시사저널",
       "related_articles": [
         {
-          "title": "전국 고교 첫 ‘조희대 탄핵’ 시국선언글 논란…총학생회 “우리가 올린 글 아냐”",
-          "link": "https://n.news.naver.com/article/021/0002839587?ntype=RANKING",
-          "press": "문화일보"
+          "title": "한준호 \"유흥업소 동영상, 스폰서 의혹 모두 사실 무근\"",
+          "link": "https://n.news.naver.com/article/055/0001410117?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "노무현·박근혜 땐 어땠나…'역대 결정문'으로 본 조희대 쟁점",
-          "link": "https://n.news.naver.com/article/437/0000525282?ntype=RANKING",
-          "press": "JTBC"
+          "title": "한준호 \"스폰서 의혹, 유흥업소 영상 모두 사실무근…책임 묻겠다\"",
+          "link": "https://n.news.naver.com/article/008/0005454519?ntype=RANKING",
+          "press": "머니투데이"
         },
         {
-          "title": "고교 최초 시국선언은 가짜?... \"학생회서&#160;조희대 탄핵 논의 없었다\"",
-          "link": "https://n.news.naver.com/article/469/0000971024?ntype=RANKING",
-          "press": "한국일보"
+          "title": "[속보]한준호 “스폰서 의혹 모두 사실무근, 허위사실 책임 묻겠다”",
+          "link": "https://n.news.naver.com/article/016/0002736258?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "조희대 탄핵심판 본격화…전국 법원 잇단 판사회의 '주목'",
-          "link": "https://n.news.naver.com/article/660/0000123492?ntype=RANKING",
-          "press": "kbc광주방송"
+          "title": "한준호 \"잘못은 인정 '허위사실'은 책임 묻겠다\"…'자진사퇴'는 없었다",
+          "link": "https://n.news.naver.com/article/119/0003165811?ntype=RANKING",
+          "press": "데일리안"
         },
         {
-          "title": "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의",
-          "link": "https://n.news.naver.com/article/001/0016495713?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
+          "link": "https://n.news.naver.com/article/028/0002836600?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "전국 고교 첫 ‘조희대 탄핵’ 시국선언글 논란…총학생회 “우리가 올린 글 아냐”",
-        "노무현·박근혜 땐 어땠나…'역대 결정문'으로 본 조희대 쟁점",
-        "고교 최초 시국선언은 가짜?... \"학생회서&#160;조희대 탄핵 논의 없었다\"",
-        "조희대 탄핵심판 본격화…전국 법원 잇단 판사회의 '주목'",
-        "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의"
+        "한준호 \"유흥업소 동영상, 스폰서 의혹 모두 사실 무근\"",
+        "한준호 \"스폰서 의혹, 유흥업소 영상 모두 사실무근…책임 묻겠다\"",
+        "[속보]한준호 “스폰서 의혹 모두 사실무근, 허위사실 책임 묻겠다”",
+        "한준호 \"잘못은 인정 '허위사실'은 책임 묻겠다\"…'자진사퇴'는 없었다",
+        "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”"
       ],
       "category": "국제"
     },
     {
       "rank": 2,
-      "keyword": "여성",
-      "count": 18,
-      "representative_title": "파타야 콘도서 한국인 추정 여성 시신 발견…韓남성 체포",
-      "representative_link": "https://n.news.naver.com/article/005/0001890817?ntype=RANKING",
-      "press": "국민일보",
-      "related_articles": [
-        {
-          "title": "아파트 술자리서 50대 지인 여성 3명에 흉기 난동…2명 사망·1명 중상",
-          "link": "https://n.news.naver.com/article/081/0003708358?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "[속보]태백산·오대산자락서 60·70대 여성 등산객 잇따라 부상",
-          "link": "https://n.news.naver.com/article/021/0002839567?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "아파트 술자리서 흉기 휘둘러 여성 2명 살해한 50대 체포",
-          "link": "https://n.news.naver.com/article/469/0000971040?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "전남광주서 50대 男, 여성 3명에 칼부림…2명 사망, 1명 중상",
-          "link": "https://n.news.naver.com/article/421/0009341714?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "[속보] 태국 파타야 콘도서 한국 여성 사망…도주한 20대 한국인 체포",
-          "link": "https://n.news.naver.com/article/029/0003064113?ntype=RANKING",
-          "press": "디지털타임스"
-        }
-      ],
-      "related_titles": [
-        "아파트 술자리서 50대 지인 여성 3명에 흉기 난동…2명 사망·1명 중상",
-        "[속보]태백산·오대산자락서 60·70대 여성 등산객 잇따라 부상",
-        "아파트 술자리서 흉기 휘둘러 여성 2명 살해한 50대 체포",
-        "전남광주서 50대 男, 여성 3명에 칼부림…2명 사망, 1명 중상",
-        "[속보] 태국 파타야 콘도서 한국 여성 사망…도주한 20대 한국인 체포"
-      ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 3,
-      "keyword": "탄핵",
-      "count": 16,
-      "representative_title": "한동훈 \"曺 탄핵 기준이면 김상환 헌재소장도 탄핵해야\"",
-      "representative_link": "https://n.news.naver.com/article/586/0000144238?ntype=RANKING",
-      "press": "시사저널",
-      "related_articles": [
-        {
-          "title": "대학가엔 '탄핵 반대' 대자보 줄줄이…서초동선 \"파면하라\"",
-          "link": "https://n.news.naver.com/article/437/0000525285?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "다음주 탄핵 여론 분수령…법원 잇따라 판사회의, 헌재 심판 절차 개시",
-          "link": "https://n.news.naver.com/article/005/0001890832?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "한동훈 \"曺 탄핵 기준이면 김상환 헌재소장도 탄핵해야\"",
-          "link": "https://n.news.naver.com/article/586/0000144238?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "‘탄핵 후폭풍’ 청년들 거리로 나선다…15일 영남대 앞서 집회 예고 [자막뉴스]",
-          "link": "https://n.news.naver.com/article/449/0000370516?ntype=RANKING",
-          "press": "채널A"
-        },
-        {
-          "title": "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”",
-          "link": "https://n.news.naver.com/article/037/0000039302?ntype=RANKING",
-          "press": "주간동아"
-        }
-      ],
-      "related_titles": [
-        "대학가엔 '탄핵 반대' 대자보 줄줄이…서초동선 \"파면하라\"",
-        "다음주 탄핵 여론 분수령…법원 잇따라 판사회의, 헌재 심판 절차 개시",
-        "한동훈 \"曺 탄핵 기준이면 김상환 헌재소장도 탄핵해야\"",
-        "‘탄핵 후폭풍’ 청년들 거리로 나선다…15일 영남대 앞서 집회 예고 [자막뉴스]",
-        "대법원장 탄핵 헌법학자 의견… “중대한 삼권분립 침해” vs “탄핵 사유 입증 여부 지켜봐야”"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
       "keyword": "대통령",
-      "count": 15,
-      "representative_title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목",
-      "representative_link": "https://n.news.naver.com/article/056/0012312166?ntype=RANKING",
-      "press": "KBS",
+      "count": 23,
+      "representative_title": "李대통령 \"허위사실 기초한 선동행위, 중대 사회악\"",
+      "representative_link": "https://n.news.naver.com/article/374/0000549043?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "李 대통령 \"모든 불법 투기 세무조사·형사처벌…전담기구 설치할 것\"",
-          "link": "https://n.news.naver.com/article/660/0000123493?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "손수조 \"'이 대통령 초이스' 한준호, 끼리끼리...내가 다 부끄러워, '靑 하트 뿅뿅' 참담, 참혹\"[여의도 진검승부]",
-          "link": "https://n.news.naver.com/article/660/0000123448?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "[속보] 이 대통령 “부동산 불법 투기 전담기구 설치...투기 이익 이상 환수”",
-          "link": "https://n.news.naver.com/article/016/0002736247?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "'허위 이력 논란' 한준호 임명 기로…순방 떠나는 李대통령 선택에 눈길",
-          "link": "https://n.news.naver.com/article/421/0009341656?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "이 대통령 “진영에 매달려 허위사실 퍼트려 선동…중대 사회악”",
+          "link": "https://n.news.naver.com/article/028/0002836593?ntype=RANKING",
+          "press": "한겨레"
         },
         {
           "title": "백악관 “G20 골프 일정 없어”…이 대통령·트럼프 골프 회동 불투명",
           "link": "https://n.news.naver.com/article/028/0002836581?ntype=RANKING",
           "press": "한겨레"
+        },
+        {
+          "title": "이 대통령 \"부동산 불법 투기 전담기구 설치...이익 이상 환수\"",
+          "link": "https://n.news.naver.com/article/052/0002446009?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+          "link": "https://n.news.naver.com/article/056/0012312188?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "조국 등 83만명 사면했던 李대통령…이번 성탄절엔 가석방만?",
+          "link": "https://n.news.naver.com/article/009/0005777013?ntype=RANKING",
+          "press": "매일경제"
         }
       ],
       "related_titles": [
-        "李 대통령 \"모든 불법 투기 세무조사·형사처벌…전담기구 설치할 것\"",
-        "손수조 \"'이 대통령 초이스' 한준호, 끼리끼리...내가 다 부끄러워, '靑 하트 뿅뿅' 참담, 참혹\"[여의도 진검승부]",
-        "[속보] 이 대통령 “부동산 불법 투기 전담기구 설치...투기 이익 이상 환수”",
-        "'허위 이력 논란' 한준호 임명 기로…순방 떠나는 李대통령 선택에 눈길",
-        "백악관 “G20 골프 일정 없어”…이 대통령·트럼프 골프 회동 불투명"
+        "이 대통령 “진영에 매달려 허위사실 퍼트려 선동…중대 사회악”",
+        "백악관 “G20 골프 일정 없어”…이 대통령·트럼프 골프 회동 불투명",
+        "이 대통령 \"부동산 불법 투기 전담기구 설치...이익 이상 환수\"",
+        "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+        "조국 등 83만명 사면했던 李대통령…이번 성탄절엔 가석방만?"
       ],
       "category": "정치"
     },
     {
-      "rank": 5,
-      "keyword": "한준호",
-      "count": 14,
-      "representative_title": "이만희 \"한준호 中합작사 모기업…美서 보안 우려\"",
-      "representative_link": "https://n.news.naver.com/article/422/0000935676?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "rank": 3,
+      "keyword": "책임",
+      "count": 22,
+      "representative_title": "양부남 \"탄핵하지 않는 것 자체가 국회 권한 책임 방기\" [현장영상+]",
+      "representative_link": "https://n.news.naver.com/article/052/0002446050?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "李 지지율 20%대 떨어지면 ‘레임덕’…한준호 임명 놓고 깊어지는 與 속앓이",
-          "link": "https://n.news.naver.com/article/021/0002839582?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "인사처, 한준호 재산신고서 논란에 “전산 표출 방식 때문”",
-          "link": "https://n.news.naver.com/article/020/0003769299?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "\"육사 후배\" 한마디에 팔 '덥석'…김병주도 속은 '한준호 비유'",
-          "link": "https://n.news.naver.com/article/015/0005365004?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "[속보] \"설거지하면 수중 세라믹 기술자?\"… 한준호 '스펙 뻥튀기' 풍자 게임 '한주노 놀이'까지 나왔다",
-          "link": "https://n.news.naver.com/article/655/0000033919?ntype=RANKING",
-          "press": "CJB청주방송"
-        },
-        {
-          "title": "\"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부 수사해야\"",
-          "link": "https://n.news.naver.com/article/655/0000033916?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "양부남 \"탄핵하지 않는 것 자체가 국회 권한 책임 방기\" [현장영상+]",
+          "link": "https://n.news.naver.com/article/052/0002446050?ntype=RANKING",
+          "press": "YTN"
         }
       ],
       "related_titles": [
-        "李 지지율 20%대 떨어지면 ‘레임덕’…한준호 임명 놓고 깊어지는 與 속앓이",
-        "인사처, 한준호 재산신고서 논란에 “전산 표출 방식 때문”",
-        "\"육사 후배\" 한마디에 팔 '덥석'…김병주도 속은 '한준호 비유'",
-        "[속보] \"설거지하면 수중 세라믹 기술자?\"… 한준호 '스펙 뻥튀기' 풍자 게임 '한주노 놀이'까지 나왔다",
-        "\"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부 수사해야\""
+        "양부남 \"탄핵하지 않는 것 자체가 국회 권한 책임 방기\" [현장영상+]"
       ],
-      "category": "산업/테크"
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "허위사실",
+      "count": 20,
+      "representative_title": "李 “허위사실 기초한 선동행위, 반드시 엄벌해야 할 중대 사회악”",
+      "representative_link": "https://n.news.naver.com/article/366/0001211278?ntype=RANKING",
+      "press": "조선비즈",
+      "related_articles": [
+        {
+          "title": "李 “허위사실 기초한 선동행위, 반드시 엄벌해야 할 중대 사회악”",
+          "link": "https://n.news.naver.com/article/366/0001211278?ntype=RANKING",
+          "press": "조선비즈"
+        }
+      ],
+      "related_titles": [
+        "李 “허위사실 기초한 선동행위, 반드시 엄벌해야 할 중대 사회악”"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "의혹",
+      "count": 19,
+      "representative_title": "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
+      "representative_link": "https://n.news.naver.com/article/277/0005855547?ntype=RANKING",
+      "press": "아시아경제",
+      "related_articles": [
+        {
+          "title": "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
+          "link": "https://n.news.naver.com/article/277/0005855547?ntype=RANKING",
+          "press": "아시아경제"
+        }
+      ],
+      "related_titles": [
+        "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장"
+      ],
+      "category": "경제/투자"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "주식",
+      "keyword": "엔비디아",
       "count": 5,
+      "representative_title": "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
+      "representative_link": "https://n.news.naver.com/article/003/0014379881?ntype=RANKING",
+      "press": "뉴시스",
+      "related_articles": [
+        {
+          "title": "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
+          "link": "https://n.news.naver.com/article/003/0014379881?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
+          "link": "https://n.news.naver.com/article/366/0001211284?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
+          "link": "https://n.news.naver.com/article/293/0000094677?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "퇴사 뒤에도 中서 엔비디아 칩 공급 관여한 앨리스 황…내부 분쟁에 축출",
+          "link": "https://n.news.naver.com/article/123/0002396032?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "'11일 구원등판'에 269억 원…엔비디아 CFO, 시간당 1억 원대 파격 보상",
+          "link": "https://n.news.naver.com/article/243/0000107117?ntype=RANKING",
+          "press": "이코노미스트"
+        }
+      ],
+      "related_titles": [
+        "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
+        "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
+        "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
+        "퇴사 뒤에도 中서 엔비디아 칩 공급 관여한 앨리스 황…내부 분쟁에 축출",
+        "'11일 구원등판'에 269억 원…엔비디아 CFO, 시간당 1억 원대 파격 보상"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "주식",
+      "count": 4,
       "representative_title": "주식 투자 1년, 자동매수 얕보던 나였는데",
       "representative_link": "https://n.news.naver.com/article/047/0002539275?ntype=RANKING",
       "press": "오마이뉴스",
@@ -236,14 +207,9 @@
           "press": "YTN"
         },
         {
-          "title": "“전재산 다 주식에, 알바 뛰고 온다” 주식 초보 아이돌의 고백…‘몰빵 투자’의 함정 [내가샀다]",
-          "link": "https://n.news.naver.com/article/081/0003708352?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "\"반년치 연봉 날렸다\" 개미들 비명...주식 3억 잃은 의사의 조언",
-          "link": "https://n.news.naver.com/article/008/0005454480?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
+          "link": "https://n.news.naver.com/article/277/0005855547?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
           "title": "주식 투자 1년, 자동매수 얕보던 나였는데",
@@ -251,27 +217,32 @@
           "press": "오마이뉴스"
         },
         {
-          "title": "주식 손실에 잠 못 이루나요…3억 잃어본 정신과 의사의 조언",
-          "link": "https://n.news.naver.com/article/053/0000063810?ntype=RANKING",
-          "press": "주간조선"
+          "title": "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
+          "link": "https://n.news.naver.com/article/052/0002445969?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
+          "link": "https://n.news.naver.com/article/277/0005855547?ntype=RANKING",
+          "press": "아시아경제"
         }
       ],
       "related_titles": [
         "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
-        "“전재산 다 주식에, 알바 뛰고 온다” 주식 초보 아이돌의 고백…‘몰빵 투자’의 함정 [내가샀다]",
-        "\"반년치 연봉 날렸다\" 개미들 비명...주식 3억 잃은 의사의 조언",
+        "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장",
         "주식 투자 1년, 자동매수 얕보던 나였는데",
-        "주식 손실에 잠 못 이루나요…3억 잃어본 정신과 의사의 조언"
+        "\"얘들아 팔지 마, 1주에 13조 갈 거야\"...머스크 '주식 선물' 속내는?",
+        "'김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "keyword": "코스피",
       "count": 3,
-      "representative_title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-      "representative_link": "https://n.news.naver.com/article/029/0003064138?ntype=RANKING",
-      "press": "디지털타임스",
+      "representative_title": "5천선 위태로운 코스피...\"오라클 실적 등이 변수\"",
+      "representative_link": "https://n.news.naver.com/article/052/0002446048?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
           "title": "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
@@ -279,9 +250,9 @@
           "press": "데일리안"
         },
         {
-          "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-          "link": "https://n.news.naver.com/article/029/0003064138?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "5천선 위태로운 코스피...\"오라클 실적 등이 변수\"",
+          "link": "https://n.news.naver.com/article/052/0002446048?ntype=RANKING",
+          "press": "YTN"
         },
         {
           "title": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’",
@@ -289,65 +260,108 @@
           "press": "세계일보"
         },
         {
-          "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-          "link": "https://n.news.naver.com/article/029/0003064138?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
+          "link": "https://n.news.naver.com/article/119/0003165744?ntype=RANKING",
+          "press": "데일리안"
         },
         {
-          "title": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’",
-          "link": "https://n.news.naver.com/article/022/0004182577?ntype=RANKING",
-          "press": "세계일보"
+          "title": "5천선 위태로운 코스피...\"오라클 실적 등이 변수\"",
+          "link": "https://n.news.naver.com/article/052/0002446048?ntype=RANKING",
+          "press": "YTN"
         }
       ],
       "related_titles": [
         "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
-        "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
+        "5천선 위태로운 코스피...\"오라클 실적 등이 변수\"",
         "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’",
-        "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-        "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’"
+        "美 물가·마이크론 실적 변수…코스피 5000~5900 [주간 증시 전망]",
+        "5천선 위태로운 코스피...\"오라클 실적 등이 변수\""
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 3,
-      "keyword": "엔비디아",
+      "rank": 4,
+      "keyword": "투자",
       "count": 3,
-      "representative_title": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
-      "representative_link": "https://n.news.naver.com/article/293/0000094677?ntype=RANKING",
-      "press": "블로터",
+      "representative_title": "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+      "representative_link": "https://n.news.naver.com/article/421/0009341849?ntype=RANKING",
+      "press": "뉴스1",
       "related_articles": [
         {
-          "title": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
-          "link": "https://n.news.naver.com/article/293/0000094677?ntype=RANKING",
-          "press": "블로터"
+          "title": "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+          "link": "https://n.news.naver.com/article/421/0009341849?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
-          "link": "https://n.news.naver.com/article/003/0014379881?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "D램 고점 논란에 깊어진 삼성·SK 투자 셈법… '수직 구조' 차세대 D램 승부수 [위클리반도체]",
+          "link": "https://n.news.naver.com/article/138/0002251904?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "퇴사 뒤에도 中서 엔비디아 칩 공급 관여한 앨리스 황…내부 분쟁에 축출",
-          "link": "https://n.news.naver.com/article/123/0002396032?ntype=RANKING",
-          "press": "조세일보"
+          "title": "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+          "link": "https://n.news.naver.com/article/421/0009341849?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
-          "link": "https://n.news.naver.com/article/003/0014379881?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "D램 고점 논란에 깊어진 삼성·SK 투자 셈법… '수직 구조' 차세대 D램 승부수 [위클리반도체]",
+          "link": "https://n.news.naver.com/article/138/0002251904?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
-          "link": "https://n.news.naver.com/article/293/0000094677?ntype=RANKING",
-          "press": "블로터"
+          "title": "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+          "link": "https://n.news.naver.com/article/421/0009341849?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
-        "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
-        "퇴사 뒤에도 中서 엔비디아 칩 공급 관여한 앨리스 황…내부 분쟁에 축출",
-        "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
-        "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환"
+        "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+        "D램 고점 논란에 깊어진 삼성·SK 투자 셈법… '수직 구조' 차세대 D램 승부수 [위클리반도체]",
+        "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유",
+        "D램 고점 논란에 깊어진 삼성·SK 투자 셈법… '수직 구조' 차세대 D램 승부수 [위클리반도체]",
+        "유재석이 200억에 산 논현동 두 필지 건물…\"영리한 투자\" 말 나온 이유"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
+      "representative_link": "https://n.news.naver.com/article/123/0002396040?ntype=RANKING",
+      "press": "조세일보",
+      "related_articles": [
+        {
+          "title": "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
+          "link": "https://n.news.naver.com/article/366/0001211269?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "외형 그대로 용량은 62L↑&#8943;삼성전자, 702L 키친핏 냉장고 공개",
+          "link": "https://n.news.naver.com/article/031/0001083484?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
+          "link": "https://n.news.naver.com/article/123/0002396040?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
+          "link": "https://n.news.naver.com/article/366/0001211269?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "외형 그대로 용량은 62L↑&#8943;삼성전자, 702L 키친핏 냉장고 공개",
+          "link": "https://n.news.naver.com/article/031/0001083484?ntype=RANKING",
+          "press": "아이뉴스24"
+        }
+      ],
+      "related_titles": [
+        "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
+        "외형 그대로 용량은 62L↑&#8943;삼성전자, 702L 키친핏 냉장고 공개",
+        "HBM 왕좌 흔드는 삼성전자…두 분기 만에 SK하닉과 격차 28%p 축소",
+        "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
+        "외형 그대로 용량은 62L↑&#8943;삼성전자, 702L 키친핏 냉장고 공개"
       ],
       "category": "주식/코인"
     }
@@ -357,43 +371,43 @@
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 6,
+      "count": 10,
       "representative_title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”",
       "representative_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BM3Z1R2ZTVzdEMWtkOG1ZUTJiRk5VaE56LWRaQkhsS05kNzgtUzZFZ1FGY3NLMDhyOEFPdVFzb1VXMGJUTmJKcEkwaVZYVUxa?oc=5",
       "press": "",
       "related_articles": [
         {
+          "title": "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibmFEaDlCVmFwd1Q3WGVkV29kTjFDZ255Wklka3ZTZDJ5VTJyOXFUdGgzYW1iMEk4MzV6S1g5aGtjTUVxeXVZX3hIamZDUkxZ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hU3Rhbm1Fb05SRG9VdFp3NXlIN0NzbzYwcFJFOWpTQ3NvbU1fVDc0QlQ5SmdwcHpOSkNfd0ptRzQ3eUN2QXE2ZkdlUXozTW15dk8yakNOekpLcnPSAWBBVV95cUxOWnlaNzB3VzVMdHplclZON0dtWkloWEtyVy1fNE51bnVfdGNWQ3JIZmdKRTBlbzlzbkVGU0pHWElVRkx6NmRya3NFWE5QWHpTcmNTc0d4blR5ZUl5ejRnZl8?oc=5",
+          "press": ""
+        },
+        {
+          "title": "내란세력 이재명 정권 몰락…오세훈, 강경 발언 이후는",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RdFgwQzF3aVFFcVFyajk3VFhoQ21KbEt2NkxPTl9ZNHhkd0xkRURHRVB2QmpRY2pGc1BSNUdUTFRzZlZKdDZBSEE4d2hFaVltb2h6ckpPMFVpUdIBWEFVX3lxTE5kNVVsdXNtTDAtRDlrSmRhSC16NWp0cXVhN2Z2MllFUVgxNFpXdFBDUU1ISzFqbDA3VnFSaFZYYTgyTUJzTV9IRUhINmxoV0NnRzhwME5ybkg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "오세훈 \"대법원장 탄핵소추는 사실상 내란…이재명 정권 몰락 시작\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcndoSW9Za0VpNU9HX2piNk9aQUQwRTFmS0xNZm96Wm1fSUVaV24zdHk1a0FqU1luUjVpM0xGU3Vqd1dOcDBKVU1fWW90WlFOb2VNdkRjc0ktcGh1V3IzQkUtX3dOUUIyRGdldGpZWkN1Zl9ETHRaODVwWl9uLTVadg?oc=5",
+          "press": ""
+        },
+        {
           "title": "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44M3ZpWTJHN3pzZmdxSm9sZ1R6NzZ4djFyOWVNazhIenE2T2hGbzZ5b2JFZkQ5UUJVblhlT181SmJmdnJMYnRQeU8tZWNJM0FKNUhRdGV0OEU4Nm8?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
-          "press": ""
-        },
-        {
-          "title": "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZi1jV1FlVEstdEhsNnVkMXNTcERJSVRHcUtidGlLQ2FySEFBT25FQlBqTGpocERfLVFqZlhuQ082NnhIWF9DZ09uMHFVamNfM1huUkxOcmRsNDZGNEFFNmVoOEZiQV8yR0NsaV9DQ08?oc=5",
-          "press": ""
-        },
-        {
-          "title": "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RUN1eDJvWUM1MFExNmt3YmNrcUhmUTlZOHFPUEpwZml2MmNPWFlTeGV2c0JzQ18wTDcxT1dPN1dXX0lRdmpteVVWUC15ck5OWksxZ1p2Wjl0OWVmc2lYemc4UUdRN1R2?oc=5",
-          "press": ""
-        },
-        {
-          "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BM3Z1R2ZTVzdEMWtkOG1ZUTJiRk5VaE56LWRaQkhsS05kNzgtUzZFZ1FGY3NLMDhyOEFPdVFzb1VXMGJUTmJKcEkwaVZYVUxa?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
-        "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
-        "오세훈 “대법원장 탄핵 책임, 이재명 정권 몰락으로도 안 끝날 것”",
-        "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
-        "이준석 “비전문가 인사검증이 尹정권 몰락의 시작”"
+        "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
+        "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
+        "내란세력 이재명 정권 몰락…오세훈, 강경 발언 이후는",
+        "오세훈 \"대법원장 탄핵소추는 사실상 내란…이재명 정권 몰락 시작\"",
+        "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”"
       ],
       "category": "몰락"
     },
@@ -425,26 +439,6 @@
     },
     {
       "rank": 3,
-      "keyword": "영국이",
-      "series_title": "영국이의 몰락",
-      "count": 1,
-      "representative_title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
       "keyword": "왕국",
       "series_title": "왕국의 몰락",
       "count": 1,
@@ -464,22 +458,42 @@
       "category": "몰락"
     },
     {
-      "rank": 5,
-      "keyword": "좌파",
-      "series_title": "좌파의 몰락",
+      "rank": 4,
+      "keyword": "영국이",
+      "series_title": "영국이의 몰락",
       "count": 1,
-      "representative_title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
+      "representative_title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVkFEcnRXd0ZXR2FocTlUdThSeE1iTEVNSFhvazRuRWs2ejdCcW9iVGJEQm56UHhwUmhiSTd2d0dXd21uOVdDLWxmZm5WSUxEeEtWYWdzcEp3RzA?oc=5",
+          "title": "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ1EtUkNhTjJNdm4xSDRiSm9uZEdVUVc1Wkl4R3NpUEpfbXQwZWpCVDZ4Tmc2bVBGM25yS2UtUmhoaUctNDJmN2Rkbm9yZVlNNHc4NS1VOFJCc0ZXa29rcDN2SkRuRFlyQXVwQkRzY1LSAXRBVV95cUxQZExSdUw3RjUybFVQRUpxbkhETDBfNGY5Z0VLdm83UGFjb21hbDBldUFPWGlxN0hSdHRPTU82eTg4QzBvcEhib2tUNm5KSkNMYlNpLTRBZ1dSRm90UEdGbmZsMUpjVUNwQzJTV2tQRWxlU1BHQg?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)"
+        "일도 교육도 받지 않는 청년들 영국이 몰락한 진짜 이유"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "이재명",
+      "series_title": "이재명의 몰락",
+      "count": 1,
+      "representative_title": "오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UkxkekxhWm9KVzBpUVhtaG55bUpPZ0cyWjF4QUZhSG9vOERhQ1dSS205bHhqU1N5bzM2X3lMWl9wVzJUc2psX0ljTXItWkxqLTFtS3RlSmdkZw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UkxkekxhWm9KVzBpUVhtaG55bUpPZ0cyWjF4QUZhSG9vOERhQ1dSS205bHhqU1N5bzM2X3lMWl9wVzJUc2psX0ljTXItWkxqLTFtS3RlSmdkZw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "오세훈 \"대법원장 탄핵은 사실상 내란…이재명 몰락 시작됐다\""
       ],
       "category": "몰락"
     }
@@ -488,7 +502,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 10,
+      "count": 9,
       "representative_title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
       "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
       "press": "",
@@ -549,6 +563,31 @@
     },
     {
       "rank": 3,
+      "keyword": "강남",
+      "count": 2,
+      "representative_title": "강남 집값 낮추자 한강벨트도 ‘흔들’…아파트 ‘급매’ 도미노",
+      "representative_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95NHNMWGdpYnhXVnRZOWU1aXVnUEpfNWEzM0xlbm4tME1NTTZuQ0NDVXgyWjBzYVJUTk1tTjFLekVtWkx6QWNxbFJlckRBRVFRb3V1aFFzcUJCeGFTbkROdHFTZnQwcHhBVEZpb3EyOVQteDjSAXdBVV95cUxQblhRUlZDTVZKaDl3Qy0zbGhrWkhmbFZRa0dxaGxzU3JlREVLOHEtZldZQk9oTGp2bjRaM09zS3htem9lS1ZIcWFzVlZzTG4ybjVXa2NGVmRBbWRMNy1BdFhMZnplX2JCQ0tzVFdnbExaRFRwbnhDSQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "타워팰리스 93억 찍었는데…'월세 30만원' 강남 아파트 비밀 [이송렬의 부동산한입]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYkRuYlNKQ3l0dnU1TUkwdnppRkNESnlhUG0tUFItc1RqeGthTVE5R2N5akJoSFJrVG9WbU1KS1hDSHB6YWM0WF9wb2ltRGJSWi05UFJ6Z3AtQQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 집값 낮추자 한강벨트도 ‘흔들’…아파트 ‘급매’ 도미노",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95NHNMWGdpYnhXVnRZOWU1aXVnUEpfNWEzM0xlbm4tME1NTTZuQ0NDVXgyWjBzYVJUTk1tTjFLekVtWkx6QWNxbFJlckRBRVFRb3V1aFFzcUJCeGFTbkROdHFTZnQwcHhBVEZpb3EyOVQteDjSAXdBVV95cUxQblhRUlZDTVZKaDl3Qy0zbGhrWkhmbFZRa0dxaGxzU3JlREVLOHEtZldZQk9oTGp2bjRaM09zS3htem9lS1ZIcWFzVlZzTG4ybjVXa2NGVmRBbWRMNy1BdFhMZnplX2JCQ0tzVFdnbExaRFRwbnhDSQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "타워팰리스 93억 찍었는데…'월세 30만원' 강남 아파트 비밀 [이송렬의 부동산한입]",
+        "강남 집값 낮추자 한강벨트도 ‘흔들’…아파트 ‘급매’ 도미노"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "확산",
       "count": 2,
       "representative_title": "정부 “수도권 집값 안정세 확산”…전셋값 상승 부담 여전",
