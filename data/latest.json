@@ -1,222 +1,204 @@
 {
   "date": "2026-12-14",
-  "hour": "10",
-  "slot": "2026-12-14_10",
-  "crawled_at": "2026-12-14 10:00:01",
-  "total_articles": 388,
+  "hour": "13",
+  "slot": "2026-12-14_13",
+  "crawled_at": "2026-12-14 13:00:01",
+  "total_articles": 392,
   "topics": [
     {
       "rank": 1,
       "keyword": "한준호",
-      "count": 29,
-      "representative_title": "한준호 임명 정면 돌파?…대법원장 탄핵 여론전 격화",
-      "representative_link": "https://n.news.naver.com/article/057/0001982509?ntype=RANKING",
-      "press": "MBN",
+      "count": 43,
+      "representative_title": "[속보] 국회 행안위, 한준호 청문보고서 채택",
+      "representative_link": "https://n.news.naver.com/article/002/0002470279?ntype=RANKING",
+      "press": "프레시안",
       "related_articles": [
         {
-          "title": "한준호 “허위사실에 책임 묻겠다”…여당 일부도 “임명해야”",
-          "link": "https://n.news.naver.com/article/056/0012312273?ntype=RANKING",
+          "title": "민주당, 한준호 행안부 장관 후보자 청문보고서 채택 시도",
+          "link": "https://n.news.naver.com/article/056/0012312346?ntype=RANKING",
           "press": "KBS"
         },
         {
-          "title": "'한준호 임명' 불안한데 말은 못 하고... 이 대통령 '강행 기류'에 속 끓이는 민주당",
-          "link": "https://n.news.naver.com/article/469/0000971163?ntype=RANKING",
+          "title": "[속보]결국 한준호 인사청문경과보고서 채택…조국당은 “임명 반대 입장”",
+          "link": "https://n.news.naver.com/article/021/0002839777?ntype=RANKING",
+          "press": "문화일보"
+        },
+        {
+          "title": "행안위, 한준호 청문보고서 ‘적격·부적격’ 병기해 채택",
+          "link": "https://n.news.naver.com/article/020/0003769532?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "한준호 청문보고서 與주도로 채택…국힘 “청년들에 깊은 상처”",
+          "link": "https://n.news.naver.com/article/366/0001211437?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "한준호 청문보고서 채택... '거짓말'&#160;논란에도 與 주도 의결",
+          "link": "https://n.news.naver.com/article/469/0000971212?ntype=RANKING",
           "press": "한국일보"
-        },
-        {
-          "title": "청와대 \"한준호, 청문회 때 청와대 대변인실과 문자 교환 없어\"",
-          "link": "https://n.news.naver.com/article/052/0002446153?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "조희대 탄핵·한준호 엄호, 직진하는 민주…국정 지지율 35% ‘최저’",
-          "link": "https://n.news.naver.com/article/028/0002836691?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "\"허위사실 책임 묻겠다\" 한준호 임명 수순‥\"국민 우습게 여기나\"",
-          "link": "https://n.news.naver.com/article/214/0001541819?ntype=RANKING",
-          "press": "MBC"
         }
       ],
       "related_titles": [
-        "한준호 “허위사실에 책임 묻겠다”…여당 일부도 “임명해야”",
-        "'한준호 임명' 불안한데 말은 못 하고... 이 대통령 '강행 기류'에 속 끓이는 민주당",
-        "청와대 \"한준호, 청문회 때 청와대 대변인실과 문자 교환 없어\"",
-        "조희대 탄핵·한준호 엄호, 직진하는 민주…국정 지지율 35% ‘최저’",
-        "\"허위사실 책임 묻겠다\" 한준호 임명 수순‥\"국민 우습게 여기나\""
+        "민주당, 한준호 행안부 장관 후보자 청문보고서 채택 시도",
+        "[속보]결국 한준호 인사청문경과보고서 채택…조국당은 “임명 반대 입장”",
+        "행안위, 한준호 청문보고서 ‘적격·부적격’ 병기해 채택",
+        "한준호 청문보고서 與주도로 채택…국힘 “청년들에 깊은 상처”",
+        "한준호 청문보고서 채택... '거짓말'&#160;논란에도 與 주도 의결"
       ],
-      "category": "국제"
+      "category": "정치"
     },
     {
       "rank": 2,
-      "keyword": "탄핵",
-      "count": 26,
-      "representative_title": "한덕수 탄핵 기각 때는 왜 역풍 없었나",
-      "representative_link": "https://n.news.naver.com/article/047/0002539360?ntype=RANKING",
-      "press": "오마이뉴스",
+      "keyword": "조희대",
+      "count": 31,
+      "representative_title": "민주화기념단체, \"헌재, 조희대 대법원장 파면해야\"",
+      "representative_link": "https://n.news.naver.com/article/659/0000049532?ntype=RANKING",
+      "press": "전주MBC",
       "related_articles": [
         {
-          "title": "曺탄핵 직후 李대통령 지지율 '20%대'까지 밀려…'취임 후 최저'[아경-리얼미터 여론조사]",
-          "link": "https://n.news.naver.com/article/277/0005855653?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "조희대, 탄핵심판 대리인에 ‘경북고 후배’ 이종석 전 헌재소장 선임",
+          "link": "https://n.news.naver.com/article/056/0012312584?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "헌재, '대법원장 탄핵' 첫 재판관회의…판사들은 추가 대응 논의",
-          "link": "https://n.news.naver.com/article/001/0016496519?ntype=RANKING",
+          "title": "조희대 탄핵심판 대리인에 '경북고 후배' 이종석 전 헌재소장 등",
+          "link": "https://n.news.naver.com/article/469/0000971228?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "[속보] 조희대 탄핵심판 대리인에 '경북고 후배' 이종석 前헌재소장",
+          "link": "https://n.news.naver.com/article/001/0016497202?ntype=RANKING",
           "press": "연합뉴스"
         },
         {
-          "title": "‘조희대 탄핵 반대’ 곽상언 “이 대통령, ‘노무현 추도사’대로 정치하셨나”",
-          "link": "https://n.news.naver.com/article/028/0002836657?ntype=RANKING",
-          "press": "한겨레"
+          "title": "[속보] 조희대, 탄핵심판 대리인으로 이종석 전 헌재소장 선임",
+          "link": "https://n.news.naver.com/article/586/0000144288?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "대자보도 찢겼다…'조희대 탄핵' 놓고 갈라진 대학가",
-          "link": "https://n.news.naver.com/article/437/0000525343?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "탄핵 선고 전 조희대 퇴임 할 수도? 헌재 ‘시간과의 싸움’",
-          "link": "https://n.news.naver.com/article/005/0001891010?ntype=RANKING",
-          "press": "국민일보"
+          "title": "[속보] 조희대, 탄핵심판 대리인단에 이종석 전 헌재소장·이은애 전 재판관",
+          "link": "https://n.news.naver.com/article/032/0003488820?ntype=RANKING",
+          "press": "경향신문"
         }
       ],
       "related_titles": [
-        "曺탄핵 직후 李대통령 지지율 '20%대'까지 밀려…'취임 후 최저'[아경-리얼미터 여론조사]",
-        "헌재, '대법원장 탄핵' 첫 재판관회의…판사들은 추가 대응 논의",
-        "‘조희대 탄핵 반대’ 곽상언 “이 대통령, ‘노무현 추도사’대로 정치하셨나”",
-        "대자보도 찢겼다…'조희대 탄핵' 놓고 갈라진 대학가",
-        "탄핵 선고 전 조희대 퇴임 할 수도? 헌재 ‘시간과의 싸움’"
+        "조희대, 탄핵심판 대리인에 ‘경북고 후배’ 이종석 전 헌재소장 선임",
+        "조희대 탄핵심판 대리인에 '경북고 후배' 이종석 전 헌재소장 등",
+        "[속보] 조희대 탄핵심판 대리인에 '경북고 후배' 이종석 前헌재소장",
+        "[속보] 조희대, 탄핵심판 대리인으로 이종석 전 헌재소장 선임",
+        "[속보] 조희대, 탄핵심판 대리인단에 이종석 전 헌재소장·이은애 전 재판관"
       ],
       "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "조희대",
-      "count": 25,
-      "representative_title": "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
-      "representative_link": "https://n.news.naver.com/article/052/0002446213?ntype=RANKING",
-      "press": "YTN",
+      "keyword": "채택",
+      "count": 30,
+      "representative_title": "문체위, 강유정 장관후보자 청문보고서 與주도 채택…국힘 퇴장",
+      "representative_link": "https://n.news.naver.com/article/666/0000136495?ntype=RANKING",
+      "press": "경기일보",
       "related_articles": [
         {
-          "title": "[속보] 李대통령 지지율 33.2% ‘취임 후 최저’…조희대 탄핵소추 익일 20%대 추락 [리얼미터]",
-          "link": "https://n.news.naver.com/article/009/0005777297?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
-          "link": "https://n.news.naver.com/article/052/0002446213?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "조희대 탄핵에 경향신문 \"역풍에 당혹\" 한겨레 \"냉랭한 여론\"",
-          "link": "https://n.news.naver.com/article/006/0000139262?ntype=RANKING",
-          "press": "미디어오늘"
-        },
-        {
-          "title": "\"조희대 탄핵반대만 청년 여론?\" 대학가 찬성 대자보도 잇달아",
-          "link": "https://n.news.naver.com/article/006/0000139260?ntype=RANKING",
-          "press": "미디어오늘"
-        },
-        {
-          "title": "‘조희대 탄핵반대’ 대자보, 밤사이 무더기로 뜯겼다",
-          "link": "https://n.news.naver.com/article/005/0001891038?ntype=RANKING",
-          "press": "국민일보"
-        }
-      ],
-      "related_titles": [
-        "[속보] 李대통령 지지율 33.2% ‘취임 후 최저’…조희대 탄핵소추 익일 20%대 추락 [리얼미터]",
-        "고려대 조희대 탄핵반대 대자보 무더기로 뜯겨 나가",
-        "조희대 탄핵에 경향신문 \"역풍에 당혹\" 한겨레 \"냉랭한 여론\"",
-        "\"조희대 탄핵반대만 청년 여론?\" 대학가 찬성 대자보도 잇달아",
-        "‘조희대 탄핵반대’ 대자보, 밤사이 무더기로 뜯겼다"
-      ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 4,
-      "keyword": "유승민",
-      "count": 23,
-      "representative_title": "감사원 “유승민, 딸 교수 채용과정서 부정청탁”",
-      "representative_link": "https://n.news.naver.com/article/028/0002836700?ntype=RANKING",
-      "press": "한겨레",
-      "related_articles": [
-        {
-          "title": "감사원 “유승민 딸 유담 인천대 교수 채용 과정 부정 청탁 확인”",
-          "link": "https://n.news.naver.com/article/056/0012312393?ntype=RANKING",
+          "title": "문체위, 강유정 문체장관 후보자 인사청문보고서 여당 주도 채택…국힘 ‘퇴장’",
+          "link": "https://n.news.naver.com/article/056/0012312564?ntype=RANKING",
           "press": "KBS"
         },
         {
-          "title": "유승민 딸 교수임용서 6위→2위 됐다…아빠는 청탁금지법 위반 과태료",
-          "link": "https://n.news.naver.com/article/009/0005777287?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "\"유승민 딸, 교수임용 1차심사 6위→2위로…劉 청탁금지법 위반\"",
-          "link": "https://n.news.naver.com/article/001/0016496561?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "감사원 \"유승민, 대학 동기 통해 딸 채용 청탁\"…&#160;임용 취소 요구는 안 해",
-          "link": "https://n.news.naver.com/article/469/0000971192?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "감사원 “유승민, 딸 교수 채용과정서 부정청탁”",
-          "link": "https://n.news.naver.com/article/028/0002836700?ntype=RANKING",
-          "press": "한겨레"
+          "title": "문체위, 강유정 장관후보자 청문보고서 與주도 채택…국힘 퇴장",
+          "link": "https://n.news.naver.com/article/666/0000136495?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "감사원 “유승민 딸 유담 인천대 교수 채용 과정 부정 청탁 확인”",
-        "유승민 딸 교수임용서 6위→2위 됐다…아빠는 청탁금지법 위반 과태료",
-        "\"유승민 딸, 교수임용 1차심사 6위→2위로…劉 청탁금지법 위반\"",
-        "감사원 \"유승민, 대학 동기 통해 딸 채용 청탁\"…&#160;임용 취소 요구는 안 해",
-        "감사원 “유승민, 딸 교수 채용과정서 부정청탁”"
+        "문체위, 강유정 문체장관 후보자 인사청문보고서 여당 주도 채택…국힘 ‘퇴장’",
+        "문체위, 강유정 장관후보자 청문보고서 與주도 채택…국힘 퇴장"
       ],
-      "category": "사회/일반"
+      "category": "정치"
+    },
+    {
+      "rank": 4,
+      "keyword": "대통령",
+      "count": 24,
+      "representative_title": "李대통령 \"韓 주식시장 저평가 여전…지금 가장 저렴\"",
+      "representative_link": "https://n.news.naver.com/article/374/0000549129?ntype=RANKING",
+      "press": "SBS Biz",
+      "related_articles": [
+        {
+          "title": "李대통령 \"한국 주식시장 지금이 가장 저렴한 매수 시점일 수도\"",
+          "link": "https://n.news.naver.com/article/586/0000144279?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+          "link": "https://n.news.naver.com/article/008/0005454783?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "이 대통령, 분당 집 17억 근저당 두고 “정상 거래…조작 비난은 명예훼손 범죄”",
+          "link": "https://n.news.naver.com/article/449/0000370621?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "이 대통령 “지금이 한국 주식 가장 싸게 살 수 있는 때”",
+          "link": "https://n.news.naver.com/article/449/0000370634?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
+          "link": "https://n.news.naver.com/article/011/0004692459?ntype=RANKING",
+          "press": "서울경제"
+        }
+      ],
+      "related_titles": [
+        "李대통령 \"한국 주식시장 지금이 가장 저렴한 매수 시점일 수도\"",
+        "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+        "이 대통령, 분당 집 17억 근저당 두고 “정상 거래…조작 비난은 명예훼손 범죄”",
+        "이 대통령 “지금이 한국 주식 가장 싸게 살 수 있는 때”",
+        "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”"
+      ],
+      "category": "경제/투자"
     },
     {
       "rank": 5,
-      "keyword": "대통령",
-      "count": 22,
-      "representative_title": "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\"",
-      "representative_link": "https://n.news.naver.com/article/437/0000525349?ntype=RANKING",
-      "press": "JTBC",
+      "keyword": "이상민",
+      "count": 23,
+      "representative_title": "[속보] 내란 혐의 이상민 전 장관…징역 9년 확정",
+      "representative_link": "https://n.news.naver.com/article/005/0001891070?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "[속보] 이 대통령, 미국 마이애미 도착...G20 정상회의 참석",
-          "link": "https://n.news.naver.com/article/052/0002446274?ntype=RANKING",
-          "press": "YTN"
+          "title": "‘단전·단수 지시’ 이상민 징역 9년 확정…대법 “내란 핵심 임무 수행”",
+          "link": "https://n.news.naver.com/article/056/0012312592?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "이 대통령 지지율 33.2%, 취임 후 최저…일간 집계 첫 20%대[리얼미터]",
-          "link": "https://n.news.naver.com/article/003/0014380786?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "[속보] ‘언론사 단전·단수 지시’ 이상민 前행안장관, 징역 9년 확정",
+          "link": "https://n.news.naver.com/article/366/0001211468?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\"",
-          "link": "https://n.news.naver.com/article/437/0000525349?ntype=RANKING",
-          "press": "JTBC"
+          "title": "[속보] 대법 \"이상민, 국헌문란 목적 갖고 계엄 후속 조치 가담… 내란 중요임무 종사\"",
+          "link": "https://n.news.naver.com/article/469/0000971232?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "[속보] 李대통령 지지율 취임 후 최저 33.2%[리얼미터]",
-          "link": "https://n.news.naver.com/article/016/0002736419?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "[2보] '언론사 단전·단수' 이상민 징역 9년 확정…내란재판 첫 결론",
+          "link": "https://n.news.naver.com/article/001/0016497288?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "[속보] 李대통령 지지율 33.2% 취임 후 최저치…일간 첫 20%대[리얼미터]",
-          "link": "https://n.news.naver.com/article/421/0009342657?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "이상민 징역 9년 확정…12·3 계엄 내란 사건 첫 확정판결",
+          "link": "https://n.news.naver.com/article/586/0000144291?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "[속보] 이 대통령, 미국 마이애미 도착...G20 정상회의 참석",
-        "이 대통령 지지율 33.2%, 취임 후 최저…일간 집계 첫 20%대[리얼미터]",
-        "'집값 띄우기' 칼 빼든 이 대통령…\"처벌 넘어 이익 환수\"",
-        "[속보] 李대통령 지지율 취임 후 최저 33.2%[리얼미터]",
-        "[속보] 李대통령 지지율 33.2% 취임 후 최저치…일간 첫 20%대[리얼미터]"
+        "‘단전·단수 지시’ 이상민 징역 9년 확정…대법 “내란 핵심 임무 수행”",
+        "[속보] ‘언론사 단전·단수 지시’ 이상민 前행안장관, 징역 9년 확정",
+        "[속보] 대법 \"이상민, 국헌문란 목적 갖고 계엄 후속 조치 가담… 내란 중요임무 종사\"",
+        "[2보] '언론사 단전·단수' 이상민 징역 9년 확정…내란재판 첫 결론",
+        "이상민 징역 9년 확정…12·3 계엄 내란 사건 첫 확정판결"
       ],
       "category": "국제"
     }
@@ -224,8 +206,51 @@
   "stock_topics": [
     {
       "rank": 1,
+      "keyword": "대통령",
+      "count": 8,
+      "representative_title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
+      "representative_link": "https://n.news.naver.com/article/011/0004692459?ntype=RANKING",
+      "press": "서울경제",
+      "related_articles": [
+        {
+          "title": "李대통령 \"한국 주식시장 지금이 가장 저렴한 매수 시점일 수도\"",
+          "link": "https://n.news.naver.com/article/586/0000144279?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+          "link": "https://n.news.naver.com/article/008/0005454783?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "이 대통령 “지금이 한국 주식 가장 싸게 살 수 있는 때”",
+          "link": "https://n.news.naver.com/article/449/0000370634?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
+          "link": "https://n.news.naver.com/article/011/0004692459?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "李대통령 “한국 주식 저평가...지금이 가장 싸게 살 수 있는 시점”",
+          "link": "https://n.news.naver.com/article/022/0004182841?ntype=RANKING",
+          "press": "세계일보"
+        }
+      ],
+      "related_titles": [
+        "李대통령 \"한국 주식시장 지금이 가장 저렴한 매수 시점일 수도\"",
+        "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\"",
+        "이 대통령 “지금이 한국 주식 가장 싸게 살 수 있는 때”",
+        "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
+        "李대통령 “한국 주식 저평가...지금이 가장 싸게 살 수 있는 시점”"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
       "keyword": "삼성전자",
-      "count": 6,
+      "count": 7,
       "representative_title": "‘현금 부자’ 삼성전자...큰 거 한방 터뜨리나",
       "representative_link": "https://n.news.naver.com/article/050/0000114468?ntype=RANKING",
       "press": "한경비즈니스",
@@ -236,32 +261,125 @@
           "press": "세계일보"
         },
         {
-          "title": "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
-          "link": "https://n.news.naver.com/article/366/0001211370?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "[단독] 삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '일시적 제한'",
+          "link": "https://n.news.naver.com/article/031/0001083576?ntype=RANKING",
+          "press": "아이뉴스24"
         },
         {
-          "title": "1년 새 격차 '33→9%p로…삼성전자 '무서운 추격'에 확 줄었다",
-          "link": "https://n.news.naver.com/article/215/0001276041?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
+          "link": "https://n.news.naver.com/article/648/0000053498?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
-          "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
-          "link": "https://n.news.naver.com/article/092/0002449363?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
+          "link": "https://n.news.naver.com/article/293/0000094718?ntype=RANKING",
+          "press": "블로터"
         },
         {
-          "title": "삼성전자 HBM 추격전…'1위' SK하닉과 격차 '9%p'로",
-          "link": "https://n.news.naver.com/article/374/0000549095?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "삼성전자 DS부문, 사내 스마트글래스 반입 전면 제한… 반도체 기술 보안 고삐",
+          "link": "https://n.news.naver.com/article/138/0002251952?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
         "반토막 난 삼성전자·SK하이닉스…3억→2000만원 겪은 채상욱이 손절 말린 이유",
-        "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
-        "1년 새 격차 '33→9%p로…삼성전자 '무서운 추격'에 확 줄었다",
-        "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
-        "삼성전자 HBM 추격전…'1위' SK하닉과 격차 '9%p'로"
+        "[단독] 삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '일시적 제한'",
+        "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
+        "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
+        "삼성전자 DS부문, 사내 스마트글래스 반입 전면 제한… 반도체 기술 보안 고삐"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "주식",
+      "count": 5,
+      "representative_title": "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+      "representative_link": "https://n.news.naver.com/article/366/0001211417?ntype=RANKING",
+      "press": "조선비즈",
+      "related_articles": [
+        {
+          "title": "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+          "link": "https://n.news.naver.com/article/366/0001211417?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+          "link": "https://n.news.naver.com/article/366/0001211417?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+          "link": "https://n.news.naver.com/article/366/0001211417?ntype=RANKING",
+          "press": "조선비즈"
+        }
+      ],
+      "related_titles": [
+        "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+        "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”",
+        "李 “韓 주식 지금 가장 싼 시점... 시장 여건 개선 자신”"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "주가",
+      "count": 3,
+      "representative_title": "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+      "representative_link": "https://n.news.naver.com/article/003/0014380618?ntype=RANKING",
+      "press": "뉴시스",
+      "related_articles": [
+        {
+          "title": "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+          "link": "https://n.news.naver.com/article/003/0014380618?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+          "link": "https://n.news.naver.com/article/003/0014380618?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+          "link": "https://n.news.naver.com/article/003/0014380618?ntype=RANKING",
+          "press": "뉴시스"
+        }
+      ],
+      "related_titles": [
+        "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+        "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
+        "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "급락",
+      "count": 3,
+      "representative_title": "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+      "representative_link": "https://n.news.naver.com/article/029/0003064283?ntype=RANKING",
+      "press": "디지털타임스",
+      "related_articles": [
+        {
+          "title": "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+          "link": "https://n.news.naver.com/article/029/0003064283?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+          "link": "https://n.news.naver.com/article/029/0003064283?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+          "link": "https://n.news.naver.com/article/029/0003064283?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+        "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신",
+        "조희대 탄핵 다음날 李 일간지지율 29.6%까지 급락…주간 33.2% 최저치 경신"
       ],
       "category": "주식/코인"
     }
@@ -292,13 +410,13 @@
           "press": ""
         },
         {
-          "title": "오세훈 “조희대 탄핵, 헌법 유린하는 내란⋯李정권 몰락 시작”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZkxzMVdmdVphUVFLVTFEbG5LYnR5WGd6d3kzMF96c1F3dnJuSHNadFNKdFhYMGFoZHhlWXJiUXNBSm1kTmJDNnFieHpvQ3F1U3NoUG5DeVM?oc=5",
+          "title": "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
           "press": ""
         },
         {
-          "title": "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTBGWGJLaHAwMklzanhwaDRPOEVtaDNPV0lYNWJTNmU3NlRDSk5qT0NVeVJZRGpLT3JIbTg0bFd0eC1ZRWdjYU4zM0Zqdk4t?oc=5",
+          "title": "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44M3ZpWTJHN3pzZmdxSm9sZ1R6NzZ4djFyOWVNazhIenE2T2hGbzZ5b2JFZkQ5UUJVblhlT181SmJmdnJMYnRQeU8tZWNJM0FKNUhRdGV0OEU4Nm8?oc=5",
           "press": ""
         }
       ],
@@ -306,8 +424,8 @@
         "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
         "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
         "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
-        "오세훈 “조희대 탄핵, 헌법 유린하는 내란⋯李정권 몰락 시작”",
-        "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\""
+        "오세훈 \"대법원장 탄핵 책임, 정권 몰락으로 끝나지 않을 것\"",
+        "개혁신당 “조희대 직무 멈춘 오늘, 이재명 정권 몰락 시작”"
       ],
       "category": "몰락"
     },
@@ -408,7 +526,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 8,
+      "count": 10,
       "representative_title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
       "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
       "press": "",
@@ -419,32 +537,32 @@
           "press": ""
         },
         {
+          "title": "서울 하락에도 경기 남부 집값 상승세 지속…용인 기흥 0.61%↑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwTHBFbERNZ0Ffa19pYjNISEpuVWx1bHVsbXhINzlHWk1BU2VWWHF4QlprUFJmS2ljamZ3NS1GZ3lGWktfOC16ZzE0OExNS3R2V0JMbTRhYzhleURaRGtvaFJxYjdRQmJyN1E?oc=5",
+          "press": ""
+        },
+        {
           "title": "\"서울 집값 뭘 믿어야 해?\"…여긴 \"하락\" 저긴 \"상승\" 통계 엇박자",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzbXkwb05yN29wM3BTWmpOeXRFeEhwUnE1ZFFXZzVzanJjOEdudXBOWGhTa3pualhoOUVUT3A5RFNiMkFzSHJvaUotcnp2cjF0b3BId2NSVjFMNVRjSW4zSUxza3oyQ2JKVmfSAW9BVV95cUxNcVViZ2xfbGNrUjVCUncxNFhjbExuQktqYnItMmlhMGhuUkpBOVpfMG5tX0ZhVXZGTk5HNk1KaU9yQy1lLTM2NWNUYlF3YWtWclJUSmtnalBRTzdndnVtb2dKZ1FvUldQdFpDdWlKLWs?oc=5",
+          "press": ""
+        },
+        {
+          "title": "20억 넘는 집값 ‘찔끔’ 내릴 때…서울 6억~9억 아파트 21% 뛰었다 [부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80REhWMWdacGdNcXJUMWVvRzZyMWlzTk93cWctZXo5QzdCZ0lHSmw2LUNlRzF2VmtoR2lDbm55c2Q1aXIyalZUbUFXQkVxOFAzWDV5ei1B?oc=5",
           "press": ""
         },
         {
           "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
           "press": ""
-        },
-        {
-          "title": "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSVRaVm45OFZ2ZjAzbTR5QzMtcHRFV2ZDRUFHNnQ1ZFZiRnp5em1jbUJyRGxtenpyWGJmanBidTF2NUZsLWFfYm1pVnFYX1plUTM2a19hX0VNbFlIR0Q5TkdMQ0Nwb3RHZm55Y3dVYUY2Z9IBdkFVX3lxTE53NGU4MWJjNVJRV2ttQnNCVDJuVy0wTjJHdFZqa0F2YThvSHpQOGtaaDNQSGtCLWtxLURGWGJTc3BuSFpBWXlWeGVhZnppZ3RWbWNXWHN0NXNlaHZtdTV0dkVaNC0zUk84TDdUSXZid0IyOG93VXc?oc=5",
-          "press": ""
-        },
-        {
-          "title": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "서울 집값 낙폭 5배 확대, 21개구 전셋값 전고점 경신",
+        "서울 하락에도 경기 남부 집값 상승세 지속…용인 기흥 0.61%↑",
         "\"서울 집값 뭘 믿어야 해?\"…여긴 \"하락\" 저긴 \"상승\" 통계 엇박자",
-        "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
-        "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
-        "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?"
+        "20억 넘는 집값 ‘찔끔’ 내릴 때…서울 6억~9억 아파트 21% 뛰었다 [부동산360]",
+        "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러"
       ],
       "category": "부동산"
     },
