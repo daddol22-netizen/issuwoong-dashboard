@@ -1,32 +1,22 @@
 {
   "date": "2026-12-16",
-  "hour": "13",
-  "slot": "2026-12-16_13",
-  "crawled_at": "2026-12-16 13:00:05",
+  "hour": "16",
+  "slot": "2026-12-16_16",
+  "crawled_at": "2026-12-16 16:00:05",
   "total_articles": 407,
   "topics": [
     {
       "rank": 1,
       "keyword": "대통령",
-      "count": 47,
+      "count": 23,
       "representative_title": "이 대통령 지지율 첫 20%대…진보층 부정 60%",
       "representative_link": "https://n.news.naver.com/article/422/0000936746?ntype=RANKING",
       "press": "연합뉴스TV",
       "related_articles": [
         {
-          "title": "[속보] 李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-          "link": "https://n.news.naver.com/article/001/0016502275?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "李 대통령 지지율, 취임 뒤 첫 20%대‥한준호 '부적합' 75.5%",
-          "link": "https://n.news.naver.com/article/214/0001542469?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "G20 회의 서둘러 마친 트럼프…李대통령 발언 못해",
-          "link": "https://n.news.naver.com/article/005/0001891562?ntype=RANKING",
-          "press": "국민일보"
+          "title": "이 대통령 지지율 29.8%...취임 후 첫 30%선 붕괴 [한길리서치]",
+          "link": "https://n.news.naver.com/article/052/0002447605?ntype=RANKING",
+          "press": "YTN"
         },
         {
           "title": "\"100억 아파트 사는데 60억 대출\" 어떻게?…'대통령 방식' 전국 확산",
@@ -34,206 +24,221 @@
           "press": "머니투데이"
         },
         {
-          "title": "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\"",
-          "link": "https://n.news.naver.com/article/008/0005455894?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "이 대통령 지지율 첫 20%대…진보층 부정 60%",
+          "link": "https://n.news.naver.com/article/422/0000936746?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청…외교장관 '오늘까지'",
+          "link": "https://n.news.naver.com/article/660/0000123736?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "‘영부인 시계·반지·팔찌 해외 명품 브랜드 착용 의혹'에 李대통령 “남대문시장에서 만 몇천원 주고 산 팔찌인데 1억원 짜리라 생각해 준다니 참으로 즐거운 일”",
+          "link": "https://n.news.naver.com/article/087/0001238272?ntype=RANKING",
+          "press": "강원일보"
         }
       ],
       "related_titles": [
-        "[속보] 李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-        "李 대통령 지지율, 취임 뒤 첫 20%대‥한준호 '부적합' 75.5%",
-        "G20 회의 서둘러 마친 트럼프…李대통령 발언 못해",
+        "이 대통령 지지율 29.8%...취임 후 첫 30%선 붕괴 [한길리서치]",
         "\"100억 아파트 사는데 60억 대출\" 어떻게?…'대통령 방식' 전국 확산",
-        "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\""
+        "이 대통령 지지율 첫 20%대…진보층 부정 60%",
+        "李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청…외교장관 '오늘까지'",
+        "‘영부인 시계·반지·팔찌 해외 명품 브랜드 착용 의혹'에 李대통령 “남대문시장에서 만 몇천원 주고 산 팔찌인데 1억원 짜리라 생각해 준다니 참으로 즐거운 일”"
       ],
-      "category": "정치"
+      "category": "국제"
     },
     {
       "rank": 2,
-      "keyword": "조희대",
-      "count": 25,
-      "representative_title": "조희대 대법원장이 침묵하는 사이",
-      "representative_link": "https://n.news.naver.com/article/036/0000054592?ntype=RANKING",
-      "press": "한겨레21",
-      "related_articles": [
-        {
-          "title": "윤상도 서울북부지법원장 사의 표명‥조희대 탄핵소추 후 처음",
-          "link": "https://n.news.naver.com/article/214/0001542500?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "서울북부지방법원장 사의 표명…조희대 탄핵소추 이후 처음",
-          "link": "https://n.news.naver.com/article/005/0001891577?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "[속보] 서울북부지법원장 사의…'조희대 탄핵소추 이후 처음'",
-          "link": "https://n.news.naver.com/article/015/0005366326?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "[속보] 헌재, 조희대 탄핵심판 양측에 기일통지...29일 첫 변론준비기일",
-          "link": "https://n.news.naver.com/article/052/0002447493?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "사표로 쓴 ‘조희대 탄핵 항거’... 서울북부지법원장 사의 표명",
-          "link": "https://n.news.naver.com/article/023/0004015684?ntype=RANKING",
-          "press": "조선일보"
-        }
-      ],
-      "related_titles": [
-        "윤상도 서울북부지법원장 사의 표명‥조희대 탄핵소추 후 처음",
-        "서울북부지방법원장 사의 표명…조희대 탄핵소추 이후 처음",
-        "[속보] 서울북부지법원장 사의…'조희대 탄핵소추 이후 처음'",
-        "[속보] 헌재, 조희대 탄핵심판 양측에 기일통지...29일 첫 변론준비기일",
-        "사표로 쓴 ‘조희대 탄핵 항거’... 서울북부지법원장 사의 표명"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 3,
-      "keyword": "사의",
-      "count": 23,
-      "representative_title": "[속보] 대법원장 탄핵소추 여파…현직 법원장 첫 사의 표명",
-      "representative_link": "https://n.news.naver.com/article/422/0000936773?ntype=RANKING",
-      "press": "연합뉴스TV",
-      "related_articles": [
-        {
-          "title": "서울북부지법원장 사의 표명…대법원장 탄핵국면 첫 법원장 사의",
-          "link": "https://n.news.naver.com/article/001/0016502156?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "서울북부지법원장 사의 표명…대법원장 탄핵국면 첫 법원장 사의",
-          "link": "https://n.news.naver.com/article/001/0016502156?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "“더는 법관직 수행 어렵다”…曺탄핵소추 이후 법원장 첫 사의 표명",
-          "link": "https://n.news.naver.com/article/025/0003572937?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "[속보] 서울북부지법원장 사의…대법원장 탄핵 소추 이후 첫 사례",
-          "link": "https://n.news.naver.com/article/079/0004220787?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "[속보] 대법원장 탄핵소추 여파…현직 법원장 첫 사의 표명",
-          "link": "https://n.news.naver.com/article/422/0000936773?ntype=RANKING",
-          "press": "연합뉴스TV"
-        }
-      ],
-      "related_titles": [
-        "서울북부지법원장 사의 표명…대법원장 탄핵국면 첫 법원장 사의",
-        "서울북부지법원장 사의 표명…대법원장 탄핵국면 첫 법원장 사의",
-        "“더는 법관직 수행 어렵다”…曺탄핵소추 이후 법원장 첫 사의 표명",
-        "[속보] 서울북부지법원장 사의…대법원장 탄핵 소추 이후 첫 사례",
-        "[속보] 대법원장 탄핵소추 여파…현직 법원장 첫 사의 표명"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
-      "keyword": "한동훈",
-      "count": 23,
+      "keyword": "여성",
+      "count": 21,
       "representative_title": "한동훈 의원에게 가방 휘두른 70대 여성 입건",
       "representative_link": "https://n.news.naver.com/article/657/0000058571?ntype=RANKING",
       "press": "대구MBC",
       "related_articles": [
         {
-          "title": "경찰, 한동훈 의원에게 에코백 휘두른 70대 여성 입건",
-          "link": "https://n.news.naver.com/article/001/0016501877?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "'한동훈 폭행' 70대 여성 입건...\"범행 시인\"",
+          "link": "https://n.news.naver.com/article/052/0002447552?ntype=RANKING",
+          "press": "YTN"
         },
+        {
+          "title": "젠슨 황, 외국 여성 혼외관계 추가 시인...미 의회, 위증 여부 점검",
+          "link": "https://n.news.naver.com/article/052/0002447590?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "불륜, 불륜, 불륜, 또 불륜...젠슨 황, 외국 여성 2명과 관계 추가 인정",
+          "link": "https://n.news.naver.com/article/008/0005456158?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "집에서 피우던 담배 때문?…'7명 부상' 서대문구 빌라 화재, 20대 여성 조사",
+          "link": "https://n.news.naver.com/article/008/0005456108?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "경찰, 한동훈 의원에 에코백 휘두른 70대 여성 입건",
+          "link": "https://n.news.naver.com/article/003/0014386387?ntype=RANKING",
+          "press": "뉴시스"
+        }
+      ],
+      "related_titles": [
+        "'한동훈 폭행' 70대 여성 입건...\"범행 시인\"",
+        "젠슨 황, 외국 여성 혼외관계 추가 시인...미 의회, 위증 여부 점검",
+        "불륜, 불륜, 불륜, 또 불륜...젠슨 황, 외국 여성 2명과 관계 추가 인정",
+        "집에서 피우던 담배 때문?…'7명 부상' 서대문구 빌라 화재, 20대 여성 조사",
+        "경찰, 한동훈 의원에 에코백 휘두른 70대 여성 입건"
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 3,
+      "keyword": "한동훈",
+      "count": 17,
+      "representative_title": "'한동훈 봉변' 두고‥국민의힘 의원들 대화방서 설전?",
+      "representative_link": "https://n.news.naver.com/article/214/0001542502?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
         {
           "title": "“李는 의연했는데…” 한동훈 폭행 대응에 與 대변인이 한 말",
           "link": "https://n.news.naver.com/article/005/0001891568?ntype=RANKING",
           "press": "국민일보"
         },
         {
-          "title": "‘에코백 봉변’ 한동훈 쪽 “허락받고 간 것”…영남대 총학 “초청 안 해”",
-          "link": "https://n.news.naver.com/article/028/0002837092?ntype=RANKING",
-          "press": "한겨레"
+          "title": "'한동훈 봉변' 두고‥국민의힘 의원들 대화방서 설전?",
+          "link": "https://n.news.naver.com/article/214/0001542502?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "집회서 얼굴 맞고 멱살 잡힌 한동훈 “엄정하게 수사해달라”… 70대 여성 입건",
-          "link": "https://n.news.naver.com/article/366/0001212019?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "한동훈 얼굴에 ‘묵직’ 에코백 가격한 70대 입건, 멱살잡이도 수사…극우테러 ‘엄벌론’",
+          "link": "https://n.news.naver.com/article/029/0003064814?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "대학생 집회서 에코백 맞고 넘어진 한동훈…70대女 입건",
-          "link": "https://n.news.naver.com/article/079/0004220692?ntype=RANKING",
-          "press": "노컷뉴스"
+          "title": "영남대서 봉변 당한 한동훈…\"초청한 적 없다\" \"소통했다\" 진실공방까지",
+          "link": "https://n.news.naver.com/article/055/0001410901?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "경산 집회서 한동훈 얼굴 가방으로 때린 70대女 입건",
+          "link": "https://n.news.naver.com/article/586/0000144478?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "경찰, 한동훈 의원에게 에코백 휘두른 70대 여성 입건",
         "“李는 의연했는데…” 한동훈 폭행 대응에 與 대변인이 한 말",
-        "‘에코백 봉변’ 한동훈 쪽 “허락받고 간 것”…영남대 총학 “초청 안 해”",
-        "집회서 얼굴 맞고 멱살 잡힌 한동훈 “엄정하게 수사해달라”… 70대 여성 입건",
-        "대학생 집회서 에코백 맞고 넘어진 한동훈…70대女 입건"
+        "'한동훈 봉변' 두고‥국민의힘 의원들 대화방서 설전?",
+        "한동훈 얼굴에 ‘묵직’ 에코백 가격한 70대 입건, 멱살잡이도 수사…극우테러 ‘엄벌론’",
+        "영남대서 봉변 당한 한동훈…\"초청한 적 없다\" \"소통했다\" 진실공방까지",
+        "경산 집회서 한동훈 얼굴 가방으로 때린 70대女 입건"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "한준호",
+      "count": 17,
+      "representative_title": "한준호 임명 강행에 동아·조선·한겨레·경향 일제히 비판",
+      "representative_link": "https://n.news.naver.com/article/006/0000139293?ntype=RANKING",
+      "press": "미디어오늘",
+      "related_articles": [
+        {
+          "title": "싱가포르·인도 언론 “‘가장 더러운 인종’ 발언 한준호 장관 임명”",
+          "link": "https://n.news.naver.com/article/023/0004015679?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "이서희 \"與 '김민석, 오래 못 갈 것 같은데?'라는 말도\" 한준호·조희대 악재로 '비대위'설까지?[뉴스뒷테일]",
+          "link": "https://n.news.naver.com/article/079/0004220846?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "조국·이준석·윤미향·박원순·한준호…거대양당, 청년층 이탈 자초",
+          "link": "https://n.news.naver.com/article/005/0001891470?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "행안부, 한준호 '이해충돌 직무회피' 대상 여부 권익위에 의견 문의",
+          "link": "https://n.news.naver.com/article/214/0001542536?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "한준호 행안부 장관, 서대문구 주택 화재에 인명구조·진화 총력 긴급 지시",
+          "link": "https://n.news.naver.com/article/087/0001238273?ntype=RANKING",
+          "press": "강원일보"
+        }
+      ],
+      "related_titles": [
+        "싱가포르·인도 언론 “‘가장 더러운 인종’ 발언 한준호 장관 임명”",
+        "이서희 \"與 '김민석, 오래 못 갈 것 같은데?'라는 말도\" 한준호·조희대 악재로 '비대위'설까지?[뉴스뒷테일]",
+        "조국·이준석·윤미향·박원순·한준호…거대양당, 청년층 이탈 자초",
+        "행안부, 한준호 '이해충돌 직무회피' 대상 여부 권익위에 의견 문의",
+        "한준호 행안부 장관, 서대문구 주택 화재에 인명구조·진화 총력 긴급 지시"
       ],
       "category": "사건/사고"
     },
     {
       "rank": 5,
-      "keyword": "여성",
-      "count": 23,
-      "representative_title": "“먼저 총알 맞는 건 여성” AI 윤리 연구자의 경고",
-      "representative_link": "https://n.news.naver.com/article/310/0000142655?ntype=RANKING",
-      "press": "여성신문",
+      "keyword": "조희대",
+      "count": 16,
+      "representative_title": "조희대 대법원장이 침묵하는 사이",
+      "representative_link": "https://n.news.naver.com/article/036/0000054592?ntype=RANKING",
+      "press": "한겨레21",
       "related_articles": [
         {
-          "title": "'100억 매출' 여성 재력가, 자택서 주검으로…제주 청부살인 전말[뉴스속오늘]",
-          "link": "https://n.news.naver.com/article/008/0005455895?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "5·18단체들 “조희대 파면 사유 차고 넘친다···탄핵 전폭 지지”",
+          "link": "https://n.news.naver.com/article/032/0003489361?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "젠슨 황, 외국 여성 2명과 추가 혼외관계 시인…위증·안보 논란 확산",
-          "link": "https://n.news.naver.com/article/028/0002837081?ntype=RANKING",
-          "press": "한겨레"
+          "title": "조희대 탄핵소추 사태, '초대형 사법파동'으로 가나…첫 법원장 사의 표명",
+          "link": "https://n.news.naver.com/article/003/0014387016?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "'7명 부상' 화재 원인은 담배꽁초… 20대 여성 중실화 혐의 입건",
-          "link": "https://n.news.naver.com/article/469/0000971712?ntype=RANKING",
-          "press": "한국일보"
+          "title": "“부당한 공격에는 당당하게 맞서야\"…윤상도 서울북부지법원장, 조희대 대법원장 탄핵에 사의 표명",
+          "link": "https://n.news.naver.com/article/087/0001238279?ntype=RANKING",
+          "press": "강원일보"
         },
         {
-          "title": "지팡이 짚은 79세 치킨 배달부, 팁 챙겨준 한인 여성…1.6억 모였다[영상]",
-          "link": "https://n.news.naver.com/article/421/0009347698?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "‘조희대 탄핵 반발’ 첫 법원장 사직 표명…윤상도 서울북부지방법원장",
+          "link": "https://n.news.naver.com/article/029/0003064754?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "[단독]경찰, 서대문 화재 현장서 20대 여성 신병 확보…실화 혐의",
-          "link": "https://n.news.naver.com/article/449/0000370900?ntype=RANKING",
-          "press": "채널A"
+          "title": "[단독] 서울대 '조희대 파면' 시위 15학번 男, 9년 전 본관 불법점거 참여…당시 섬뜩한 글 보니",
+          "link": "https://n.news.naver.com/article/448/0000657751?ntype=RANKING",
+          "press": "TV조선"
         }
       ],
       "related_titles": [
-        "'100억 매출' 여성 재력가, 자택서 주검으로…제주 청부살인 전말[뉴스속오늘]",
-        "젠슨 황, 외국 여성 2명과 추가 혼외관계 시인…위증·안보 논란 확산",
-        "'7명 부상' 화재 원인은 담배꽁초… 20대 여성 중실화 혐의 입건",
-        "지팡이 짚은 79세 치킨 배달부, 팁 챙겨준 한인 여성…1.6억 모였다[영상]",
-        "[단독]경찰, 서대문 화재 현장서 20대 여성 신병 확보…실화 혐의"
+        "5·18단체들 “조희대 파면 사유 차고 넘친다···탄핵 전폭 지지”",
+        "조희대 탄핵소추 사태, '초대형 사법파동'으로 가나…첫 법원장 사의 표명",
+        "“부당한 공격에는 당당하게 맞서야\"…윤상도 서울북부지법원장, 조희대 대법원장 탄핵에 사의 표명",
+        "‘조희대 탄핵 반발’ 첫 법원장 사직 표명…윤상도 서울북부지방법원장",
+        "[단독] 서울대 '조희대 파면' 시위 15학번 男, 9년 전 본관 불법점거 참여…당시 섬뜩한 글 보니"
       ],
-      "category": "사건/사고"
+      "category": "국제"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "삼성전자",
-      "count": 6,
-      "representative_title": "삼성전자 '배당 서프라이즈' 올까…결산배당 40조원 시나리오",
-      "representative_link": "https://n.news.naver.com/article/629/0000562218?ntype=RANKING",
-      "press": "더팩트",
+      "count": 14,
+      "representative_title": "삼성전자 DX 임원 600여명, 내년 연봉 동결",
+      "representative_link": "https://n.news.naver.com/article/417/0001168137?ntype=RANKING",
+      "press": "시대신문",
       "related_articles": [
         {
-          "title": "삼성전자 결산배당 6270원 전망… 연말 코스피 배당락 부담 키우나",
-          "link": "https://n.news.naver.com/article/022/0004183418?ntype=RANKING",
-          "press": "세계일보"
+          "title": "삼성전자 非반도체 부문 임원 600여명 전원, 연봉 동결…\"흑자전환 결의\"",
+          "link": "https://n.news.naver.com/article/003/0014387216?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결",
+          "link": "https://n.news.naver.com/article/648/0000053576?ntype=RANKING",
+          "press": "비즈워치"
         },
         {
           "title": "“중소기업 직원은 웁니다”…밥값, 교통비, 병원비 모조리 ‘공짜’라는 삼성전자 복지 수준",
@@ -241,52 +246,111 @@
           "press": "서울신문"
         },
         {
-          "title": "출퇴근·밥값·감기약까지 공짜… 삼성전자 20대 직원이 퇴근까지 쓴 돈은",
-          "link": "https://n.news.naver.com/article/366/0001211998?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
+          "link": "https://n.news.naver.com/article/001/0016502793?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "삼성물산, 내년 삼성전자 일감 2배 몰린다…19.4조 전액 수의계약",
-          "link": "https://n.news.naver.com/article/293/0000094865?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "삼성전자 '배당 서프라이즈' 올까…결산배당 40조원 시나리오",
-          "link": "https://n.news.naver.com/article/629/0000562218?ntype=RANKING",
-          "press": "더팩트"
+          "title": "'연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다",
+          "link": "https://n.news.naver.com/article/015/0005366382?ntype=RANKING",
+          "press": "한국경제"
         }
       ],
       "related_titles": [
-        "삼성전자 결산배당 6270원 전망… 연말 코스피 배당락 부담 키우나",
+        "삼성전자 非반도체 부문 임원 600여명 전원, 연봉 동결…\"흑자전환 결의\"",
+        "\"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결",
         "“중소기업 직원은 웁니다”…밥값, 교통비, 병원비 모조리 ‘공짜’라는 삼성전자 복지 수준",
-        "출퇴근·밥값·감기약까지 공짜… 삼성전자 20대 직원이 퇴근까지 쓴 돈은",
-        "삼성물산, 내년 삼성전자 일감 2배 몰린다…19.4조 전액 수의계약",
-        "삼성전자 '배당 서프라이즈' 올까…결산배당 40조원 시나리오"
+        "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
+        "'연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "코스피",
-      "count": 5,
-      "representative_title": "“코스피 4900선도 깨졌다”…외국인 매도에 코스닥 동반 하락",
-      "representative_link": "https://n.news.naver.com/article/138/0002252261?ntype=RANKING",
-      "press": "디지털데일리",
+      "keyword": "내년",
+      "count": 4,
+      "representative_title": "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+      "representative_link": "https://n.news.naver.com/article/662/0000110800?ntype=RANKING",
+      "press": "농민신문",
       "related_articles": [
         {
-          "title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002737590?ntype=RANKING",
+          "title": "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+          "link": "https://n.news.naver.com/article/662/0000110800?ntype=RANKING",
+          "press": "농민신문"
+        },
+        {
+          "title": "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+          "link": "https://n.news.naver.com/article/662/0000110800?ntype=RANKING",
+          "press": "농민신문"
+        },
+        {
+          "title": "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+          "link": "https://n.news.naver.com/article/662/0000110800?ntype=RANKING",
+          "press": "농민신문"
+        }
+      ],
+      "related_titles": [
+        "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+        "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다",
+        "내년 ‘코스닥’ 훈풍 부나…역대급 매출 ‘반도체 장비 시장’ 열기 계속된다"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "비트코인",
+      "count": 3,
+      "representative_title": "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
+      "representative_link": "https://n.news.naver.com/article/215/0001276399?ntype=RANKING",
+      "press": "한국경제TV",
+      "related_articles": [
+        {
+          "title": "“GPU 100만대 동원해도 ‘비트코인 탈취’ 279조년 걸릴 것”…AI·양자컴 위협 대응 현실성은? [크립토360]",
+          "link": "https://n.news.naver.com/article/016/0002737743?ntype=RANKING",
           "press": "헤럴드경제"
         },
+        {
+          "title": "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
+          "link": "https://n.news.naver.com/article/215/0001276399?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "\"비트코인 해킹 279조3500억년 걸릴 것\" 보고서 나와...두나무, 보안 쇼크 반박",
+          "link": "https://n.news.naver.com/article/243/0000107251?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "“GPU 100만대 동원해도 ‘비트코인 탈취’ 279조년 걸릴 것”…AI·양자컴 위협 대응 현실성은? [크립토360]",
+          "link": "https://n.news.naver.com/article/016/0002737743?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
+          "link": "https://n.news.naver.com/article/215/0001276399?ntype=RANKING",
+          "press": "한국경제TV"
+        }
+      ],
+      "related_titles": [
+        "“GPU 100만대 동원해도 ‘비트코인 탈취’ 279조년 걸릴 것”…AI·양자컴 위협 대응 현실성은? [크립토360]",
+        "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
+        "\"비트코인 해킹 279조3500억년 걸릴 것\" 보고서 나와...두나무, 보안 쇼크 반박",
+        "“GPU 100만대 동원해도 ‘비트코인 탈취’ 279조년 걸릴 것”…AI·양자컴 위협 대응 현실성은? [크립토360]",
+        "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "코스피",
+      "count": 3,
+      "representative_title": "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
+      "representative_link": "https://n.news.naver.com/article/648/0000053572?ntype=RANKING",
+      "press": "비즈워치",
+      "related_articles": [
         {
           "title": "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
           "link": "https://n.news.naver.com/article/648/0000053572?ntype=RANKING",
           "press": "비즈워치"
-        },
-        {
-          "title": "“코스피 4900선도 깨졌다”…외국인 매도에 코스닥 동반 하락",
-          "link": "https://n.news.naver.com/article/138/0002252261?ntype=RANKING",
-          "press": "디지털데일리"
         },
         {
           "title": "\"13억 계좌서 10억 사라졌다\"…'신기루 코스피' 충격에 앓아누운 개미들",
@@ -294,23 +358,33 @@
           "press": "파이낸셜뉴스"
         },
         {
-          "title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002737590?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "“코스피 5000선 탈환”…반도체주 반등에 장중 저점서 200포인트 상승",
+          "link": "https://n.news.naver.com/article/138/0002252324?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
+          "link": "https://n.news.naver.com/article/648/0000053572?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "\"13억 계좌서 10억 사라졌다\"…'신기루 코스피' 충격에 앓아누운 개미들",
+          "link": "https://n.news.naver.com/article/014/0005620006?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         }
       ],
       "related_titles": [
-        "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]",
         "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
-        "“코스피 4900선도 깨졌다”…외국인 매도에 코스닥 동반 하락",
         "\"13억 계좌서 10억 사라졌다\"…'신기루 코스피' 충격에 앓아누운 개미들",
-        "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]"
+        "“코스피 5000선 탈환”…반도체주 반등에 장중 저점서 200포인트 상승",
+        "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
+        "\"13억 계좌서 10억 사라졌다\"…'신기루 코스피' 충격에 앓아누운 개미들"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 3,
-      "keyword": "급락",
+      "rank": 5,
+      "keyword": "대통령",
       "count": 3,
       "representative_title": "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락",
       "representative_link": "https://n.news.naver.com/article/448/0000657645?ntype=RANKING",
@@ -322,14 +396,9 @@
           "press": "TV조선"
         },
         {
-          "title": "李 대통령, 지지율 20%대로…40대 지지율 10.9%p 급락",
-          "link": "https://n.news.naver.com/article/629/0000562087?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
-          "title": "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락",
-          "link": "https://n.news.naver.com/article/448/0000657645?ntype=RANKING",
-          "press": "TV조선"
+          "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+          "link": "https://n.news.naver.com/article/028/0002837116?ntype=RANKING",
+          "press": "한겨레"
         },
         {
           "title": "李 대통령, 지지율 20%대로…40대 지지율 10.9%p 급락",
@@ -340,14 +409,19 @@
           "title": "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락",
           "link": "https://n.news.naver.com/article/448/0000657645?ntype=RANKING",
           "press": "TV조선"
+        },
+        {
+          "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+          "link": "https://n.news.naver.com/article/028/0002837116?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
         "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락",
+        "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
         "李 대통령, 지지율 20%대로…40대 지지율 10.9%p 급락",
         "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락",
-        "李 대통령, 지지율 20%대로…40대 지지율 10.9%p 급락",
-        "李대통령 지지율 결국 20%대로…40대마저 10.9%p 급락"
+        "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언"
       ],
       "category": "주식/코인"
     }
@@ -357,7 +431,7 @@
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 13,
+      "count": 14,
       "representative_title": "정권 몰락의 ‘결정적 계기’가…",
       "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVGhXS0xrSmlxU3lxOWhiVTQ1bmh0VG1JRlZzaXNBTUVFVUM5RzZSbWdSM0RFQWY4X0dOd1pNT0dscnVWZGJzSmR0aW53ZWlPU2doc0J3?oc=5",
       "press": "",
@@ -365,6 +439,11 @@
         {
           "title": "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLajdGVXlpRXBCbHljOEQwUDBoOTI4bmRuQXBWVzktdzRaWjk0UUVNdUFJZVR2S2FGSncwa05fNF9TZHk5bnRjbGZxU3o0S0xZVmFzZVl6Nl8xRVZEVWdGVzQzdmtJNktsT1duMnhB0gFzQVVfeXFMTlI0ZzZJTVVJS1dnQURVR2N1TTdFZ3F2REc5OXlIM2JvZVRoMFpxMzdvUmJzNUZhdjFab1ZuOWZhNFRBU0xuc2VXclhYZTlpQlZnQnJ3X0ZVenpkMktyWGVBbUZxUllqNkpoa0JxTlZaUDllMA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lMWVWS2J2ZzNwaEUxWU9LbkZ1eXJ6S1FiV09qZHFodG5iNGFKcmxEcUpYRVpfWWhuUDJfeEVmQmlBTHRjUlVfM213bE5XNXZXSjlRQk04YkYxeWJQNVE?oc=5",
           "press": ""
         },
         {
@@ -381,19 +460,14 @@
           "title": "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdGNoOHBFcGU2QVp1MXM2VTJqajM3YXFfVm9EdjhXNVJsSkk2YjFfaExxRVlIZ1BvRGd0cXVTcXRWUUlkWUhpekhGVXZRUktzMXpwc0xpRkpSdw?oc=5",
           "press": ""
-        },
-        {
-          "title": "정권 몰락의 ‘결정적 계기’가…",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVGhXS0xrSmlxU3lxOWhiVTQ1bmh0VG1JRlZzaXNBTUVFVUM5RzZSbWdSM0RFQWY4X0dOd1pNT0dscnVWZGJzSmR0aW53ZWlPU2doc0J3?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
+        "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
         "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
         "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
-        "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
-        "정권 몰락의 ‘결정적 계기’가…"
+        "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\""
       ],
       "category": "몰락"
     },
@@ -401,9 +475,9 @@
       "rank": 2,
       "keyword": "아이칸",
       "series_title": "아이칸의 몰락",
-      "count": 4,
-      "representative_title": "KT&amp;G ‘먹튀’ 아이칸의 몰락[횡설수설/김재영]",
-      "representative_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VGk3NHE1enAxdDVEdEcwOXZwLURGYXRiZUMweWxXZFMyaWF0RndiMGtaNUFMSTdkNWc0T0ZoRjZUdzlndTA5RDhqaktUd2Vyb3lIY3VDTFpCeFc2Y1RySTdwMkE2bTd6VUhOQ3pPMGp6bElncEHSAWZBVV95cUxONDlGd01jOFI0Qm0tMHdNOTJUeEtiTE1EQVhMR1NtM2hodHRvQ21VcUhScEdYM2o3aVVGbjVaTzBINTJpam01M3NuWmt5ak11WTBQdElQQi16aktwelJwWmFEazA5bEE?oc=5",
+      "count": 5,
+      "representative_title": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jLTdCNmRlTVZQSWNmR2ZWeTNzalBMUGZVdE1TMlMyX1hVSDVxdTFWX2hYNFpuUEVWelFFZC1SNlVBUF96TmZ6SzRYMXAzLUFqS2lrUQ?oc=5",
       "press": "",
       "related_articles": [
         {
@@ -414,6 +488,11 @@
         {
           "title": "KT&amp;G ‘먹튀’ 아이칸의 몰락[횡설수설/김재영]",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VGk3NHE1enAxdDVEdEcwOXZwLURGYXRiZUMweWxXZFMyaWF0RndiMGtaNUFMSTdkNWc0T0ZoRjZUdzlndTA5RDhqaktUd2Vyb3lIY3VDTFpCeFc2Y1RySTdwMkE2bTd6VUhOQ3pPMGp6bElncEHSAWZBVV95cUxONDlGd01jOFI0Qm0tMHdNOTJUeEtiTE1EQVhMR1NtM2hodHRvQ21VcUhScEdYM2o3aVVGbjVaTzBINTJpam01M3NuWmt5ak11WTBQdElQQi16aktwelJwWmFEazA5bEE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jLTdCNmRlTVZQSWNmR2ZWeTNzalBMUGZVdE1TMlMyX1hVSDVxdTFWX2hYNFpuUEVWelFFZC1SNlVBUF96TmZ6SzRYMXAzLUFqS2lrUQ?oc=5",
           "press": ""
         },
         {
@@ -430,6 +509,7 @@
       "related_titles": [
         "'월가 전설' 아이칸의 몰락…억만장자 밀려나고 회사도 신용위기",
         "KT&amp;G ‘먹튀’ 아이칸의 몰락[횡설수설/김재영]",
+        "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
         "월가 '기업 사냥꾼' 전설 칼 아이칸의 몰락...회사 부도위기에 억만장자 클럽서도 탈락",
         "주가 98% 폭락에 14억달러 빚 상환 위기…‘기업사냥꾼’ 칼 아이칸의 몰락"
       ],
@@ -493,12 +573,12 @@
       "series_title": "회장님의 몰락",
       "count": 1,
       "representative_title": "강남 '은마 신화' 쓴 회장님의 몰락, 아파트 내 발견된 480억 땅 정체",
-      "representative_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16M2VFY1JELTlhUXZRNXZfeDl1VGJnbWlsOUx5blc4QTA4cnVjNGpJZ0VtMFRYQmlCQnI2MlMtTEJnRTZxOElMWkptLUlJa1lscHdRYkVHNlJDZzJtdVJ0Tld5SkFfUE80N1ZsN25EQ2RqQnfSAXNBVV95cUxNejNlRWNSRC05YVF2UTV2X3g5dVRiZ21pbDlMeW5XOEEwOHJ1YzRqSWdFbTBUWEJpQkJyNjJTLUxCZ0U2cThJTFpKbS1JSWtZbHB3UWJFRzZSQ2cybXVSdE5XeUpBX1BPNDdWbDduRENkakJ3?oc=5",
+      "representative_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOeVpKajVzdWE5a3VJSUd5VDZDZVFVeDZzWHdwSi16aWxxdWJCX3o5RkFfS2RQVThlNl9KbGJNVkh3YVRJVTlRUndxSEhSbTRNZkhjZXFsSGRTTURCbFk2bDBYVC13enJXTTh6SFNQd0h2MWlZM19jcl8tdnU2MXfSAXNBVV95cUxNejNlRWNSRC05YVF2UTV2X3g5dVRiZ21pbDlMeW5XOEEwOHJ1YzRqSWdFbTBUWEJpQkJyNjJTLUxCZ0U2cThJTFpKbS1JSWtZbHB3UWJFRzZSQ2cybXVSdE5XeUpBX1BPNDdWbDduRENkakJ3?oc=5",
       "press": "",
       "related_articles": [
         {
           "title": "강남 '은마 신화' 쓴 회장님의 몰락, 아파트 내 발견된 480억 땅 정체",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16M2VFY1JELTlhUXZRNXZfeDl1VGJnbWlsOUx5blc4QTA4cnVjNGpJZ0VtMFRYQmlCQnI2MlMtTEJnRTZxOElMWkptLUlJa1lscHdRYkVHNlJDZzJtdVJ0Tld5SkFfUE80N1ZsN25EQ2RqQnfSAXNBVV95cUxNejNlRWNSRC05YVF2UTV2X3g5dVRiZ21pbDlMeW5XOEEwOHJ1YzRqSWdFbTBUWEJpQkJyNjJTLUxCZ0U2cThJTFpKbS1JSWtZbHB3UWJFRzZSQ2cybXVSdE5XeUpBX1BPNDdWbDduRENkakJ3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOeVpKajVzdWE5a3VJSUd5VDZDZVFVeDZzWHdwSi16aWxxdWJCX3o5RkFfS2RQVThlNl9KbGJNVkh3YVRJVTlRUndxSEhSbTRNZkhjZXFsSGRTTURCbFk2bDBYVC13enJXTTh6SFNQd0h2MWlZM19jcl8tdnU2MXfSAXNBVV95cUxNejNlRWNSRC05YVF2UTV2X3g5dVRiZ21pbDlMeW5XOEEwOHJ1YzRqSWdFbTBUWEJpQkJyNjJTLUxCZ0U2cThJTFpKbS1JSWtZbHB3UWJFRzZSQ2cybXVSdE5XeUpBX1BPNDdWbDduRENkakJ3?oc=5",
           "press": ""
         }
       ],
@@ -538,8 +618,8 @@
           "press": ""
         },
         {
-          "title": "서울 아파트값 올해 9.16% 올라…강남 지고 외곽 뛰었다",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wd0VkUWZNQnFlRkN2aU9IZ3d0Nm11Q1lnMkF4S3YxQVB6aHZsSFlzYllKX1lBR2NkQUdlVWxCQlV1Z1RRaHlYdWxrcG5HeWxBUXN3eGlBSTJCM1pMWGprVWxUbkI5d3V4OVNXeg?oc=5",
+          "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
           "press": ""
         }
       ],
@@ -548,7 +628,7 @@
         "빌라 4채 팔아도 아파트 한 채 못 산다…서울 집값 격차 역대 최대 [부동산360]",
         "11월 서울 집값 상승률 0.65%→0.45%로 둔화... 전·월세 가파른 상승 지속",
         "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
-        "서울 아파트값 올해 9.16% 올라…강남 지고 외곽 뛰었다"
+        "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러"
       ],
       "category": "부동산"
     },
