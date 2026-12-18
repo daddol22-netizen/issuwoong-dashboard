@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-19",
+  "hour": "07",
+  "slot": "2026-12-19_07",
+  "crawled_at": "2026-12-19 07:00:00",
+  "total_articles": 409,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "탄핵",
+      "count": 30,
+      "representative_title": "“조희대 탄핵 기각되면 지지율 10%대 붕괴”",
+      "representative_link": "https://n.news.naver.com/article/449/0000371254?ntype=RANKING",
+      "press": "채널A",
+      "related_articles": [
+        {
+          "title": "고려대 광장에 '2천 명' 모였다…총회 끝 \"탄핵 규탄\"",
+          "link": "https://n.news.naver.com/article/055/0001411570?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+          "link": "https://n.news.naver.com/article/009/0005780009?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "\"탄핵 기각되면 어떤 책임 지나\" 대학생 질문에 민주당의 답은",
+          "link": "https://n.news.naver.com/article/047/0002539981?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "“새벽까지 광장 지켰다”…고려대, 첫 ‘탄핵 규탄’ 결의",
+          "link": "https://n.news.naver.com/article/056/0012316329?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "조희대 측 “탄핵 자체 문제” 정면돌파…국회 소추단은 대리인단 ‘안갯속’",
+          "link": "https://n.news.naver.com/article/056/0012316333?ntype=RANKING",
+          "press": "KBS"
+        }
+      ],
+      "related_titles": [
+        "고려대 광장에 '2천 명' 모였다…총회 끝 \"탄핵 규탄\"",
+        "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+        "\"탄핵 기각되면 어떤 책임 지나\" 대학생 질문에 민주당의 답은",
+        "“새벽까지 광장 지켰다”…고려대, 첫 ‘탄핵 규탄’ 결의",
+        "조희대 측 “탄핵 자체 문제” 정면돌파…국회 소추단은 대리인단 ‘안갯속’"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "한준호",
+      "count": 17,
+      "representative_title": "임은정 \"한준호 임명하려는 대통령 말려달라고 했다\"",
+      "representative_link": "https://n.news.naver.com/article/629/0000563366?ntype=RANKING",
+      "press": "더팩트",
+      "related_articles": [
+        {
+          "title": "임은정, 한준호 행안부 장관 임명 전 \"대통령님 말려달라\"",
+          "link": "https://n.news.naver.com/article/214/0001543121?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "“한준호 시켜 ‘민주 삼청교육대’ 운영하라”…진중권, 여권 향해 독설",
+          "link": "https://n.news.naver.com/article/081/0003710452?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "“나 때문에 장관 됐는데 전화도 없어”… 한준호 향한 野 공세 계속",
+          "link": "https://n.news.naver.com/article/005/0001892133?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "임은정 “한준호, 헌혈·골수 구별 못하는데 경찰청·중수청 구별하시겠나”",
+          "link": "https://n.news.naver.com/article/023/0004016218?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "\"헌혈과 골수 기증도 구별 못 하는데\"…임은정, 한준호 행안부 장관 정면 직격",
+          "link": "https://n.news.naver.com/article/014/0005621594?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        }
+      ],
+      "related_titles": [
+        "임은정, 한준호 행안부 장관 임명 전 \"대통령님 말려달라\"",
+        "“한준호 시켜 ‘민주 삼청교육대’ 운영하라”…진중권, 여권 향해 독설",
+        "“나 때문에 장관 됐는데 전화도 없어”… 한준호 향한 野 공세 계속",
+        "임은정 “한준호, 헌혈·골수 구별 못하는데 경찰청·중수청 구별하시겠나”",
+        "\"헌혈과 골수 기증도 구별 못 하는데\"…임은정, 한준호 행안부 장관 정면 직격"
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 3,
+      "keyword": "학생총회",
+      "count": 15,
+      "representative_title": "고려대 이어 서울대도 학생총회 추진…공동행동 움직임",
+      "representative_link": "https://n.news.naver.com/article/422/0000937775?ntype=RANKING",
+      "press": "연합뉴스TV",
+      "related_articles": [
+        {
+          "title": "고려대 이어 서울대도 학생총회 추진…공동행동 움직임",
+          "link": "https://n.news.naver.com/article/422/0000937775?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”",
+          "link": "https://n.news.naver.com/article/023/0004016213?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "대학가 '탄핵소추 규탄' 공동행동 확산…서울대도 학생총회(종합2보)",
+          "link": "https://n.news.naver.com/article/001/0016508384?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "서울대 이어 연세대도 학생총회 소집 충족…대학가 움직임 확산(종합2보)",
+          "link": "https://n.news.naver.com/article/421/0009353843?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "[속보] 서울대 로스쿨 “권력의 오만함 도 넘었다”…‘조 탄핵소추 규탄’ 학생총회 소집",
+          "link": "https://n.news.naver.com/article/029/0003065238?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "고려대 이어 서울대도 학생총회 추진…공동행동 움직임",
+        "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”",
+        "대학가 '탄핵소추 규탄' 공동행동 확산…서울대도 학생총회(종합2보)",
+        "서울대 이어 연세대도 학생총회 소집 충족…대학가 움직임 확산(종합2보)",
+        "[속보] 서울대 로스쿨 “권력의 오만함 도 넘었다”…‘조 탄핵소추 규탄’ 학생총회 소집"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "고려대",
+      "count": 14,
+      "representative_title": "“2000명이 남기고 간 쓰레기”…고려대 광장 사진 화제",
+      "representative_link": "https://n.news.naver.com/article/025/0003573656?ntype=RANKING",
+      "press": "중앙일보",
+      "related_articles": [
+        {
+          "title": "[단독] 고려대 비대위원장 “극우가 학생들 뜻 활용, 불쾌하다”",
+          "link": "https://n.news.naver.com/article/028/0002837511?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "김계리, 고려대 결의안에 “내 생일선물”…학생들 내란 비판은 안 들리나",
+          "link": "https://n.news.naver.com/article/028/0002837546?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "“2000명이 남기고 간 쓰레기”…고려대 광장 사진 화제",
+          "link": "https://n.news.naver.com/article/025/0003573656?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "[단독] 고려대 비대위원장 \"무슨 일 있어도 총회하자는 결의 모여\"[한판승부]",
+          "link": "https://n.news.naver.com/article/079/0004221948?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "진중권 \"오래전 저물었던 한 시대가 이번 고려대 시국선언으로 종지부 찍었다\"",
+          "link": "https://n.news.naver.com/article/002/0002471179?ntype=RANKING",
+          "press": "프레시안"
+        }
+      ],
+      "related_titles": [
+        "[단독] 고려대 비대위원장 “극우가 학생들 뜻 활용, 불쾌하다”",
+        "김계리, 고려대 결의안에 “내 생일선물”…학생들 내란 비판은 안 들리나",
+        "“2000명이 남기고 간 쓰레기”…고려대 광장 사진 화제",
+        "[단독] 고려대 비대위원장 \"무슨 일 있어도 총회하자는 결의 모여\"[한판승부]",
+        "진중권 \"오래전 저물었던 한 시대가 이번 고려대 시국선언으로 종지부 찍었다\""
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "규탄",
+      "count": 13,
+      "representative_title": "대학가 흔든 고려대발 ‘규탄’",
+      "representative_link": "https://n.news.naver.com/article/353/0000057698?ntype=RANKING",
+      "press": "중앙SUNDAY",
+      "related_articles": [
+        {
+          "title": "대학가 흔든 고려대발 ‘규탄’",
+          "link": "https://n.news.naver.com/article/353/0000057698?ntype=RANKING",
+          "press": "중앙SUNDAY"
+        }
+      ],
+      "related_titles": [
+        "대학가 흔든 고려대발 ‘규탄’"
+      ],
+      "category": "사회/일반"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "삼성전자",
+      "count": 5,
+      "representative_title": "모덱서스 인수로 미래 먹거리 토대 마련한 삼성전자",
+      "representative_link": "https://n.news.naver.com/article/037/0000039356?ntype=RANKING",
+      "press": "주간동아",
+      "related_articles": [
+        {
+          "title": "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002739107?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
+          "link": "https://n.news.naver.com/article/023/0004016189?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+          "link": "https://n.news.naver.com/article/030/0003498492?ntype=RANKING",
+          "press": "전자신문"
+        },
+        {
+          "title": "“삼성전자 23만원 vs 60만원”…국내외 증권사 목표주가 2.6배 차이",
+          "link": "https://n.news.naver.com/article/138/0002252585?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "모덱서스 인수로 미래 먹거리 토대 마련한 삼성전자",
+          "link": "https://n.news.naver.com/article/037/0000039356?ntype=RANKING",
+          "press": "주간동아"
+        }
+      ],
+      "related_titles": [
+        "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락 [투자360]",
+        "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
+        "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+        "“삼성전자 23만원 vs 60만원”…국내외 증권사 목표주가 2.6배 차이",
+        "모덱서스 인수로 미래 먹거리 토대 마련한 삼성전자"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "투자",
+      "count": 4,
+      "representative_title": "판 커진 현대차 AI 데이터센터.. 10조 원 투자·내년 첫 삽",
+      "representative_link": "https://n.news.naver.com/article/659/0000049698?ntype=RANKING",
+      "press": "전주MBC",
+      "related_articles": [
+        {
+          "title": "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
+          "link": "https://n.news.naver.com/article/215/0001276766?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시 해야 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002739122?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시 해야 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002739122?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "판 커진 현대차 AI 데이터센터.. 10조 원 투자·내년 첫 삽",
+          "link": "https://n.news.naver.com/article/659/0000049698?ntype=RANKING",
+          "press": "전주MBC"
+        },
+        {
+          "title": "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
+          "link": "https://n.news.naver.com/article/215/0001276766?ntype=RANKING",
+          "press": "한국경제TV"
+        }
+      ],
+      "related_titles": [
+        "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
+        "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시 해야 [투자360]",
+        "AI 에이전트 열풍에 주가 60%까지 급등…‘옥석 가리기’투자 반드시 해야 [투자360]",
+        "판 커진 현대차 AI 데이터센터.. 10조 원 투자·내년 첫 삽",
+        "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "코스피",
+      "count": 4,
+      "representative_title": "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도",
+      "representative_link": "https://n.news.naver.com/article/138/0002252652?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "日 금리 두 배 뛰었는데…코스피 '엔캐리 공포' 잠잠한 이유",
+          "link": "https://n.news.naver.com/article/215/0001276728?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "“美 증시 폭등에도 힘 못 쓰는 코스피”…외국인 11일째 순매도",
+          "link": "https://n.news.naver.com/article/138/0002252552?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도",
+          "link": "https://n.news.naver.com/article/138/0002252652?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
+          "link": "https://n.news.naver.com/article/037/0000039359?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "日 금리 두 배 뛰었는데…코스피 '엔캐리 공포' 잠잠한 이유",
+          "link": "https://n.news.naver.com/article/215/0001276728?ntype=RANKING",
+          "press": "한국경제TV"
+        }
+      ],
+      "related_titles": [
+        "日 금리 두 배 뛰었는데…코스피 '엔캐리 공포' 잠잠한 이유",
+        "“美 증시 폭등에도 힘 못 쓰는 코스피”…외국인 11일째 순매도",
+        "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도",
+        "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
+        "日 금리 두 배 뛰었는데…코스피 '엔캐리 공포' 잠잠한 이유"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "금리",
+      "count": 3,
+      "representative_title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+      "representative_link": "https://n.news.naver.com/article/052/0002448984?ntype=RANKING",
+      "press": "YTN",
+      "related_articles": [
+        {
+          "title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+          "link": "https://n.news.naver.com/article/052/0002448984?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "정기예금 금리 최고 年 4.3%…연말 은행권 수신 경쟁 후끈",
+          "link": "https://n.news.naver.com/article/024/0000110436?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+          "link": "https://n.news.naver.com/article/052/0002448984?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "정기예금 금리 최고 年 4.3%…연말 은행권 수신 경쟁 후끈",
+          "link": "https://n.news.naver.com/article/024/0000110436?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+          "link": "https://n.news.naver.com/article/052/0002448984?ntype=RANKING",
+          "press": "YTN"
+        }
+      ],
+      "related_titles": [
+        "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+        "정기예금 금리 최고 年 4.3%…연말 은행권 수신 경쟁 후끈",
+        "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+        "정기예금 금리 최고 年 4.3%…연말 은행권 수신 경쟁 후끈",
+        "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "민주주의",
+      "count": 3,
+      "representative_title": "청년 정치인이 청년 폄하?…與, 고대 총회에 \"민주주의 매수\" 비난 논란",
+      "representative_link": "https://n.news.naver.com/article/119/0003168204?ntype=RANKING",
+      "press": "데일리안",
+      "related_articles": [
+        {
+          "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+          "link": "https://n.news.naver.com/article/009/0005780009?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”",
+          "link": "https://n.news.naver.com/article/023/0004016213?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "청년 정치인이 청년 폄하?…與, 고대 총회에 \"민주주의 매수\" 비난 논란",
+          "link": "https://n.news.naver.com/article/119/0003168204?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+          "link": "https://n.news.naver.com/article/009/0005780009?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”",
+          "link": "https://n.news.naver.com/article/023/0004016213?ntype=RANKING",
+          "press": "조선일보"
+        }
+      ],
+      "related_titles": [
+        "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+        "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”",
+        "청년 정치인이 청년 폄하?…與, 고대 총회에 \"민주주의 매수\" 비난 논란",
+        "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+        "고대 학생총회 햄버거 두고... 與 “간식으로 민주주의 매수” “막걸리 선거”"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "정권",
+      "series_title": "정권의 몰락",
+      "count": 13,
+      "representative_title": "정권 몰락의 ‘결정적 계기’가…",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVGhXS0xrSmlxU3lxOWhiVTQ1bmh0VG1JRlZzaXNBTUVFVUM5RzZSbWdSM0RFQWY4X0dOd1pNT0dscnVWZGJzSmR0aW53ZWlPU2doc0J3?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "“한준호 임명은 정권 몰락의 징후… 한국 정치, 진보는 비고 보수는 극우로” [굿모닝 인천-정치 말말말]",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBueWNRMzh4X2tIUGh6d212T0FlMUFxQUNSRjl2RG14SVFVMDFjU2d5RUVSTGxCQjcwdHpYeXlMRnJUbzZVcmp2NHlGZ3YyMGNPME84YV8zSjBkdHREWDVTSk9ZdmHSAWhBVV95cUxQWFotYXVBNlpqZ0FraVRMY1plMXI0NENQNXVkUjY5anIxd2swTTI1NDVGZ0RPc1I1dDRFN2NXQm1IT1NkQnJGazMwbEV6aUVES0plb1BjQkZmUExJN2dReEUtNEtlejBDMw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLajdGVXlpRXBCbHljOEQwUDBoOTI4bmRuQXBWVzktdzRaWjk0UUVNdUFJZVR2S2FGSncwa05fNF9TZHk5bnRjbGZxU3o0S0xZVmFzZVl6Nl8xRVZEVWdGVzQzdmtJNktsT1duMnhB0gFzQVVfeXFMTlI0ZzZJTVVJS1dnQURVR2N1TTdFZ3F2REc5OXlIM2JvZVRoMFpxMzdvUmJzNUZhdjFab1ZuOWZhNFRBU0xuc2VXclhYZTlpQlZnQnJ3X0ZVenpkMktyWGVBbUZxUllqNkpoa0JxTlZaUDllMA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hU3Rhbm1Fb05SRG9VdFp3NXlIN0NzbzYwcFJFOWpTQ3NvbU1fVDc0QlQ5SmdwcHpOSkNfd0ptRzQ3eUN2QXE2ZkdlUXozTW15dk8yakNOekpLcnPSAWBBVV95cUxOWnlaNzB3VzVMdHplclZON0dtWkloWEtyVy1fNE51bnVfdGNWQ3JIZmdKRTBlbzlzbkVGU0pHWElVRkx6NmRya3NFWE5QWHpTcmNTc0d4blR5ZUl5ejRnZl8?oc=5",
+          "press": ""
+        },
+        {
+          "title": "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lMWVWS2J2ZzNwaEUxWU9LbkZ1eXJ6S1FiV09qZHFodG5iNGFKcmxEcUpYRVpfWWhuUDJfeEVmQmlBTHRjUlVfM213bE5XNXZXSjlRQk04YkYxeWJQNVE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibmFEaDlCVmFwd1Q3WGVkV29kTjFDZ255Wklka3ZTZDJ5VTJyOXFUdGgzYW1iMEk4MzV6S1g5aGtjTUVxeXVZX3hIamZDUkxZ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "“한준호 임명은 정권 몰락의 징후… 한국 정치, 진보는 비고 보수는 극우로” [굿모닝 인천-정치 말말말]",
+        "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
+        "오세훈 \"대법원장 탄핵소추는 사실상 내란…李정권 몰락 시작\"",
+        "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
+        "오세훈 “조희대 탄핵은 사실상 내란…이재명 정권 몰락 시작”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "아이칸",
+      "series_title": "아이칸의 몰락",
+      "count": 4,
+      "representative_title": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jLTdCNmRlTVZQSWNmR2ZWeTNzalBMUGZVdE1TMlMyX1hVSDVxdTFWX2hYNFpuUEVWelFFZC1SNlVBUF96TmZ6SzRYMXAzLUFqS2lrUQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[횡설수설/김재영]KT&amp;G ‘먹튀’ 아이칸의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VGk3NHE1enAxdDVEdEcwOXZwLURGYXRiZUMweWxXZFMyaWF0RndiMGtaNUFMSTdkNWc0T0ZoRjZUdzlndTA5RDhqaktUd2Vyb3lIY3VDTFpCeFc2Y1RySTdwMkE2bTd6VUhOQ3pPMGp6bElncEHSAWZBVV95cUxONDlGd01jOFI0Qm0tMHdNOTJUeEtiTE1EQVhMR1NtM2hodHRvQ21VcUhScEdYM2o3aVVGbjVaTzBINTJpam01M3NuWmt5ak11WTBQdElQQi16aktwelJwWmFEazA5bEE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'월가 전설' 아이칸의 몰락…억만장자 밀려나고 회사도 신용위기",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tU0xzY2V5MEN1ZVB6RG9Id1Ixalh2QnJGNy1tYzlkc2Nub3lCRWRrQW0wd3hkMFA2NkpGS0V5R3hFaXBlRmFHX3ptZkpVOC1FaE55UGRfVzVPSlXSAWBBVV95cUxNLVktSERWY1YzS01DQjh3NVpkbEpaQ3NsRGFub1JQNWlNYmxOZWwya2l0QWYzNG9ZYWtiYkdhRk5aNHI0b1l6LXFFaldMRGhQWFJ3dExrbkNJRXphcF9FenY?oc=5",
+          "press": ""
+        },
+        {
+          "title": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jLTdCNmRlTVZQSWNmR2ZWeTNzalBMUGZVdE1TMlMyX1hVSDVxdTFWX2hYNFpuUEVWelFFZC1SNlVBUF96TmZ6SzRYMXAzLUFqS2lrUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "주가 98% 폭락에 14억달러 빚 상환 위기…‘기업사냥꾼’ 칼 아이칸의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTMnRKdVJiTEZ4WEdwQzcwTEhoelZNeXMzbEF0aGdLUUhDZ3pBSWp0VE5JS2dWZ3lFMUZEbnFMa3R4VHRiaEQ5bUlOZEZTSjZMbXMwUFpkNkU?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[횡설수설/김재영]KT&amp;G ‘먹튀’ 아이칸의 몰락",
+        "'월가 전설' 아이칸의 몰락…억만장자 밀려나고 회사도 신용위기",
+        "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+        "주가 98% 폭락에 14억달러 빚 상환 위기…‘기업사냥꾼’ 칼 아이칸의 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "전설",
+      "series_title": "전설의 몰락",
+      "count": 2,
+      "representative_title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVnpqVVVEdmptVnAzbmRMY2M2WkJ2R09mVS1fTkxIXzY0VzU5aUZ1YzU2NmdzWXR0bUZMSXJPQkJ2M01KOTNLUUktSHdSU195VVJURTFETmI3Zw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVnpqVVVEdmptVnAzbmRMY2M2WkJ2R09mVS1fTkxIXzY0VzU5aUZ1YzU2NmdzWXR0bUZMSXJPQkJ2M01KOTNLUUktSHdSU195VVJURTFETmI3Zw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "월가 '기업 사냥꾼' 전설의 몰락... 칼 아이칸 회사 부도위기·억만장자 클럽서도 탈락",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LNDVlMGxUczl5ekRQbklobnlPX0R6dExOLW5kMDFXNjNZUGNXUmZnZUV3d1UtRmk2TWhlWFZrLUw0V013TjlDVUs5YVFaODJkT093QUZQXzhGN1VuYmRMVzlqSWo4a2Z6dnF0VQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+        "월가 '기업 사냥꾼' 전설의 몰락... 칼 아이칸 회사 부도위기·억만장자 클럽서도 탈락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "중산층",
+      "series_title": "중산층의 몰락",
+      "count": 2,
+      "representative_title": "‘아메리카 쇼크’ 美 중산층의 몰락, 피까지 판다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtSzV6cmM3MndxOGpFcGlKenNUbU9JNTBXV0YyQ0xyRlZhRWJ2NV9VOUNPX0hHcVFkWjBuckIwbWtSYk9kUjdudVlyeW9MQTJIWHZEdGtYR1hSLVh1TkHSAWNBVV95cUxOZGFEX2dWVGNDQWJNSENXNTZacHdIOWh6Ym5jZW01THA4eFVqb2ZrMTFkMmNMM1NFU3JyRk93c1JVUGJoX0tJbENGTDRmczJRekZVc2ZWTlJuRUpQT3dabGhBbFU?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "‘아메리카 쇼크’ 美 중산층의 몰락, 피까지 판다",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtSzV6cmM3MndxOGpFcGlKenNUbU9JNTBXV0YyQ0xyRlZhRWJ2NV9VOUNPX0hHcVFkWjBuckIwbWtSYk9kUjdudVlyeW9MQTJIWHZEdGtYR1hSLVh1TkHSAWNBVV95cUxOZGFEX2dWVGNDQWJNSENXNTZacHdIOWh6Ym5jZW01THA4eFVqb2ZrMTFkMmNMM1NFU3JyRk93c1JVUGJoX0tJbENGTDRmczJRekZVc2ZWTlJuRUpQT3dabGhBbFU?oc=5",
+          "press": ""
+        },
+        {
+          "title": "'아메리카 쇼크' 美 중산층 몰락…피 팔고 차에서 잠드는 사람들",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNDF0WV9pc3BJTU0zNlNkRFQ5TVZiLXZwU0t6U2dLVkZtSEI0QUxUR2wzRmdEN25LSVc2SjV2eDZPaXF5SlRVSXE4UkJlMVluRnlsekswRG1abmtSNnNMVQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "‘아메리카 쇼크’ 美 중산층의 몰락, 피까지 판다",
+        "'아메리카 쇼크' 美 중산층 몰락…피 팔고 차에서 잠드는 사람들"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "절반",
+      "series_title": "절반의 몰락",
+      "count": 1,
+      "representative_title": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTlwaUgyei0wTmhZV21jV1FIdUdMVEpBTmNwTml3X2w5emFJMGUtYk1oQzFIdVJUODk0YmRORS04ZHY4ZFJjcnUxcndXZGkxYXBEb2lOR2Qta0c1bFQtamZzalktR1FiN2ZUT0VJODk?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTlwaUgyei0wTmhZV21jV1FIdUdMVEpBTmNwTml3X2w5emFJMGUtYk1oQzFIdVJUODk0YmRORS04ZHY4ZFJjcnUxcndXZGkxYXBEb2lOR2Qta0c1bFQtamZzalktR1FiN2ZUT0VJODk?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\""
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 18,
+      "representative_title": "서울 집값 상승폭 둔화…아파트값은 2주 연속 하락",
+      "representative_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWDNMUmhCZ1ZLQVE0dmZVaUFJeF9ZUDRlT0NWb0Q3ZmhZNEF2YU1LNk5saE9fVzJNOUNPTnJSaW0xU21iY29nUXhYWQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[수도권 집값 뉴스센터 리포트] 서울 아파트값 3주째 하락…송파 -0.76%, 낙폭 두 배로 커져",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2S2xMMVJwOVZjcGhjeHpFSWtXczdhdlFsMUNoYXlpTlpzVG9KTFdLQUVtNjhneWpVeEMwLTdpWUdRQjIxaGwwc00yY1dVRUE4T2FUdnhyUm5ldWVDZHUxamdTcllWTkRlaXVCZ2tIQXNoZw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tcVE1UFFLYUN1QXFZbVcyeVZ6VlNleHpJeGxNU09iRVhZTFhFZlBKZ0NaaU5Hc015d1hsN1pRa3JOOW9fSmdxTEtQV2huWDVMM1c2Wk9sVktzdw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1QVd5d3h3Nk9pVUpZSFk4VmFCeVBCSDRJZ1ZoOEdnS051MEh6NnVVbjBfcTVsSkNwQ1YySFBjV3BzQ1pIWWJieE10Mkt4YXBwcU0yWkwyRGdsZ9IBWEFVX3lxTE1oNGRpQVZkenBjX2Nxak5DZHQ2NDF3dlRoWGJ1SFBjQjBnS3UwYXdKWGlRemFEMFJUeGRJTW1pc0NNb19VQ2NVUUNGMktTa2xXZVBBVjRibUU?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[부동산 프리즘] 서울 집값 하락 전환에도 토허구역 6개월 연장…정부, ‘규제 완화’보다 시장 안정 택했다",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oc0xLcWZsNmE0T24ybE14dDFaMDNCRlpwLVFPVjRrVzRvYUdxWXhrNmREa1JpOG1wTTFWNjlzSEpad2JUY1ExMEFPTjFrZWN3ZVNyTlhzeHliMFlFYzkxRzRzaUZUVTh2T1E?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+        "[수도권 집값 뉴스센터 리포트] 서울 아파트값 3주째 하락…송파 -0.76%, 낙폭 두 배로 커져",
+        "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
+        "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박",
+        "[부동산 프리즘] 서울 집값 하락 전환에도 토허구역 6개월 연장…정부, ‘규제 완화’보다 시장 안정 택했다"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "집값은",
+      "count": 3,
+      "representative_title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
+      "representative_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "강남",
+      "count": 2,
+      "representative_title": "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYkRuYlNKQ3l0dnU1TUkwdnppRkNESnlhUG0tUFItc1RqeGthTVE5R2N5akJoSFJrVG9WbU1KS1hDSHB6YWM0WF9wb2ltRGJSWi05UFJ6Z3AtQQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYkRuYlNKQ3l0dnU1TUkwdnppRkNESnlhUG0tUFItc1RqeGthTVE5R2N5akJoSFJrVG9WbU1KS1hDSHB6YWM0WF9wb2ltRGJSWi05UFJ6Z3AtQQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
+      "keyword": "고공행진",
+      "count": 2,
+      "representative_title": "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차",
+      "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIdWxTVHVJTGRGVHB5TFM2VWVIeFV3aXBQQWd5SzU4eGVtNkN2bnd5X1ZxV2J6Qmo0OGdWQ3MwTEhTcDFQNEcteWNSak92TGVPaUtGd2ROTW00X2NFcndCdUJtX1ZETUtOb1EtWVpR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIdWxTVHVJTGRGVHB5TFM2VWVIeFV3aXBQQWd5SzU4eGVtNkN2bnd5X1ZxV2J6Qmo0OGdWQ3MwTEhTcDFQNEcteWNSak92TGVPaUtGd2ROTW00X2NFcndCdUJtX1ZETUtOb1EtWVpR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
+      "keyword": "육박",
+      "count": 2,
+      "representative_title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]"
+      ],
+      "category": "부동산"
+    }
+  ]
+}
