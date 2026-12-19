@@ -1,240 +1,351 @@
 {
   "date": "2026-12-19",
-  "hour": "10",
-  "slot": "2026-12-19_10",
-  "crawled_at": "2026-12-19 10:00:05",
-  "total_articles": 407,
+  "hour": "13",
+  "slot": "2026-12-19_13",
+  "crawled_at": "2026-12-19 13:00:59",
+  "total_articles": 404,
   "topics": [
     {
       "rank": 1,
       "keyword": "트럼프",
-      "count": 54,
-      "representative_title": "트럼프 “공짜로 軍 지원 받고 美에 막대한 적자”",
-      "representative_link": "https://n.news.naver.com/article/023/0004016331?ntype=RANKING",
-      "press": "조선일보",
+      "count": 52,
+      "representative_title": "한국 기자들의 맹렬한 질문, 트럼프 \"매우 인상적\"",
+      "representative_link": "https://n.news.naver.com/article/047/0002540060?ntype=RANKING",
+      "press": "오마이뉴스",
       "related_articles": [
         {
-          "title": "[속보]트럼프 “한국, 공짜 군사지원 받곤 美에 막대한 적자 안겼다”",
-          "link": "https://n.news.naver.com/article/016/0002739163?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "트럼프, 무역적자 압박...\"시정 안되면 주한미군 떠날 수도\"",
+          "link": "https://n.news.naver.com/article/052/0002449076?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "李대통령 면전에 “받은 만큼 갚아야” 따진 트럼프…주한미군 철수도 언급",
-          "link": "https://n.news.naver.com/article/016/0002739162?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "트럼프 \"주한미군 철수\" 거론하자…李 \"국방비 GDP 3.5% 목표로 증액\"",
+          "link": "https://n.news.naver.com/article/014/0005621653?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "트럼프 “김정은과 대화 해본 적 있나”…李 “전혀”",
-          "link": "https://n.news.naver.com/article/005/0001892215?ntype=RANKING",
-          "press": "국민일보"
+          "title": "트럼프 “무역적자 해결 못하면 주한미군 철수”…이 대통령 “국방비 증액 중”",
+          "link": "https://n.news.naver.com/article/056/0012316575?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "트럼프 “주한미군 떠날 수도”…李 “우리 스스로 방어”",
-          "link": "https://n.news.naver.com/article/005/0001892217?ntype=RANKING",
-          "press": "국민일보"
+          "title": "트럼프 “적자 지속 땐 미군 철수”... 李 “우리 스스로 대한민국 방어”",
+          "link": "https://n.news.naver.com/article/023/0004016332?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "[속보]트럼프 “한국, 막대한 대미 무역흑자···시정 안 되면 주한미군 떠날 수밖에”",
-          "link": "https://n.news.naver.com/article/032/0003489940?ntype=RANKING",
-          "press": "경향신문"
+          "title": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
+          "link": "https://n.news.naver.com/article/421/0009354072?ntype=RANKING",
+          "press": "뉴스1"
         }
       ],
       "related_titles": [
-        "[속보]트럼프 “한국, 공짜 군사지원 받곤 美에 막대한 적자 안겼다”",
-        "李대통령 면전에 “받은 만큼 갚아야” 따진 트럼프…주한미군 철수도 언급",
-        "트럼프 “김정은과 대화 해본 적 있나”…李 “전혀”",
-        "트럼프 “주한미군 떠날 수도”…李 “우리 스스로 방어”",
-        "[속보]트럼프 “한국, 막대한 대미 무역흑자···시정 안 되면 주한미군 떠날 수밖에”"
+        "트럼프, 무역적자 압박...\"시정 안되면 주한미군 떠날 수도\"",
+        "트럼프 \"주한미군 철수\" 거론하자…李 \"국방비 GDP 3.5% 목표로 증액\"",
+        "트럼프 “무역적자 해결 못하면 주한미군 철수”…이 대통령 “국방비 증액 중”",
+        "트럼프 “적자 지속 땐 미군 철수”... 李 “우리 스스로 대한민국 방어”",
+        "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)"
       ],
       "category": "정치"
     },
     {
       "rank": 2,
       "keyword": "대통령",
-      "count": 30,
-      "representative_title": "임은정 \"한준호 임명하려는 대통령 말려달라고 했다\"",
-      "representative_link": "https://n.news.naver.com/article/629/0000563366?ntype=RANKING",
-      "press": "더팩트",
+      "count": 41,
+      "representative_title": "이 대통령, 강금실 홍익표 임명안도 재가",
+      "representative_link": "https://n.news.naver.com/article/006/0000139335?ntype=RANKING",
+      "press": "미디어오늘",
       "related_articles": [
+        {
+          "title": "이 대통령, 강금실 국정원장·홍익표 통일부장관 임명안 재가",
+          "link": "https://n.news.naver.com/article/052/0002449067?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "이 대통령, 한국은행 반발에 \"공공기관 이전, 백년지대계 위해 불가피\"",
+          "link": "https://n.news.naver.com/article/052/0002449048?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "이 대통령 \"불편해도 협조\"...한은, 지방이전 반발 확산",
+          "link": "https://n.news.naver.com/article/052/0002449079?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+          "link": "https://n.news.naver.com/article/056/0012316586?ntype=RANKING",
+          "press": "KBS"
+        },
         {
           "title": "“다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와",
           "link": "https://n.news.naver.com/article/023/0004016320?ntype=RANKING",
           "press": "조선일보"
-        },
-        {
-          "title": "이 대통령, 전작권 질문에 \"국방비 증액 중...스스로 방어할 것\"",
-          "link": "https://n.news.naver.com/article/052/0002449027?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
-          "link": "https://n.news.naver.com/article/214/0001543178?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "李대통령 \"우리 스스로 방어해야…회담서 전작권 얘기할 것\" [종합]",
-          "link": "https://n.news.naver.com/article/015/0005367573?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "李대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"(종합)",
-          "link": "https://n.news.naver.com/article/001/0016508681?ntype=RANKING",
-          "press": "연합뉴스"
         }
       ],
       "related_titles": [
-        "“다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와",
-        "이 대통령, 전작권 질문에 \"국방비 증액 중...스스로 방어할 것\"",
-        "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
-        "李대통령 \"우리 스스로 방어해야…회담서 전작권 얘기할 것\" [종합]",
-        "李대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"(종합)"
+        "이 대통령, 강금실 국정원장·홍익표 통일부장관 임명안 재가",
+        "이 대통령, 한국은행 반발에 \"공공기관 이전, 백년지대계 위해 불가피\"",
+        "이 대통령 \"불편해도 협조\"...한은, 지방이전 반발 확산",
+        "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+        "“다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와"
       ],
       "category": "정치"
     },
     {
       "rank": 3,
-      "keyword": "탄핵",
-      "count": 20,
-      "representative_title": "“조희대 탄핵 기각되면 지지율 10%대 붕괴”",
-      "representative_link": "https://n.news.naver.com/article/449/0000371254?ntype=RANKING",
-      "press": "채널A",
+      "keyword": "주한미군",
+      "count": 27,
+      "representative_title": "\"노골적이었다\"…외신도 주목한 트럼프의 주한미군 철수 위협",
+      "representative_link": "https://n.news.naver.com/article/417/0001168506?ntype=RANKING",
+      "press": "시대신문",
       "related_articles": [
+        {
+          "title": "\"노골적이었다\"…외신도 주목한 트럼프의 주한미군 철수 위협",
+          "link": "https://n.news.naver.com/article/417/0001168506?ntype=RANKING",
+          "press": "시대신문"
+        }
+      ],
+      "related_titles": [
+        "\"노골적이었다\"…외신도 주목한 트럼프의 주한미군 철수 위협"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "탄핵",
+      "count": 18,
+      "representative_title": "“曺 탄핵 추진 송구하다”…與김남희, 공개 사과",
+      "representative_link": "https://n.news.naver.com/article/366/0001212718?ntype=RANKING",
+      "press": "조선비즈",
+      "related_articles": [
+        {
+          "title": "조희대 탄핵·한준호 임명 후폭풍 일자 與 내부 공개 사과",
+          "link": "https://n.news.naver.com/article/015/0005367577?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "與법사위원 \"曺탄핵 추진과정서 숙의·국민설득 부족…죄송·송구\"",
+          "link": "https://n.news.naver.com/article/001/0016508895?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "‘曺 탄핵 논란’ 의식했나…與 김남희 “국민 설득 부족” 사과",
+          "link": "https://n.news.naver.com/article/022/0004184265?ntype=RANKING",
+          "press": "세계일보"
+        },
         {
           "title": "지지율 충격 빠진 與…“빠른 탄핵 기각이 시간 벌 길” 말 나온다",
           "link": "https://n.news.naver.com/article/025/0003573708?ntype=RANKING",
           "press": "중앙일보"
         },
         {
-          "title": "연세대 22일 학생총회 소집...'탄핵 반발' 대학가 확산",
-          "link": "https://n.news.naver.com/article/052/0002449029?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
-          "link": "https://n.news.naver.com/article/009/0005780009?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "\"탄핵 기각되면 어떤 책임 지나\" 대학생 질문에 민주당의 답은",
-          "link": "https://n.news.naver.com/article/047/0002539981?ntype=RANKING",
-          "press": "오마이뉴스"
-        },
-        {
-          "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
-          "link": "https://n.news.naver.com/article/020/0003770914?ntype=RANKING",
-          "press": "동아일보"
+          "title": "고려대 이어 서울대·연세대도...'조희대 탄핵 규탄' 서명, 캠퍼스마다 번진다",
+          "link": "https://n.news.naver.com/article/437/0000526356?ntype=RANKING",
+          "press": "JTBC"
         }
       ],
       "related_titles": [
+        "조희대 탄핵·한준호 임명 후폭풍 일자 與 내부 공개 사과",
+        "與법사위원 \"曺탄핵 추진과정서 숙의·국민설득 부족…죄송·송구\"",
+        "‘曺 탄핵 논란’ 의식했나…與 김남희 “국민 설득 부족” 사과",
         "지지율 충격 빠진 與…“빠른 탄핵 기각이 시간 벌 길” 말 나온다",
-        "연세대 22일 학생총회 소집...'탄핵 반발' 대학가 확산",
-        "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
-        "\"탄핵 기각되면 어떤 책임 지나\" 대학생 질문에 민주당의 답은",
-        "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회"
+        "고려대 이어 서울대·연세대도...'조희대 탄핵 규탄' 서명, 캠퍼스마다 번진다"
       ],
       "category": "국제"
     },
     {
-      "rank": 4,
-      "keyword": "스스로",
-      "count": 16,
-      "representative_title": "[속보] 李, 트럼프와 정상회담서 “우리 스스로 방어하겠다”",
-      "representative_link": "https://n.news.naver.com/article/005/0001892218?ntype=RANKING",
-      "press": "국민일보",
-      "related_articles": [
-        {
-          "title": "[속보] 李, 트럼프와 정상회담서 “우리 스스로 방어하겠다”",
-          "link": "https://n.news.naver.com/article/005/0001892218?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "[속보] 李, 전작권 질문에 \"우리 스스로 대한민국 방어할 것\"",
-          "link": "https://n.news.naver.com/article/448/0000658384?ntype=RANKING",
-          "press": "TV조선"
-        }
-      ],
-      "related_titles": [
-        "[속보] 李, 트럼프와 정상회담서 “우리 스스로 방어하겠다”",
-        "[속보] 李, 전작권 질문에 \"우리 스스로 대한민국 방어할 것\""
-      ],
-      "category": "사회/일반"
-    },
-    {
       "rank": 5,
-      "keyword": "우리",
-      "count": 12,
-      "representative_title": "호남서도 李 지지율 12%p 하락… 박지원 “예산 자랑 안 해도 우리 다 알고  있다”",
-      "representative_link": "https://n.news.naver.com/article/661/0000088284?ntype=RANKING",
-      "press": "JIBS",
+      "keyword": "강금실",
+      "count": 15,
+      "representative_title": "[속보] 이대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+      "representative_link": "https://n.news.naver.com/article/654/0000217998?ntype=RANKING",
+      "press": "강원도민일보",
       "related_articles": [
         {
-          "title": "호남서도 李 지지율 12%p 하락… 박지원 “예산 자랑 안 해도 우리 다 알고  있다”",
-          "link": "https://n.news.naver.com/article/661/0000088284?ntype=RANKING",
-          "press": "JIBS"
+          "title": "[속보] 이대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+          "link": "https://n.news.naver.com/article/654/0000217998?ntype=RANKING",
+          "press": "강원도민일보"
         }
       ],
       "related_titles": [
-        "호남서도 李 지지율 12%p 하락… 박지원 “예산 자랑 안 해도 우리 다 알고  있다”"
+        "[속보] 이대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가"
       ],
-      "category": "사회/일반"
+      "category": "정치"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "달러",
-      "count": 3,
-      "representative_title": "트럼프 “무역적자 900억 달러 해결 안되면 주한미군 철수”",
-      "representative_link": "https://n.news.naver.com/article/366/0001212703?ntype=RANKING",
-      "press": "조선비즈",
+      "keyword": "비트코인",
+      "count": 5,
+      "representative_title": "비트코인 가격 급락에 미실현손실 538조 원 돌파",
+      "representative_link": "https://n.news.naver.com/article/056/0012316551?ntype=RANKING",
+      "press": "KBS",
       "related_articles": [
         {
-          "title": "트럼프 “무역적자 900억 달러 해결 안되면 주한미군 철수”",
-          "link": "https://n.news.naver.com/article/366/0001212703?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "비트코인 가격 급락에 미실현손실 538조 원 돌파",
+          "link": "https://n.news.naver.com/article/056/0012316551?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "신청 안 한 '200달러 챗GPT' 결제됐는데… 이유를 아무도 모른다 [추적+]",
-          "link": "https://n.news.naver.com/article/665/0000008790?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "“비트코인 뚫린다던데” 진짤까…279조년 계산의 숨은 전제",
+          "link": "https://n.news.naver.com/article/005/0001892211?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "앤트로픽, AI 발굴 생물학 '추측' 270개 공개…최대 1억 달러 지원",
-          "link": "https://n.news.naver.com/article/584/0000040658?ntype=RANKING",
-          "press": "동아사이언스"
+          "title": "[주간코인] 폭락 뒤 찾아온 침묵…비트코인 반등 힘겹다",
+          "link": "https://n.news.naver.com/article/119/0003168255?ntype=RANKING",
+          "press": "데일리안"
         },
         {
-          "title": "트럼프 “무역적자 900억 달러 해결 안되면 주한미군 철수”",
-          "link": "https://n.news.naver.com/article/366/0001212703?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "비트코인 투자자 '추정 손실액 무려 538조'...2022년 약세장의 2배 넘어",
+          "link": "https://n.news.naver.com/article/243/0000107376?ntype=RANKING",
+          "press": "이코노미스트"
         },
         {
-          "title": "신청 안 한 '200달러 챗GPT' 결제됐는데… 이유를 아무도 모른다 [추적+]",
-          "link": "https://n.news.naver.com/article/665/0000008790?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "“연 27% 배당 준다더니”…비트코인 ETF의 배신",
+          "link": "https://n.news.naver.com/article/024/0000110445?ntype=RANKING",
+          "press": "매경이코노미"
         }
       ],
       "related_titles": [
-        "트럼프 “무역적자 900억 달러 해결 안되면 주한미군 철수”",
-        "신청 안 한 '200달러 챗GPT' 결제됐는데… 이유를 아무도 모른다 [추적+]",
-        "앤트로픽, AI 발굴 생물학 '추측' 270개 공개…최대 1억 달러 지원",
-        "트럼프 “무역적자 900억 달러 해결 안되면 주한미군 철수”",
-        "신청 안 한 '200달러 챗GPT' 결제됐는데… 이유를 아무도 모른다 [추적+]"
+        "비트코인 가격 급락에 미실현손실 538조 원 돌파",
+        "“비트코인 뚫린다던데” 진짤까…279조년 계산의 숨은 전제",
+        "[주간코인] 폭락 뒤 찾아온 침묵…비트코인 반등 힘겹다",
+        "비트코인 투자자 '추정 손실액 무려 538조'...2022년 약세장의 2배 넘어",
+        "“연 27% 배당 준다더니”…비트코인 ETF의 배신"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "뉴욕증시",
+      "keyword": "투자",
+      "count": 4,
+      "representative_title": "마이크론, AI 투자 확대 청신호 보냈지만…시장 회의론 여전",
+      "representative_link": "https://n.news.naver.com/article/293/0000095089?ntype=RANKING",
+      "press": "블로터",
+      "related_articles": [
+        {
+          "title": "트럼프, 난데없는 ‘안보 청구서’…주한미군 철수 카드로 대미 투자, 방위비 압박",
+          "link": "https://n.news.naver.com/article/005/0001892228?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "“젠슨 황 불륜 사임 후 엔비디아 매일 샀다”…주식 투자 비결 공개한 아이돌",
+          "link": "https://n.news.naver.com/article/009/0005780029?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "마이크론, AI 투자 확대 청신호 보냈지만…시장 회의론 여전",
+          "link": "https://n.news.naver.com/article/293/0000095089?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "판 커진 현대차 AI 데이터센터.. 10조 원 투자·내년 첫 삽",
+          "link": "https://n.news.naver.com/article/659/0000049698?ntype=RANKING",
+          "press": "전주MBC"
+        },
+        {
+          "title": "트럼프, 난데없는 ‘안보 청구서’…주한미군 철수 카드로 대미 투자, 방위비 압박",
+          "link": "https://n.news.naver.com/article/005/0001892228?ntype=RANKING",
+          "press": "국민일보"
+        }
+      ],
+      "related_titles": [
+        "트럼프, 난데없는 ‘안보 청구서’…주한미군 철수 카드로 대미 투자, 방위비 압박",
+        "“젠슨 황 불륜 사임 후 엔비디아 매일 샀다”…주식 투자 비결 공개한 아이돌",
+        "마이크론, AI 투자 확대 청신호 보냈지만…시장 회의론 여전",
+        "판 커진 현대차 AI 데이터센터.. 10조 원 투자·내년 첫 삽",
+        "트럼프, 난데없는 ‘안보 청구서’…주한미군 철수 카드로 대미 투자, 방위비 압박"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "매수",
+      "count": 3,
+      "representative_title": "\"요즘 누가 국장해요\"...美주식 '폭풍 매수'",
+      "representative_link": "https://n.news.naver.com/article/050/0000114708?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "“간식으로 매수” “막걸리 선거”…여권, ‘고대 학생총회’ 비아냥",
+          "link": "https://n.news.naver.com/article/005/0001892226?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
+          "link": "https://n.news.naver.com/article/003/0014393741?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"요즘 누가 국장해요\"...美주식 '폭풍 매수'",
+          "link": "https://n.news.naver.com/article/050/0000114708?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "“간식으로 매수” “막걸리 선거”…여권, ‘고대 학생총회’ 비아냥",
+          "link": "https://n.news.naver.com/article/005/0001892226?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
+          "link": "https://n.news.naver.com/article/003/0014393741?ntype=RANKING",
+          "press": "뉴시스"
+        }
+      ],
+      "related_titles": [
+        "“간식으로 매수” “막걸리 선거”…여권, ‘고대 학생총회’ 비아냥",
+        "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
+        "\"요즘 누가 국장해요\"...美주식 '폭풍 매수'",
+        "“간식으로 매수” “막걸리 선거”…여권, ‘고대 학생총회’ 비아냥",
+        "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "주식",
+      "count": 3,
+      "representative_title": "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+      "representative_link": "https://n.news.naver.com/article/016/0002739180?ntype=RANKING",
+      "press": "헤럴드경제",
+      "related_articles": [
+        {
+          "title": "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+          "link": "https://n.news.naver.com/article/016/0002739180?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+          "link": "https://n.news.naver.com/article/016/0002739180?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+          "link": "https://n.news.naver.com/article/016/0002739180?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+        "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?",
+        "“지금은 주식 살 때” 두명의 李 대통령…18년 전엔 맞았다, 이번엔?"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "사흘째",
       "count": 3,
       "representative_title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
       "representative_link": "https://n.news.naver.com/article/310/0000142798?ntype=RANKING",
       "press": "여성신문",
       "related_articles": [
         {
-          "title": "뉴욕증시, 기술주 반등에 사흘 연속 상승…나스닥 1.92%↑",
-          "link": "https://n.news.naver.com/article/215/0001276773?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
+          "link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
           "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등",
@@ -247,9 +358,9 @@
           "press": "여성신문"
         },
         {
-          "title": "뉴욕증시, 기술주 반등에 사흘 연속 상승…나스닥 1.92%↑",
-          "link": "https://n.news.naver.com/article/215/0001276773?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
+          "link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
           "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등",
@@ -258,73 +369,11 @@
         }
       ],
       "related_titles": [
-        "뉴욕증시, 기술주 반등에 사흘 연속 상승…나스닥 1.92%↑",
+        "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
         "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등",
         "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
-        "뉴욕증시, 기술주 반등에 사흘 연속 상승…나스닥 1.92%↑",
+        "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
         "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "사흘째",
-      "count": 3,
-      "representative_title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-      "representative_link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
-      "press": "디지털데일리",
-      "related_articles": [
-        {
-          "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-          "link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-          "link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-          "link": "https://n.news.naver.com/article/138/0002252678?ntype=RANKING",
-          "press": "디지털데일리"
-        }
-      ],
-      "related_titles": [
-        "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-        "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락",
-        "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급락"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "앤트로픽",
-      "count": 3,
-      "representative_title": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-      "representative_link": "https://n.news.naver.com/article/138/0002252679?ntype=RANKING",
-      "press": "디지털데일리",
-      "related_articles": [
-        {
-          "title": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-          "link": "https://n.news.naver.com/article/138/0002252679?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-          "link": "https://n.news.naver.com/article/138/0002252679?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-          "link": "https://n.news.naver.com/article/138/0002252679?ntype=RANKING",
-          "press": "디지털데일리"
-        }
-      ],
-      "related_titles": [
-        "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-        "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파",
-        "앤트로픽 주가 12% 급등…시가총액 첫 2조달러 돌파"
       ],
       "category": "주식/코인"
     }
@@ -497,8 +546,8 @@
           "press": ""
         },
         {
-          "title": "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1QVd5d3h3Nk9pVUpZSFk4VmFCeVBCSDRJZ1ZoOEdnS051MEh6NnVVbjBfcTVsSkNwQ1YySFBjV3BzQ1pIWWJieE10Mkt4YXBwcU0yWkwyRGdsZ9IBWEFVX3lxTE1oNGRpQVZkenBjX2Nxak5DZHQ2NDF3dlRoWGJ1SFBjQjBnS3UwYXdKWGlRemFEMFJUeGRJTW1pc0NNb19VQ2NVUUNGMktTa2xXZVBBVjRibUU?oc=5",
+          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
           "press": ""
         }
       ],
@@ -507,21 +556,26 @@
         "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
         "[수도권 집값 뉴스센터 리포트] 서울 아파트값 3주째 하락…송파 -0.76%, 낙폭 두 배로 커져",
         "[부동산 프리즘] 서울 집값 하락 전환에도 토허구역 6개월 연장…정부, ‘규제 완화’보다 시장 안정 택했다",
-        "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박"
+        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "집값은",
-      "count": 4,
-      "representative_title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
-      "representative_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
+      "count": 5,
+      "representative_title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
       "press": "",
       "related_articles": [
         {
           "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01eUcwTEJPU3U4SEd2ek5GeDd6TE4zY18wdjAzQ3U1TjJZeTl5aGFHOHpiWi15cWdQTW9BRkdrOGVSblUyYk5RMDdhblhPb1YxRXFvOWo0WWk1VVYwYkRLM2JFWUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
           "press": ""
         },
         {
@@ -532,6 +586,7 @@
       ],
       "related_titles": [
         "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+        "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
         "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
       ],
       "category": "부동산"
