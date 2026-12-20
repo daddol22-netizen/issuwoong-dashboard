@@ -1,222 +1,204 @@
 {
-  "date": "2026-12-20",
-  "hour": "16",
-  "slot": "2026-12-20_16",
-  "crawled_at": "2026-12-20 16:00:05",
-  "total_articles": 390,
+  "date": "2026-12-21",
+  "hour": "07",
+  "slot": "2026-12-21_07",
+  "crawled_at": "2026-12-21 07:00:05",
+  "total_articles": 383,
   "topics": [
     {
       "rank": 1,
       "keyword": "대통령",
-      "count": 35,
-      "representative_title": "대통령 \"대구·세종서 업무 가능\"...한은 여론전 공세",
-      "representative_link": "https://n.news.naver.com/article/052/0002449426?ntype=RANKING",
-      "press": "YTN",
+      "count": 28,
+      "representative_title": "李대통령 “전라도 퍼주기 아냐”…청와대도 세종으로",
+      "representative_link": "https://n.news.naver.com/article/005/0001892354?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "대통령 \"대구·세종서 업무 가능\"...한은 여론전 공세",
-          "link": "https://n.news.naver.com/article/052/0002449426?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-          "link": "https://n.news.naver.com/article/214/0001543281?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
-          "link": "https://n.news.naver.com/article/648/0000053664?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "이 대통령 “한은, 대구나 세종서 독립적 업무 안 되는 것 아냐”",
+          "title": "이 대통령 “청와대도 국회도 세종 이전···아파트 1평 3억 가까운 투기 공화국 꼭 고쳐야”",
           "link": "https://n.news.naver.com/article/032/0003490030?ntype=RANKING",
           "press": "경향신문"
         },
         {
-          "title": "이 대통령, 한은 지방 이전 반발에 \"이제와 '나만 빼고'?\"",
-          "link": "https://n.news.naver.com/article/055/0001411803?ntype=RANKING",
-          "press": "SBS"
+          "title": "이 대통령 \"청와대도 국회도 세종으로 이전…전라도 퍼주기 아냐\"",
+          "link": "https://n.news.naver.com/article/082/0001412636?ntype=RANKING",
+          "press": "부산일보"
+        },
+        {
+          "title": "이 대통령 \"전라도에 퍼줄려는 게 아니라 공평하게 각 지방에 이전\"",
+          "link": "https://n.news.naver.com/article/437/0000526483?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "\"이제 와서 나만 빼고?\"…이 대통령, 한은 이전 방침 재확인",
+          "link": "https://n.news.naver.com/article/437/0000526480?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "李대통령 “전라도 퍼주기 아냐”…청와대도 세종으로",
+          "link": "https://n.news.naver.com/article/005/0001892354?ntype=RANKING",
+          "press": "국민일보"
         }
       ],
       "related_titles": [
-        "대통령 \"대구·세종서 업무 가능\"...한은 여론전 공세",
-        "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-        "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
-        "이 대통령 “한은, 대구나 세종서 독립적 업무 안 되는 것 아냐”",
-        "이 대통령, 한은 지방 이전 반발에 \"이제와 '나만 빼고'?\""
+        "이 대통령 “청와대도 국회도 세종 이전···아파트 1평 3억 가까운 투기 공화국 꼭 고쳐야”",
+        "이 대통령 \"청와대도 국회도 세종으로 이전…전라도 퍼주기 아냐\"",
+        "이 대통령 \"전라도에 퍼줄려는 게 아니라 공평하게 각 지방에 이전\"",
+        "\"이제 와서 나만 빼고?\"…이 대통령, 한은 이전 방침 재확인",
+        "李대통령 “전라도 퍼주기 아냐”…청와대도 세종으로"
       ],
       "category": "정치"
     },
     {
       "rank": 2,
       "keyword": "탄핵",
-      "count": 27,
-      "representative_title": "‘대법원장 탄핵’ 기각 땐 공소 취소까지 흔들린다",
-      "representative_link": "https://n.news.naver.com/article/262/0000019935?ntype=RANKING",
-      "press": "신동아",
+      "count": 26,
+      "representative_title": "충청권으로 번지는 대법원장 탄핵 규탄 대학가 집단행동",
+      "representative_link": "https://n.news.naver.com/article/656/0000196065?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "이번 주 줄줄이 학생총회...대학가 '탄핵 반발' 확산",
-          "link": "https://n.news.naver.com/article/052/0002449424?ntype=RANKING",
-          "press": "YTN"
+          "title": "고려대가 불붙인 탄핵 반대 학생 총회, 전국 대학가로 확산",
+          "link": "https://n.news.naver.com/article/082/0001412626?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "김민석 “조희대 탄핵, 민주주의 성장통…내란 앞 침묵 정당한가”",
-          "link": "https://n.news.naver.com/article/005/0001892276?ntype=RANKING",
-          "press": "국민일보"
+          "title": "“명백 증거로 탄핵” 국회 대리인단 발표…“사회 피멍” 조희대, 각하에 사활",
+          "link": "https://n.news.naver.com/article/056/0012316859?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "김상욱 “고대 후배들 자랑스럽다…대법원장 탄핵 신중했어야”",
-          "link": "https://n.news.naver.com/article/028/0002837657?ntype=RANKING",
-          "press": "한겨레"
+          "title": "전국대학 총학생회, 모레 ‘대법원장 탄핵 규탄’ 총궐기…국회로 행진",
+          "link": "https://n.news.naver.com/article/056/0012316918?ntype=RANKING",
+          "press": "KBS"
         },
         {
-          "title": "\"조희대 탄핵 인용 이끌어낼 것\" 국회 대리인단에 한동수·서상범 등 9명 발표",
-          "link": "https://n.news.naver.com/article/006/0000139347?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "[단독] 숙명여대도 '조희대 탄핵' 학생총회 추진…\"삼권분립·사법부 독립 논의\" [초유의 대법원장 탄핵]",
+          "link": "https://n.news.naver.com/article/014/0005621999?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "‘탄핵 기각시’ 정치적 책임 질문에…김민석 “그것 뭐 예단할 필요 없어”",
-          "link": "https://n.news.naver.com/article/020/0003771029?ntype=RANKING",
-          "press": "동아일보"
+          "title": "[단독] 숙명여대도 '조희대 탄핵' 학생총회 추진…\"삼권분립·사법부 독립 논의\" [초유의 대법원장 탄핵]",
+          "link": "https://n.news.naver.com/article/014/0005621999?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         }
       ],
       "related_titles": [
-        "이번 주 줄줄이 학생총회...대학가 '탄핵 반발' 확산",
-        "김민석 “조희대 탄핵, 민주주의 성장통…내란 앞 침묵 정당한가”",
-        "김상욱 “고대 후배들 자랑스럽다…대법원장 탄핵 신중했어야”",
-        "\"조희대 탄핵 인용 이끌어낼 것\" 국회 대리인단에 한동수·서상범 등 9명 발표",
-        "‘탄핵 기각시’ 정치적 책임 질문에…김민석 “그것 뭐 예단할 필요 없어”"
+        "고려대가 불붙인 탄핵 반대 학생 총회, 전국 대학가로 확산",
+        "“명백 증거로 탄핵” 국회 대리인단 발표…“사회 피멍” 조희대, 각하에 사활",
+        "전국대학 총학생회, 모레 ‘대법원장 탄핵 규탄’ 총궐기…국회로 행진",
+        "[단독] 숙명여대도 '조희대 탄핵' 학생총회 추진…\"삼권분립·사법부 독립 논의\" [초유의 대법원장 탄핵]",
+        "[단독] 숙명여대도 '조희대 탄핵' 학생총회 추진…\"삼권분립·사법부 독립 논의\" [초유의 대법원장 탄핵]"
       ],
       "category": "국제"
     },
     {
       "rank": 3,
       "keyword": "조희대",
-      "count": 25,
-      "representative_title": "조희대 탄핵에 들끓는 대학가…부산대 8년 만에 학생총회",
-      "representative_link": "https://n.news.naver.com/article/658/0000164378?ntype=RANKING",
-      "press": "국제신문",
+      "count": 18,
+      "representative_title": "조희대 탄핵소추 가결 후… 둘로 쪼개진 ‘지성의 전당’",
+      "representative_link": "https://n.news.naver.com/article/036/0000054612?ntype=RANKING",
+      "press": "한겨레21",
       "related_articles": [
         {
-          "title": "[속보] 김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
-          "link": "https://n.news.naver.com/article/032/0003490034?ntype=RANKING",
-          "press": "경향신문"
+          "title": "대학생 5000명 23일 국회로 “조희대 탄핵은 정치 보복”",
+          "link": "https://n.news.naver.com/article/005/0001892362?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
-          "link": "https://n.news.naver.com/article/028/0002837656?ntype=RANKING",
-          "press": "한겨레"
+          "title": "시국선언 이어 줄줄이 '학생총회' 예고‥조희대 탄핵에 들끓는 대학가",
+          "link": "https://n.news.naver.com/article/214/0001543322?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "김민석 \"조희대 탄핵은 민주주의 성장통… 대학생들 의견 무겁게 지켜보고 경청 중\"",
-          "link": "https://n.news.naver.com/article/006/0000139350?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "與 김의겸 “조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아”",
+          "link": "https://n.news.naver.com/article/023/0004016417?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "김민석 “조희대 탄핵은 민주주의 성장통…대학생 의견들 무겁게 지켜보고 경청”",
-          "link": "https://n.news.naver.com/article/449/0000371340?ntype=RANKING",
-          "press": "채널A"
+          "title": "열흘 넘게 본궤도 못 오른 헌재심리… 조희대 측 21일 ‘조기각하’ 답변서 [대법원장 탄핵심판]",
+          "link": "https://n.news.naver.com/article/022/0004184447?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "김민석 \"조희대 탄핵은 민주주의 성장통\"… 대학가 비판엔 \"무겁게 경청\"",
-          "link": "https://n.news.naver.com/article/469/0000972487?ntype=RANKING",
-          "press": "한국일보"
+          "title": "전국대학 총학생회 \"조희대 탄핵은 정치보복\"…23일 신촌→국회 총궐기",
+          "link": "https://n.news.naver.com/article/003/0014395218?ntype=RANKING",
+          "press": "뉴시스"
         }
       ],
       "related_titles": [
-        "[속보] 김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
-        "김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
-        "김민석 \"조희대 탄핵은 민주주의 성장통… 대학생들 의견 무겁게 지켜보고 경청 중\"",
-        "김민석 “조희대 탄핵은 민주주의 성장통…대학생 의견들 무겁게 지켜보고 경청”",
-        "김민석 \"조희대 탄핵은 민주주의 성장통\"… 대학가 비판엔 \"무겁게 경청\""
+        "대학생 5000명 23일 국회로 “조희대 탄핵은 정치 보복”",
+        "시국선언 이어 줄줄이 '학생총회' 예고‥조희대 탄핵에 들끓는 대학가",
+        "與 김의겸 “조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아”",
+        "열흘 넘게 본궤도 못 오른 헌재심리… 조희대 측 21일 ‘조기각하’ 답변서 [대법원장 탄핵심판]",
+        "전국대학 총학생회 \"조희대 탄핵은 정치보복\"…23일 신촌→국회 총궐기"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "김민석",
-      "count": 24,
-      "representative_title": "김민석 \"대법원장 탄핵은 민주주의 성장통…여론 변할 것\"",
-      "representative_link": "https://n.news.naver.com/article/079/0004222101?ntype=RANKING",
-      "press": "노컷뉴스",
+      "keyword": "이전",
+      "count": 15,
+      "representative_title": "대통령까지 가세…한국은행 지방 이전 논란 일파만파",
+      "representative_link": "https://n.news.naver.com/article/123/0002396570?ntype=RANKING",
+      "press": "조세일보",
       "related_articles": [
         {
-          "title": "김민석 “대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다”",
-          "link": "https://n.news.naver.com/article/023/0004016408?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "김민석 \"대법원장 침묵 정당한가‥탄핵심판 속 여론 변화 겪을 것\"",
-          "link": "https://n.news.naver.com/article/214/0001543292?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "김민석 \"대법원장 탄핵은 민주주의 성장통…여론 변할 것\"",
-          "link": "https://n.news.naver.com/article/079/0004222101?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "김민석 \"대학생 의견 경청…曺 탄핵심판 과정서 여론 변할 것\"(종합)",
-          "link": "https://n.news.naver.com/article/001/0016509698?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "[속보] 한동훈, 김민석 ‘성장통’ 발언에 “가해자가 피해자에 조용히 하라”",
-          "link": "https://n.news.naver.com/article/022/0004184413?ntype=RANKING",
-          "press": "세계일보"
-        }
-      ],
-      "related_titles": [
-        "김민석 “대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다”",
-        "김민석 \"대법원장 침묵 정당한가‥탄핵심판 속 여론 변화 겪을 것\"",
-        "김민석 \"대법원장 탄핵은 민주주의 성장통…여론 변할 것\"",
-        "김민석 \"대학생 의견 경청…曺 탄핵심판 과정서 여론 변할 것\"(종합)",
-        "[속보] 한동훈, 김민석 ‘성장통’ 발언에 “가해자가 피해자에 조용히 하라”"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 5,
-      "keyword": "성폭행",
-      "count": 20,
-      "representative_title": "조문 가서 미망인 성폭행 시도 남성...집행유예",
-      "representative_link": "https://n.news.naver.com/article/666/0000137454?ntype=RANKING",
-      "press": "경기일보",
-      "related_articles": [
-        {
-          "title": "남편 잃은 女 조문하러 가 성폭행 시도…1억 내고 풀려났다",
-          "link": "https://n.news.naver.com/article/025/0003573800?ntype=RANKING",
+          "title": "“전라도 퍼주기” 네티즌 지적에…李 “청와대도 국회도 세종 이전”",
+          "link": "https://n.news.naver.com/article/025/0003573878?ntype=RANKING",
           "press": "중앙일보"
         },
         {
-          "title": "남편 잃은 슬픔 틈타 성폭행 시도… 1억 내고 풀려났다",
-          "link": "https://n.news.naver.com/article/023/0004016403?ntype=RANKING",
-          "press": "조선일보"
+          "title": "충청 미래 가를 '운명의 이틀'…행정수도법·공공기관 이전 동시 시험대",
+          "link": "https://n.news.naver.com/article/656/0000196069?ntype=RANKING",
+          "press": "대전일보"
         },
         {
-          "title": "남편상 조문 왔는데…술 마시다 성폭행 시도 남성 '집유'",
-          "link": "https://n.news.naver.com/article/055/0001411824?ntype=RANKING",
-          "press": "SBS"
+          "title": "'23일 명단'에 발칵 뒤집힌 공공기관…지방 이전 갈등 일파만파",
+          "link": "https://n.news.naver.com/article/586/0000144736?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "남편 잃은 여성에 조문 갔다 성폭행 시도, 갈비뼈까지 부러뜨린 男…1억원 합의 후 집행유예",
-          "link": "https://n.news.naver.com/article/088/0001046774?ntype=RANKING",
-          "press": "매일신문"
-        },
-        {
-          "title": "조문하러 찾아가 성폭행 시도…남편 잃은 여성 다치게 한 남성 '집유'",
-          "link": "https://n.news.naver.com/article/079/0004222090?ntype=RANKING",
-          "press": "노컷뉴스"
+          "title": "대통령까지 가세…한국은행 지방 이전 논란 일파만파",
+          "link": "https://n.news.naver.com/article/123/0002396570?ntype=RANKING",
+          "press": "조세일보"
         }
       ],
       "related_titles": [
-        "남편 잃은 女 조문하러 가 성폭행 시도…1억 내고 풀려났다",
-        "남편 잃은 슬픔 틈타 성폭행 시도… 1억 내고 풀려났다",
-        "남편상 조문 왔는데…술 마시다 성폭행 시도 남성 '집유'",
-        "남편 잃은 여성에 조문 갔다 성폭행 시도, 갈비뼈까지 부러뜨린 男…1억원 합의 후 집행유예",
-        "조문하러 찾아가 성폭행 시도…남편 잃은 여성 다치게 한 남성 '집유'"
+        "“전라도 퍼주기” 네티즌 지적에…李 “청와대도 국회도 세종 이전”",
+        "충청 미래 가를 '운명의 이틀'…행정수도법·공공기관 이전 동시 시험대",
+        "'23일 명단'에 발칵 뒤집힌 공공기관…지방 이전 갈등 일파만파",
+        "대통령까지 가세…한국은행 지방 이전 논란 일파만파"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 5,
+      "keyword": "한은",
+      "count": 13,
+      "representative_title": "\"한은, 대의에 동참하라\"…\"전라도 퍼주기 아냐\"",
+      "representative_link": "https://n.news.naver.com/article/055/0001411876?ntype=RANKING",
+      "press": "SBS",
+      "related_articles": [
+        {
+          "title": "[이슈 분석] 李, 한은 지방행 공식화… 산은 무산 땐 PK 민심 '역풍'",
+          "link": "https://n.news.naver.com/article/082/0001412630?ntype=RANKING",
+          "press": "부산일보"
+        },
+        {
+          "title": "\"한은, 대의에 동참하라\"…\"전라도 퍼주기 아냐\"",
+          "link": "https://n.news.naver.com/article/055/0001411876?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "李 “협조하라” 이어 비서실장도 “대의에 동참하길”… 한은 반발에도 靑 “흔들림 없이 추진”",
+          "link": "https://n.news.naver.com/article/661/0000088360?ntype=RANKING",
+          "press": "JIBS"
+        }
+      ],
+      "related_titles": [
+        "[이슈 분석] 李, 한은 지방행 공식화… 산은 무산 땐 PK 민심 '역풍'",
+        "\"한은, 대의에 동참하라\"…\"전라도 퍼주기 아냐\"",
+        "李 “협조하라” 이어 비서실장도 “대의에 동참하길”… 한은 반발에도 靑 “흔들림 없이 추진”"
       ],
       "category": "사회/일반"
     }
@@ -225,15 +207,25 @@
     {
       "rank": 1,
       "keyword": "코스피",
-      "count": 4,
+      "count": 5,
       "representative_title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
       "representative_link": "https://n.news.naver.com/article/243/0000107389?ntype=RANKING",
       "press": "이코노미스트",
       "related_articles": [
         {
-          "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
-          "link": "https://n.news.naver.com/article/029/0003065308?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "\"산타 안 오나요\" 울고 싶은 개미들...코스피 반등, '여기'에 달렸다",
+          "link": "https://n.news.naver.com/article/008/0005457899?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "[데일리안 오늘뉴스 종합] 조희대 탄핵 대리인단 9인 공개…尹 탄핵 대리인·민주당 법률위원 포함, 코스피 ‘주춤’ 코스닥 ‘꿈틀’…연말 증시 주인공 바뀔까",
+          "link": "https://n.news.naver.com/article/119/0003168464?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+          "link": "https://n.news.naver.com/article/030/0003498913?ntype=RANKING",
+          "press": "전자신문"
         },
         {
           "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
@@ -244,153 +236,14 @@
           "title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
           "link": "https://n.news.naver.com/article/243/0000107389?ntype=RANKING",
           "press": "이코노미스트"
-        },
-        {
-          "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
-          "link": "https://n.news.naver.com/article/037/0000039359?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
-          "link": "https://n.news.naver.com/article/029/0003065308?ntype=RANKING",
-          "press": "디지털타임스"
         }
       ],
       "related_titles": [
-        "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
+        "\"산타 안 오나요\" 울고 싶은 개미들...코스피 반등, '여기'에 달렸다",
+        "[데일리안 오늘뉴스 종합] 조희대 탄핵 대리인단 9인 공개…尹 탄핵 대리인·민주당 법률위원 포함, 코스피 ‘주춤’ 코스닥 ‘꿈틀’…연말 증시 주인공 바뀔까",
+        "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
         "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
-        "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
-        "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
-        "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "엔비디아",
-      "count": 3,
-      "representative_title": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-      "representative_link": "https://n.news.naver.com/article/008/0005457797?ntype=RANKING",
-      "press": "머니투데이",
-      "related_articles": [
-        {
-          "title": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-          "link": "https://n.news.naver.com/article/008/0005457797?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "\"젠슨황 복귀 어쩔 수 없었다\"…엔비디아 이사회, 의회 서한서 밝혀",
-          "link": "https://n.news.naver.com/article/660/0000123987?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "엔비디아 이사회 \"젠슨 황 대체할 적임자 없었다\"…美 의회 압박 고조",
-          "link": "https://n.news.naver.com/article/629/0000563467?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
-          "title": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-          "link": "https://n.news.naver.com/article/008/0005457797?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "\"젠슨황 복귀 어쩔 수 없었다\"…엔비디아 이사회, 의회 서한서 밝혀",
-          "link": "https://n.news.naver.com/article/660/0000123987?ntype=RANKING",
-          "press": "kbc광주방송"
-        }
-      ],
-      "related_titles": [
-        "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-        "\"젠슨황 복귀 어쩔 수 없었다\"…엔비디아 이사회, 의회 서한서 밝혀",
-        "엔비디아 이사회 \"젠슨 황 대체할 적임자 없었다\"…美 의회 압박 고조",
-        "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-        "\"젠슨황 복귀 어쩔 수 없었다\"…엔비디아 이사회, 의회 서한서 밝혀"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "테슬라",
-      "count": 3,
-      "representative_title": "'생산 중단' 테슬라 사이버트럭, 중고 거래가 21% 급등",
-      "representative_link": "https://n.news.naver.com/article/057/0001983428?ntype=RANKING",
-      "press": "MBN",
-      "related_articles": [
-        {
-          "title": "테슬라 FSD, 한국선 왜 막혔나…업데이트만 기다린다고 될 일이 아니었다 [Why&Next]",
-          "link": "https://n.news.naver.com/article/277/0005858716?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "테슬라 ‘실패작’ 사이버트럭, 중고가 21% 급등… ‘안 팔려서 귀해졌다’",
-          "link": "https://n.news.naver.com/article/366/0001212762?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "'생산 중단' 테슬라 사이버트럭, 중고 거래가 21% 급등",
-          "link": "https://n.news.naver.com/article/057/0001983428?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "테슬라 FSD, 한국선 왜 막혔나…업데이트만 기다린다고 될 일이 아니었다 [Why&Next]",
-          "link": "https://n.news.naver.com/article/277/0005858716?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "테슬라 ‘실패작’ 사이버트럭, 중고가 21% 급등… ‘안 팔려서 귀해졌다’",
-          "link": "https://n.news.naver.com/article/366/0001212762?ntype=RANKING",
-          "press": "조선비즈"
-        }
-      ],
-      "related_titles": [
-        "테슬라 FSD, 한국선 왜 막혔나…업데이트만 기다린다고 될 일이 아니었다 [Why&Next]",
-        "테슬라 ‘실패작’ 사이버트럭, 중고가 21% 급등… ‘안 팔려서 귀해졌다’",
-        "'생산 중단' 테슬라 사이버트럭, 중고 거래가 21% 급등",
-        "테슬라 FSD, 한국선 왜 막혔나…업데이트만 기다린다고 될 일이 아니었다 [Why&Next]",
-        "테슬라 ‘실패작’ 사이버트럭, 중고가 21% 급등… ‘안 팔려서 귀해졌다’"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "비트코인",
-      "count": 3,
-      "representative_title": "[속보]비트코인 폭락에 '비명'...투자자 손실액 보니 '충격'",
-      "representative_link": "https://n.news.naver.com/article/050/0000114713?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
-          "link": "https://n.news.naver.com/article/030/0003498727?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "\"1억 넣었는데 3700만원 남았다\"…비트코인 20만달러 외치던 월가마저 돌아섰다 [머니 시그널]",
-          "link": "https://n.news.naver.com/article/014/0005621810?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "[속보]비트코인 폭락에 '비명'...투자자 손실액 보니 '충격'",
-          "link": "https://n.news.naver.com/article/050/0000114713?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
-          "link": "https://n.news.naver.com/article/030/0003498727?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "\"1억 넣었는데 3700만원 남았다\"…비트코인 20만달러 외치던 월가마저 돌아섰다 [머니 시그널]",
-          "link": "https://n.news.naver.com/article/014/0005621810?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        }
-      ],
-      "related_titles": [
-        "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
-        "\"1억 넣었는데 3700만원 남았다\"…비트코인 20만달러 외치던 월가마저 돌아섰다 [머니 시그널]",
-        "[속보]비트코인 폭락에 '비명'...투자자 손실액 보니 '충격'",
-        "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
-        "\"1억 넣었는데 3700만원 남았다\"…비트코인 20만달러 외치던 월가마저 돌아섰다 [머니 시그널]"
+        "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다"
       ],
       "category": "주식/코인"
     }
@@ -400,9 +253,9 @@
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 5,
-      "representative_title": "정권 몰락의 ‘결정적 계기’가…",
-      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVGhXS0xrSmlxU3lxOWhiVTQ1bmh0VG1JRlZzaXNBTUVFVUM5RzZSbWdSM0RFQWY4X0dOd1pNT0dscnVWZGJzSmR0aW53ZWlPU2doc0J3?oc=5",
+      "count": 4,
+      "representative_title": "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqeUdsUzZrTGV2SFVwUWhsQXpvTUIwMkg2c0ZsazdnVWVxdTRzMTVIcmJDVmNQclFGRTB4cjZ2Tk9CN1UzTW4wOHlsWEw3QnJ0MkwzeEVR?oc=5",
       "press": "",
       "related_articles": [
         {
@@ -424,19 +277,13 @@
           "title": "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqeUdsUzZrTGV2SFVwUWhsQXpvTUIwMkg2c0ZsazdnVWVxdTRzMTVIcmJDVmNQclFGRTB4cjZ2Tk9CN1UzTW4wOHlsWEw3QnJ0MkwzeEVR?oc=5",
           "press": ""
-        },
-        {
-          "title": "정권 몰락의 ‘결정적 계기’가…",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tVGhXS0xrSmlxU3lxOWhiVTQ1bmh0VG1JRlZzaXNBTUVFVUM5RzZSbWdSM0RFQWY4X0dOd1pNT0dscnVWZGJzSmR0aW53ZWlPU2doc0J3?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "“한준호 임명은 정권 몰락의 징후… 한국 정치, 진보는 비고 보수는 극우로” [굿모닝 인천-정치 말말말]",
         "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
         "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
-        "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”",
-        "정권 몰락의 ‘결정적 계기’가…"
+        "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”"
       ],
       "category": "몰락"
     },
@@ -531,9 +378,9 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 18,
-      "representative_title": "서울 집값 상승폭 둔화…아파트값은 2주 연속 하락",
-      "representative_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWDNMUmhCZ1ZLQVE0dmZVaUFJeF9ZUDRlT0NWb0Q3ZmhZNEF2YU1LNk5saE9fVzJNOUNPTnJSaW0xU21iY29nUXhYWQ?oc=5",
+      "count": 16,
+      "representative_title": "강남서 시작된 집값 하락···서울 외곽도 상승세 꺾였다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTWZGT24weWNFVEJSUFRBdnlRckhmQUxPa1ZmanMwRkwzak9YTmNzOXlZWXZNbVJVUmFiQWpReGU4b19aZHdMOXFJbnIxb1F2RDYxRVlHRl9oWDRIazFfUnFLZVFSVmxTUFE?oc=5",
       "press": "",
       "related_articles": [
         {
@@ -547,11 +394,6 @@
           "press": ""
         },
         {
-          "title": "“서울 집값 결국 꺾였다”…민간 통계도 97주 만에 하락 전환",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDYUE1a29ZZmtJSWpNMFNrNFZsOFNGLWdKNnE3aXBmYm5wSzdBZVFlWWdNbzBqUDBGdHkxSmpjcWZ0aEtVUWhnbTNXQ00wNndsbzRhSldEejVpQWF6NzItVWp6R2d6dHpobmZzZXJ0cW5CU2vSAXdBVV95cUxNWmQxQklobnNyMGFpRmhYUlY1cVBvN214VXA0ckg1RzdoT1RJb2NFN3JqSFNEa2Nmd2hYcFRNaTRPc191ZlpFQi1wVnVUbUh2VGc2bEdxbHVLZ0o5UzgybEhsLUdzR21VNFJRNnZIT05xbkRHb3lwQQ?oc=5",
-          "press": ""
-        },
-        {
           "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
           "press": ""
@@ -560,19 +402,55 @@
           "title": "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tcVE1UFFLYUN1QXFZbVcyeVZ6VlNleHpJeGxNU09iRVhZTFhFZlBKZ0NaaU5Hc015d1hsN1pRa3JOOW9fSmdxTEtQV2huWDVMM1c2Wk9sVktzdw?oc=5",
           "press": ""
+        },
+        {
+          "title": "“서울 집값 결국 꺾였다”…민간 통계도 97주 만에 하락 전환",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDYUE1a29ZZmtJSWpNMFNrNFZsOFNGLWdKNnE3aXBmYm5wSzdBZVFlWWdNbzBqUDBGdHkxSmpjcWZ0aEtVUWhnbTNXQ00wNndsbzRhSldEejVpQWF6NzItVWp6R2d6dHpobmZzZXJ0cW5CU2vSAXdBVV95cUxNWmQxQklobnNyMGFpRmhYUlY1cVBvN214VXA0ckg1RzdoT1RJb2NFN3JqSFNEa2Nmd2hYcFRNaTRPc191ZlpFQi1wVnVUbUh2VGc2bEdxbHVLZ0o5UzgybEhsLUdzR21VNFJRNnZIT05xbkRHb3lwQQ?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
         "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
         "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
-        "“서울 집값 결국 꺾였다”…민간 통계도 97주 만에 하락 전환",
         "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-        "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]"
+        "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
+        "“서울 집값 결국 꺾였다”…민간 통계도 97주 만에 하락 전환"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
+      "keyword": "집값은",
+      "count": 3,
+      "representative_title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01eUcwTEJPU3U4SEd2ek5GeDd6TE4zY18wdjAzQ3U1TjJZeTl5aGFHOHpiWi15cWdQTW9BRkdrOGVSblUyYk5RMDdhblhPb1YxRXFvOWo0WWk1VVYwYkRLM2JFWUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
+          "press": ""
+        },
+        {
+          "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+        "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+        "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
       "keyword": "고공행진",
       "count": 2,
       "representative_title": "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차",
@@ -591,7 +469,26 @@
       "category": "부동산"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "keyword": "엇갈린",
+      "count": 2,
+      "representative_title": "아파트·비아파트 엇갈린 거래 흐름…집값·규제가 희비 갈라",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SLTV1T2JuTldwNDhDOGJGVWtQampFT3N4SjNrMWRUelZ6cHhmQ1ZTV0s3cUNUbWRFZndubEpvUHdOVDJjZ1NjNmU5ai1BZ1RTcXBmT3BfVXpUakhrMmIwNldZT3NEV3l3WlFGb1F6Ylg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "아파트·비아파트 엇갈린 거래 흐름…집값·규제가 희비 갈라",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SLTV1T2JuTldwNDhDOGJGVWtQampFT3N4SjNrMWRUelZ6cHhmQ1ZTV0s3cUNUbWRFZndubEpvUHdOVDJjZ1NjNmU5ai1BZ1RTcXBmT3BfVXpUakhrMmIwNldZT3NEV3l3WlFGb1F6Ylg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "아파트·비아파트 엇갈린 거래 흐름…집값·규제가 희비 갈라"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
       "keyword": "강남발",
       "count": 2,
       "representative_title": "강남발 집값 하락, 어디까지 이어질까",
@@ -606,50 +503,6 @@
       ],
       "related_titles": [
         "강남발 집값 하락, 어디까지 이어질까"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
-      "keyword": "집값은",
-      "count": 2,
-      "representative_title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
-      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
-          "press": ""
-        },
-        {
-          "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
-        "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 5,
-      "keyword": "육박",
-      "count": 2,
-      "representative_title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]"
       ],
       "category": "부동산"
     }
