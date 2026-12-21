@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-21",
+  "hour": "10",
+  "slot": "2026-12-21_10",
+  "crawled_at": "2026-12-21 10:00:05",
+  "total_articles": 386,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "대통령",
+      "count": 40,
+      "representative_title": "이 대통령, 서울공항 귀국…국내현안 산적",
+      "representative_link": "https://n.news.naver.com/article/082/0001412642?ntype=RANKING",
+      "press": "부산일보",
+      "related_articles": [
+        {
+          "title": "대통령 \"대구·세종에서도 한은 독립적 업무 가능\"...한은 당혹감",
+          "link": "https://n.news.naver.com/article/052/0002449529?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+          "link": "https://n.news.naver.com/article/032/0003490188?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "李대통령 지지율 29.3%…취임 후 첫 20%대 진입[아경-리얼미터 여론조사]",
+          "link": "https://n.news.naver.com/article/277/0005858796?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
+          "link": "https://n.news.naver.com/article/648/0000053664?ntype=RANKING",
+          "press": "비즈워치"
+        },
+        {
+          "title": "李대통령 “전라도 퍼주기 아냐”…청와대도 세종으로",
+          "link": "https://n.news.naver.com/article/005/0001892354?ntype=RANKING",
+          "press": "국민일보"
+        }
+      ],
+      "related_titles": [
+        "대통령 \"대구·세종에서도 한은 독립적 업무 가능\"...한은 당혹감",
+        "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+        "李대통령 지지율 29.3%…취임 후 첫 20%대 진입[아경-리얼미터 여론조사]",
+        "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
+        "李대통령 “전라도 퍼주기 아냐”…청와대도 세종으로"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 2,
+      "keyword": "탄핵",
+      "count": 20,
+      "representative_title": "탄핵 후폭풍 속 또 '국민배당'‥범여권도 비판",
+      "representative_link": "https://n.news.naver.com/article/214/0001543361?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "탄핵 후폭풍 속 또 '국민배당'‥범여권도 비판",
+          "link": "https://n.news.naver.com/article/214/0001543361?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "'대법원장 탄핵 규탄' 총궐기‥\"23일 국회로 행진\"",
+          "link": "https://n.news.naver.com/article/214/0001543356?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "'탄핵 반대' 여론 확산…'민심' 못 담는 국민의힘[여의뷰]",
+          "link": "https://n.news.naver.com/article/031/0001085595?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "[속보] 총학 공동행동 \"조희대 탄핵 강력 반대…23일 국회로 행진\"",
+          "link": "https://n.news.naver.com/article/031/0001085584?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "“5000명 서강대교 건너 국회로”… 대학생 ‘탄핵 규탄’ 총궐기",
+          "link": "https://n.news.naver.com/article/005/0001892428?ntype=RANKING",
+          "press": "국민일보"
+        }
+      ],
+      "related_titles": [
+        "탄핵 후폭풍 속 또 '국민배당'‥범여권도 비판",
+        "'대법원장 탄핵 규탄' 총궐기‥\"23일 국회로 행진\"",
+        "'탄핵 반대' 여론 확산…'민심' 못 담는 국민의힘[여의뷰]",
+        "[속보] 총학 공동행동 \"조희대 탄핵 강력 반대…23일 국회로 행진\"",
+        "“5000명 서강대교 건너 국회로”… 대학생 ‘탄핵 규탄’ 총궐기"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "지지율",
+      "count": 16,
+      "representative_title": "[속보] 일간 28.3%·주간 29.3% 李지지율 또 최저…호남·진보 과반 동시 무너져 黨靑역전",
+      "representative_link": "https://n.news.naver.com/article/029/0003065452?ntype=RANKING",
+      "press": "디지털타임스",
+      "related_articles": [
+        {
+          "title": "[속보] 일간 28.3%·주간 29.3% 李지지율 또 최저…호남·진보 과반 동시 무너져 黨靑역전",
+          "link": "https://n.news.naver.com/article/029/0003065452?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "[속보] 일간 28.3%·주간 29.3% 李지지율 또 최저…호남·진보 과반 동시 무너져 黨靑역전"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 4,
+      "keyword": "리얼미터",
+      "count": 12,
+      "representative_title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+      "representative_link": "https://n.news.naver.com/article/021/0002841363?ntype=RANKING",
+      "press": "문화일보",
+      "related_articles": [
+        {
+          "title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+          "link": "https://n.news.naver.com/article/021/0002841363?ntype=RANKING",
+          "press": "문화일보"
+        }
+      ],
+      "related_titles": [
+        "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "조희대",
+      "count": 11,
+      "representative_title": "조희대 측의 '헌재 흔들기', 의도 있다",
+      "representative_link": "https://n.news.naver.com/article/047/0002540169?ntype=RANKING",
+      "press": "오마이뉴스",
+      "related_articles": [
+        {
+          "title": "오늘 답변서 내는 조희대 측 “사회 피멍들 것”…헌재 재판관회의",
+          "link": "https://n.news.naver.com/article/056/0012316933?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "'딸깍발이 판사' 조희대,&#160;정치권력과 정면충돌하다&#160;[2026 올해의 인물]",
+          "link": "https://n.news.naver.com/article/586/0000144743?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "김민석 “조희대 탄핵심판 진행되면 국민 여론도 여러차례 변화 겪을 것” [현장영상]",
+          "link": "https://n.news.naver.com/article/449/0000371347?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "조희대 측의 '헌재 흔들기', 의도 있다",
+          "link": "https://n.news.naver.com/article/047/0002540169?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "조희대 탄핵소추 가결 후… 둘로 쪼개진 ‘지성의 전당’",
+          "link": "https://n.news.naver.com/article/036/0000054612?ntype=RANKING",
+          "press": "한겨레21"
+        }
+      ],
+      "related_titles": [
+        "오늘 답변서 내는 조희대 측 “사회 피멍들 것”…헌재 재판관회의",
+        "'딸깍발이 판사' 조희대,&#160;정치권력과 정면충돌하다&#160;[2026 올해의 인물]",
+        "김민석 “조희대 탄핵심판 진행되면 국민 여론도 여러차례 변화 겪을 것” [현장영상]",
+        "조희대 측의 '헌재 흔들기', 의도 있다",
+        "조희대 탄핵소추 가결 후… 둘로 쪼개진 ‘지성의 전당’"
+      ],
+      "category": "국제"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "코스피",
+      "count": 4,
+      "representative_title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+      "representative_link": "https://n.news.naver.com/article/243/0000107389?ntype=RANKING",
+      "press": "이코노미스트",
+      "related_articles": [
+        {
+          "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+          "link": "https://n.news.naver.com/article/030/0003498913?ntype=RANKING",
+          "press": "전자신문"
+        },
+        {
+          "title": "외인 팔아도 자사주로 버틴 코스피…개미들 기다리는 '산타랠리' 올까?",
+          "link": "https://n.news.naver.com/article/123/0002396577?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
+          "link": "https://n.news.naver.com/article/138/0002252716?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+          "link": "https://n.news.naver.com/article/243/0000107389?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+          "link": "https://n.news.naver.com/article/030/0003498913?ntype=RANKING",
+          "press": "전자신문"
+        }
+      ],
+      "related_titles": [
+        "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+        "외인 팔아도 자사주로 버틴 코스피…개미들 기다리는 '산타랠리' 올까?",
+        "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
+        "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+        "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "이미 반토막 난 삼성전자·SK하이닉스…더 떨어지면 회복에 30년 걸린다고?",
+      "representative_link": "https://n.news.naver.com/article/022/0004184529?ntype=RANKING",
+      "press": "세계일보",
+      "related_articles": [
+        {
+          "title": "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
+          "link": "https://n.news.naver.com/article/015/0005367854?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "외인 230조 팔 때 ‘삼전닉스’ 88조 자사주 매입…‘1월 삼성전자’ 주목",
+          "link": "https://n.news.naver.com/article/029/0003065445?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "이미 반토막 난 삼성전자·SK하이닉스…더 떨어지면 회복에 30년 걸린다고?",
+          "link": "https://n.news.naver.com/article/022/0004184529?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
+          "link": "https://n.news.naver.com/article/015/0005367854?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "외인 230조 팔 때 ‘삼전닉스’ 88조 자사주 매입…‘1월 삼성전자’ 주목",
+          "link": "https://n.news.naver.com/article/029/0003065445?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
+        "외인 230조 팔 때 ‘삼전닉스’ 88조 자사주 매입…‘1월 삼성전자’ 주목",
+        "이미 반토막 난 삼성전자·SK하이닉스…더 떨어지면 회복에 30년 걸린다고?",
+        "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
+        "외인 230조 팔 때 ‘삼전닉스’ 88조 자사주 매입…‘1월 삼성전자’ 주목"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "급락",
+      "count": 3,
+      "representative_title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+      "representative_link": "https://n.news.naver.com/article/021/0002841363?ntype=RANKING",
+      "press": "문화일보",
+      "related_articles": [
+        {
+          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+          "link": "https://n.news.naver.com/article/032/0003490188?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+          "link": "https://n.news.naver.com/article/021/0002841363?ntype=RANKING",
+          "press": "문화일보"
+        },
+        {
+          "title": "증시 급락 와중에도 주가 55% 오른 아가방컴퍼니, 비결은 출산율 상승",
+          "link": "https://n.news.naver.com/article/037/0000039367?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+          "link": "https://n.news.naver.com/article/032/0003490188?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+          "link": "https://n.news.naver.com/article/021/0002841363?ntype=RANKING",
+          "press": "문화일보"
+        }
+      ],
+      "related_titles": [
+        "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+        "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+        "증시 급락 와중에도 주가 55% 오른 아가방컴퍼니, 비결은 출산율 상승",
+        "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+        "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "정권",
+      "series_title": "정권의 몰락",
+      "count": 3,
+      "representative_title": "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqeUdsUzZrTGV2SFVwUWhsQXpvTUIwMkg2c0ZsazdnVWVxdTRzMTVIcmJDVmNQclFGRTB4cjZ2Tk9CN1UzTW4wOHlsWEw3QnJ0MkwzeEVR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLajdGVXlpRXBCbHljOEQwUDBoOTI4bmRuQXBWVzktdzRaWjk0UUVNdUFJZVR2S2FGSncwa05fNF9TZHk5bnRjbGZxU3o0S0xZVmFzZVl6Nl8xRVZEVWdGVzQzdmtJNktsT1duMnhB0gFzQVVfeXFMTlI0ZzZJTVVJS1dnQURVR2N1TTdFZ3F2REc5OXlIM2JvZVRoMFpxMzdvUmJzNUZhdjFab1ZuOWZhNFRBU0xuc2VXclhYZTlpQlZnQnJ3X0ZVenpkMktyWGVBbUZxUllqNkpoa0JxTlZaUDllMA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lMWVWS2J2ZzNwaEUxWU9LbkZ1eXJ6S1FiV09qZHFodG5iNGFKcmxEcUpYRVpfWWhuUDJfeEVmQmlBTHRjUlVfM213bE5XNXZXSjlRQk04YkYxeWJQNVE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqeUdsUzZrTGV2SFVwUWhsQXpvTUIwMkg2c0ZsazdnVWVxdTRzMTVIcmJDVmNQclFGRTB4cjZ2Tk9CN1UzTW4wOHlsWEw3QnJ0MkwzeEVR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "김재섭 \"조희대 탄핵·한준호 임명, 李 정권 몰락 가속할 트리거\"",
+        "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
+        "野 김재섭 “조희대 탄핵·한준호 임명…정권 몰락 트리거”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "아이칸",
+      "series_title": "아이칸의 몰락",
+      "count": 2,
+      "representative_title": "[횡설수설/김재영]KT&amp;G ‘먹튀’ 아이칸의 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VGk3NHE1enAxdDVEdEcwOXZwLURGYXRiZUMweWxXZFMyaWF0RndiMGtaNUFMSTdkNWc0T0ZoRjZUdzlndTA5RDhqaktUd2Vyb3lIY3VDTFpCeFc2Y1RySTdwMkE2bTd6VUhOQ3pPMGp6bElncEHSAWZBVV95cUxONDlGd01jOFI0Qm0tMHdNOTJUeEtiTE1EQVhMR1NtM2hodHRvQ21VcUhScEdYM2o3aVVGbjVaTzBINTJpam01M3NuWmt5ak11WTBQdElQQi16aktwelJwWmFEazA5bEE?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "'기업사냥꾼' 아이칸의 몰락…억만장자 밀려나고 회사도 정크",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tU0xzY2V5MEN1ZVB6RG9Id1Ixalh2QnJGNy1tYzlkc2Nub3lCRWRrQW0wd3hkMFA2NkpGS0V5R3hFaXBlRmFHX3ptZkpVOC1FaE55UGRfVzVPSlXSAWBBVV95cUxNLVktSERWY1YzS01DQjh3NVpkbEpaQ3NsRGFub1JQNWlNYmxOZWwya2l0QWYzNG9ZYWtiYkdhRk5aNHI0b1l6LXFFaldMRGhQWFJ3dExrbkNJRXphcF9FenY?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[횡설수설/김재영]KT&amp;G ‘먹튀’ 아이칸의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VGk3NHE1enAxdDVEdEcwOXZwLURGYXRiZUMweWxXZFMyaWF0RndiMGtaNUFMSTdkNWc0T0ZoRjZUdzlndTA5RDhqaktUd2Vyb3lIY3VDTFpCeFc2Y1RySTdwMkE2bTd6VUhOQ3pPMGp6bElncEHSAWZBVV95cUxONDlGd01jOFI0Qm0tMHdNOTJUeEtiTE1EQVhMR1NtM2hodHRvQ21VcUhScEdYM2o3aVVGbjVaTzBINTJpam01M3NuWmt5ak11WTBQdElQQi16aktwelJwWmFEazA5bEE?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "'기업사냥꾼' 아이칸의 몰락…억만장자 밀려나고 회사도 정크",
+        "[횡설수설/김재영]KT&amp;G ‘먹튀’ 아이칸의 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "전설",
+      "series_title": "전설의 몰락",
+      "count": 1,
+      "representative_title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVnpqVVVEdmptVnAzbmRMY2M2WkJ2R09mVS1fTkxIXzY0VzU5aUZ1YzU2NmdzWXR0bUZMSXJPQkJ2M01KOTNLUUktSHdSU195VVJURTFETmI3Zw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVnpqVVVEdmptVnAzbmRMY2M2WkJ2R09mVS1fTkxIXzY0VzU5aUZ1YzU2NmdzWXR0bUZMSXJPQkJ2M01KOTNLUUktSHdSU195VVJURTFETmI3Zw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "가문",
+      "series_title": "가문의 몰락",
+      "count": 1,
+      "representative_title": "필리핀 부통령 탄핵… 두테르테 가문의 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEVLWHhDN1VDWVZuaE95MWEtU2RUdFB2dDFudXk5N28yZjNNTzRscHVMMXpzS21icG9pbWg2Qm9TTEhZY0lIUEFMclEzSWZVOG5kZFhuMW5VNW50MFVwU2prYzJaWG9EaEk4TVBIYTYzR2YxVjlVNEZpWEJjcEZkYW5GSm1VVVJCNHNCcXM1Yks4cmVPSHNlWmNqalU1UQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "필리핀 부통령 탄핵… 두테르테 가문의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEVLWHhDN1VDWVZuaE95MWEtU2RUdFB2dDFudXk5N28yZjNNTzRscHVMMXpzS21icG9pbWg2Qm9TTEhZY0lIUEFMclEzSWZVOG5kZFhuMW5VNW50MFVwU2prYzJaWG9EaEk4TVBIYTYzR2YxVjlVNEZpWEJjcEZkYW5GSm1VVVJCNHNCcXM1Yks4cmVPSHNlWmNqalU1UQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "필리핀 부통령 탄핵… 두테르테 가문의 몰락"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "절반",
+      "series_title": "절반의 몰락",
+      "count": 1,
+      "representative_title": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTlwaUgyei0wTmhZV21jV1FIdUdMVEpBTmNwTml3X2w5emFJMGUtYk1oQzFIdVJUODk0YmRORS04ZHY4ZFJjcnUxcndXZGkxYXBEb2lOR2Qta0c1bFQtamZzalktR1FiN2ZUT0VJODk?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\"",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTlwaUgyei0wTmhZV21jV1FIdUdMVEpBTmNwTml3X2w5emFJMGUtYk1oQzFIdVJUODk0YmRORS04ZHY4ZFJjcnUxcndXZGkxYXBEb2lOR2Qta0c1bFQtamZzalktR1FiN2ZUT0VJODk?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "전 시스코 CEO \"5년 안에 AI 기업 절반 몰락\""
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 15,
+      "representative_title": "강남서 시작된 집값 하락···서울 외곽도 상승세 꺾였다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTWZGT24weWNFVEJSUFRBdnlRckhmQUxPa1ZmanMwRkwzak9YTmNzOXlZWXZNbVJVUmFiQWpReGU4b19aZHdMOXFJbnIxb1F2RDYxRVlHRl9oWDRIazFfUnFLZVFSVmxTUFE?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSll1QXZBVmw0bmtFLXBGYnBaMVdPTWtiNjA1cWQ5ck1VYlZiZ2JSU1Q1Wk9jbjdKOGpoU29qYzhQSFlZdTB0TGI1RVBRdnFzQW90M2ZzWWx3M2NGaUhmWlpuOUIzZw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IOHQyN18tZ3p4Tng5VExiUldKOWVhNldQNThZNGNvV3V4NXVBa2pfUl9ZZXQ1MDRsMEV0UjJFS3dKcFV2Qmp1TWVrS1pWaWJGNlRaV1pUdlpUc3pZYUtrSNIBeEFVX3lxTFB4Z0pTUmhqTG9PNXRfdU1lLWVoZGZwZDBNcERULXc0T1RoZ0tBa09EX25feU5KVlJJUklpemJleWZsZzE0b3BtRUVRRk1HclFGRzd1MklqRURzZ3dhaWZlWEZodjBRbUhGVkZCdkZvMXJNOEg3MkZZTg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tcVE1UFFLYUN1QXFZbVcyeVZ6VlNleHpJeGxNU09iRVhZTFhFZlBKZ0NaaU5Hc015d1hsN1pRa3JOOW9fSmdxTEtQV2huWDVMM1c2Wk9sVktzdw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+        "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+        "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
+        "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
+        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "집값은",
+      "count": 3,
+      "representative_title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01eUcwTEJPU3U4SEd2ek5GeDd6TE4zY18wdjAzQ3U1TjJZeTl5aGFHOHpiWi15cWdQTW9BRkdrOGVSblUyYk5RMDdhblhPb1YxRXFvOWo0WWk1VVYwYkRLM2JFWUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5b2QxWGlMaVFReTUyZGd3MjIwejJHNUNMcFFCRVRkejhMS0ZyWDR3Mlh1bk9ZWTJLdERBRDNvOFJlOWtGXzljdVBpN21mSVk4ekh3ZkZuMjlmTUtvRzNEWm93dFd0TFV4Q2c?oc=5",
+          "press": ""
+        },
+        {
+          "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+        "집값은 주춤, 전월세는 껑충…경남 아파트 전세가율 80% 턱밑",
+        "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "고공행진",
+      "count": 2,
+      "representative_title": "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차",
+      "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIdWxTVHVJTGRGVHB5TFM2VWVIeFV3aXBQQWd5SzU4eGVtNkN2bnd5X1ZxV2J6Qmo0OGdWQ3MwTEhTcDFQNEcteWNSak92TGVPaUtGd2ROTW00X2NFcndCdUJtX1ZETUtOb1EtWVpR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIdWxTVHVJTGRGVHB5TFM2VWVIeFV3aXBQQWd5SzU4eGVtNkN2bnd5X1ZxV2J6Qmo0OGdWQ3MwTEhTcDFQNEcteWNSak92TGVPaUtGd2ROTW00X2NFcndCdUJtX1ZETUtOb1EtWVpR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "대전 집값 ‘고공행진’ 속 충남은 뒷걸음…충청 부동산 희비교차"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
+      "keyword": "육박",
+      "count": 2,
+      "representative_title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lX0FSQ0R2aVJKS1JIVm11MnhQM3ZEc2ZINlJxREFGRzBjX0I0UWJQdnFUNmFWWmZac19GOEJtTGZTMGtQUEVIT0tnLUJ6YmpHS0hxS0Jn?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "‘집값 5억 낮추고 17억까지 빌려준다’ 한강벨트 셀러파이낸싱 매물 400건 육박 [부동산360]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
+      "keyword": "안정",
+      "count": 2,
+      "representative_title": "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다",
+      "representative_link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB0WThPRXVkTlZXSWZKYk5lX19hM0ZsdU9xNk9Ia3RQanZ2NVNjSTg3NVBpZUhTUEtUdFM0ZjMxVnJkaDA?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB0WThPRXVkTlZXSWZKYk5lX19hM0ZsdU9xNk9Ia3RQanZ2NVNjSTg3NVBpZUhTUEtUdFM0ZjMxVnJkaDA?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다"
+      ],
+      "category": "부동산"
+    }
+  ]
+}
