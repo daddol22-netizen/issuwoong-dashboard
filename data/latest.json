@@ -1,262 +1,244 @@
 {
   "date": "2026-12-22",
-  "hour": "10",
-  "slot": "2026-12-22_10",
-  "crawled_at": "2026-12-22 10:00:05",
-  "total_articles": 400,
+  "hour": "13",
+  "slot": "2026-12-22_13",
+  "crawled_at": "2026-12-22 13:00:05",
+  "total_articles": 401,
   "topics": [
     {
       "rank": 1,
       "keyword": "탄핵",
-      "count": 43,
+      "count": 34,
       "representative_title": "[해설 조희대 탄핵] ① 소추의결서의 사실관계 오류",
       "representative_link": "https://n.news.naver.com/article/607/0000003651?ntype=RANKING",
       "press": "뉴스타파",
       "related_articles": [
         {
-          "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-          "link": "https://n.news.naver.com/article/469/0000972846?ntype=RANKING",
-          "press": "한국일보"
+          "title": "이언주 \"'조희대 탄핵' 당론 반대하다 넘어간 점 반성… 용기 부족했다\"",
+          "link": "https://n.news.naver.com/article/082/0001412891?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "최민희 최고위원직 상실, 울먹인 정청래… 탄핵 정국에 다시 불붙은 계파 갈등",
-          "link": "https://n.news.naver.com/article/469/0000972843?ntype=RANKING",
-          "press": "한국일보"
+          "title": "김민석, '조희대 탄핵 규탄집회' 대학 총학에 \"진지하게 대화하겠다\"",
+          "link": "https://n.news.naver.com/article/055/0001412239?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "인사·탄핵 역풍에 트럼프 청구서까지… 추락한 민심 반등 시킬 묘수 안 보여",
+          "link": "https://n.news.naver.com/article/022/0004184729?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "한겨레 \"조희대 탄핵·한준호 임명, 李 직접 답해야\"",
+          "link": "https://n.news.naver.com/article/006/0000139380?ntype=RANKING",
+          "press": "미디어오늘"
         },
         {
           "title": "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
           "link": "https://n.news.naver.com/article/023/0004016802?ntype=RANKING",
           "press": "조선일보"
-        },
-        {
-          "title": "귀국하자마자 맞닥뜨린 '탄핵 역풍'…李, 대법원장 탄핵에 언제까지 침묵 지킬까",
-          "link": "https://n.news.naver.com/article/119/0003168993?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "\"의에 죽고 참에 살자\"…李 모교 중앙대생 89.9% '대법원장 탄핵 규탄'",
-          "link": "https://n.news.naver.com/article/586/0000144836?ntype=RANKING",
-          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
-        "최민희 최고위원직 상실, 울먹인 정청래… 탄핵 정국에 다시 불붙은 계파 갈등",
-        "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
-        "귀국하자마자 맞닥뜨린 '탄핵 역풍'…李, 대법원장 탄핵에 언제까지 침묵 지킬까",
-        "\"의에 죽고 참에 살자\"…李 모교 중앙대생 89.9% '대법원장 탄핵 규탄'"
+        "이언주 \"'조희대 탄핵' 당론 반대하다 넘어간 점 반성… 용기 부족했다\"",
+        "김민석, '조희대 탄핵 규탄집회' 대학 총학에 \"진지하게 대화하겠다\"",
+        "인사·탄핵 역풍에 트럼프 청구서까지… 추락한 민심 반등 시킬 묘수 안 보여",
+        "한겨레 \"조희대 탄핵·한준호 임명, 李 직접 답해야\"",
+        "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권"
       ],
-      "category": "국제"
+      "category": "사건/사고"
     },
     {
       "rank": 2,
-      "keyword": "규탄",
-      "count": 31,
-      "representative_title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
-      "representative_link": "https://n.news.naver.com/article/056/0012317772?ntype=RANKING",
-      "press": "KBS",
+      "keyword": "김민석",
+      "count": 29,
+      "representative_title": "김민석, 야당도 입틀막?... “국힘 필리버스터 무의미”",
+      "representative_link": "https://n.news.naver.com/article/023/0004016833?ntype=RANKING",
+      "press": "조선일보",
       "related_articles": [
         {
-          "title": "‘曺 탄핵소추 규탄’ 오늘 경희대·서강대·서울대·이화여대 등도 학생총회(종합)",
-          "link": "https://n.news.naver.com/article/366/0001213158?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"",
+          "link": "https://n.news.naver.com/article/214/0001543663?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "연세대, ‘밤샘’ 학생총회서 조희대 탄핵소추 규탄 결의",
-          "link": "https://n.news.naver.com/article/366/0001213154?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "김민석, 曺탄핵철회에 선 그으며 \"학생들과 어떤 주제든 대화\"(종합)",
+          "link": "https://n.news.naver.com/article/001/0016513471?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "연세대도 ‘조희대 탄핵소추 규탄’ 결의…학생총회서 97.6% 찬성",
-          "link": "https://n.news.naver.com/article/666/0000137745?ntype=RANKING",
-          "press": "경기일보"
+          "title": "[속보] 김민석, 총궐기 대학생 분노에 \"지적 겸허히 받들겠다\"",
+          "link": "https://n.news.naver.com/article/006/0000139382?ntype=RANKING",
+          "press": "미디어오늘"
         },
         {
-          "title": "[속보]연세대도 자정넘어 학생총회 개의…“조희대 탄핵소추 규탄” 가결",
-          "link": "https://n.news.naver.com/article/032/0003490422?ntype=RANKING",
-          "press": "경향신문"
+          "title": "김민석, 야당도 입틀막?... “국힘 필리버스터 무의미”",
+          "link": "https://n.news.naver.com/article/023/0004016833?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "중앙대·부산대·연세대도 '조희대 탄핵소추 규탄 결의안' 줄줄이 채택(종합)",
-          "link": "https://n.news.naver.com/article/421/0009357982?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "최민희 당원권 정지 2년 확정···최민희 \"김민석, 송영길 징계 청원\"",
+          "link": "https://n.news.naver.com/article/657/0000058864?ntype=RANKING",
+          "press": "대구MBC"
         }
       ],
       "related_titles": [
-        "‘曺 탄핵소추 규탄’ 오늘 경희대·서강대·서울대·이화여대 등도 학생총회(종합)",
-        "연세대, ‘밤샘’ 학생총회서 조희대 탄핵소추 규탄 결의",
-        "연세대도 ‘조희대 탄핵소추 규탄’ 결의…학생총회서 97.6% 찬성",
-        "[속보]연세대도 자정넘어 학생총회 개의…“조희대 탄핵소추 규탄” 가결",
-        "중앙대·부산대·연세대도 '조희대 탄핵소추 규탄 결의안' 줄줄이 채택(종합)"
+        "김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"",
+        "김민석, 曺탄핵철회에 선 그으며 \"학생들과 어떤 주제든 대화\"(종합)",
+        "[속보] 김민석, 총궐기 대학생 분노에 \"지적 겸허히 받들겠다\"",
+        "김민석, 야당도 입틀막?... “국힘 필리버스터 무의미”",
+        "최민희 당원권 정지 2년 확정···최민희 \"김민석, 송영길 징계 청원\""
       ],
       "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "조희대",
-      "count": 28,
-      "representative_title": "헌재, 재판관 3명 국외출장 취소하고 조희대 탄핵심판 속도전",
-      "representative_link": "https://n.news.naver.com/article/028/0002837921?ntype=RANKING",
-      "press": "한겨레",
+      "keyword": "대통령",
+      "count": 27,
+      "representative_title": "\"대통령 동문께 묻고 싶습니다\"…李 모교 후배들",
+      "representative_link": "https://n.news.naver.com/article/079/0004222747?ntype=RANKING",
+      "press": "노컷뉴스",
       "related_articles": [
         {
-          "title": "“연예인이니까 목소리낸다”더니…조희대 탄핵에는 ‘침묵’하는 스타들",
-          "link": "https://n.news.naver.com/article/016/0002740088?ntype=RANKING",
-          "press": "헤럴드경제"
+          "title": "이 대통령 “내년은 국민 삶 대반전 실현하는 한 해”",
+          "link": "https://n.news.naver.com/article/449/0000371542?ntype=RANKING",
+          "press": "채널A"
         },
         {
-          "title": "전국 법관 “조희대 대법원장 탄핵소추·직무정지 깊은 우려와 유감”",
-          "link": "https://n.news.naver.com/article/087/0001239489?ntype=RANKING",
-          "press": "강원일보"
+          "title": "李대통령 \"'왜 부당요구 당했나' 공격은 국익 부합하지 않아\"",
+          "link": "https://n.news.naver.com/article/001/0016513580?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "지지율 20%대 추락했는데… ‘조희대·한준호 여진’에 ‘공공기관 이전’ 앞둔 李",
-          "link": "https://n.news.naver.com/article/082/0001412765?ntype=RANKING",
-          "press": "부산일보"
-        },
-        {
-          "title": "헌재, 재판관 3명 국외출장 취소하고 조희대 탄핵심판 속도전",
-          "link": "https://n.news.naver.com/article/028/0002837921?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "대학가 ‘조희대 탄핵소추’ 규탄에···민주당 내 “이해 안 가” vs “반성” 갑론을박",
-          "link": "https://n.news.naver.com/article/032/0003490437?ntype=RANKING",
+          "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+          "link": "https://n.news.naver.com/article/032/0003490458?ntype=RANKING",
           "press": "경향신문"
+        },
+        {
+          "title": "李대통령 \"체감 민생 개선과 양극화 완화에 모든 역량 집중해야\"&#160;",
+          "link": "https://n.news.naver.com/article/006/0000139381?ntype=RANKING",
+          "press": "미디어오늘"
+        },
+        {
+          "title": "이 대통령 “국정 패러다임 전면 전환…민생 개선에 역량 집중”",
+          "link": "https://n.news.naver.com/article/028/0002837964?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "“연예인이니까 목소리낸다”더니…조희대 탄핵에는 ‘침묵’하는 스타들",
-        "전국 법관 “조희대 대법원장 탄핵소추·직무정지 깊은 우려와 유감”",
-        "지지율 20%대 추락했는데… ‘조희대·한준호 여진’에 ‘공공기관 이전’ 앞둔 李",
-        "헌재, 재판관 3명 국외출장 취소하고 조희대 탄핵심판 속도전",
-        "대학가 ‘조희대 탄핵소추’ 규탄에···민주당 내 “이해 안 가” vs “반성” 갑론을박"
+        "이 대통령 “내년은 국민 삶 대반전 실현하는 한 해”",
+        "李대통령 \"'왜 부당요구 당했나' 공격은 국익 부합하지 않아\"",
+        "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+        "李대통령 \"체감 민생 개선과 양극화 완화에 모든 역량 집중해야\"&#160;",
+        "이 대통령 “국정 패러다임 전면 전환…민생 개선에 역량 집중”"
       ],
-      "category": "사건/사고"
+      "category": "정치"
     },
     {
       "rank": 4,
-      "keyword": "연세대",
-      "count": 14,
-      "representative_title": "우상호 \"한준호 학력 논란 마음 아파…연세대는 다 같은 연세대\"",
-      "representative_link": "https://n.news.naver.com/article/057/0001983696?ntype=RANKING",
-      "press": "MBN",
+      "keyword": "조희대",
+      "count": 23,
+      "representative_title": "“조희대 비판 않는 대학생 이해 안 돼” 민주당 의원 반응",
+      "representative_link": "https://n.news.naver.com/article/005/0001892703?ntype=RANKING",
+      "press": "국민일보",
       "related_articles": [
         {
-          "title": "\"한준호 논란 마음 아팠다…연세대는 다 같은 연세대\" 우상호의 위로",
-          "link": "https://n.news.naver.com/article/448/0000658875?ntype=RANKING",
-          "press": "TV조선"
+          "title": "이재명 모교 중앙대도 조희대 탄핵규탄 가결 89.9%&#160;\"숙의없다\"",
+          "link": "https://n.news.naver.com/article/006/0000139378?ntype=RANKING",
+          "press": "미디어오늘"
         },
         {
-          "title": "우상호 \"한준호 학력 논란 마음 아파…연세대는 다 같은 연세대\"",
-          "link": "https://n.news.naver.com/article/057/0001983696?ntype=RANKING",
-          "press": "MBN"
+          "title": "조희대 측 “변론 여는 것 자체가 위헌…헌법재판관도 소추될 수 있어”",
+          "link": "https://n.news.naver.com/article/081/0003711158?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "“윤동주 선배처럼 한 점 부끄럼 없게”…동틀 무렵까지 이어진 연세대 '열기' [오승혁의 현장]",
-          "link": "https://n.news.naver.com/article/629/0000564076?ntype=RANKING",
-          "press": "더팩트"
+          "title": "“조희대 비판 않는 대학생 이해 안 돼” 민주당 의원 반응",
+          "link": "https://n.news.naver.com/article/005/0001892703?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "대학가 ‘조희대 탄핵소추 규탄’ 확산…서울대·서강대서도 학생총회",
+          "link": "https://n.news.naver.com/article/056/0012317973?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "청와대 \"민심 무겁게\" 신년 기자회견 예고…조희대 탄핵은 \"헌법기관들이 판단할 문제\"",
+          "link": "https://n.news.naver.com/article/437/0000526775?ntype=RANKING",
+          "press": "JTBC"
         }
       ],
       "related_titles": [
-        "\"한준호 논란 마음 아팠다…연세대는 다 같은 연세대\" 우상호의 위로",
-        "우상호 \"한준호 학력 논란 마음 아파…연세대는 다 같은 연세대\"",
-        "“윤동주 선배처럼 한 점 부끄럼 없게”…동틀 무렵까지 이어진 연세대 '열기' [오승혁의 현장]"
+        "이재명 모교 중앙대도 조희대 탄핵규탄 가결 89.9%&#160;\"숙의없다\"",
+        "조희대 측 “변론 여는 것 자체가 위헌…헌법재판관도 소추될 수 있어”",
+        "“조희대 비판 않는 대학생 이해 안 돼” 민주당 의원 반응",
+        "대학가 ‘조희대 탄핵소추 규탄’ 확산…서울대·서강대서도 학생총회",
+        "청와대 \"민심 무겁게\" 신년 기자회견 예고…조희대 탄핵은 \"헌법기관들이 판단할 문제\""
       ],
-      "category": "사회/일반"
+      "category": "국제"
     },
     {
       "rank": 5,
-      "keyword": "부산대",
-      "count": 14,
-      "representative_title": "중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세",
-      "representative_link": "https://n.news.naver.com/article/001/0016512772?ntype=RANKING",
-      "press": "연합뉴스",
+      "keyword": "에일리",
+      "count": 12,
+      "representative_title": "에일리 최시훈 '이혼'…결혼 1년 8개월 만에 파경",
+      "representative_link": "https://n.news.naver.com/article/079/0004222658?ntype=RANKING",
+      "press": "노컷뉴스",
       "related_articles": [
         {
-          "title": "고려대보다 1시간 반 빨랐다…부산대, 3274명 출석 속 학생총회 개의",
-          "link": "https://n.news.naver.com/article/082/0001412844?ntype=RANKING",
-          "press": "부산일보"
+          "title": "에일리·최시훈, 결혼 1년 8개월 만에 이혼…“누구의 잘못도 아냐”",
+          "link": "https://n.news.naver.com/article/449/0000371543?ntype=RANKING",
+          "press": "채널A"
         },
         {
-          "title": "중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세",
-          "link": "https://n.news.naver.com/article/001/0016512772?ntype=RANKING",
+          "title": "에일리·최시훈, 2년 만에…\"법적 부부 관계 끝났다\"",
+          "link": "https://n.news.naver.com/article/055/0001412234?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+          "link": "https://n.news.naver.com/article/001/0016512954?ntype=RANKING",
           "press": "연합뉴스"
+        },
+        {
+          "title": "에일리, ‘솔로지옥’ 최시훈과 결혼 1년 8개월 만에 이혼",
+          "link": "https://n.news.naver.com/article/009/0005781000?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "에일리, '3살 연하남편' 최시훈과 이혼... 결혼 1년 8개월 만",
+          "link": "https://n.news.naver.com/article/014/0005622851?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         }
       ],
       "related_titles": [
-        "고려대보다 1시간 반 빨랐다…부산대, 3274명 출석 속 학생총회 개의",
-        "중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세"
+        "에일리·최시훈, 결혼 1년 8개월 만에 이혼…“누구의 잘못도 아냐”",
+        "에일리·최시훈, 2년 만에…\"법적 부부 관계 끝났다\"",
+        "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+        "에일리, ‘솔로지옥’ 최시훈과 결혼 1년 8개월 만에 이혼",
+        "에일리, '3살 연하남편' 최시훈과 이혼... 결혼 1년 8개월 만"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "주가",
-      "count": 5,
-      "representative_title": "“상속세 폭탄 맞을라” 주가 누르기 방지법 비상",
-      "representative_link": "https://n.news.naver.com/article/050/0000114739?ntype=RANKING",
+      "keyword": "하이닉스",
+      "count": 3,
+      "representative_title": "하이닉스 제치고 ’1등‘... 삼성전자, HBM 점유율 1위",
+      "representative_link": "https://n.news.naver.com/article/050/0000114778?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "\"이재용 회장님 '이 차' 뽑았대\"…현대차 주가 급등",
-          "link": "https://n.news.naver.com/article/057/0001983705?ntype=RANKING",
-          "press": "MBN"
+          "title": "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접 해명",
+          "link": "https://n.news.naver.com/article/081/0003711148?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "증시 급락 와중에도 주가 55% 오른 아가방컴퍼니, 비결은 출산율 상승",
-          "link": "https://n.news.naver.com/article/037/0000039367?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "“상속세 폭탄 맞을라” 주가 누르기 방지법 비상",
-          "link": "https://n.news.naver.com/article/050/0000114739?ntype=RANKING",
+          "title": "하이닉스 제치고 ’1등‘... 삼성전자, HBM 점유율 1위",
+          "link": "https://n.news.naver.com/article/050/0000114778?ntype=RANKING",
           "press": "한경비즈니스"
-        },
-        {
-          "title": "60조 자사주 매입에도 밀린 SK하이닉스…주가 방어 '한계'",
-          "link": "https://n.news.naver.com/article/417/0001168702?ntype=RANKING",
-          "press": "시대신문"
-        },
-        {
-          "title": "삼성전자 얼마나 싸길래…전망보다 70% 덜 벌어야 지금 주가? [칩칩폭폭]",
-          "link": "https://n.news.naver.com/article/123/0002396599?ntype=RANKING",
-          "press": "조세일보"
-        }
-      ],
-      "related_titles": [
-        "\"이재용 회장님 '이 차' 뽑았대\"…현대차 주가 급등",
-        "증시 급락 와중에도 주가 55% 오른 아가방컴퍼니, 비결은 출산율 상승",
-        "“상속세 폭탄 맞을라” 주가 누르기 방지법 비상",
-        "60조 자사주 매입에도 밀린 SK하이닉스…주가 방어 '한계'",
-        "삼성전자 얼마나 싸길래…전망보다 70% 덜 벌어야 지금 주가? [칩칩폭폭]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "삼성전자",
-      "count": 5,
-      "representative_title": "삼성전자 주주환원 ‘100조’ 예상... 목표주가는 ‘40만원’",
-      "representative_link": "https://n.news.naver.com/article/050/0000114740?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "반도체 없어서 못 파는데…삼성전자, 공장부터 짓고 장비는 나중에 들이는 이유[클릭e산업]",
-          "link": "https://n.news.naver.com/article/277/0005859355?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "삼성전자 주주환원 ‘100조’ 예상... 목표주가는 ‘40만원’",
-          "link": "https://n.news.naver.com/article/050/0000114740?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "삼성SDI 배터리 탑재 제네시스 'GV90'…재계 1호 고객은 이재용 삼성전자 회장",
-          "link": "https://n.news.naver.com/article/629/0000563961?ntype=RANKING",
-          "press": "더팩트"
         },
         {
           "title": "'HBM은 하이닉스'도 옛말 되나…삼성전자, 2027년 왕좌 넘본다",
@@ -264,146 +246,22 @@
           "press": "조세일보"
         },
         {
-          "title": "반도체 없어서 못 파는데…삼성전자, 공장부터 짓고 장비는 나중에 들이는 이유[클릭e산업]",
-          "link": "https://n.news.naver.com/article/277/0005859355?ntype=RANKING",
-          "press": "아시아경제"
-        }
-      ],
-      "related_titles": [
-        "반도체 없어서 못 파는데…삼성전자, 공장부터 짓고 장비는 나중에 들이는 이유[클릭e산업]",
-        "삼성전자 주주환원 ‘100조’ 예상... 목표주가는 ‘40만원’",
-        "삼성SDI 배터리 탑재 제네시스 'GV90'…재계 1호 고객은 이재용 삼성전자 회장",
-        "'HBM은 하이닉스'도 옛말 되나…삼성전자, 2027년 왕좌 넘본다",
-        "반도체 없어서 못 파는데…삼성전자, 공장부터 짓고 장비는 나중에 들이는 이유[클릭e산업]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "코스피",
-      "count": 5,
-      "representative_title": "“개미마저 매도” 삼전닉스가 지킨 코스피",
-      "representative_link": "https://n.news.naver.com/article/050/0000114756?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-          "link": "https://n.news.naver.com/article/015/0005368318?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "존 리 “코스피 1만 넘어 5만도 가능…주식 팔아야 할 타이밍은”[내가샀다]",
-          "link": "https://n.news.naver.com/article/081/0003711104?ntype=RANKING",
+          "title": "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접 해명",
+          "link": "https://n.news.naver.com/article/081/0003711148?ntype=RANKING",
           "press": "서울신문"
         },
         {
-          "title": "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
-          "link": "https://n.news.naver.com/article/003/0014398201?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "“개미마저 매도” 삼전닉스가 지킨 코스피",
-          "link": "https://n.news.naver.com/article/050/0000114756?ntype=RANKING",
+          "title": "하이닉스 제치고 ’1등‘... 삼성전자, HBM 점유율 1위",
+          "link": "https://n.news.naver.com/article/050/0000114778?ntype=RANKING",
           "press": "한경비즈니스"
-        },
-        {
-          "title": "“기관 지속 매입에 산타랠리 기대감↑”…코스피 2.72% 급등, 5300선 턱밑",
-          "link": "https://n.news.naver.com/article/138/0002252877?ntype=RANKING",
-          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-        "존 리 “코스피 1만 넘어 5만도 가능…주식 팔아야 할 타이밍은”[내가샀다]",
-        "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
-        "“개미마저 매도” 삼전닉스가 지킨 코스피",
-        "“기관 지속 매입에 산타랠리 기대감↑”…코스피 2.72% 급등, 5300선 턱밑"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "주식",
-      "count": 5,
-      "representative_title": "머스크, 美 아동에 스페이스X 주식 2주씩 지급",
-      "representative_link": "https://n.news.naver.com/article/030/0003499381?ntype=RANKING",
-      "press": "전자신문",
-      "related_articles": [
-        {
-          "title": "장난감 대신 스페이스X 주식 쏜다…머스크의 크리스마스선물",
-          "link": "https://n.news.naver.com/article/654/0000218464?ntype=RANKING",
-          "press": "강원도민일보"
-        },
-        {
-          "title": "머스크, 美 아동에 스페이스X 주식 2주씩 지급",
-          "link": "https://n.news.naver.com/article/030/0003499381?ntype=RANKING",
-          "press": "전자신문"
-        },
-        {
-          "title": "스페이스X, 미국 아동 ‘트럼프 계좌’에 주식 2주씩 입금…900만개 계좌 대상",
-          "link": "https://n.news.naver.com/article/138/0002252920?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "장난감 대신 스페이스X 주식 쏜다…머스크의 크리스마스선물",
-          "link": "https://n.news.naver.com/article/654/0000218464?ntype=RANKING",
-          "press": "강원도민일보"
-        },
-        {
-          "title": "머스크, 美 아동에 스페이스X 주식 2주씩 지급",
-          "link": "https://n.news.naver.com/article/030/0003499381?ntype=RANKING",
-          "press": "전자신문"
-        }
-      ],
-      "related_titles": [
-        "장난감 대신 스페이스X 주식 쏜다…머스크의 크리스마스선물",
-        "머스크, 美 아동에 스페이스X 주식 2주씩 지급",
-        "스페이스X, 미국 아동 ‘트럼프 계좌’에 주식 2주씩 입금…900만개 계좌 대상",
-        "장난감 대신 스페이스X 주식 쏜다…머스크의 크리스마스선물",
-        "머스크, 美 아동에 스페이스X 주식 2주씩 지급"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "나스닥",
-      "count": 3,
-      "representative_title": "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
-      "representative_link": "https://n.news.naver.com/article/215/0001277046?ntype=RANKING",
-      "press": "한국경제TV",
-      "related_articles": [
-        {
-          "title": "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
-          "link": "https://n.news.naver.com/article/215/0001277046?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
-          "link": "https://n.news.naver.com/article/293/0000095197?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "앤트로픽, 나스닥100 편입 첫날 매도세…장중 11%↓ [증시전략]",
-          "link": "https://n.news.naver.com/article/374/0000550679?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "앤트로픽, 나스닥100 편입 첫날 매도세…장중 11%↓ [증시전략]",
-          "link": "https://n.news.naver.com/article/374/0000550679?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
-          "link": "https://n.news.naver.com/article/215/0001277046?ntype=RANKING",
-          "press": "한국경제TV"
-        }
-      ],
-      "related_titles": [
-        "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
-        "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
-        "앤트로픽, 나스닥100 편입 첫날 매도세…장중 11%↓ [증시전략]",
-        "앤트로픽, 나스닥100 편입 첫날 매도세…장중 11%↓ [증시전략]",
-        "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이"
+        "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접 해명",
+        "하이닉스 제치고 ’1등‘... 삼성전자, HBM 점유율 1위",
+        "'HBM은 하이닉스'도 옛말 되나…삼성전자, 2027년 왕좌 넘본다",
+        "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접 해명",
+        "하이닉스 제치고 ’1등‘... 삼성전자, HBM 점유율 1위"
       ],
       "category": "주식/코인"
     }
@@ -413,7 +271,7 @@
       "rank": 1,
       "keyword": "같이",
       "series_title": "같이의 몰락",
-      "count": 8,
+      "count": 7,
       "representative_title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
       "press": "",
@@ -556,16 +414,11 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 12,
+      "count": 10,
       "representative_title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
       "press": "",
       "related_articles": [
-        {
-          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
-          "press": ""
-        },
         {
           "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSll1QXZBVmw0bmtFLXBGYnBaMVdPTWtiNjA1cWQ5ck1VYlZiZ2JSU1Q1Wk9jbjdKOGpoU29qYzhQSFlZdTB0TGI1RVBRdnFzQW90M2ZzWWx3M2NGaUhmWlpuOUIzZw?oc=5",
@@ -573,7 +426,12 @@
         },
         {
           "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nS3RLdU1rU3NMVnNHemVfbVdQVHA1RFZhS3JhM3hEMDVYRmZuNUFFTU1lZWp3dzVwbjdTUE5YR1Azc0h3WjdPbXBJSndMOGt2UDl5OEgyRmRzU1JSU1Vfa3o1bw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
           "press": ""
         },
         {
@@ -582,17 +440,17 @@
           "press": ""
         },
         {
-          "title": "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1QVd5d3h3Nk9pVUpZSFk4VmFCeVBCSDRJZ1ZoOEdnS051MEh6NnVVbjBfcTVsSkNwQ1YySFBjV3BzQ1pIWWJieE10Mkt4YXBwcU0yWkwyRGdsZ9IBWEFVX3lxTE1oNGRpQVZkenBjX2Nxak5DZHQ2NDF3dlRoWGJ1SFBjQjBnS3UwYXdKWGlRemFEMFJUeGRJTW1pc0NNb19VQ2NVUUNGMktTa2xXZVBBVjRibUU?oc=5",
+          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
         "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
         "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
         "\"집값 떨어진다고 좋아했는데\"…서울 아파트 '뜻밖의 복병' [심형석의 부동산정석]",
-        "[통계로 보는 부동산] 서울 집값 낙폭 10배로 확대…올해 전·월세는 10% 육박"
+        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)"
       ],
       "category": "부동산"
     },
@@ -612,44 +470,6 @@
       ],
       "related_titles": [
         "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 3,
-      "keyword": "집값은",
-      "count": 2,
-      "representative_title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
-      "representative_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40ZTZvLUxMR1J3NW5FYTN4VGdFV1JhMVRXWGZfdFB3SzBIbXI0YVptWTU3UGFGMDExOWdncWlXVFhvQUdhYnc?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
-      "keyword": "안정",
-      "count": 2,
-      "representative_title": "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다",
-      "representative_link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB0WThPRXVkTlZXSWZKYk5lX19hM0ZsdU9xNk9Ia3RQanZ2NVNjSTg3NVBpZUhTUEtUdFM0ZjMxVnJkaDA?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB0WThPRXVkTlZXSWZKYk5lX19hM0ZsdU9xNk9Ia3RQanZ2NVNjSTg3NVBpZUhTUEtUdFM0ZjMxVnJkaDA?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[이재명 부동산정책 분석] ⑥ 집값 ‘안정’을 넘어 ‘하락’을 목표로 해야 한다"
       ],
       "category": "부동산"
     }
