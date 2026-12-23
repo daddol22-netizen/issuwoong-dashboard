@@ -1,219 +1,213 @@
 {
   "date": "2026-12-23",
-  "hour": "13",
-  "slot": "2026-12-23_13",
-  "crawled_at": "2026-12-23 13:00:04",
-  "total_articles": 406,
+  "hour": "16",
+  "slot": "2026-12-23_16",
+  "crawled_at": "2026-12-23 16:00:05",
+  "total_articles": 404,
   "topics": [
     {
       "rank": 1,
-      "keyword": "이전",
-      "count": 56,
-      "representative_title": "산업은행 부산 이전 무산, 서울 잔류키로",
-      "representative_link": "https://n.news.naver.com/article/658/0000164710?ntype=RANKING",
-      "press": "국제신문",
+      "keyword": "공공기관",
+      "count": 30,
+      "representative_title": "“지역 경제 살아날까” 공공기관 대이동",
+      "representative_link": "https://n.news.naver.com/article/050/0000114841?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
+        {
+          "title": "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
+          "link": "https://n.news.naver.com/article/056/0012318860?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "[속보] 한국은행·농협 등 공공기관 174개, 서울 떠나 지방으로",
+          "link": "https://n.news.naver.com/article/009/0005781617?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "\"주말부부에 결혼 계획도 다시 짜야\" 발칵…공공기관 지방행에 결혼·육아도 비상",
+          "link": "https://n.news.naver.com/article/277/0005860146?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
+          "link": "https://n.news.naver.com/article/008/0005459363?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "\"삭발\" \"소송\" \"파업\"…2차 지방이전 공공기관 반발 확산 (종합)",
+          "link": "https://n.news.naver.com/article/421/0009361512?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
+        "[속보] 한국은행·농협 등 공공기관 174개, 서울 떠나 지방으로",
+        "\"주말부부에 결혼 계획도 다시 짜야\" 발칵…공공기관 지방행에 결혼·육아도 비상",
+        "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
+        "\"삭발\" \"소송\" \"파업\"…2차 지방이전 공공기관 반발 확산 (종합)"
+      ],
+      "category": "노동/파업"
+    },
+    {
+      "rank": 2,
+      "keyword": "이전",
+      "count": 29,
+      "representative_title": "한국은행 세종으로…금융위와 동반 이전 추진",
+      "representative_link": "https://n.news.naver.com/article/374/0000550967?ntype=RANKING",
+      "press": "SBS Biz",
+      "related_articles": [
+        {
+          "title": "“7.5만명 인구 분산 효과…이전 수당 신설”",
+          "link": "https://n.news.naver.com/article/056/0012318861?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”",
+          "link": "https://n.news.naver.com/article/005/0001892949?ntype=RANKING",
+          "press": "국민일보"
+        },
         {
           "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
           "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
           "press": "서울경제"
         },
         {
-          "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
-          "link": "https://n.news.naver.com/article/023/0004017067?ntype=RANKING",
-          "press": "조선일보"
+          "title": "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
+          "link": "https://n.news.naver.com/article/055/0001412538?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "“정부와 전면전” 한은 ‘세종 이전’ 반발…174개 공공기관 지방 간다",
-          "link": "https://n.news.naver.com/article/025/0003574593?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
-          "link": "https://n.news.naver.com/article/020/0003771903?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”",
-          "link": "https://n.news.naver.com/article/005/0001892949?ntype=RANKING",
-          "press": "국민일보"
+          "title": "한국국방연구원, 계룡 이전 확정...3군본부에 국방정책 연구 기능까지",
+          "link": "https://n.news.naver.com/article/047/0002540496?ntype=RANKING",
+          "press": "오마이뉴스"
         }
       ],
       "related_titles": [
+        "“7.5만명 인구 분산 효과…이전 수당 신설”",
+        "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”",
         "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-        "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
-        "“정부와 전면전” 한은 ‘세종 이전’ 반발…174개 공공기관 지방 간다",
-        "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
-        "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”"
+        "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
+        "한국국방연구원, 계룡 이전 확정...3군본부에 국방정책 연구 기능까지"
       ],
       "category": "노동/파업"
-    },
-    {
-      "rank": 2,
-      "keyword": "공공기관",
-      "count": 48,
-      "representative_title": "공공기관 월급 내년 3.9% 오른다",
-      "representative_link": "https://n.news.naver.com/article/050/0000114843?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "한은 등 174개 공공기관 지방이전…3.5만 명 종사자 이동",
-          "link": "https://n.news.naver.com/article/056/0012318797?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전",
-          "link": "https://n.news.naver.com/article/001/0016515752?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "“우리 회사도 지방 가나”…공공기관 이전발표에 국토부 홈피 '마비'",
-          "link": "https://n.news.naver.com/article/018/0006429837?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다",
-          "link": "https://n.news.naver.com/article/032/0003490726?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "공공기관 174곳 지방 간다…20여 년 만에 2차 지방이전 확정",
-          "link": "https://n.news.naver.com/article/448/0000659218?ntype=RANKING",
-          "press": "TV조선"
-        }
-      ],
-      "related_titles": [
-        "한은 등 174개 공공기관 지방이전…3.5만 명 종사자 이동",
-        "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전",
-        "“우리 회사도 지방 가나”…공공기관 이전발표에 국토부 홈피 '마비'",
-        "[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다",
-        "공공기관 174곳 지방 간다…20여 년 만에 2차 지방이전 확정"
-      ],
-      "category": "사회/일반"
     },
     {
       "rank": 3,
-      "keyword": "세종",
-      "count": 40,
-      "representative_title": "한은·예보 세종行, 농협 전북으로…국책은행 3사는 서울에",
-      "representative_link": "https://n.news.naver.com/article/138/0002253116?ntype=RANKING",
-      "press": "디지털데일리",
-      "related_articles": [
-        {
-          "title": "한은 노조, 세종 이전에 \"졸속·불법·꼼수 정부, 이제는 전쟁\"",
-          "link": "https://n.news.naver.com/article/660/0000124253?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "한은 세종, 농협 전북, 코트라 부산…금감원 서울 잔류 (종합)",
-          "link": "https://n.news.naver.com/article/421/0009360787?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "\"이재명 정부가 뒤통수 쳤다, 이제 전쟁이다\"…한국은행 세종 이전에 노조 폭발",
-          "link": "https://n.news.naver.com/article/088/0001047417?ntype=RANKING",
-          "press": "매일신문"
-        },
-        {
-          "title": "한은·예보 세종行, 농협 전북으로…국책은행 3사는 서울에",
-          "link": "https://n.news.naver.com/article/138/0002253116?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "한국은행 '세종'·한국공항공사 '청주'로... 정부, 174개 기관 지방이전 추진",
-          "link": "https://n.news.naver.com/article/310/0000142900?ntype=RANKING",
-          "press": "여성신문"
-        }
-      ],
-      "related_titles": [
-        "한은 노조, 세종 이전에 \"졸속·불법·꼼수 정부, 이제는 전쟁\"",
-        "한은 세종, 농협 전북, 코트라 부산…금감원 서울 잔류 (종합)",
-        "\"이재명 정부가 뒤통수 쳤다, 이제 전쟁이다\"…한국은행 세종 이전에 노조 폭발",
-        "한은·예보 세종行, 농협 전북으로…국책은행 3사는 서울에",
-        "한국은행 '세종'·한국공항공사 '청주'로... 정부, 174개 기관 지방이전 추진"
-      ],
-      "category": "노동/파업"
-    },
-    {
-      "rank": 4,
       "keyword": "한은",
-      "count": 37,
-      "representative_title": "한은 세종행 확정…노조 “끝까지 투쟁 ”",
-      "representative_link": "https://n.news.naver.com/article/029/0003065949?ntype=RANKING",
-      "press": "디지털타임스",
+      "count": 26,
+      "representative_title": "한은 세종행에 노조 “뒤통수 쳤다”",
+      "representative_link": "https://n.news.naver.com/article/024/0000110536?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
         {
-          "title": "\"정부가 뒤통수\" 한은 노조, 세종행 확정 반발...삭발식·청와대 행진",
-          "link": "https://n.news.naver.com/article/008/0005459309?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
+          "link": "https://n.news.naver.com/article/009/0005781657?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "한은·농협 등 174곳 지방 간다…산은·금감원은 서울 잔류",
-          "link": "https://n.news.naver.com/article/015/0005368838?ntype=RANKING",
-          "press": "한국경제"
+          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "한은 세종행 확정…노조 “끝까지 투쟁 ”",
-          "link": "https://n.news.naver.com/article/029/0003065949?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "한은, 세 차례 금리인상에도 집값·빚 경고…금융불안지수 19.7",
-          "link": "https://n.news.naver.com/article/123/0002396789?ntype=RANKING",
-          "press": "조세일보"
+          "title": "한은 노조 \"정부와 전면전\"…농·수협도 파업 경고",
+          "link": "https://n.news.naver.com/article/422/0000939078?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
           "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
           "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
           "press": "매경이코노미"
+        },
+        {
+          "title": "한은 세종행에 노조 “뒤통수 쳤다”",
+          "link": "https://n.news.naver.com/article/024/0000110536?ntype=RANKING",
+          "press": "매경이코노미"
         }
       ],
       "related_titles": [
-        "\"정부가 뒤통수\" 한은 노조, 세종행 확정 반발...삭발식·청와대 행진",
-        "한은·농협 등 174곳 지방 간다…산은·금감원은 서울 잔류",
-        "한은 세종행 확정…노조 “끝까지 투쟁 ”",
-        "한은, 세 차례 금리인상에도 집값·빚 경고…금융불안지수 19.7",
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”"
+        "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
+        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+        "한은 노조 \"정부와 전면전\"…농·수협도 파업 경고",
+        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
+        "한은 세종행에 노조 “뒤통수 쳤다”"
       ],
       "category": "노동/파업"
     },
     {
-      "rank": 5,
-      "keyword": "한국은행",
-      "count": 28,
-      "representative_title": "한국은행 결국 세종으로…수은·산은 서울 잔류",
-      "representative_link": "https://n.news.naver.com/article/005/0001892943?ntype=RANKING",
-      "press": "국민일보",
+      "rank": 4,
+      "keyword": "대통령",
+      "count": 23,
+      "representative_title": "李대통령 국정지지도·민주당 지지율 20%대 동반 추락",
+      "representative_link": "https://n.news.naver.com/article/660/0000124260?ntype=RANKING",
+      "press": "kbc광주방송",
       "related_articles": [
         {
-          "title": "한국은행 결국 세종으로…수은·산은 서울 잔류",
-          "link": "https://n.news.naver.com/article/005/0001892943?ntype=RANKING",
+          "title": "‘대학생 행진’ 앞둔 정치권…여 “언제든 대화”·야 “대통령, 입장 밝히라”",
+          "link": "https://n.news.naver.com/article/056/0012318866?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "2억원대 뇌물 의혹 文 전 대통령…“국민참여재판 안 한다”",
+          "link": "https://n.news.naver.com/article/005/0001892985?ntype=RANKING",
           "press": "국민일보"
         },
         {
-          "title": "한국은행 노조 반발 \"5년짜리 정부가 나라 망신…이제 전쟁이다\"",
-          "link": "https://n.news.naver.com/article/082/0001413099?ntype=RANKING",
-          "press": "부산일보"
+          "title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
+          "link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "한국은행, 세종으로…산은·수은·기은 '3대 국책은행' 서울 잔류",
-          "link": "https://n.news.naver.com/article/437/0000526989?ntype=RANKING",
-          "press": "JTBC"
+          "title": "[속보] '대통령 재제청 요구 무효' 국민의힘 권한쟁의 각하",
+          "link": "https://n.news.naver.com/article/052/0002450903?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "'탄핵·한준호' 후폭풍...李대통령 지지율 첫 20%대 추락",
+          "link": "https://n.news.naver.com/article/215/0001277224?ntype=RANKING",
+          "press": "한국경제TV"
         }
       ],
       "related_titles": [
-        "한국은행 결국 세종으로…수은·산은 서울 잔류",
-        "한국은행 노조 반발 \"5년짜리 정부가 나라 망신…이제 전쟁이다\"",
-        "한국은행, 세종으로…산은·수은·기은 '3대 국책은행' 서울 잔류"
+        "‘대학생 행진’ 앞둔 정치권…여 “언제든 대화”·야 “대통령, 입장 밝히라”",
+        "2억원대 뇌물 의혹 文 전 대통령…“국민참여재판 안 한다”",
+        "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
+        "[속보] '대통령 재제청 요구 무효' 국민의힘 권한쟁의 각하",
+        "'탄핵·한준호' 후폭풍...李대통령 지지율 첫 20%대 추락"
       ],
-      "category": "노동/파업"
+      "category": "사건/사고"
+    },
+    {
+      "rank": 5,
+      "keyword": "지방",
+      "count": 20,
+      "representative_title": "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
+      "representative_link": "https://n.news.naver.com/article/366/0001213601?ntype=RANKING",
+      "press": "조선비즈",
+      "related_articles": [
+        {
+          "title": "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
+          "link": "https://n.news.naver.com/article/366/0001213601?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "'그냥 두면 25% 못 받습니다'…지방 중기 청년, 미래적금 기여금 신청 필수",
+          "link": "https://n.news.naver.com/article/374/0000551002?ntype=RANKING",
+          "press": "SBS Biz"
+        }
+      ],
+      "related_titles": [
+        "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
+        "'그냥 두면 25% 못 받습니다'…지방 중기 청년, 미래적금 기여금 신청 필수"
+      ],
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "기관",
-      "count": 5,
+      "count": 7,
       "representative_title": "농협중앙회 전북으로 이전.. 전북에 15개 기관",
       "representative_link": "https://n.news.naver.com/article/659/0000049803?ntype=RANKING",
       "press": "전주MBC",
@@ -224,9 +218,9 @@
           "press": "SBS"
         },
         {
-          "title": "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전",
-          "link": "https://n.news.naver.com/article/092/0002450711?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
+          "link": "https://n.news.naver.com/article/056/0012318860?ntype=RANKING",
+          "press": "KBS"
         },
         {
           "title": "[2차 공공기관 지방이전] 강원도 원주 혁신도시에 보건·생명 기관 18개 이전한다",
@@ -234,42 +228,52 @@
           "press": "강원도민일보"
         },
         {
-          "title": "농협중앙회 전북으로 이전.. 전북에 15개 기관",
-          "link": "https://n.news.naver.com/article/659/0000049803?ntype=RANKING",
-          "press": "전주MBC"
+          "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+          "link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+          "press": "kbc광주방송"
         },
         {
-          "title": "한국은행 '세종'·한국공항공사 '청주'로... 정부, 174개 기관 지방이전 추진",
-          "link": "https://n.news.naver.com/article/310/0000142900?ntype=RANKING",
-          "press": "여성신문"
+          "title": "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전",
+          "link": "https://n.news.naver.com/article/092/0002450711?ntype=RANKING",
+          "press": "지디넷코리아"
         }
       ],
       "related_titles": [
         "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
-        "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전",
+        "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
         "[2차 공공기관 지방이전] 강원도 원주 혁신도시에 보건·생명 기관 18개 이전한다",
-        "농협중앙회 전북으로 이전.. 전북에 15개 기관",
-        "한국은행 '세종'·한국공항공사 '청주'로... 정부, 174개 기관 지방이전 추진"
+        "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+        "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "이전",
-      "count": 4,
+      "keyword": "한은",
+      "count": 5,
       "representative_title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
       "representative_link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
       "press": "서울경제",
       "related_articles": [
+        {
+          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
+          "press": "매일경제"
+        },
         {
           "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
           "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
           "press": "서울경제"
         },
         {
-          "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-          "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
-          "press": "서울경제"
+          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
+          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
+          "press": "매일경제"
         },
         {
           "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
@@ -278,40 +282,140 @@
         }
       ],
       "related_titles": [
+        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
         "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-        "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
+        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
+        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
         "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "한은",
-      "count": 3,
-      "representative_title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-      "representative_link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-      "press": "매경이코노미",
+      "keyword": "금리",
+      "count": 4,
+      "representative_title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+      "representative_link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
-          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
+          "link": "https://n.news.naver.com/article/050/0000114844?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
-          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
+          "link": "https://n.news.naver.com/article/050/0000114844?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+          "press": "한국경제TV"
         }
       ],
       "related_titles": [
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”"
+        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+        "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
+        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
+        "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
+        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "효과",
+      "count": 4,
+      "representative_title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
+      "representative_link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
+      "press": "블로터",
+      "related_articles": [
+        {
+          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
+          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
+          "press": "대전일보"
+        },
+        {
+          "title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
+          "link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
+          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
+          "press": "대전일보"
+        },
+        {
+          "title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
+          "link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
+          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
+          "press": "대전일보"
+        }
+      ],
+      "related_titles": [
+        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
+        "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
+        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
+        "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
+        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\""
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "지지율",
+      "count": 4,
+      "representative_title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
+      "representative_link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
+      "press": "국민일보",
+      "related_articles": [
+        {
+          "title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
+          "link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "[속보] 28.1% 최저경신 李지지율, 호남 21%p 폭락 ‘과반 재붕괴’ 속 TK만 반등 [KSOI]",
+          "link": "https://n.news.naver.com/article/029/0003065978?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
+          "link": "https://n.news.naver.com/article/002/0002471752?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
+          "link": "https://n.news.naver.com/article/002/0002471752?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "여론과 반대로 가는 李…지지율 28%로 급락, 호남서도 흔들",
+          "link": "https://n.news.naver.com/article/053/0000064081?ntype=RANKING",
+          "press": "주간조선"
+        }
+      ],
+      "related_titles": [
+        "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
+        "[속보] 28.1% 최저경신 李지지율, 호남 21%p 폭락 ‘과반 재붕괴’ 속 TK만 반등 [KSOI]",
+        "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
+        "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
+        "여론과 반대로 가는 李…지지율 28%로 급락, 호남서도 흔들"
       ],
       "category": "주식/코인"
     }
@@ -389,32 +493,6 @@
     },
     {
       "rank": 3,
-      "keyword": "정권",
-      "series_title": "정권의 몰락",
-      "count": 2,
-      "representative_title": "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lMWVWS2J2ZzNwaEUxWU9LbkZ1eXJ6S1FiV09qZHFodG5iNGFKcmxEcUpYRVpfWWhuUDJfeEVmQmlBTHRjUlVfM213bE5XNXZXSjlRQk04YkYxeWJQNVE?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "부정평가 70% 육박, 정권 몰락 신호? 허민이 짚은 민주당의 치명적 오판ㅣ허민의 정치카페 [문화일보]",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56S0xfTVNSU3pidHcwZUhYWmM1SnhfeENOSVkwb1JXVXF6eWNqTHdxb1VxaTJoc1ZkWkl5aXdvNndQWXI3SHY4OUVHQi1oNGVHcWYtXw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\"",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lMWVWS2J2ZzNwaEUxWU9LbkZ1eXJ6S1FiV09qZHFodG5iNGFKcmxEcUpYRVpfWWhuUDJfeEVmQmlBTHRjUlVfM213bE5XNXZXSjlRQk04YkYxeWJQNVE?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "부정평가 70% 육박, 정권 몰락 신호? 허민이 짚은 민주당의 치명적 오판ㅣ허민의 정치카페 [문화일보]",
-        "민주 \"청년 목소리 듣겠다\"...국힘 \"정권 몰락 트리거\""
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 4,
       "keyword": "처참한",
       "series_title": "처참한의 몰락",
       "count": 1,
@@ -434,22 +512,42 @@
       "category": "몰락"
     },
     {
-      "rank": 5,
-      "keyword": "실세",
-      "series_title": "실세의 몰락",
+      "rank": 4,
+      "keyword": "열린우리당",
+      "series_title": "열린우리당의 몰락",
       "count": 1,
-      "representative_title": "중국 AI 키우던 실세의 몰락…상장 중단에 주가 급락까지",
-      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydHpFVkFydncxM1E3Ym41NUZwSEtPTUlDNUktR215NkFLQXA1d1hJWkdUdDlvMHAtRktwalhNcXlkdUhRV08yeWZLSjllS1JHLVE2UzFTWVlaQQ?oc=5",
+      "representative_title": "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MGhtdnpHMGdyblRXckpkd2hUVUZJWWlDcEUyd3JuMGJlQl9oU3ljbldhWHduYlVRVXdJYi1WZDdIRTA2NXd5enNvZUFEUjRqVHFLNUZsLW8tTGNDWUE?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "중국 AI 키우던 실세의 몰락…상장 중단에 주가 급락까지",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydHpFVkFydncxM1E3Ym41NUZwSEtPTUlDNUktR215NkFLQXA1d1hJWkdUdDlvMHAtRktwalhNcXlkdUhRV08yeWZLSjllS1JHLVE2UzFTWVlaQQ?oc=5",
+          "title": "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MGhtdnpHMGdyblRXckpkd2hUVUZJWWlDcEUyd3JuMGJlQl9oU3ljbldhWHduYlVRVXdJYi1WZDdIRTA2NXd5enNvZUFEUjRqVHFLNUZsLW8tTGNDWUE?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "중국 AI 키우던 실세의 몰락…상장 중단에 주가 급락까지"
+        "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "법치주",
+      "series_title": "법치주의 몰락",
+      "count": 1,
+      "representative_title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]"
       ],
       "category": "몰락"
     }
@@ -458,7 +556,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 10,
+      "count": 9,
       "representative_title": "서울 아파트 매매 한 달 새 26.7% 급감",
       "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
       "press": "",
@@ -469,32 +567,32 @@
           "press": ""
         },
         {
-          "title": "서울 아파트 매매 한 달 새 26.7% 급감",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
-          "press": ""
-        },
-        {
           "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
           "press": ""
         },
         {
-          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nS3RLdU1rU3NMVnNHemVfbVdQVHA1RFZhS3JhM3hEMDVYRmZuNUFFTU1lZWp3dzVwbjdTUE5YR1Azc0h3WjdPbXBJSndMOGt2UDl5OEgyRmRzU1JSU1Vfa3o1bw?oc=5",
+          "title": "서울 아파트 매매 한 달 새 26.7% 급감",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
           "press": ""
         },
         {
           "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
           "press": ""
+        },
+        {
+          "title": "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vOUFaMmxkMHBXTFBldG1SbWdxUExheGFFS2M2U29PamJFX1BuT195WmZHWVlTbnJWVTU4YVBqNDd1bjJNNWV0UFdCMkgzeHdYY2Z3WUlEenhkZlNRd0Y1RHZGVQ?oc=5",
+          "press": ""
         }
       ],
       "related_titles": [
         "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
-        "서울 아파트 매매 한 달 새 26.7% 급감",
         "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-        "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)"
+        "서울 아파트 매매 한 달 새 26.7% 급감",
+        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
+        "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락"
       ],
       "category": "부동산"
     }
