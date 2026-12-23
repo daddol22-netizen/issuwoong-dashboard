@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-24",
+  "hour": "07",
+  "slot": "2026-12-24_07",
+  "crawled_at": "2026-12-24 07:00:04",
+  "total_articles": 403,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "탄핵",
+      "count": 42,
+      "representative_title": "대통령이 영입했던 청년도 “탄핵 철회”",
+      "representative_link": "https://n.news.naver.com/article/449/0000371743?ntype=RANKING",
+      "press": "채널A",
+      "related_articles": [
+        {
+          "title": "진보정당서도 제동… 정의당, 민주당에 대법원장 탄핵 철회 촉구",
+          "link": "https://n.news.naver.com/article/366/0001213718?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "조희대 탄핵 규탄 이어 ‘한준호 사과 요구’도… 연세대 원주캠 학생총회 안건 발의",
+          "link": "https://n.news.naver.com/article/366/0001213730?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "\"與, 설명 말고 들으러 오라\"…8500명 국회 앞 집결[초유의 대법원장 탄핵]",
+          "link": "https://n.news.naver.com/article/014/0005624046?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "“각하, 정치를 대국적으로”…‘5·18 발원지’ 전남대도 曺탄핵 규탄",
+          "link": "https://n.news.naver.com/article/025/0003574865?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "“아이유님, 대학생들에게 국밥 보내주세요”…曺탄핵 규탄 불똥",
+          "link": "https://n.news.naver.com/article/025/0003574793?ntype=RANKING",
+          "press": "중앙일보"
+        }
+      ],
+      "related_titles": [
+        "진보정당서도 제동… 정의당, 민주당에 대법원장 탄핵 철회 촉구",
+        "조희대 탄핵 규탄 이어 ‘한준호 사과 요구’도… 연세대 원주캠 학생총회 안건 발의",
+        "\"與, 설명 말고 들으러 오라\"…8500명 국회 앞 집결[초유의 대법원장 탄핵]",
+        "“각하, 정치를 대국적으로”…‘5·18 발원지’ 전남대도 曺탄핵 규탄",
+        "“아이유님, 대학생들에게 국밥 보내주세요”…曺탄핵 규탄 불똥"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "조희대",
+      "count": 29,
+      "representative_title": "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+      "representative_link": "https://n.news.naver.com/article/422/0000939254?ntype=RANKING",
+      "press": "연합뉴스TV",
+      "related_articles": [
+        {
+          "title": "증인 32명 vs 0명…조희대 탄핵에 판사들 증인석 서나 [로:맨스]",
+          "link": "https://n.news.naver.com/article/081/0003711584?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "'예상 인원' 뛰어넘었다…'조희대 탄핵소추 규탄' 대학생 집회 종료",
+          "link": "https://n.news.naver.com/article/215/0001277318?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "'5·18 발원지' 전남대 조희대 탄핵소추 규탄 결의…91% 찬성(종합)",
+          "link": "https://n.news.naver.com/article/421/0009362780?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+          "link": "https://n.news.naver.com/article/422/0000939254?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\"",
+          "link": "https://n.news.naver.com/article/047/0002540537?ntype=RANKING",
+          "press": "오마이뉴스"
+        }
+      ],
+      "related_titles": [
+        "증인 32명 vs 0명…조희대 탄핵에 판사들 증인석 서나 [로:맨스]",
+        "'예상 인원' 뛰어넘었다…'조희대 탄핵소추 규탄' 대학생 집회 종료",
+        "'5·18 발원지' 전남대 조희대 탄핵소추 규탄 결의…91% 찬성(종합)",
+        "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+        "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\""
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "규탄",
+      "count": 27,
+      "representative_title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+      "representative_link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
+      "press": "연합뉴스",
+      "related_articles": [
+        {
+          "title": "21년 만에 열린 제주대 학생총회… 대법원장 탄핵소추 ‘규탄’ 결의",
+          "link": "https://n.news.naver.com/article/081/0003711775?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+          "link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "\"청년은 정권에 박수 칠 때만 시민인가\"…국회 독주 규탄 나선 대학생들",
+          "link": "https://n.news.naver.com/article/119/0003170144?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "'임을 위한 행진곡' 울린 서강대교… 캠퍼스 나온 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
+          "link": "https://n.news.naver.com/article/469/0000973322?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "‘曺 탄핵소추 규탄’ 전국 대학생 총궐기…“탄핵은 사법부에 가한 정치 보복”",
+          "link": "https://n.news.naver.com/article/666/0000138061?ntype=RANKING",
+          "press": "경기일보"
+        }
+      ],
+      "related_titles": [
+        "21년 만에 열린 제주대 학생총회… 대법원장 탄핵소추 ‘규탄’ 결의",
+        "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+        "\"청년은 정권에 박수 칠 때만 시민인가\"…국회 독주 규탄 나선 대학생들",
+        "'임을 위한 행진곡' 울린 서강대교… 캠퍼스 나온 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
+        "‘曺 탄핵소추 규탄’ 전국 대학생 총궐기…“탄핵은 사법부에 가한 정치 보복”"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "대학생",
+      "count": 25,
+      "representative_title": "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+      "representative_link": "https://n.news.naver.com/article/214/0001544113?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "“이제 국회가 답할 차례”… 대학생·시민 8500명, 여의도서 삼권분립 외쳤다",
+          "link": "https://n.news.naver.com/article/366/0001213740?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+          "link": "https://n.news.naver.com/article/214/0001544113?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "대학생 총궐기, 3無 해산…'충돌·부상자·쓰레기방치' 없었다(종합)",
+          "link": "https://n.news.naver.com/article/003/0014404004?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "외신 \"대학생 집회 주목…한국 민주화 역사 환기\"",
+          "link": "https://n.news.naver.com/article/422/0000939255?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나",
+          "link": "https://n.news.naver.com/article/437/0000527116?ntype=RANKING",
+          "press": "JTBC"
+        }
+      ],
+      "related_titles": [
+        "“이제 국회가 답할 차례”… 대학생·시민 8500명, 여의도서 삼권분립 외쳤다",
+        "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+        "대학생 총궐기, 3無 해산…'충돌·부상자·쓰레기방치' 없었다(종합)",
+        "외신 \"대학생 집회 주목…한국 민주화 역사 환기\"",
+        "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 5,
+      "keyword": "국회",
+      "count": 21,
+      "representative_title": "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+      "representative_link": "https://n.news.naver.com/article/055/0001412718?ntype=RANKING",
+      "press": "SBS",
+      "related_articles": [
+        {
+          "title": "\"삼권분립 수호\" 국회 메운 대학생들...시민까지 8500명 모였다",
+          "link": "https://n.news.naver.com/article/008/0005459702?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
+          "link": "https://n.news.naver.com/article/015/0005369230?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+          "link": "https://n.news.naver.com/article/055/0001412718?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+          "link": "https://n.news.naver.com/article/028/0002838320?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)",
+          "link": "https://n.news.naver.com/article/001/0016518106?ntype=RANKING",
+          "press": "연합뉴스"
+        }
+      ],
+      "related_titles": [
+        "\"삼권분립 수호\" 국회 메운 대학생들...시민까지 8500명 모였다",
+        "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
+        "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+        "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+        "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)"
+      ],
+      "category": "사건/사고"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "코스피",
+      "count": 4,
+      "representative_title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+      "representative_link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+          "link": "https://n.news.naver.com/article/022/0004185237?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "“기관 1조원 가까이 사들였다”…코스피, 5300선 터치 후 5220선 마감",
+          "link": "https://n.news.naver.com/article/138/0002253189?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+          "link": "https://n.news.naver.com/article/243/0000107527?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+          "link": "https://n.news.naver.com/article/022/0004185237?ntype=RANKING",
+          "press": "세계일보"
+        }
+      ],
+      "related_titles": [
+        "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+        "“기관 1조원 가까이 사들였다”…코스피, 5300선 터치 후 5220선 마감",
+        "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+        "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "기관",
+      "count": 4,
+      "representative_title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+      "representative_link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+      "press": "kbc광주방송",
+      "related_articles": [
+        {
+          "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+          "link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
+          "press": "대전일보"
+        },
+        {
+          "title": "공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?",
+          "link": "https://n.news.naver.com/article/310/0000142913?ntype=RANKING",
+          "press": "여성신문"
+        },
+        {
+          "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+          "link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
+          "press": "대전일보"
+        }
+      ],
+      "related_titles": [
+        "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+        "공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?",
+        "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "배당",
+      "count": 3,
+      "representative_title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+      "representative_link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+      "press": "이데일리",
+      "related_articles": [
+        {
+          "title": "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+          "link": "https://n.news.naver.com/article/215/0001277309?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+          "link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "‘尹 파면 8대 0 설득’ 문형배 고발 사건, 서울중수청 반부패수사3과 배당",
+          "link": "https://n.news.naver.com/article/449/0000371704?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+          "link": "https://n.news.naver.com/article/215/0001277309?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+          "link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+          "press": "이데일리"
+        }
+      ],
+      "related_titles": [
+        "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+        "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+        "‘尹 파면 8대 0 설득’ 문형배 고발 사건, 서울중수청 반부패수사3과 배당",
+        "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+        "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "같이",
+      "series_title": "같이의 몰락",
+      "count": 8,
+      "representative_title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "\"저도 같이 몰락\" 이찬진, 집 판 돈 ETF에...'평가액 10억' 사라졌다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RU5CeDEyQ1Y2QVZ0SVVFaGxHOVMwSk10dEs5UHhnSnJhTnBWV1BraE0xYm5rY1hael9aWHpVNkk2YWdYTFBZTjhQSldUd1V3UHRxb2VPR29zYVJSMk1zRkVQQ0VvWXda0gFuQVVfeXFMTU5YTXFMcHl1ZDhNWmRwaUZoa0lfdzZoUGZueW1qRmFTUkNnUWNTRG9BeUU5OHBZMVdId1FHQzNPOTdjVjFTbEtlLVhRSUU5a1pqbkZaVnFRYUpkcnQ1aFRvQ2FoQWR3dGFfYzJlQUE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PcmE0SEN2VW53V3BFakd3Ym5CdjVlRTJIbE9GYmZuVEpWOS1nOGF3eHBseTR0a0FmeGhIVWJlb2o2WWVURXVzaTlBelBwc0lHSWsxUVpYMWFFQ3hLeGFWby1B?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZUxtQkpyOVF6MG95SzExRDJNdUFFVmtfLXJvVnJKSFRvSDc3V09kX05DY3pOU2hPQkFCMnZjU2RQU0JlY0NoR1hMSDlGeVhvUVQ5Z2ZBVThsMUI5LWI2WUln?oc=5",
+          "press": ""
+        },
+        {
+          "title": "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YUXdlemNyY09UbWNtMVRvc1BQX0s1blg5dXh0WHVUbkFSbmlja3lxSnZpNW9XM24yd1JXRE9ybFlsMDhFWDBiOENkcHZxeGw3czVRUVVMMUpUbHoxU1YzY2pn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "\"저도 같이 몰락\" 이찬진, 집 판 돈 ETF에...'평가액 10억' 사라졌다",
+        "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
+        "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
+        "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
+        "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "처참한",
+      "series_title": "처참한의 몰락",
+      "count": 2,
+      "representative_title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZTZNTkhRcmFFcGNGcVJfRlMtLXFtUzFwd3BORkVQVnBJU3loVUNGdV9EajEwLVRuVUZQemRYNDJCa1ppNHYtcGlZd1Jqb294MFdfVXRPN043YUZRSnNfeVh1VDQwSXlyRHJrdkQyeV9nRFRxLW9wOU9uWmpuUQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+        "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "찍고",
+      "series_title": "찍고의 몰락",
+      "count": 2,
+      "representative_title": "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdWM4U0JrUEVHSzliRjlNc0FsaDZBTkJrdG1fU1pMWFNsbHU5Y0hoc2dFeHd2XzM0MTdfLUVRZVpIcmZ1N0JsMHlTaGN3NXBGUUhFcTdwVWYycUhtTEhv?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "“집팔아 산 ETF, 10억 찍고 몰락…계좌 안보려 노력” 금감원장의 고백",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52WTZVTGlCTjhFaldDbWJzaFIydkpRT0FUdDNZOGtBNE5xTzdBUXBXR3lLTnNkNTR2NXBMQXk5dHBXSjgwdlpUY2d1d3RWTURR?oc=5",
+          "press": ""
+        },
+        {
+          "title": "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\"",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdWM4U0JrUEVHSzliRjlNc0FsaDZBTkJrdG1fU1pMWFNsbHU5Y0hoc2dFeHd2XzM0MTdfLUVRZVpIcmZ1N0JsMHlTaGN3NXBGUUhFcTdwVWYycUhtTEhv?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "“집팔아 산 ETF, 10억 찍고 몰락…계좌 안보려 노력” 금감원장의 고백",
+        "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\""
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "법치주",
+      "series_title": "법치주의 몰락",
+      "count": 1,
+      "representative_title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "욕망과",
+      "series_title": "욕망과의 몰락",
+      "count": 1,
+      "representative_title": "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFeGNsTXBFelhSVUlQN2VmWENVdnBWT3JOaUtNS1BmZHJ4YThlZl9NUVN4azlCU2xjYmYtT0RzV3RvbjBWN2UtWUVIWEVTejRBenFGYQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFeGNsTXBFelhSVUlQN2VmWENVdnBWT3JOaUtNS1BmZHJ4YThlZl9NUVN4azlCU2xjYmYtT0RzV3RvbjBWN2UtWUVIWEVTejRBenFGYQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정"
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": []
+}

@@ -1,231 +1,292 @@
 {
-  "date": "2026-12-23",
-  "hour": "16",
-  "slot": "2026-12-23_16",
-  "crawled_at": "2026-12-23 16:00:05",
-  "total_articles": 404,
+  "date": "2026-12-24",
+  "hour": "07",
+  "slot": "2026-12-24_07",
+  "crawled_at": "2026-12-24 07:00:04",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
-      "keyword": "공공기관",
-      "count": 30,
-      "representative_title": "“지역 경제 살아날까” 공공기관 대이동",
-      "representative_link": "https://n.news.naver.com/article/050/0000114841?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "탄핵",
+      "count": 42,
+      "representative_title": "대통령이 영입했던 청년도 “탄핵 철회”",
+      "representative_link": "https://n.news.naver.com/article/449/0000371743?ntype=RANKING",
+      "press": "채널A",
       "related_articles": [
         {
-          "title": "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
-          "link": "https://n.news.naver.com/article/056/0012318860?ntype=RANKING",
-          "press": "KBS"
+          "title": "진보정당서도 제동… 정의당, 민주당에 대법원장 탄핵 철회 촉구",
+          "link": "https://n.news.naver.com/article/366/0001213718?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "[속보] 한국은행·농협 등 공공기관 174개, 서울 떠나 지방으로",
-          "link": "https://n.news.naver.com/article/009/0005781617?ntype=RANKING",
-          "press": "매일경제"
+          "title": "조희대 탄핵 규탄 이어 ‘한준호 사과 요구’도… 연세대 원주캠 학생총회 안건 발의",
+          "link": "https://n.news.naver.com/article/366/0001213730?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "\"주말부부에 결혼 계획도 다시 짜야\" 발칵…공공기관 지방행에 결혼·육아도 비상",
-          "link": "https://n.news.naver.com/article/277/0005860146?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "\"與, 설명 말고 들으러 오라\"…8500명 국회 앞 집결[초유의 대법원장 탄핵]",
+          "link": "https://n.news.naver.com/article/014/0005624046?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
-          "link": "https://n.news.naver.com/article/008/0005459363?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "“각하, 정치를 대국적으로”…‘5·18 발원지’ 전남대도 曺탄핵 규탄",
+          "link": "https://n.news.naver.com/article/025/0003574865?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "\"삭발\" \"소송\" \"파업\"…2차 지방이전 공공기관 반발 확산 (종합)",
-          "link": "https://n.news.naver.com/article/421/0009361512?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "“아이유님, 대학생들에게 국밥 보내주세요”…曺탄핵 규탄 불똥",
+          "link": "https://n.news.naver.com/article/025/0003574793?ntype=RANKING",
+          "press": "중앙일보"
         }
       ],
       "related_titles": [
-        "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
-        "[속보] 한국은행·농협 등 공공기관 174개, 서울 떠나 지방으로",
-        "\"주말부부에 결혼 계획도 다시 짜야\" 발칵…공공기관 지방행에 결혼·육아도 비상",
-        "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
-        "\"삭발\" \"소송\" \"파업\"…2차 지방이전 공공기관 반발 확산 (종합)"
+        "진보정당서도 제동… 정의당, 민주당에 대법원장 탄핵 철회 촉구",
+        "조희대 탄핵 규탄 이어 ‘한준호 사과 요구’도… 연세대 원주캠 학생총회 안건 발의",
+        "\"與, 설명 말고 들으러 오라\"…8500명 국회 앞 집결[초유의 대법원장 탄핵]",
+        "“각하, 정치를 대국적으로”…‘5·18 발원지’ 전남대도 曺탄핵 규탄",
+        "“아이유님, 대학생들에게 국밥 보내주세요”…曺탄핵 규탄 불똥"
       ],
-      "category": "노동/파업"
+      "category": "국제"
     },
     {
       "rank": 2,
-      "keyword": "이전",
+      "keyword": "조희대",
       "count": 29,
-      "representative_title": "한국은행 세종으로…금융위와 동반 이전 추진",
-      "representative_link": "https://n.news.naver.com/article/374/0000550967?ntype=RANKING",
-      "press": "SBS Biz",
+      "representative_title": "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+      "representative_link": "https://n.news.naver.com/article/422/0000939254?ntype=RANKING",
+      "press": "연합뉴스TV",
       "related_articles": [
         {
-          "title": "“7.5만명 인구 분산 효과…이전 수당 신설”",
-          "link": "https://n.news.naver.com/article/056/0012318861?ntype=RANKING",
-          "press": "KBS"
+          "title": "증인 32명 vs 0명…조희대 탄핵에 판사들 증인석 서나 [로:맨스]",
+          "link": "https://n.news.naver.com/article/081/0003711584?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”",
-          "link": "https://n.news.naver.com/article/005/0001892949?ntype=RANKING",
-          "press": "국민일보"
+          "title": "'예상 인원' 뛰어넘었다…'조희대 탄핵소추 규탄' 대학생 집회 종료",
+          "link": "https://n.news.naver.com/article/215/0001277318?ntype=RANKING",
+          "press": "한국경제TV"
         },
         {
-          "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-          "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
-          "press": "서울경제"
+          "title": "'5·18 발원지' 전남대 조희대 탄핵소추 규탄 결의…91% 찬성(종합)",
+          "link": "https://n.news.naver.com/article/421/0009362780?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
-          "link": "https://n.news.naver.com/article/055/0001412538?ntype=RANKING",
-          "press": "SBS"
+          "title": "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+          "link": "https://n.news.naver.com/article/422/0000939254?ntype=RANKING",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "한국국방연구원, 계룡 이전 확정...3군본부에 국방정책 연구 기능까지",
-          "link": "https://n.news.naver.com/article/047/0002540496?ntype=RANKING",
+          "title": "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\"",
+          "link": "https://n.news.naver.com/article/047/0002540537?ntype=RANKING",
           "press": "오마이뉴스"
         }
       ],
       "related_titles": [
-        "“7.5만명 인구 분산 효과…이전 수당 신설”",
-        "‘세종 이전 확정’ 한국은행 노조 “이제 전쟁이다…정부와 전면전”",
-        "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-        "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
-        "한국국방연구원, 계룡 이전 확정...3군본부에 국방정책 연구 기능까지"
+        "증인 32명 vs 0명…조희대 탄핵에 판사들 증인석 서나 [로:맨스]",
+        "'예상 인원' 뛰어넘었다…'조희대 탄핵소추 규탄' 대학생 집회 종료",
+        "'5·18 발원지' 전남대 조희대 탄핵소추 규탄 결의…91% 찬성(종합)",
+        "'조희대 탄핵규탄' 대학생집회 종료…별다른 충돌 없어",
+        "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\""
       ],
-      "category": "노동/파업"
+      "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "한은",
-      "count": 26,
-      "representative_title": "한은 세종행에 노조 “뒤통수 쳤다”",
-      "representative_link": "https://n.news.naver.com/article/024/0000110536?ntype=RANKING",
-      "press": "매경이코노미",
+      "keyword": "규탄",
+      "count": 27,
+      "representative_title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+      "representative_link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
+      "press": "연합뉴스",
       "related_articles": [
         {
-          "title": "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
-          "link": "https://n.news.naver.com/article/009/0005781657?ntype=RANKING",
-          "press": "매일경제"
+          "title": "21년 만에 열린 제주대 학생총회… 대법원장 탄핵소추 ‘규탄’ 결의",
+          "link": "https://n.news.naver.com/article/081/0003711775?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
-          "press": "매일경제"
+          "title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+          "link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "한은 노조 \"정부와 전면전\"…농·수협도 파업 경고",
-          "link": "https://n.news.naver.com/article/422/0000939078?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "\"청년은 정권에 박수 칠 때만 시민인가\"…국회 독주 규탄 나선 대학생들",
+          "link": "https://n.news.naver.com/article/119/0003170144?ntype=RANKING",
+          "press": "데일리안"
         },
         {
-          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "'임을 위한 행진곡' 울린 서강대교… 캠퍼스 나온 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
+          "link": "https://n.news.naver.com/article/469/0000973322?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "한은 세종행에 노조 “뒤통수 쳤다”",
-          "link": "https://n.news.naver.com/article/024/0000110536?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "‘曺 탄핵소추 규탄’ 전국 대학생 총궐기…“탄핵은 사법부에 가한 정치 보복”",
+          "link": "https://n.news.naver.com/article/666/0000138061?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
-        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-        "한은 노조 \"정부와 전면전\"…농·수협도 파업 경고",
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-        "한은 세종행에 노조 “뒤통수 쳤다”"
+        "21년 만에 열린 제주대 학생총회… 대법원장 탄핵소추 ‘규탄’ 결의",
+        "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+        "\"청년은 정권에 박수 칠 때만 시민인가\"…국회 독주 규탄 나선 대학생들",
+        "'임을 위한 행진곡' 울린 서강대교… 캠퍼스 나온 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
+        "‘曺 탄핵소추 규탄’ 전국 대학생 총궐기…“탄핵은 사법부에 가한 정치 보복”"
       ],
-      "category": "노동/파업"
+      "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "대통령",
-      "count": 23,
-      "representative_title": "李대통령 국정지지도·민주당 지지율 20%대 동반 추락",
-      "representative_link": "https://n.news.naver.com/article/660/0000124260?ntype=RANKING",
-      "press": "kbc광주방송",
+      "keyword": "대학생",
+      "count": 25,
+      "representative_title": "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+      "representative_link": "https://n.news.naver.com/article/214/0001544113?ntype=RANKING",
+      "press": "MBC",
       "related_articles": [
         {
-          "title": "‘대학생 행진’ 앞둔 정치권…여 “언제든 대화”·야 “대통령, 입장 밝히라”",
-          "link": "https://n.news.naver.com/article/056/0012318866?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "2억원대 뇌물 의혹 文 전 대통령…“국민참여재판 안 한다”",
-          "link": "https://n.news.naver.com/article/005/0001892985?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
-          "link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "[속보] '대통령 재제청 요구 무효' 국민의힘 권한쟁의 각하",
-          "link": "https://n.news.naver.com/article/052/0002450903?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "'탄핵·한준호' 후폭풍...李대통령 지지율 첫 20%대 추락",
-          "link": "https://n.news.naver.com/article/215/0001277224?ntype=RANKING",
-          "press": "한국경제TV"
-        }
-      ],
-      "related_titles": [
-        "‘대학생 행진’ 앞둔 정치권…여 “언제든 대화”·야 “대통령, 입장 밝히라”",
-        "2억원대 뇌물 의혹 文 전 대통령…“국민참여재판 안 한다”",
-        "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
-        "[속보] '대통령 재제청 요구 무효' 국민의힘 권한쟁의 각하",
-        "'탄핵·한준호' 후폭풍...李대통령 지지율 첫 20%대 추락"
-      ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 5,
-      "keyword": "지방",
-      "count": 20,
-      "representative_title": "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
-      "representative_link": "https://n.news.naver.com/article/366/0001213601?ntype=RANKING",
-      "press": "조선비즈",
-      "related_articles": [
-        {
-          "title": "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
-          "link": "https://n.news.naver.com/article/366/0001213601?ntype=RANKING",
+          "title": "“이제 국회가 답할 차례”… 대학생·시민 8500명, 여의도서 삼권분립 외쳤다",
+          "link": "https://n.news.naver.com/article/366/0001213740?ntype=RANKING",
           "press": "조선비즈"
         },
         {
-          "title": "'그냥 두면 25% 못 받습니다'…지방 중기 청년, 미래적금 기여금 신청 필수",
-          "link": "https://n.news.naver.com/article/374/0000551002?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+          "link": "https://n.news.naver.com/article/214/0001544113?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "대학생 총궐기, 3無 해산…'충돌·부상자·쓰레기방치' 없었다(종합)",
+          "link": "https://n.news.naver.com/article/003/0014404004?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "외신 \"대학생 집회 주목…한국 민주화 역사 환기\"",
+          "link": "https://n.news.naver.com/article/422/0000939255?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나",
+          "link": "https://n.news.naver.com/article/437/0000527116?ntype=RANKING",
+          "press": "JTBC"
         }
       ],
       "related_titles": [
-        "지방 이전에 희비 갈린 금융권… 상호금융 ‘반발’, 금감원·국책은행 ‘안도’",
-        "'그냥 두면 25% 못 받습니다'…지방 중기 청년, 미래적금 기여금 신청 필수"
+        "“이제 국회가 답할 차례”… 대학생·시민 8500명, 여의도서 삼권분립 외쳤다",
+        "국회 앞 대학생 집회 종료‥\"8천500명 참가\"",
+        "대학생 총궐기, 3無 해산…'충돌·부상자·쓰레기방치' 없었다(종합)",
+        "외신 \"대학생 집회 주목…한국 민주화 역사 환기\"",
+        "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나"
       ],
-      "category": "사회/일반"
+      "category": "정치"
+    },
+    {
+      "rank": 5,
+      "keyword": "국회",
+      "count": 21,
+      "representative_title": "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+      "representative_link": "https://n.news.naver.com/article/055/0001412718?ntype=RANKING",
+      "press": "SBS",
+      "related_articles": [
+        {
+          "title": "\"삼권분립 수호\" 국회 메운 대학생들...시민까지 8500명 모였다",
+          "link": "https://n.news.naver.com/article/008/0005459702?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
+          "link": "https://n.news.naver.com/article/015/0005369230?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+          "link": "https://n.news.naver.com/article/055/0001412718?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+          "link": "https://n.news.naver.com/article/028/0002838320?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)",
+          "link": "https://n.news.naver.com/article/001/0016518106?ntype=RANKING",
+          "press": "연합뉴스"
+        }
+      ],
+      "related_titles": [
+        "\"삼권분립 수호\" 국회 메운 대학생들...시민까지 8500명 모였다",
+        "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
+        "서강대교 건너 국회 집결…\"민주주의는 그런 게 아닙니다\"",
+        "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+        "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)"
+      ],
+      "category": "사건/사고"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "기관",
-      "count": 7,
-      "representative_title": "농협중앙회 전북으로 이전.. 전북에 15개 기관",
-      "representative_link": "https://n.news.naver.com/article/659/0000049803?ntype=RANKING",
-      "press": "전주MBC",
+      "keyword": "코스피",
+      "count": 4,
+      "representative_title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+      "representative_link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
         {
-          "title": "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
-          "link": "https://n.news.naver.com/article/055/0001412538?ntype=RANKING",
-          "press": "SBS"
+          "title": "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+          "link": "https://n.news.naver.com/article/022/0004185237?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
-          "link": "https://n.news.naver.com/article/056/0012318860?ntype=RANKING",
-          "press": "KBS"
+          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
+          "press": "매경이코노미"
         },
         {
-          "title": "[2차 공공기관 지방이전] 강원도 원주 혁신도시에 보건·생명 기관 18개 이전한다",
-          "link": "https://n.news.naver.com/article/654/0000218741?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "“기관 1조원 가까이 사들였다”…코스피, 5300선 터치 후 5220선 마감",
+          "link": "https://n.news.naver.com/article/138/0002253189?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+          "link": "https://n.news.naver.com/article/243/0000107527?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+          "link": "https://n.news.naver.com/article/022/0004185237?ntype=RANKING",
+          "press": "세계일보"
+        }
+      ],
+      "related_titles": [
+        "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]",
+        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+        "“기관 1조원 가까이 사들였다”…코스피, 5300선 터치 후 5220선 마감",
+        "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+        "\"코스피 1만 간다\" 증시 전망…반토막 '삼전닉스' 내년엔 웃을까 [수민이가 궁금해요]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "기관",
+      "count": 4,
+      "representative_title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+      "representative_link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+      "press": "kbc광주방송",
+      "related_articles": [
+        {
+          "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+          "link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
+          "press": "대전일보"
+        },
+        {
+          "title": "공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?",
+          "link": "https://n.news.naver.com/article/310/0000142913?ntype=RANKING",
+          "press": "여성신문"
         },
         {
           "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
@@ -233,189 +294,60 @@
           "press": "kbc광주방송"
         },
         {
-          "title": "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전",
-          "link": "https://n.news.naver.com/article/092/0002450711?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
+          "press": "대전일보"
         }
       ],
       "related_titles": [
-        "정부, 한국은행 결국 세종 보낸다…174개 기관·3만 5천 명 규모 지방 이전",
-        "한은 등 174개 공공기관 지방이전…어느 기관 어디로?",
-        "[2차 공공기관 지방이전] 강원도 원주 혁신도시에 보건·생명 기관 18개 이전한다",
         "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
-        "한은·KIST·KOTRA 등 174개 기관, 12개 혁신도시·행복도시 이전"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "한은",
-      "count": 5,
-      "representative_title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-      "representative_link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
-      "press": "서울경제",
-      "related_articles": [
-        {
-          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-          "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
-          "press": "서울경제"
-        },
-        {
-          "title": "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/024/0000110534?ntype=RANKING",
-          "press": "매경이코노미"
-        },
-        {
-          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-          "link": "https://n.news.naver.com/article/011/0004695815?ntype=RANKING",
-          "press": "서울경제"
-        }
-      ],
-      "related_titles": [
-        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-        "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”",
-        "[속보] 한은 “금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과”",
-        "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-        "[단독] 한은 이전, 국가신용등급 변수로… S&P “경영독립성도 평가 기준”"
+        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+        "공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?",
+        "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
+        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "금리",
-      "count": 4,
-      "representative_title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-      "representative_link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
-      "press": "한국경제TV",
+      "keyword": "배당",
+      "count": 3,
+      "representative_title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+      "representative_link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+      "press": "이데일리",
       "related_articles": [
         {
-          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+          "title": "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+          "link": "https://n.news.naver.com/article/215/0001277309?ntype=RANKING",
           "press": "한국경제TV"
         },
         {
-          "title": "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
-          "link": "https://n.news.naver.com/article/050/0000114844?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+          "link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
+          "title": "‘尹 파면 8대 0 설득’ 문형배 고발 사건, 서울중수청 반부패수사3과 배당",
+          "link": "https://n.news.naver.com/article/449/0000371704?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+          "link": "https://n.news.naver.com/article/215/0001277309?ntype=RANKING",
           "press": "한국경제TV"
         },
         {
-          "title": "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
-          "link": "https://n.news.naver.com/article/050/0000114844?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-          "link": "https://n.news.naver.com/article/215/0001277249?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+          "link": "https://n.news.naver.com/article/018/0006429955?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-        "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
-        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'",
-        "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 최저’",
-        "금리 세 번 올렸는데…서울 아파트값 '놀라운 분석'"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "효과",
-      "count": 4,
-      "representative_title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
-      "representative_link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
-      "press": "블로터",
-      "related_articles": [
-        {
-          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
-          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
-          "link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
-          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
-          "link": "https://n.news.naver.com/article/293/0000095284?ntype=RANKING",
-          "press": "블로터"
-        },
-        {
-          "title": "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
-          "link": "https://n.news.naver.com/article/656/0000196358?ntype=RANKING",
-          "press": "대전일보"
-        }
-      ],
-      "related_titles": [
-        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
-        "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
-        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\"",
-        "SK에코플랜트, 신년도 하이닉스 '후광 효과'…매출 의존도 70%",
-        "7.5만 명 이동·연 64조 원 투자 효과…\"교통·교육·의료·지원 싹 바꾼다\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "지지율",
-      "count": 4,
-      "representative_title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
-      "representative_link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
-      "press": "국민일보",
-      "related_articles": [
-        {
-          "title": "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
-          "link": "https://n.news.naver.com/article/005/0001892965?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "[속보] 28.1% 최저경신 李지지율, 호남 21%p 폭락 ‘과반 재붕괴’ 속 TK만 반등 [KSOI]",
-          "link": "https://n.news.naver.com/article/029/0003065978?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
-          "link": "https://n.news.naver.com/article/002/0002471752?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
-          "link": "https://n.news.naver.com/article/002/0002471752?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "여론과 반대로 가는 李…지지율 28%로 급락, 호남서도 흔들",
-          "link": "https://n.news.naver.com/article/053/0000064081?ntype=RANKING",
-          "press": "주간조선"
-        }
-      ],
-      "related_titles": [
-        "李대통령 지지율 28.1%…2주 전보다 약 10%p 급락",
-        "[속보] 28.1% 최저경신 李지지율, 호남 21%p 폭락 ‘과반 재붕괴’ 속 TK만 반등 [KSOI]",
-        "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
-        "李지지율, 호남서 20.9%p 급락…민주당 지지율 20%대로 '털썩'[여론조사 동향]",
-        "여론과 반대로 가는 李…지지율 28%로 급락, 호남서도 흔들"
+        "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+        "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+        "‘尹 파면 8대 0 설득’ 문형배 고발 사건, 서울중수청 반부패수사3과 배당",
+        "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+        "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일"
       ],
       "category": "주식/코인"
     }
@@ -467,6 +399,32 @@
     },
     {
       "rank": 2,
+      "keyword": "처참한",
+      "series_title": "처참한의 몰락",
+      "count": 2,
+      "representative_title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZTZNTkhRcmFFcGNGcVJfRlMtLXFtUzFwd3BORkVQVnBJU3loVUNGdV9EajEwLVRuVUZQemRYNDJCa1ppNHYtcGlZd1Jqb294MFdfVXRPN043YUZRSnNfeVh1VDQwSXlyRHJrdkQyeV9nRFRxLW9wOU9uWmpuUQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+        "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
       "keyword": "찍고",
       "series_title": "찍고의 몰락",
       "count": 2,
@@ -492,47 +450,7 @@
       "category": "몰락"
     },
     {
-      "rank": 3,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
-      "count": 1,
-      "representative_title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락"
-      ],
-      "category": "몰락"
-    },
-    {
       "rank": 4,
-      "keyword": "열린우리당",
-      "series_title": "열린우리당의 몰락",
-      "count": 1,
-      "representative_title": "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MGhtdnpHMGdyblRXckpkd2hUVUZJWWlDcEUyd3JuMGJlQl9oU3ljbldhWHduYlVRVXdJYi1WZDdIRTA2NXd5enNvZUFEUjRqVHFLNUZsLW8tTGNDWUE?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MGhtdnpHMGdyblRXckpkd2hUVUZJWWlDcEUyd3JuMGJlQl9oU3ljbldhWHduYlVRVXdJYi1WZDdIRTA2NXd5enNvZUFEUjRqVHFLNUZsLW8tTGNDWUE?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
       "keyword": "법치주",
       "series_title": "법치주의 몰락",
       "count": 1,
@@ -550,51 +468,27 @@
         "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]"
       ],
       "category": "몰락"
-    }
-  ],
-  "budongsan_topics": [
+    },
     {
-      "rank": 1,
-      "keyword": "서울",
-      "count": 9,
-      "representative_title": "서울 아파트 매매 한 달 새 26.7% 급감",
-      "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
+      "rank": 5,
+      "keyword": "욕망과",
+      "series_title": "욕망과의 몰락",
+      "count": 1,
+      "representative_title": "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFeGNsTXBFelhSVUlQN2VmWENVdnBWT3JOaUtNS1BmZHJ4YThlZl9NUVN4azlCU2xjYmYtT0RzV3RvbjBWN2UtWUVIWEVTejRBenFGYQ?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSll1QXZBVmw0bmtFLXBGYnBaMVdPTWtiNjA1cWQ5ck1VYlZiZ2JSU1Q1Wk9jbjdKOGpoU29qYzhQSFlZdTB0TGI1RVBRdnFzQW90M2ZzWWx3M2NGaUhmWlpuOUIzZw?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트 매매 한 달 새 26.7% 급감",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
-          "press": ""
-        },
-        {
-          "title": "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vOUFaMmxkMHBXTFBldG1SbWdxUExheGFFS2M2U29PamJFX1BuT195WmZHWVlTbnJWVTU4YVBqNDd1bjJNNWV0UFdCMkgzeHdYY2Z3WUlEenhkZlNRd0Y1RHZGVQ?oc=5",
+          "title": "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFeGNsTXBFelhSVUlQN2VmWENVdnBWT3JOaUtNS1BmZHJ4YThlZl9NUVN4azlCU2xjYmYtT0RzV3RvbjBWN2UtWUVIWEVTejRBenFGYQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
-        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-        "서울 아파트 매매 한 달 새 26.7% 급감",
-        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
-        "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락"
+        "윤계상→추자현, 욕망과 몰락 그린다⋯SBS '피라밋' 주연 확정"
       ],
-      "category": "부동산"
+      "category": "몰락"
     }
-  ]
+  ],
+  "budongsan_topics": []
 }
