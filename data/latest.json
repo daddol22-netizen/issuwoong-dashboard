@@ -1,103 +1,60 @@
 {
   "date": "2026-12-23",
-  "hour": "07",
-  "slot": "2026-12-23_07",
-  "crawled_at": "2026-12-23 07:00:05",
-  "total_articles": 407,
+  "hour": "10",
+  "slot": "2026-12-23_10",
+  "crawled_at": "2026-12-23 10:00:05",
+  "total_articles": 403,
   "topics": [
     {
       "rank": 1,
       "keyword": "탄핵",
-      "count": 40,
-      "representative_title": "민주당, 최민희 후폭풍 속 탄핵 철회론까지",
-      "representative_link": "https://n.news.naver.com/article/417/0001168830?ntype=RANKING",
-      "press": "시대신문",
+      "count": 36,
+      "representative_title": "대법원장 탄핵, 국민주권인가 주권독재인가",
+      "representative_link": "https://n.news.naver.com/article/262/0000019941?ntype=RANKING",
+      "press": "신동아",
       "related_articles": [
-        {
-          "title": "조희대 탄핵 정국에 등장한 세 명의 ‘이준석’",
-          "link": "https://n.news.naver.com/article/022/0004185059?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "서강·서울·단국·경희대 한겨울밤 ‘曺탄핵 규탄’ 결의…찬성 9할↑ 압도",
-          "link": "https://n.news.naver.com/article/029/0003065914?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "[속보] 단국대 99.52% 경희대 99.75% 찬성…‘대법원장 탄핵 규탄’ 학생총회 결의",
-          "link": "https://n.news.naver.com/article/029/0003065916?ntype=RANKING",
-          "press": "디지털타임스"
-        },
         {
           "title": "서울대 ‘曺 탄핵 규탄’ 결의... “여기, 우리가 박종철이다”",
           "link": "https://n.news.naver.com/article/023/0004016965?ntype=RANKING",
           "press": "조선일보"
         },
         {
-          "title": "이언주, 의총서 첫 “탄핵 철회”… 與 강경파 “그만하라” 제지했다",
-          "link": "https://n.news.naver.com/article/023/0004016939?ntype=RANKING",
-          "press": "조선일보"
+          "title": "조희대 탄핵 정국에 등장한 세 명의 ‘이준석’",
+          "link": "https://n.news.naver.com/article/022/0004185059?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "인천 소재 대학생들 '조희대 탄핵 찬성' 시국선언‥반대 1인 시위도",
+          "link": "https://n.news.naver.com/article/214/0001543720?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "서울대 등 ‘탄핵 규탄 결의’ 잇달아 가결…오늘 대학가 대규모 공동집회",
+          "link": "https://n.news.naver.com/article/056/0012318595?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당",
+          "link": "https://n.news.naver.com/article/028/0002838100?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "조희대 탄핵 정국에 등장한 세 명의 ‘이준석’",
-        "서강·서울·단국·경희대 한겨울밤 ‘曺탄핵 규탄’ 결의…찬성 9할↑ 압도",
-        "[속보] 단국대 99.52% 경희대 99.75% 찬성…‘대법원장 탄핵 규탄’ 학생총회 결의",
         "서울대 ‘曺 탄핵 규탄’ 결의... “여기, 우리가 박종철이다”",
-        "이언주, 의총서 첫 “탄핵 철회”… 與 강경파 “그만하라” 제지했다"
+        "조희대 탄핵 정국에 등장한 세 명의 ‘이준석’",
+        "인천 소재 대학생들 '조희대 탄핵 찬성' 시국선언‥반대 1인 시위도",
+        "서울대 등 ‘탄핵 규탄 결의’ 잇달아 가결…오늘 대학가 대규모 공동집회",
+        "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당"
       ],
       "category": "국제"
     },
     {
       "rank": 2,
-      "keyword": "조희대",
-      "count": 26,
-      "representative_title": "민주당서 또…“조희대 비판 않는 대학생 이해 안돼”",
-      "representative_link": "https://n.news.naver.com/article/020/0003771593?ntype=RANKING",
-      "press": "동아일보",
-      "related_articles": [
-        {
-          "title": "민주, ‘이재명 환송심’ 판사·대법관들 탄핵심판정 불러내…조희대 측 “증인 위헌”",
-          "link": "https://n.news.naver.com/article/029/0003065910?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "민주당서 또…“조희대 비판 않는 대학생 이해 안돼”",
-          "link": "https://n.news.naver.com/article/020/0003771593?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "타이밍 놓쳤다? 김민석 지도부, '조희대 탄핵소추 철회' 선긋는 이유",
-          "link": "https://n.news.naver.com/article/586/0000144920?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "조희대 측 “국회 논리대로면 재판관 3명 탄핵해 헌재 기능 멈출 수도”",
-          "link": "https://n.news.naver.com/article/032/0003490588?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "[속보] 서울대·서강대 '조희대 탄핵규탄' 가결…찬성 95.8%·91.0%",
-          "link": "https://n.news.naver.com/article/448/0000659136?ntype=RANKING",
-          "press": "TV조선"
-        }
-      ],
-      "related_titles": [
-        "민주, ‘이재명 환송심’ 판사·대법관들 탄핵심판정 불러내…조희대 측 “증인 위헌”",
-        "민주당서 또…“조희대 비판 않는 대학생 이해 안돼”",
-        "타이밍 놓쳤다? 김민석 지도부, '조희대 탄핵소추 철회' 선긋는 이유",
-        "조희대 측 “국회 논리대로면 재판관 3명 탄핵해 헌재 기능 멈출 수도”",
-        "[속보] 서울대·서강대 '조희대 탄핵규탄' 가결…찬성 95.8%·91.0%"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 3,
       "keyword": "규탄",
-      "count": 23,
-      "representative_title": "비상계엄 규탄 2년 만에 총궐기...권력 비판 앞장",
-      "representative_link": "https://n.news.naver.com/article/052/0002450656?ntype=RANKING",
-      "press": "YTN",
+      "count": 22,
+      "representative_title": "'曺탄핵소추 규탄' 대학생들, 오후 8시부터 신촌∼국회 행진",
+      "representative_link": "https://n.news.naver.com/article/001/0016515459?ntype=RANKING",
+      "press": "연합뉴스",
       "related_articles": [
         {
           "title": "서울대 '대법원장 탄핵소추 규탄 결의안' 가결‥주요 대학서도 잇따라 통과",
@@ -105,91 +62,86 @@
           "press": "MBC"
         },
         {
-          "title": "[속보] 서울대·서강대도 대법원장 탄핵소추 규탄 결의…이대·경희대도 가세",
-          "link": "https://n.news.naver.com/article/009/0005781536?ntype=RANKING",
-          "press": "매일경제"
+          "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의(종합3보)",
+          "link": "https://n.news.naver.com/article/001/0016515352?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "비상계엄 규탄 2년 만에 총궐기...권력 비판 앞장",
-          "link": "https://n.news.naver.com/article/052/0002450656?ntype=RANKING",
-          "press": "YTN"
+          "title": "'曺탄핵소추 규탄' 대학생들, 오후 8시부터 신촌∼국회 행진",
+          "link": "https://n.news.naver.com/article/001/0016515459?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "서울대·서강대·이대 학생총회서 ‘曺 탄핵소추 규탄' 가결… 엿새간 9개 대학 2.2만명 모였다",
-          "link": "https://n.news.naver.com/article/469/0000973051?ntype=RANKING",
-          "press": "한국일보"
+          "title": "서울대 학생총회 성사...대학가 '조희대 탄핵소추 규탄' 논의 확산",
+          "link": "https://n.news.naver.com/article/586/0000144922?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "부산대 이어 부경대도 학생총회 소집…들불처럼 번지는 규탄 목소리",
-          "link": "https://n.news.naver.com/article/658/0000164698?ntype=RANKING",
-          "press": "국제신문"
+          "title": "서울대·서강대·경희대·단국대·이대, '曺탄핵소추 규탄' 결의",
+          "link": "https://n.news.naver.com/article/082/0001413061?ntype=RANKING",
+          "press": "부산일보"
         }
       ],
       "related_titles": [
         "서울대 '대법원장 탄핵소추 규탄 결의안' 가결‥주요 대학서도 잇따라 통과",
-        "[속보] 서울대·서강대도 대법원장 탄핵소추 규탄 결의…이대·경희대도 가세",
-        "비상계엄 규탄 2년 만에 총궐기...권력 비판 앞장",
-        "서울대·서강대·이대 학생총회서 ‘曺 탄핵소추 규탄' 가결… 엿새간 9개 대학 2.2만명 모였다",
-        "부산대 이어 부경대도 학생총회 소집…들불처럼 번지는 규탄 목소리"
+        "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의(종합3보)",
+        "'曺탄핵소추 규탄' 대학생들, 오후 8시부터 신촌∼국회 행진",
+        "서울대 학생총회 성사...대학가 '조희대 탄핵소추 규탄' 논의 확산",
+        "서울대·서강대·경희대·단국대·이대, '曺탄핵소추 규탄' 결의"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "조희대",
+      "count": 18,
+      "representative_title": "\"민노총 집회만 선결제?\" 아이유, 조희대 탄핵에 SNS 불똥",
+      "representative_link": "https://n.news.naver.com/article/448/0000659155?ntype=RANKING",
+      "press": "TV조선",
+      "related_articles": [
+        {
+          "title": "“조희대 한 사람이 국민 삶보다 중요한가” 국민의힘 규탄대회 연 더불어민주당 [현장영상]",
+          "link": "https://n.news.naver.com/article/449/0000371655?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "표결 세 번 후 탄핵된 대법관, 그리고 조희대 [임상훈의 글로벌리포트]",
+          "link": "https://n.news.naver.com/article/047/0002540450?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "민주, ‘이재명 환송심’ 판사·대법관들 탄핵심판정 불러내…조희대 측 “증인 위헌”",
+          "link": "https://n.news.naver.com/article/029/0003065910?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "\"민노총 집회만 선결제?\" 아이유, 조희대 탄핵에 SNS 불똥",
+          "link": "https://n.news.naver.com/article/448/0000659155?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "서울대·서강대·경희대·단국대·이대도 '조희대 탄핵규탄 결의안' 가결(종합)",
+          "link": "https://n.news.naver.com/article/421/0009360250?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "“조희대 한 사람이 국민 삶보다 중요한가” 국민의힘 규탄대회 연 더불어민주당 [현장영상]",
+        "표결 세 번 후 탄핵된 대법관, 그리고 조희대 [임상훈의 글로벌리포트]",
+        "민주, ‘이재명 환송심’ 판사·대법관들 탄핵심판정 불러내…조희대 측 “증인 위헌”",
+        "\"민노총 집회만 선결제?\" 아이유, 조희대 탄핵에 SNS 불똥",
+        "서울대·서강대·경희대·단국대·이대도 '조희대 탄핵규탄 결의안' 가결(종합)"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "만에",
-      "count": 21,
-      "representative_title": "하루 만에 1년치 ‘눈폭탄’…성탄절 앞 대혼란",
-      "representative_link": "https://n.news.naver.com/article/449/0000371632?ntype=RANKING",
-      "press": "채널A",
-      "related_articles": [
-        {
-          "title": "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
-          "link": "https://n.news.naver.com/article/437/0000526925?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "日 1인당 GDP, 3년 만에 韓 추월…격차는 단 6달러",
-          "link": "https://n.news.naver.com/article/421/0009360158?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "이혼 요구 2주 만에…9억 아파트 등기부 떼본 아내 '당혹' [이러쿵저러쿵]",
-          "link": "https://n.news.naver.com/article/015/0005368728?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "2022년 ‘잠옷 실종’ 10대女, 46개월 만에 찾았다…타인 명의로 생활",
-          "link": "https://n.news.naver.com/article/020/0003771671?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-          "link": "https://n.news.naver.com/article/001/0016512954?ntype=RANKING",
-          "press": "연합뉴스"
-        }
-      ],
-      "related_titles": [
-        "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
-        "日 1인당 GDP, 3년 만에 韓 추월…격차는 단 6달러",
-        "이혼 요구 2주 만에…9억 아파트 등기부 떼본 아내 '당혹' [이러쿵저러쿵]",
-        "2022년 ‘잠옷 실종’ 10대女, 46개월 만에 찾았다…타인 명의로 생활",
-        "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\""
-      ],
-      "category": "사건/사고"
-    },
-    {
-      "rank": 5,
       "keyword": "서울대",
-      "count": 20,
+      "count": 16,
       "representative_title": "주진우 \"민주당, 서울대 자녀에게 전화해 만류하라 해\"",
       "representative_link": "https://n.news.naver.com/article/655/0000034031?ntype=RANKING",
       "press": "CJB청주방송",
       "related_articles": [
-        {
-          "title": "\"핫팩도 마다하고 자리 지켜\"…서울대·서강대 학생총회 성사",
-          "link": "https://n.news.naver.com/article/079/0004223043?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
         {
           "title": "주진우 \"민주당, 서울대 자녀에게 전화해 만류하라 해\"",
           "link": "https://n.news.naver.com/article/655/0000034031?ntype=RANKING",
@@ -197,8 +149,50 @@
         }
       ],
       "related_titles": [
-        "\"핫팩도 마다하고 자리 지켜\"…서울대·서강대 학생총회 성사",
         "주진우 \"민주당, 서울대 자녀에게 전화해 만류하라 해\""
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "만원",
+      "count": 11,
+      "representative_title": "[속보]내년부터 결혼하면 100만원",
+      "representative_link": "https://n.news.naver.com/article/050/0000114797?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "딸기값 내렸는데... 크리스마스 딸기 케이크는 여전히 4만원 ‘요지부동’",
+          "link": "https://n.news.naver.com/article/366/0001213430?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+          "link": "https://n.news.naver.com/article/277/0005859921?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+          "link": "https://n.news.naver.com/article/277/0005859921?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "4인 가족이면 연간 960만원 받는다…내년부터 매달 20만원 주는 지역 어디길래",
+          "link": "https://n.news.naver.com/article/014/0005623188?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "4인 가족이면 연간 960만원 받는다…내년부터 매달 20만원 주는 지역 어디길래",
+          "link": "https://n.news.naver.com/article/014/0005623188?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        }
+      ],
+      "related_titles": [
+        "딸기값 내렸는데... 크리스마스 딸기 케이크는 여전히 4만원 ‘요지부동’",
+        "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+        "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+        "4인 가족이면 연간 960만원 받는다…내년부터 매달 20만원 주는 지역 어디길래",
+        "4인 가족이면 연간 960만원 받는다…내년부터 매달 20만원 주는 지역 어디길래"
       ],
       "category": "사회/일반"
     }
@@ -206,8 +200,94 @@
   "stock_topics": [
     {
       "rank": 1,
+      "keyword": "코스피",
+      "count": 5,
+      "representative_title": "코스피 43% 폭락했는데…존 리가 꺼낸 ‘5만’, 몇 년 걸릴까?",
+      "representative_link": "https://n.news.naver.com/article/022/0004185174?ntype=RANKING",
+      "press": "세계일보",
+      "related_articles": [
+        {
+          "title": "'공포에 던지지 마라'…코스피 7500 전망한 전문가의 조언 [2027 증시를 묻다]",
+          "link": "https://n.news.naver.com/article/015/0005368774?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "[오늘의 증시]美반도체지수 4.6%↓…먼저 매맞은 코스피 '제한적 등락' 예상",
+          "link": "https://n.news.naver.com/article/003/0014401067?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "코스피 43% 폭락했는데…존 리가 꺼낸 ‘5만’, 몇 년 걸릴까?",
+          "link": "https://n.news.naver.com/article/022/0004185174?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
+          "link": "https://n.news.naver.com/article/277/0005859494?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "내년 코스피 전망은…증권사들, 코스피 상단 7500∼9000 제시",
+          "link": "https://n.news.naver.com/article/374/0000550925?ntype=RANKING",
+          "press": "SBS Biz"
+        }
+      ],
+      "related_titles": [
+        "'공포에 던지지 마라'…코스피 7500 전망한 전문가의 조언 [2027 증시를 묻다]",
+        "[오늘의 증시]美반도체지수 4.6%↓…먼저 매맞은 코스피 '제한적 등락' 예상",
+        "코스피 43% 폭락했는데…존 리가 꺼낸 ‘5만’, 몇 년 걸릴까?",
+        "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
+        "내년 코스피 전망은…증권사들, 코스피 상단 7500∼9000 제시"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "엔비디아",
+      "count": 5,
+      "representative_title": "뉴욕증시, 수출통제 우려에 일제 하락…엔비디아 4.60%↓",
+      "representative_link": "https://n.news.naver.com/article/629/0000564502?ntype=RANKING",
+      "press": "더팩트",
+      "related_articles": [
+        {
+          "title": "엔비디아 멈칫한 사이…인텔, 中서 AI칩 200만개 구매 약정 확보",
+          "link": "https://n.news.naver.com/article/374/0000550901?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "뉴욕증시, AI 반도체 수출규제에 하락…엔비디아 4.6%↓·신용등급 강등",
+          "link": "https://n.news.naver.com/article/138/0002253084?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "뉴욕증시, 미국 반도체 수출규제에 일제 하락…엔비디아 4.6%↓",
+          "link": "https://n.news.naver.com/article/417/0001168896?ntype=RANKING",
+          "press": "시대신문"
+        },
+        {
+          "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나",
+          "link": "https://n.news.naver.com/article/293/0000095264?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "뉴욕증시, 수출통제 우려에 일제 하락…엔비디아 4.60%↓",
+          "link": "https://n.news.naver.com/article/629/0000564502?ntype=RANKING",
+          "press": "더팩트"
+        }
+      ],
+      "related_titles": [
+        "엔비디아 멈칫한 사이…인텔, 中서 AI칩 200만개 구매 약정 확보",
+        "뉴욕증시, AI 반도체 수출규제에 하락…엔비디아 4.6%↓·신용등급 강등",
+        "뉴욕증시, 미국 반도체 수출규제에 일제 하락…엔비디아 4.6%↓",
+        "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나",
+        "뉴욕증시, 수출통제 우려에 일제 하락…엔비디아 4.60%↓"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
       "keyword": "달러",
-      "count": 6,
+      "count": 3,
       "representative_title": "“D램 1조 달러 돌파” 삼전닉스 큰 장 서나",
       "representative_link": "https://n.news.naver.com/article/050/0000114795?ntype=RANKING",
       "press": "한경비즈니스",
@@ -218,19 +298,19 @@
           "press": "JTBC"
         },
         {
-          "title": "日 1인당 GDP, 3년 만에 韓 추월…격차는 단 6달러",
-          "link": "https://n.news.naver.com/article/421/0009360158?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "일본, 한국 다시 역전…\"작년 1인당 GDP 차이 단 6달러\"",
+          "link": "https://n.news.naver.com/article/374/0000550890?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "한국 다시 앞선 일본…\"작년 1인당 GDP 6달러 차로 역전\"",
-          "link": "https://n.news.naver.com/article/001/0016515260?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "“D램 1조 달러 돌파” 삼전닉스 큰 장 서나",
+          "link": "https://n.news.naver.com/article/050/0000114795?ntype=RANKING",
+          "press": "한경비즈니스"
         },
         {
-          "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
-          "link": "https://n.news.naver.com/article/032/0003490679?ntype=RANKING",
-          "press": "경향신문"
+          "title": "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
+          "link": "https://n.news.naver.com/article/437/0000526925?ntype=RANKING",
+          "press": "JTBC"
         },
         {
           "title": "일본, 한국 다시 역전…\"작년 1인당 GDP 차이 단 6달러\"",
@@ -240,53 +320,10 @@
       ],
       "related_titles": [
         "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
-        "日 1인당 GDP, 3년 만에 韓 추월…격차는 단 6달러",
-        "한국 다시 앞선 일본…\"작년 1인당 GDP 6달러 차로 역전\"",
-        "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+        "일본, 한국 다시 역전…\"작년 1인당 GDP 차이 단 6달러\"",
+        "“D램 1조 달러 돌파” 삼전닉스 큰 장 서나",
+        "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
         "일본, 한국 다시 역전…\"작년 1인당 GDP 차이 단 6달러\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-      "representative_link": "https://n.news.naver.com/article/014/0005623107?ntype=RANKING",
-      "press": "파이낸셜뉴스",
-      "related_articles": [
-        {
-          "title": "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
-          "link": "https://n.news.naver.com/article/277/0005859494?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-          "link": "https://n.news.naver.com/article/014/0005623107?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "“반도체 수출 규제에 외국인 1조원 투매”…코스피 2.21% 급락, 5200선 붕괴",
-          "link": "https://n.news.naver.com/article/138/0002253046?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "외인 이어 기관도 '팔자'로 돌아섰다…코스피·코스닥 1%대 하락",
-          "link": "https://n.news.naver.com/article/629/0000564108?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
-          "title": "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
-          "link": "https://n.news.naver.com/article/277/0005859494?ntype=RANKING",
-          "press": "아시아경제"
-        }
-      ],
-      "related_titles": [
-        "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
-        "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-        "“반도체 수출 규제에 외국인 1조원 투매”…코스피 2.21% 급락, 5200선 붕괴",
-        "외인 이어 기관도 '팔자'로 돌아섰다…코스피·코스닥 1%대 하락",
-        "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리"
       ],
       "category": "주식/코인"
     }
@@ -416,21 +453,21 @@
     },
     {
       "rank": 5,
-      "keyword": "처참한",
-      "series_title": "처참한의 몰락",
+      "keyword": "686",
+      "series_title": "686의 몰락",
       "count": 1,
-      "representative_title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+      "representative_title": "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DeDVvRUZWYlZuVHlyaktmSUx3eWJQMUN3OVJQM19uRmc3bnpCQ2c1WGJ6YVRhSEdRZ3ptTXp5Z1lrRnFQTmx5N0I5QUE3UmhiTWZxcW9uTGI?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+          "title": "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DeDVvRUZWYlZuVHlyaktmSUx3eWJQMUN3OVJQM19uRmc3bnpCQ2c1WGJ6YVRhSEdRZ3ptTXp5Z1lrRnFQTmx5N0I5QUE3UmhiTWZxcW9uTGI?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락"
+        "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도"
       ],
       "category": "몰락"
     }
@@ -439,7 +476,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 11,
+      "count": 10,
       "representative_title": "서울 아파트 매매 한 달 새 26.7% 급감",
       "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
       "press": "",
