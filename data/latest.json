@@ -1,238 +1,197 @@
 {
   "date": "2026-12-24",
-  "hour": "10",
-  "slot": "2026-12-24_10",
-  "crawled_at": "2026-12-24 10:00:05",
-  "total_articles": 403,
+  "hour": "13",
+  "slot": "2026-12-24_13",
+  "crawled_at": "2026-12-24 13:01:59",
+  "total_articles": 402,
   "topics": [
     {
       "rank": 1,
+      "keyword": "확정",
+      "count": 49,
+      "representative_title": "최태원→노소영 재산분할 9440억 최종 확정",
+      "representative_link": "https://n.news.naver.com/article/047/0002540609?ntype=RANKING",
+      "press": "오마이뉴스",
+      "related_articles": [
+        {
+          "title": "[속보] 대법, 윤석열 ‘명태균 무상 여론조사’ 무죄 확정",
+          "link": "https://n.news.naver.com/article/011/0004696286?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "[속보] 최태원, 노소영에 재산분할금 9,440억 지급 확정",
+          "link": "https://n.news.naver.com/article/052/0002451298?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "[속보] 윤석열 '명태균 여론조사' 무죄 확정...대법, 특검 상고 기각",
+          "link": "https://n.news.naver.com/article/052/0002451321?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "윤석열, '명태균 여론조사 수수 혐의' 무죄 확정",
+          "link": "https://n.news.naver.com/article/055/0001412846?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "최태원, 노소영에 9,440억 현금 지급 확정…9년 만에 소송 마무리",
+          "link": "https://n.news.naver.com/article/055/0001412824?ntype=RANKING",
+          "press": "SBS"
+        }
+      ],
+      "related_titles": [
+        "[속보] 대법, 윤석열 ‘명태균 무상 여론조사’ 무죄 확정",
+        "[속보] 최태원, 노소영에 재산분할금 9,440억 지급 확정",
+        "[속보] 윤석열 '명태균 여론조사' 무죄 확정...대법, 특검 상고 기각",
+        "윤석열, '명태균 여론조사 수수 혐의' 무죄 확정",
+        "최태원, 노소영에 9,440억 현금 지급 확정…9년 만에 소송 마무리"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 2,
+      "keyword": "최태원",
+      "count": 32,
+      "representative_title": "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정",
+      "representative_link": "https://n.news.naver.com/article/658/0000164824?ntype=RANKING",
+      "press": "국제신문",
+      "related_articles": [
+        {
+          "title": "‘세기의 이혼’ 9년 만에 마침표…최태원, SK 미래 먹거리 확보에 ‘속도’ [비즈360]",
+          "link": "https://n.news.naver.com/article/016/0002741380?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부(종합)",
+          "link": "https://n.news.naver.com/article/001/0016518703?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
+          "link": "https://n.news.naver.com/article/028/0002838367?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "대법 \"최태원, 노소영에 9440억원 지급\"…9년 소송 마무리",
+          "link": "https://n.news.naver.com/article/374/0000551204?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정",
+          "link": "https://n.news.naver.com/article/658/0000164824?ntype=RANKING",
+          "press": "국제신문"
+        }
+      ],
+      "related_titles": [
+        "‘세기의 이혼’ 9년 만에 마침표…최태원, SK 미래 먹거리 확보에 ‘속도’ [비즈360]",
+        "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부(종합)",
+        "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
+        "대법 \"최태원, 노소영에 9440억원 지급\"…9년 소송 마무리",
+        "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 3,
       "keyword": "탄핵",
-      "count": 44,
+      "count": 30,
       "representative_title": "헌법학자가 본 ‘대법원장 탄핵’의 헌정사적 의미",
       "representative_link": "https://n.news.naver.com/article/262/0000019944?ntype=RANKING",
       "press": "신동아",
       "related_articles": [
         {
-          "title": "국회 향한 대학생들…전남대·포스텍도 \"탄핵 반대\"",
-          "link": "https://n.news.naver.com/article/422/0000939318?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "총학생회장 차량 막고 항의…제주대, 밤샘 끝 탄핵 규탄문 채택",
+          "link": "https://n.news.naver.com/article/025/0003574907?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "\"연 끊고 싶냐\" 아버지 전화에도 모인 전남대생들…'탄핵 규탄' 가결",
-          "link": "https://n.news.naver.com/article/057/0001984016?ntype=RANKING",
-          "press": "MBN"
+          "title": "한준호 '공정' 역린 이은 '曺탄핵' 역풍…李대통령 입장표명 고심",
+          "link": "https://n.news.naver.com/article/421/0009363270?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "\"'인연 끊고 싶냐' 아버지 전화왔지만\" 전남대도 \"탄핵 규탄\" 91% 찬성",
-          "link": "https://n.news.naver.com/article/448/0000659407?ntype=RANKING",
-          "press": "TV조선"
+          "title": "제주대 21년 만에 학생총회…조희대 탄핵 규탄 결의 후 '파행'",
+          "link": "https://n.news.naver.com/article/421/0009362765?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "“5·18 정신에 부합한 탄핵 아냐”…전남대도 탄핵 규탄 결의",
-          "link": "https://n.news.naver.com/article/020/0003772117?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "“5·18 정신에 부합한 탄핵 아냐”…전남대도 탄핵 규탄 결의",
-          "link": "https://n.news.naver.com/article/020/0003772117?ntype=RANKING",
-          "press": "동아일보"
-        }
-      ],
-      "related_titles": [
-        "국회 향한 대학생들…전남대·포스텍도 \"탄핵 반대\"",
-        "\"연 끊고 싶냐\" 아버지 전화에도 모인 전남대생들…'탄핵 규탄' 가결",
-        "\"'인연 끊고 싶냐' 아버지 전화왔지만\" 전남대도 \"탄핵 규탄\" 91% 찬성",
-        "“5·18 정신에 부합한 탄핵 아냐”…전남대도 탄핵 규탄 결의",
-        "“5·18 정신에 부합한 탄핵 아냐”…전남대도 탄핵 규탄 결의"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 2,
-      "keyword": "규탄",
-      "count": 33,
-      "representative_title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
-      "representative_link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
-      "press": "연합뉴스",
-      "related_articles": [
-        {
-          "title": "‘5.18 민주운동 성지’ 전남대, 또 다시 민주주의 택했다…曺 탄핵소추 규탄 의결",
-          "link": "https://n.news.naver.com/article/016/0002741184?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
-          "link": "https://n.news.naver.com/article/001/0016518115?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "서강대교에 울려 퍼진 젊은 함성... 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
-          "link": "https://n.news.naver.com/article/469/0000973322?ntype=RANKING",
+          "title": "\"각하, 정치를 좀 대국적으로 하십시오\"… 5.18 광장에서도 '탄핵 규탄' 나왔다",
+          "link": "https://n.news.naver.com/article/469/0000973355?ntype=RANKING",
           "press": "한국일보"
         },
         {
-          "title": "“공공기관도, 전리품도 아니다”…농협노조, 중앙회 강제 이전 규탄",
-          "link": "https://n.news.naver.com/article/662/0000111368?ntype=RANKING",
-          "press": "농민신문"
-        },
-        {
-          "title": "[르포]'조희대 대법원장 탄핵소추 규탄' 대학생들, 한강다리를 넘어 국회 앞으로 집결",
-          "link": "https://n.news.naver.com/article/654/0000218880?ntype=RANKING",
-          "press": "강원도민일보"
+          "title": "\"착각 버려라\" 전남대도 돌아섰다…호남까지 번진 '曺 탄핵' 역풍",
+          "link": "https://n.news.naver.com/article/586/0000145019?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "‘5.18 민주운동 성지’ 전남대, 또 다시 민주주의 택했다…曺 탄핵소추 규탄 의결",
-        "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
-        "서강대교에 울려 퍼진 젊은 함성... 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
-        "“공공기관도, 전리품도 아니다”…농협노조, 중앙회 강제 이전 규탄",
-        "[르포]'조희대 대법원장 탄핵소추 규탄' 대학생들, 한강다리를 넘어 국회 앞으로 집결"
+        "총학생회장 차량 막고 항의…제주대, 밤샘 끝 탄핵 규탄문 채택",
+        "한준호 '공정' 역린 이은 '曺탄핵' 역풍…李대통령 입장표명 고심",
+        "제주대 21년 만에 학생총회…조희대 탄핵 규탄 결의 후 '파행'",
+        "\"각하, 정치를 좀 대국적으로 하십시오\"… 5.18 광장에서도 '탄핵 규탄' 나왔다",
+        "\"착각 버려라\" 전남대도 돌아섰다…호남까지 번진 '曺 탄핵' 역풍"
       ],
-      "category": "노동/파업"
-    },
-    {
-      "rank": 3,
-      "keyword": "대학생",
-      "count": 23,
-      "representative_title": "'질서정연' 탄핵규탄 대학생 집회…'쓰레기 줍고' 끝냈다",
-      "representative_link": "https://n.news.naver.com/article/374/0000551165?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "대학생 만남 거절당한 여당 \"집회 참여 안 해…지도부 국회 대기\"",
-          "link": "https://n.news.naver.com/article/057/0001984007?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "대학생 5000명 시국선언한 신촌거리…그들이 남긴 쓰레기는",
-          "link": "https://n.news.naver.com/article/020/0003772087?ntype=RANKING",
-          "press": "동아일보"
-        },
-        {
-          "title": "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나",
-          "link": "https://n.news.naver.com/article/437/0000527116?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "대학생 8500여명 국회 앞 집결…\"사법부에 가한 정치 보복\"",
-          "link": "https://n.news.naver.com/article/437/0000527136?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "“윤석열이 옳았다” “지금이 내란”…대학생 궐기에 숟가락 얹는 극우와 윤어게인",
-          "link": "https://n.news.naver.com/article/032/0003490835?ntype=RANKING",
-          "press": "경향신문"
-        }
-      ],
-      "related_titles": [
-        "대학생 만남 거절당한 여당 \"집회 참여 안 해…지도부 국회 대기\"",
-        "대학생 5000명 시국선언한 신촌거리…그들이 남긴 쓰레기는",
-        "[비하인드 뉴스] \"대학생 떨고 있는데 뭐하세요?\"…왜 아이유한테 따지나",
-        "대학생 8500여명 국회 앞 집결…\"사법부에 가한 정치 보복\"",
-        "“윤석열이 옳았다” “지금이 내란”…대학생 궐기에 숟가락 얹는 극우와 윤어게인"
-      ],
-      "category": "정치"
+      "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "국회",
-      "count": 22,
-      "representative_title": "'과잠' 행렬에 '정치 발언'은 퇴장…국회 행진도 질서 있게",
-      "representative_link": "https://n.news.naver.com/article/422/0000939270?ntype=RANKING",
-      "press": "연합뉴스TV",
+      "keyword": "무죄",
+      "count": 25,
+      "representative_title": "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각",
+      "representative_link": "https://n.news.naver.com/article/656/0000196520?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "'과잠' 행렬에 '정치 발언'은 퇴장…국회 행진도 질서 있게",
-          "link": "https://n.news.naver.com/article/422/0000939270?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
+          "link": "https://n.news.naver.com/article/437/0000527198?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "편가르는 정치에 거리 둔 대학생들…국회 앞 '공존'을 말하다",
-          "link": "https://n.news.naver.com/article/001/0016518111?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
-          "link": "https://n.news.naver.com/article/015/0005369230?ntype=RANKING",
-          "press": "한국경제"
-        },
-        {
-          "title": "유인태 전 국회 사무총장 \"민주당, 총선 포기해야 될 것\" 경고",
-          "link": "https://n.news.naver.com/article/656/0000196487?ntype=RANKING",
+          "title": "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각",
+          "link": "https://n.news.naver.com/article/656/0000196520?ntype=RANKING",
           "press": "대전일보"
-        },
-        {
-          "title": "8,500명 참여한 '대법원장 탄핵규탄' 국회 집회 마무리…대학가 학생총회 이어져",
-          "link": "https://n.news.naver.com/article/657/0000058959?ntype=RANKING",
-          "press": "대구MBC"
         }
       ],
       "related_titles": [
-        "'과잠' 행렬에 '정치 발언'은 퇴장…국회 행진도 질서 있게",
-        "편가르는 정치에 거리 둔 대학생들…국회 앞 '공존'을 말하다",
-        "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
-        "유인태 전 국회 사무총장 \"민주당, 총선 포기해야 될 것\" 경고",
-        "8,500명 참여한 '대법원장 탄핵규탄' 국회 집회 마무리…대학가 학생총회 이어져"
+        "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
+        "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "조희대",
+      "keyword": "지급",
       "count": 21,
-      "representative_title": "법학 교수·변호사 등 115명 \"헌재, 조희대 퇴임 전 파면해야\"",
-      "representative_link": "https://n.news.naver.com/article/052/0002451216?ntype=RANKING",
-      "press": "YTN",
+      "representative_title": "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급",
+      "representative_link": "https://n.news.naver.com/article/293/0000095320?ntype=RANKING",
+      "press": "블로터",
       "related_articles": [
         {
-          "title": "법학 교수·변호사 등 115명 \"헌재, 조희대 퇴임 전 파면해야\"",
-          "link": "https://n.news.naver.com/article/052/0002451216?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "한병도 “국민의힘, 오직 조희대 살리기만 몰두…민생도 국가 미래도 안중에 없어” [현장영상]",
-          "link": "https://n.news.naver.com/article/449/0000371785?ntype=RANKING",
-          "press": "채널A"
-        },
-        {
-          "title": "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\"",
-          "link": "https://n.news.naver.com/article/047/0002540537?ntype=RANKING",
-          "press": "오마이뉴스"
-        },
-        {
-          "title": "[속보] 32개 대학 \"조희대 탄핵은 '정치보복'\" 규정...'민주주의는 그런 것이 아닙니다'",
-          "link": "https://n.news.naver.com/article/655/0000034048?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급",
+          "link": "https://n.news.naver.com/article/293/0000095320?ntype=RANKING",
+          "press": "블로터"
         }
       ],
       "related_titles": [
-        "법학 교수·변호사 등 115명 \"헌재, 조희대 퇴임 전 파면해야\"",
-        "한병도 “국민의힘, 오직 조희대 살리기만 몰두…민생도 국가 미래도 안중에 없어” [현장영상]",
-        "김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설명 말고 들으러 오라\"",
-        "[속보] 32개 대학 \"조희대 탄핵은 '정치보복'\" 규정...'민주주의는 그런 것이 아닙니다'"
+        "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "내년",
-      "count": 5,
+      "count": 3,
       "representative_title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
       "representative_link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
       "press": "매경이코노미",
       "related_articles": [
         {
-          "title": "\"코스피 다시 9000 간다\"…증권사 내년 전망에 개미들 분노 \"맞지도 않는 전망\"",
-          "link": "https://n.news.naver.com/article/014/0005624083?ntype=RANKING",
-          "press": "파이낸셜뉴스"
-        },
-        {
-          "title": "\"스페이스X, 내년 엔비디아칩 334조원 산다\"...주가 '들썩'",
-          "link": "https://n.news.naver.com/article/215/0001277334?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
+          "press": "매경이코노미"
         },
         {
           "title": "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
@@ -240,151 +199,27 @@
           "press": "SBS Biz"
         },
         {
+          "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+          "link": "https://n.news.naver.com/article/243/0000107527?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
           "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
           "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
           "press": "매경이코노미"
         },
         {
-          "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
-          "link": "https://n.news.naver.com/article/243/0000107527?ntype=RANKING",
-          "press": "이코노미스트"
+          "title": "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
+          "link": "https://n.news.naver.com/article/374/0000551163?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "\"코스피 다시 9000 간다\"…증권사 내년 전망에 개미들 분노 \"맞지도 않는 전망\"",
-        "\"스페이스X, 내년 엔비디아칩 334조원 산다\"...주가 '들썩'",
-        "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
         "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-        "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
-      "keyword": "투자",
-      "count": 4,
-      "representative_title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
-      "representative_link": "https://n.news.naver.com/article/008/0005459771?ntype=RANKING",
-      "press": "머니투데이",
-      "related_articles": [
-        {
-          "title": "'대규모 투자' 들뜬 새만금.. 갈등 해소·현실성 '시험대'",
-          "link": "https://n.news.naver.com/article/659/0000049836?ntype=RANKING",
-          "press": "전주MBC"
-        },
-        {
-          "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
-          "link": "https://n.news.naver.com/article/016/0002741208?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
-          "link": "https://n.news.naver.com/article/008/0005459771?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "아드리엘, 키움인베스트먼트, JYP파트너스서 연이어 투자 유치… 글로벌 사업 확장 본격화",
-          "link": "https://n.news.naver.com/article/353/0000057712?ntype=RANKING",
-          "press": "중앙SUNDAY"
-        },
-        {
-          "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
-          "link": "https://n.news.naver.com/article/016/0002741208?ntype=RANKING",
-          "press": "헤럴드경제"
-        }
-      ],
-      "related_titles": [
-        "'대규모 투자' 들뜬 새만금.. 갈등 해소·현실성 '시험대'",
-        "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
-        "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
-        "아드리엘, 키움인베스트먼트, JYP파트너스서 연이어 투자 유치… 글로벌 사업 확장 본격화",
-        "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "증시",
-      "count": 3,
-      "representative_title": "증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다",
-      "representative_link": "https://n.news.naver.com/article/123/0002396855?ntype=RANKING",
-      "press": "조세일보",
-      "related_articles": [
-        {
-          "title": "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-          "link": "https://n.news.naver.com/article/366/0001213766?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다",
-          "link": "https://n.news.naver.com/article/123/0002396855?ntype=RANKING",
-          "press": "조세일보"
-        },
-        {
-          "title": "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-          "link": "https://n.news.naver.com/article/366/0001213766?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다",
-          "link": "https://n.news.naver.com/article/123/0002396855?ntype=RANKING",
-          "press": "조세일보"
-        },
-        {
-          "title": "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-          "link": "https://n.news.naver.com/article/366/0001213766?ntype=RANKING",
-          "press": "조선비즈"
-        }
-      ],
-      "related_titles": [
-        "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-        "증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다",
-        "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-        "증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다",
-        "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "기관",
-      "count": 3,
-      "representative_title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
-      "representative_link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
-      "press": "대전일보",
-      "related_articles": [
-        {
-          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
-          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
-          "press": "대전일보"
-        },
-        {
-          "title": "[2차 공공기관 이전] 18개 기관 강원 온다&#8943;보건 의료 중추기지로",
-          "link": "https://n.news.naver.com/article/087/0001240321?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
-          "link": "https://n.news.naver.com/article/660/0000124266?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "[2차 공공기관 이전] 18개 기관 강원 온다&#8943;보건 의료 중추기지로",
-          "link": "https://n.news.naver.com/article/087/0001240321?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
-          "link": "https://n.news.naver.com/article/656/0000196451?ntype=RANKING",
-          "press": "대전일보"
-        }
-      ],
-      "related_titles": [
-        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
-        "[2차 공공기관 이전] 18개 기관 강원 온다&#8943;보건 의료 중추기지로",
-        "\"우려가 현실로\"…전남광주 중점 유치 기관 10곳 중 3곳뿐",
-        "[2차 공공기관 이전] 18개 기관 강원 온다&#8943;보건 의료 중추기지로",
-        "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지"
+        "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
+        "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
+        "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자"
       ],
       "category": "주식/코인"
     }
@@ -508,68 +343,24 @@
     },
     {
       "rank": 5,
-      "keyword": "법치주",
-      "series_title": "법치주의 몰락",
+      "keyword": "국가",
+      "series_title": "국가의 몰락",
       "count": 1,
-      "representative_title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+      "representative_title": "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타",
+      "representative_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFbTBES3pMMXVMVkd4WVBnTkJJbTMxaE9ITzFzZGpEYTlkTjg5SFVvdExWS0szVkt2UXU4?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
+          "title": "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFbTBES3pMMXVMVkd4WVBnTkJJbTMxaE9ITzFzZGpEYTlkTjg5SFVvdExWS0szVkt2UXU4?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]"
+        "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타"
       ],
       "category": "몰락"
     }
   ],
-  "budongsan_topics": [
-    {
-      "rank": 1,
-      "keyword": "서울",
-      "count": 7,
-      "representative_title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dkpBa1llMlRmbmZRa08wZ2hkUVNlWWFDZVhjWlZtOTV5S1ByVkhyVDVXWnRoTWFGcE96dHZHU3Z5RUFyNE5Tc09jVXFWYkVzdEh4NUFhRGVJb0dtam1OZ200enItbHM?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CS1gzbmRONXhMTTdQV0hWaGlnWGF5Tll0dHBfRWVwZ1ZpWEhIN0JhUnVDODFxb2lZMy1PTmJ6eUdFS0FOc0lIQ3ZEdWhGUG11em01eExRd0RFT0Q1SEVBM9IBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
-          "press": ""
-        },
-        {
-          "title": "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vOUFaMmxkMHBXTFBldG1SbWdxUExheGFFS2M2U29PamJFX1BuT195WmZHWVlTbnJWVTU4YVBqNDd1bjJNNWV0UFdCMkgzeHdYY2Z3WUlEenhkZlNRd0Y1RHZGVQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83ZWZxVnRqTGlTc3Y0Q256Wjc1SGlBZ1Z0b1NyaFc5RlNIMWZTN1MzWkxGUXFBSTh0dFVmV3V6UmV2Mk4yS0w3QVRtLUZuZVpwbnh6dGh4MThHeDjSAWBBVV95cUxQOU5CYlZqTDU0WjZ5NHNQVDhVeVpyV1haU09wSlF3TU1lVUNLYVliYXJvTTBpcUd1MVM2MmNiOWZUNGpjbm42VTV1N2diX0R2ankzU3Z0cUFiXzh5aE1RM1k?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
-        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-        "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
-        "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
-        "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)"
-      ],
-      "category": "부동산"
-    }
-  ]
+  "budongsan_topics": []
 }
