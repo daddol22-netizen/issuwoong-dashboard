@@ -1,225 +1,280 @@
 {
   "date": "2026-12-24",
-  "hour": "13",
-  "slot": "2026-12-24_13",
-  "crawled_at": "2026-12-24 13:01:59",
-  "total_articles": 402,
+  "hour": "16",
+  "slot": "2026-12-24_16",
+  "crawled_at": "2026-12-24 16:00:04",
+  "total_articles": 400,
   "topics": [
     {
       "rank": 1,
-      "keyword": "확정",
-      "count": 49,
-      "representative_title": "최태원→노소영 재산분할 9440억 최종 확정",
-      "representative_link": "https://n.news.naver.com/article/047/0002540609?ntype=RANKING",
-      "press": "오마이뉴스",
-      "related_articles": [
-        {
-          "title": "[속보] 대법, 윤석열 ‘명태균 무상 여론조사’ 무죄 확정",
-          "link": "https://n.news.naver.com/article/011/0004696286?ntype=RANKING",
-          "press": "서울경제"
-        },
-        {
-          "title": "[속보] 최태원, 노소영에 재산분할금 9,440억 지급 확정",
-          "link": "https://n.news.naver.com/article/052/0002451298?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "[속보] 윤석열 '명태균 여론조사' 무죄 확정...대법, 특검 상고 기각",
-          "link": "https://n.news.naver.com/article/052/0002451321?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "윤석열, '명태균 여론조사 수수 혐의' 무죄 확정",
-          "link": "https://n.news.naver.com/article/055/0001412846?ntype=RANKING",
-          "press": "SBS"
-        },
-        {
-          "title": "최태원, 노소영에 9,440억 현금 지급 확정…9년 만에 소송 마무리",
-          "link": "https://n.news.naver.com/article/055/0001412824?ntype=RANKING",
-          "press": "SBS"
-        }
-      ],
-      "related_titles": [
-        "[속보] 대법, 윤석열 ‘명태균 무상 여론조사’ 무죄 확정",
-        "[속보] 최태원, 노소영에 재산분할금 9,440억 지급 확정",
-        "[속보] 윤석열 '명태균 여론조사' 무죄 확정...대법, 특검 상고 기각",
-        "윤석열, '명태균 여론조사 수수 혐의' 무죄 확정",
-        "최태원, 노소영에 9,440억 현금 지급 확정…9년 만에 소송 마무리"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 2,
-      "keyword": "최태원",
-      "count": 32,
-      "representative_title": "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정",
-      "representative_link": "https://n.news.naver.com/article/658/0000164824?ntype=RANKING",
-      "press": "국제신문",
-      "related_articles": [
-        {
-          "title": "‘세기의 이혼’ 9년 만에 마침표…최태원, SK 미래 먹거리 확보에 ‘속도’ [비즈360]",
-          "link": "https://n.news.naver.com/article/016/0002741380?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부(종합)",
-          "link": "https://n.news.naver.com/article/001/0016518703?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
-          "link": "https://n.news.naver.com/article/028/0002838367?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "대법 \"최태원, 노소영에 9440억원 지급\"…9년 소송 마무리",
-          "link": "https://n.news.naver.com/article/374/0000551204?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정",
-          "link": "https://n.news.naver.com/article/658/0000164824?ntype=RANKING",
-          "press": "국제신문"
-        }
-      ],
-      "related_titles": [
-        "‘세기의 이혼’ 9년 만에 마침표…최태원, SK 미래 먹거리 확보에 ‘속도’ [비즈360]",
-        "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부(종합)",
-        "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
-        "대법 \"최태원, 노소영에 9440억원 지급\"…9년 소송 마무리",
-        "최태원, 노소영에게 9440억 원 현금 지급 판결 최종확정"
-      ],
-      "category": "사회/일반"
-    },
-    {
-      "rank": 3,
       "keyword": "탄핵",
-      "count": 30,
+      "count": 36,
       "representative_title": "헌법학자가 본 ‘대법원장 탄핵’의 헌정사적 의미",
       "representative_link": "https://n.news.naver.com/article/262/0000019944?ntype=RANKING",
       "press": "신동아",
       "related_articles": [
         {
-          "title": "총학생회장 차량 막고 항의…제주대, 밤샘 끝 탄핵 규탄문 채택",
-          "link": "https://n.news.naver.com/article/025/0003574907?ntype=RANKING",
-          "press": "중앙일보"
+          "title": "‘탄핵 규탄’ 제주대, 총학회장 사퇴요구 빗발…무슨일?",
+          "link": "https://n.news.naver.com/article/020/0003772247?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "한준호 '공정' 역린 이은 '曺탄핵' 역풍…李대통령 입장표명 고심",
-          "link": "https://n.news.naver.com/article/421/0009363270?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "李지지율 7%p 급락 36%, 취임후 최저…曺탄핵 “기각” 56%-“인용” 31%",
+          "link": "https://n.news.naver.com/article/020/0003772283?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "제주대 21년 만에 학생총회…조희대 탄핵 규탄 결의 후 '파행'",
-          "link": "https://n.news.naver.com/article/421/0009362765?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "'탄핵 책임 통감' 이언주 현수막에‥\"올바르지 않아\" 당내 비판",
+          "link": "https://n.news.naver.com/article/214/0001544258?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "\"각하, 정치를 좀 대국적으로 하십시오\"… 5.18 광장에서도 '탄핵 규탄' 나왔다",
-          "link": "https://n.news.naver.com/article/469/0000973355?ntype=RANKING",
-          "press": "한국일보"
+          "title": "대학가 '曺탄핵 찬성' 목소리도…견해 달라도 함께 토론·표결",
+          "link": "https://n.news.naver.com/article/001/0016518714?ntype=RANKING",
+          "press": "연합뉴스"
         },
         {
-          "title": "\"착각 버려라\" 전남대도 돌아섰다…호남까지 번진 '曺 탄핵' 역풍",
-          "link": "https://n.news.naver.com/article/586/0000145019?ntype=RANKING",
-          "press": "시사저널"
+          "title": "'대법원장 탄핵' 대학생 총궐기에…조희대 측 \"소추 본질 꿰뚫어 봐\"",
+          "link": "https://n.news.naver.com/article/437/0000527226?ntype=RANKING",
+          "press": "JTBC"
         }
       ],
       "related_titles": [
-        "총학생회장 차량 막고 항의…제주대, 밤샘 끝 탄핵 규탄문 채택",
-        "한준호 '공정' 역린 이은 '曺탄핵' 역풍…李대통령 입장표명 고심",
-        "제주대 21년 만에 학생총회…조희대 탄핵 규탄 결의 후 '파행'",
-        "\"각하, 정치를 좀 대국적으로 하십시오\"… 5.18 광장에서도 '탄핵 규탄' 나왔다",
-        "\"착각 버려라\" 전남대도 돌아섰다…호남까지 번진 '曺 탄핵' 역풍"
+        "‘탄핵 규탄’ 제주대, 총학회장 사퇴요구 빗발…무슨일?",
+        "李지지율 7%p 급락 36%, 취임후 최저…曺탄핵 “기각” 56%-“인용” 31%",
+        "'탄핵 책임 통감' 이언주 현수막에‥\"올바르지 않아\" 당내 비판",
+        "대학가 '曺탄핵 찬성' 목소리도…견해 달라도 함께 토론·표결",
+        "'대법원장 탄핵' 대학생 총궐기에…조희대 측 \"소추 본질 꿰뚫어 봐\""
       ],
       "category": "국제"
     },
     {
-      "rank": 4,
-      "keyword": "무죄",
-      "count": 25,
-      "representative_title": "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각",
-      "representative_link": "https://n.news.naver.com/article/656/0000196520?ntype=RANKING",
-      "press": "대전일보",
+      "rank": 2,
+      "keyword": "대통령",
+      "count": 29,
+      "representative_title": "李 대통령 긍정평가 36%.. '최저치' 경신 [NBS]",
+      "representative_link": "https://n.news.naver.com/article/659/0000049852?ntype=RANKING",
+      "press": "전주MBC",
       "related_articles": [
         {
-          "title": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
-          "link": "https://n.news.naver.com/article/437/0000527198?ntype=RANKING",
+          "title": "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+          "link": "https://n.news.naver.com/article/277/0005860768?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "[속보] 이 대통령 “공공기관 독립성, 소재지 따라 결정되는 것 아냐”",
+          "link": "https://n.news.naver.com/article/022/0004185636?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "\"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"",
+          "link": "https://n.news.naver.com/article/437/0000527217?ntype=RANKING",
           "press": "JTBC"
         },
         {
-          "title": "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각",
-          "link": "https://n.news.naver.com/article/656/0000196520?ntype=RANKING",
-          "press": "대전일보"
+          "title": "[속보]이 대통령 “기득권 저항에 주저말고 창의적 정책 과감히 추진해야”",
+          "link": "https://n.news.naver.com/article/032/0003491064?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "[속보]국민 65.7% “李대통령 재판 재개 필요하다” -코리아정보리서치",
+          "link": "https://n.news.naver.com/article/021/0002842299?ntype=RANKING",
+          "press": "문화일보"
         }
       ],
       "related_titles": [
-        "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
-        "김건희 이어 윤석열도 '명태균 여론조사' 무죄… 대법, 상고 기각"
+        "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+        "[속보] 이 대통령 “공공기관 독립성, 소재지 따라 결정되는 것 아냐”",
+        "\"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"",
+        "[속보]이 대통령 “기득권 저항에 주저말고 창의적 정책 과감히 추진해야”",
+        "[속보]국민 65.7% “李대통령 재판 재개 필요하다” -코리아정보리서치"
       ],
-      "category": "사회/일반"
+      "category": "정치"
+    },
+    {
+      "rank": 3,
+      "keyword": "발견",
+      "count": 25,
+      "representative_title": "청주 야산서 여고생 숨진 채 발견",
+      "representative_link": "https://n.news.naver.com/article/082/0001413326?ntype=RANKING",
+      "press": "부산일보",
+      "related_articles": [
+        {
+          "title": "청주 야산서 10대 여고생 숨진 채 발견…경찰 수사",
+          "link": "https://n.news.naver.com/article/023/0004017346?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "실종 노인 찾다가…청주 야산서 숨진 여고생 발견",
+          "link": "https://n.news.naver.com/article/020/0003772294?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "“유명 모텔 객실서 ‘몰카’ 발견, 소름 끼쳐”…전부 뒤졌더니 “어라?”",
+          "link": "https://n.news.naver.com/article/081/0003711997?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "청주 야산서 여고생 숨진 채 발견… “몸에는 찔린 상처”",
+          "link": "https://n.news.naver.com/article/081/0003711972?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "청주 야산에서 10대 여고생 흉기 찔려 숨진 채 발견",
+          "link": "https://n.news.naver.com/article/214/0001544261?ntype=RANKING",
+          "press": "MBC"
+        }
+      ],
+      "related_titles": [
+        "청주 야산서 10대 여고생 숨진 채 발견…경찰 수사",
+        "실종 노인 찾다가…청주 야산서 숨진 여고생 발견",
+        "“유명 모텔 객실서 ‘몰카’ 발견, 소름 끼쳐”…전부 뒤졌더니 “어라?”",
+        "청주 야산서 여고생 숨진 채 발견… “몸에는 찔린 상처”",
+        "청주 야산에서 10대 여고생 흉기 찔려 숨진 채 발견"
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 4,
+      "keyword": "숨진",
+      "count": 21,
+      "representative_title": "이미 숨진 7세 딸과 전입신고한 30대 아빠…석 달간 사망 사실 숨겼다",
+      "representative_link": "https://n.news.naver.com/article/666/0000138078?ntype=RANKING",
+      "press": "경기일보",
+      "related_articles": [
+        {
+          "title": "이미 숨진 7세 딸과 전입신고한 30대 아빠…석 달간 사망 사실 숨겼다",
+          "link": "https://n.news.naver.com/article/666/0000138078?ntype=RANKING",
+          "press": "경기일보"
+        }
+      ],
+      "related_titles": [
+        "이미 숨진 7세 딸과 전입신고한 30대 아빠…석 달간 사망 사실 숨겼다"
+      ],
+      "category": "사건/사고"
     },
     {
       "rank": 5,
-      "keyword": "지급",
-      "count": 21,
-      "representative_title": "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급",
-      "representative_link": "https://n.news.naver.com/article/293/0000095320?ntype=RANKING",
-      "press": "블로터",
+      "keyword": "조희대",
+      "count": 19,
+      "representative_title": "與 \"조희대 탄핵은 트리거…한준호 얘기 더 많이 해\"",
+      "representative_link": "https://n.news.naver.com/article/002/0002471972?ntype=RANKING",
+      "press": "프레시안",
       "related_articles": [
         {
-          "title": "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급",
-          "link": "https://n.news.naver.com/article/293/0000095320?ntype=RANKING",
-          "press": "블로터"
+          "title": "다음 주 탄핵심판 첫 변론준비기일...조희대 측 \"기피 보류\"",
+          "link": "https://n.news.naver.com/article/052/0002451367?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "‘부산갈매기’ 부르고 “마” 외친 대학생들… “조희대 오만” 강공 택한 與",
+          "link": "https://n.news.naver.com/article/082/0001413320?ntype=RANKING",
+          "press": "부산일보"
+        },
+        {
+          "title": "與 \"조희대 탄핵은 트리거…한준호 얘기 더 많이 해\"",
+          "link": "https://n.news.naver.com/article/002/0002471972?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "윤석열, 김건희 이어 '명태균 여론조사' 무죄 확정…조희대 전합 판결 따라",
+          "link": "https://n.news.naver.com/article/629/0000565105?ntype=RANKING",
+          "press": "더팩트"
         }
       ],
       "related_titles": [
-        "'통큰 결단' 주성엔지니어링, 임직원 500여명에 자사주 지급"
+        "다음 주 탄핵심판 첫 변론준비기일...조희대 측 \"기피 보류\"",
+        "‘부산갈매기’ 부르고 “마” 외친 대학생들… “조희대 오만” 강공 택한 與",
+        "與 \"조희대 탄핵은 트리거…한준호 얘기 더 많이 해\"",
+        "윤석열, 김건희 이어 '명태균 여론조사' 무죄 확정…조희대 전합 판결 따라"
       ],
-      "category": "사회/일반"
+      "category": "국제"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "내년",
-      "count": 3,
-      "representative_title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-      "representative_link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
-      "press": "매경이코노미",
+      "keyword": "선물",
+      "count": 5,
+      "representative_title": "2천만원 시계 사줬는데…악몽 된 일본 연인의 성탄 선물",
+      "representative_link": "https://n.news.naver.com/article/028/0002838381?ntype=RANKING",
+      "press": "한겨레",
       "related_articles": [
         {
-          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "“우주 최강만큼 사랑해” 10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶 선물",
+          "link": "https://n.news.naver.com/article/022/0004185617?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
-          "link": "https://n.news.naver.com/article/374/0000551163?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "\"301호 아이들 엄마입니다\"…출근길 훈훈하게 만든 이웃 주민의 크리스마스 선물 [따뜻했슈]",
+          "link": "https://n.news.naver.com/article/014/0005624298?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
-          "link": "https://n.news.naver.com/article/243/0000107527?ntype=RANKING",
-          "press": "이코노미스트"
+          "title": "2천만원 시계 사줬는데…악몽 된 일본 연인의 성탄 선물",
+          "link": "https://n.news.naver.com/article/028/0002838381?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "10살 아들 두고 떠난 아빠…장기기증으로 5명에 새 삶 선물",
+          "link": "https://n.news.naver.com/article/654/0000219005?ntype=RANKING",
+          "press": "강원도민일보"
         },
         {
-          "title": "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
-          "link": "https://n.news.naver.com/article/374/0000551163?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "\"우주최강만큼 사랑해\" 10살 아들 두고 떠난 아빠…5명에게 새 삶 선물",
+          "link": "https://n.news.naver.com/article/053/0000064116?ntype=RANKING",
+          "press": "주간조선"
         }
       ],
       "related_titles": [
-        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-        "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자",
-        "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
-        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-        "AI도 반도체도…SK하이닉스, 내년 관련 펀드 13조4천억 출자"
+        "“우주 최강만큼 사랑해” 10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶 선물",
+        "\"301호 아이들 엄마입니다\"…출근길 훈훈하게 만든 이웃 주민의 크리스마스 선물 [따뜻했슈]",
+        "2천만원 시계 사줬는데…악몽 된 일본 연인의 성탄 선물",
+        "10살 아들 두고 떠난 아빠…장기기증으로 5명에 새 삶 선물",
+        "\"우주최강만큼 사랑해\" 10살 아들 두고 떠난 아빠…5명에게 새 삶 선물"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "지지율",
+      "count": 4,
+      "representative_title": "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+      "representative_link": "https://n.news.naver.com/article/277/0005860768?ntype=RANKING",
+      "press": "아시아경제",
+      "related_articles": [
+        {
+          "title": "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+          "link": "https://n.news.naver.com/article/277/0005860768?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "李지지율 7%p 급락 36%, 취임후 최저…曺탄핵 “기각” 56%-“인용” 31%",
+          "link": "https://n.news.naver.com/article/020/0003772283?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "'7%p 급락' 李대통령 지지율 또 죄저치…'曺탄핵 기각해야' 56%",
+          "link": "https://n.news.naver.com/article/002/0002471975?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "반등 요인 있나…李대통령 지지율 36%로 급락해 취임 후 또 최저치[NBS]",
+          "link": "https://n.news.naver.com/article/586/0000145047?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+          "link": "https://n.news.naver.com/article/277/0005860768?ntype=RANKING",
+          "press": "아시아경제"
+        }
+      ],
+      "related_titles": [
+        "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]",
+        "李지지율 7%p 급락 36%, 취임후 최저…曺탄핵 “기각” 56%-“인용” 31%",
+        "'7%p 급락' 李대통령 지지율 또 죄저치…'曺탄핵 기각해야' 56%",
+        "반등 요인 있나…李대통령 지지율 36%로 급락해 취임 후 또 최저치[NBS]",
+        "李대통령 36%·민주 30%…2주 새 지지율 동반 급락[폴폴뉴스]"
       ],
       "category": "주식/코인"
     }
@@ -343,24 +398,106 @@
     },
     {
       "rank": 5,
-      "keyword": "국가",
-      "series_title": "국가의 몰락",
+      "keyword": "법치주",
+      "series_title": "법치주의 몰락",
       "count": 1,
-      "representative_title": "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타",
-      "representative_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFbTBES3pMMXVMVkd4WVBnTkJJbTMxaE9ITzFzZGpEYTlkTjg5SFVvdExWS0szVkt2UXU4?oc=5",
+      "representative_title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFbTBES3pMMXVMVkd4WVBnTkJJbTMxaE9ITzFzZGpEYTlkTjg5SFVvdExWS0szVkt2UXU4?oc=5",
+          "title": "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bk5xMjJLa1NJZFV3M2dkWGdFaWNzSzd6b1F6NmZHNno3eGR6dVk3WGxPdWswWmdBcmhWSng1Rmp1dlZGUHNRR1l4WWtCVjJ5VlNDSFZoeDZsejQ1Q0HSAWNBVV95cUxNMG5fVEkyYUF5QnBnUjdLY2F3OWJPSWJqaTZhZU04S19rSDRSZHhvTXZLN0Vka2loUWJYMjdFMDNZWnJJcUFTVlp4OVlVcGI4MGF1azZ6VkdEcERrM2NuYjkzX1E?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "국가의 몰락 | 그레이트 하모니 21 | 라나 다스굽타"
+        "중대 학생 “법치주의 몰락, 여러분에게 다가왔다” [현장영상]"
       ],
       "category": "몰락"
     }
   ],
-  "budongsan_topics": []
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 6,
+      "representative_title": "서울 아파트 매매 한 달 새 26.7% 급감",
+      "representative_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dkpBa1llMlRmbmZRa08wZ2hkUVNlWWFDZVhjWlZtOTV5S1ByVkhyVDVXWnRoTWFGcE96dHZHU3Z5RUFyNE5Tc09jVXFWYkVzdEh4NUFhRGVJb0dtam1OZ200enItbHM?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNNIBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 아파트 매매 한 달 새 26.7% 급감",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
+          "press": ""
+        },
+        {
+          "title": "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vOUFaMmxkMHBXTFBldG1SbWdxUExheGFFS2M2U29PamJFX1BuT195WmZHWVlTbnJWVTU4YVBqNDd1bjJNNWV0UFdCMkgzeHdYY2Z3WUlEenhkZlNRd0Y1RHZGVQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
+        "서울 아파트 매매 한 달 새 26.7% 급감",
+        "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+        "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "강남",
+      "count": 3,
+      "representative_title": "(부동산정책 18개월)①강남 집값 잡았지만…강북 풍선효과에 전세 불안",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUUxJanVjYkZfRElneG9NN09DOG01R1U3YVJJME9Lc0wxd0tucDdvY3NrY3JDX19mV3FCLUNGTHNFVzh3aWctRjlwTEFfMzNjWkpQQUpJTExfN09aaUdYZg?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "(부동산정책 18개월)①강남 집값 잡았지만…강북 풍선효과에 전세 불안",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUUxJanVjYkZfRElneG9NN09DOG01R1U3YVJJME9Lc0wxd0tucDdvY3NrY3JDX19mV3FCLUNGTHNFVzh3aWctRjlwTEFfMzNjWkpQQUpJTExfN09aaUdYZg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "(부동산정책 18개월)①강남 집값 잡았지만…강북 풍선효과에 전세 불안"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "잡았지만",
+      "count": 2,
+      "representative_title": "[기획] 아파트값은 잡았지만 심각해진 전세난…부동산 규제의 역설",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jVlBTNUlXeXREX0dpa1BQWkIxTXNPaTNDN1h5ZHBvaU00MXhVLUhNU3VoTHZha2RJX3dnTkpBY2tQZ3JRMTFTdFFTTjFLVHN3Sm0wdVo1bE5iQ3hpOWxDU1dHcVc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[기획] 아파트값은 잡았지만 심각해진 전세난…부동산 규제의 역설",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jVlBTNUlXeXREX0dpa1BQWkIxTXNPaTNDN1h5ZHBvaU00MXhVLUhNU3VoTHZha2RJX3dnTkpBY2tQZ3JRMTFTdFFTTjFLVHN3Sm0wdVo1bE5iQ3hpOWxDU1dHcVc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[기획] 아파트값은 잡았지만 심각해진 전세난…부동산 규제의 역설"
+      ],
+      "category": "부동산"
+    }
+  ]
 }
