@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-25",
+  "hour": "13",
+  "slot": "2026-12-25_13",
+  "crawled_at": "2026-12-25 13:00:03",
+  "total_articles": 400,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "대통령",
+      "count": 24,
+      "representative_title": "국민 65.7% “李대통령 재판 재개 필요하다”",
+      "representative_link": "https://n.news.naver.com/article/024/0000110558?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하겠다",
+          "link": "https://n.news.naver.com/article/660/0000124423?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "이 대통령, 성탄절 맞아 “더욱 치열하게 국정 임할 것…성과로 보답”",
+          "link": "https://n.news.naver.com/article/056/0012320375?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "이 대통령, 대법원장 탄핵 소추엔 침묵...신중론 배경은?",
+          "link": "https://n.news.naver.com/article/052/0002451747?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
+          "link": "https://n.news.naver.com/article/001/0016520160?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "이 대통령, 성탄 메시지…\"국민께 성과로 보답하도록 최선\"",
+          "link": "https://n.news.naver.com/article/055/0001413088?ntype=RANKING",
+          "press": "SBS"
+        }
+      ],
+      "related_titles": [
+        "李대통령 \"국정 나침반 되는 국민께 성과로 보답하겠다",
+        "이 대통령, 성탄절 맞아 “더욱 치열하게 국정 임할 것…성과로 보답”",
+        "이 대통령, 대법원장 탄핵 소추엔 침묵...신중론 배경은?",
+        "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
+        "이 대통령, 성탄 메시지…\"국민께 성과로 보답하도록 최선\""
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "조희대",
+      "count": 22,
+      "representative_title": "조희대 탄핵소추 후폭풍… 이재명 대통령이 직접 나서라",
+      "representative_link": "https://n.news.naver.com/article/036/0000054639?ntype=RANKING",
+      "press": "한겨레21",
+      "related_articles": [
+        {
+          "title": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
+          "link": "https://n.news.naver.com/article/214/0001544441?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "\"조희대 따위 지키기, 전남대 학생답지 못해\"...이개호 '모교 후배 저격'",
+          "link": "https://n.news.naver.com/article/660/0000124386?ntype=RANKING",
+          "press": "kbc광주방송"
+        },
+        {
+          "title": "'전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판",
+          "link": "https://n.news.naver.com/article/437/0000527336?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "민주당 이개호 의원 “조희대 따위 지키기 위해 나서는 건 전남대 학생답지 못해”",
+          "link": "https://n.news.naver.com/article/032/0003491180?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "선 긋는 靑, 길 잃은 與…'조희대 탄핵 역풍'에 진퇴양난",
+          "link": "https://n.news.naver.com/article/586/0000145097?ntype=RANKING",
+          "press": "시사저널"
+        }
+      ],
+      "related_titles": [
+        "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
+        "\"조희대 따위 지키기, 전남대 학생답지 못해\"...이개호 '모교 후배 저격'",
+        "'전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판",
+        "민주당 이개호 의원 “조희대 따위 지키기 위해 나서는 건 전남대 학생답지 못해”",
+        "선 긋는 靑, 길 잃은 與…'조희대 탄핵 역풍'에 진퇴양난"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "탄핵",
+      "count": 22,
+      "representative_title": "카이스트도 나선다…28일 ‘대법원장 탄핵 규탄’ 학생총회",
+      "representative_link": "https://n.news.naver.com/article/666/0000138178?ntype=RANKING",
+      "press": "경기일보",
+      "related_articles": [
+        {
+          "title": "'핵폭탄 버튼' 누를 땐 한마음…탄핵 역풍에 각자도생 나선 민주당",
+          "link": "https://n.news.naver.com/article/586/0000145103?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "김민석 친형 김민웅, 曺 탄핵 반대 대학생에 \"반지성의 극치…파시즘 등장 예고\"",
+          "link": "https://n.news.naver.com/article/014/0005624623?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "전남대 '아파트' 열창, 제주대 '탄핵 요구'…엇갈린 총학생회장 리더십",
+          "link": "https://n.news.naver.com/article/417/0001169200?ntype=RANKING",
+          "press": "시대신문"
+        },
+        {
+          "title": "김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵",
+          "link": "https://n.news.naver.com/article/020/0003772469?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "“교실에서 배운 민주주의 지키려”…27일 중고생 ‘탄핵 반대 교복행진’ 여의도 집결",
+          "link": "https://n.news.naver.com/article/666/0000138172?ntype=RANKING",
+          "press": "경기일보"
+        }
+      ],
+      "related_titles": [
+        "'핵폭탄 버튼' 누를 땐 한마음…탄핵 역풍에 각자도생 나선 민주당",
+        "김민석 친형 김민웅, 曺 탄핵 반대 대학생에 \"반지성의 극치…파시즘 등장 예고\"",
+        "전남대 '아파트' 열창, 제주대 '탄핵 요구'…엇갈린 총학생회장 리더십",
+        "김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵",
+        "“교실에서 배운 민주주의 지키려”…27일 중고생 ‘탄핵 반대 교복행진’ 여의도 집결"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 4,
+      "keyword": "만원",
+      "count": 15,
+      "representative_title": "\"통장에 40만원 꽂힌다\"…AI 호황에 '보너스' 받는 국민들",
+      "representative_link": "https://n.news.naver.com/article/015/0005369704?ntype=RANKING",
+      "press": "한국경제",
+      "related_articles": [
+        {
+          "title": "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막차①]",
+          "link": "https://n.news.naver.com/article/003/0014406394?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은",
+          "link": "https://n.news.naver.com/article/018/0006430869?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "\"통장에 40만원 꽂힌다\"…AI 호황에 '보너스' 받는 국민들",
+          "link": "https://n.news.naver.com/article/015/0005369704?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "“월급 200만원 간호사, 4년 만에 ‘27억 자산가’ 변신”…그가 공개한 비결은?",
+          "link": "https://n.news.naver.com/article/016/0002741589?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "‘일타 강사’ 이지영, 이투스 인강 중단 예고…“2만원 수강권 복구하라”",
+          "link": "https://n.news.naver.com/article/016/0002741641?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막차①]",
+        "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은",
+        "\"통장에 40만원 꽂힌다\"…AI 호황에 '보너스' 받는 국민들",
+        "“월급 200만원 간호사, 4년 만에 ‘27억 자산가’ 변신”…그가 공개한 비결은?",
+        "‘일타 강사’ 이지영, 이투스 인강 중단 예고…“2만원 수강권 복구하라”"
+      ],
+      "category": "산업/테크"
+    },
+    {
+      "rank": 5,
+      "keyword": "이지영",
+      "count": 12,
+      "representative_title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+      "representative_link": "https://n.news.naver.com/article/015/0005369696?ntype=RANKING",
+      "press": "한국경제",
+      "related_articles": [
+        {
+          "title": "'일타강사' 이지영, 이투스 인강 중단 예고…\"진심마저 짓밟아\"",
+          "link": "https://n.news.naver.com/article/018/0006430826?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+          "link": "https://n.news.naver.com/article/015/0005369696?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "\"1만7000원서 갑자기 46만원으로\"…'일타 강사' 이지영, 이투스에 '최후통첩'",
+          "link": "https://n.news.naver.com/article/277/0005861002?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "‘일타강사’ 이지영, 이투스에 인강 공급 중단 선언…“교육자 양심 훼손 못해”",
+          "link": "https://n.news.naver.com/article/449/0000371912?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "‘일타강사’ 이지영 “이투스 인터넷강의 중단할 것”…무슨 일",
+          "link": "https://n.news.naver.com/article/021/0002842512?ntype=RANKING",
+          "press": "문화일보"
+        }
+      ],
+      "related_titles": [
+        "'일타강사' 이지영, 이투스 인강 중단 예고…\"진심마저 짓밟아\"",
+        "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+        "\"1만7000원서 갑자기 46만원으로\"…'일타 강사' 이지영, 이투스에 '최후통첩'",
+        "‘일타강사’ 이지영, 이투스에 인강 공급 중단 선언…“교육자 양심 훼손 못해”",
+        "‘일타강사’ 이지영 “이투스 인터넷강의 중단할 것”…무슨 일"
+      ],
+      "category": "사회/일반"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "코스피",
+      "count": 6,
+      "representative_title": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망",
+      "representative_link": "https://n.news.naver.com/article/243/0000107593?ntype=RANKING",
+      "press": "이코노미스트",
+      "related_articles": [
+        {
+          "title": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천",
+          "link": "https://n.news.naver.com/article/056/0012320376?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+          "link": "https://n.news.naver.com/article/023/0004017502?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
+          "link": "https://n.news.naver.com/article/215/0001277479?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "증권사들 올해 '코스피 전망치' 완전히 벗어나…성적표 '낙제점'",
+          "link": "https://n.news.naver.com/article/057/0001984184?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망",
+          "link": "https://n.news.naver.com/article/243/0000107593?ntype=RANKING",
+          "press": "이코노미스트"
+        }
+      ],
+      "related_titles": [
+        "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천",
+        "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+        "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
+        "증권사들 올해 '코스피 전망치' 완전히 벗어나…성적표 '낙제점'",
+        "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "선물",
+      "count": 4,
+      "representative_title": "선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다",
+      "representative_link": "https://n.news.naver.com/article/055/0001413078?ntype=RANKING",
+      "press": "SBS",
+      "related_articles": [
+        {
+          "title": "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]",
+          "link": "https://n.news.naver.com/article/008/0005460198?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다",
+          "link": "https://n.news.naver.com/article/055/0001413078?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
+          "link": "https://n.news.naver.com/article/079/0004223912?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+          "link": "https://n.news.naver.com/article/011/0004696503?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]",
+          "link": "https://n.news.naver.com/article/008/0005460198?ntype=RANKING",
+          "press": "머니투데이"
+        }
+      ],
+      "related_titles": [
+        "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]",
+        "선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다",
+        "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
+        "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+        "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "종목",
+      "count": 3,
+      "representative_title": "‘현대’에 돈 몰렸다…한 달 새 79% 폭등한 이 종목",
+      "representative_link": "https://n.news.naver.com/article/243/0000107592?ntype=RANKING",
+      "press": "이코노미스트",
+      "related_articles": [
+        {
+          "title": "'현대' 붙으면 줄줄이 다 오르네…한 달 새 79%나 뛴 종목 [분석+]",
+          "link": "https://n.news.naver.com/article/015/0005369688?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110575?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "‘현대’에 돈 몰렸다…한 달 새 79% 폭등한 이 종목",
+          "link": "https://n.news.naver.com/article/243/0000107592?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "'현대' 붙으면 줄줄이 다 오르네…한 달 새 79%나 뛴 종목 [분석+]",
+          "link": "https://n.news.naver.com/article/015/0005369688?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110575?ntype=RANKING",
+          "press": "매경이코노미"
+        }
+      ],
+      "related_titles": [
+        "'현대' 붙으면 줄줄이 다 오르네…한 달 새 79%나 뛴 종목 [분석+]",
+        "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]",
+        "‘현대’에 돈 몰렸다…한 달 새 79% 폭등한 이 종목",
+        "'현대' 붙으면 줄줄이 다 오르네…한 달 새 79%나 뛴 종목 [분석+]",
+        "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "최고",
+      "count": 3,
+      "representative_title": "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+      "representative_link": "https://n.news.naver.com/article/138/0002253338?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+          "link": "https://n.news.naver.com/article/138/0002253338?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+          "link": "https://n.news.naver.com/article/138/0002253338?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+          "link": "https://n.news.naver.com/article/138/0002253338?ntype=RANKING",
+          "press": "디지털데일리"
+        }
+      ],
+      "related_titles": [
+        "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+        "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담",
+        "앤트로픽 주가 157달러 사상 최고 마감…AI 에이전트 감독 논란은 부담"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+      "representative_link": "https://n.news.naver.com/article/023/0004017489?ntype=RANKING",
+      "press": "조선일보",
+      "related_articles": [
+        {
+          "title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+          "link": "https://n.news.naver.com/article/023/0004017489?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+          "link": "https://n.news.naver.com/article/138/0002253348?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+          "link": "https://n.news.naver.com/article/023/0004017489?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+          "link": "https://n.news.naver.com/article/138/0002253348?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+          "link": "https://n.news.naver.com/article/023/0004017489?ntype=RANKING",
+          "press": "조선일보"
+        }
+      ],
+      "related_titles": [
+        "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+        "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+        "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+        "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+        "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "같이",
+      "series_title": "같이의 몰락",
+      "count": 7,
+      "representative_title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "\"저도 같이 몰락\" 이찬진, 집 판 돈 ETF에...'평가액 10억' 사라졌다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RU5CeDEyQ1Y2QVZ0SVVFaGxHOVMwSk10dEs5UHhnSnJhTnBWV1BraE0xYm5rY1hael9aWHpVNkk2YWdYTFBZTjhQSldUd1V3UHRxb2VPR29zYVJSMk1zRkVQQ0VvWXda0gFuQVVfeXFMTU5YTXFMcHl1ZDhNWmRwaUZoa0lfdzZoUGZueW1qRmFTUkNnUWNTRG9BeUU5OHBZMVdId1FHQzNPOTdjVjFTbEtlLVhRSUU5a1pqbkZaVnFRYUpkcnQ1aFRvQ2FoQWR3dGFfYzJlQUE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PcmE0SEN2VW53V3BFakd3Ym5CdjVlRTJIbE9GYmZuVEpWOS1nOGF3eHBseTR0a0FmeGhIVWJlb2o2WWVURXVzaTlBelBwc0lHSWsxUVpYMWFFQ3hLeGFWby1B?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZUxtQkpyOVF6MG95SzExRDJNdUFFVmtfLXJvVnJKSFRvSDc3V09kX05DY3pOU2hPQkFCMnZjU2RQU0JlY0NoR1hMSDlGeVhvUVQ5Z2ZBVThsMUI5LWI2WUln?oc=5",
+          "press": ""
+        },
+        {
+          "title": "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YUXdlemNyY09UbWNtMVRvc1BQX0s1blg5dXh0WHVUbkFSbmlja3lxSnZpNW9XM24yd1JXRE9ybFlsMDhFWDBiOENkcHZxeGw3czVRUVVMMUpUbHoxU1YzY2pn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "\"저도 같이 몰락\" 이찬진, 집 판 돈 ETF에...'평가액 10억' 사라졌다",
+        "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
+        "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
+        "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
+        "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "처참한",
+      "series_title": "처참한의 몰락",
+      "count": 2,
+      "representative_title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZTZNTkhRcmFFcGNGcVJfRlMtLXFtUzFwd3BORkVQVnBJU3loVUNGdV9EajEwLVRuVUZQemRYNDJCa1ppNHYtcGlZd1Jqb294MFdfVXRPN043YUZRSnNfeVh1VDQwSXlyRHJrdkQyeV9nRFRxLW9wOU9uWmpuUQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+        "히샬리송의 처참한 몰락! 맨유 입단 꿈꾸며 이적 미뤘는데 'EPL 구단 전부 외면'…결국 튀르키예행"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "찍고",
+      "series_title": "찍고의 몰락",
+      "count": 2,
+      "representative_title": "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdWM4U0JrUEVHSzliRjlNc0FsaDZBTkJrdG1fU1pMWFNsbHU5Y0hoc2dFeHd2XzM0MTdfLUVRZVpIcmZ1N0JsMHlTaGN3NXBGUUhFcTdwVWYycUhtTEhv?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "“집팔아 산 ETF, 10억 찍고 몰락…계좌 안보려 노력” 금감원장의 고백",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52WTZVTGlCTjhFaldDbWJzaFIydkpRT0FUdDNZOGtBNE5xTzdBUXBXR3lLTnNkNTR2NXBMQXk5dHBXSjgwdlpUY2d1d3RWTURR?oc=5",
+          "press": ""
+        },
+        {
+          "title": "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\"",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IdWM4U0JrUEVHSzliRjlNc0FsaDZBTkJrdG1fU1pMWFNsbHU5Y0hoc2dFeHd2XzM0MTdfLUVRZVpIcmZ1N0JsMHlTaGN3NXBGUUhFcTdwVWYycUhtTEhv?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "“집팔아 산 ETF, 10억 찍고 몰락…계좌 안보려 노력” 금감원장의 고백",
+        "이찬진 \"집 팔아 산 ETF, 10억 찍고 몰락…계좌 안 보려고 노력\""
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "유엔",
+      "series_title": "유엔의 몰락",
+      "count": 1,
+      "representative_title": "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기",
+      "representative_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVWW4wX1cwRU1fZTJlbU0zTGt6SkNOQWlDUUZiTU1XVjRSME5ZeG15SzN5aUxRYk5kanFyVVBYMFZKc252bU5uMU9DdnlmMThIb3Y5QThkVEpNMTRGQ05JTXc0cFBTVzZzOW4xQzJMMmJZd000WUHSAWZBVV95cUxPbUlwdElJUkItYWNvNXJyLXZMYm1oZjZSTnkydFkwVjZicWxaWnROWlJ6cUZJeXc3eGVtTFBENUUxalhtalNLdGlqSmI3akF1ajVxUHowN05RSVFJMzV1eXhuMmUxR0E?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVWW4wX1cwRU1fZTJlbU0zTGt6SkNOQWlDUUZiTU1XVjRSME5ZeG15SzN5aUxRYk5kanFyVVBYMFZKc252bU5uMU9DdnlmMThIb3Y5QThkVEpNMTRGQ05JTXc0cFBTVzZzOW4xQzJMMmJZd000WUHSAWZBVV95cUxPbUlwdElJUkItYWNvNXJyLXZMYm1oZjZSTnkydFkwVjZicWxaWnROWlJ6cUZJeXc3eGVtTFBENUUxalhtalNLdGlqSmI3akF1ajVxUHowN05RSVFJMzV1eXhuMmUxR0E?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "디펜딩",
+      "series_title": "디펜딩의 몰락",
+      "count": 1,
+      "representative_title": "'그냥 다 내보내!' 몰락한 디펜딩 챔피언, 팬들도 분노 폭발",
+      "representative_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TTVdZZ2NUU0Z6RTZjcTJUZ0NGbGVuSHRlOFhpSERxbkpoWGM2YnczQ2t2UHp5NEFESWI2NFdwYjNfb08wZUw5YnpHNEtYTUtkb1lIdFRMOVI1NWFibVdneE45Sm05STF3d2NKSXhYa01WOHU2?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "'그냥 다 내보내!' 몰락한 디펜딩 챔피언, 팬들도 분노 폭발",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TTVdZZ2NUU0Z6RTZjcTJUZ0NGbGVuSHRlOFhpSERxbkpoWGM2YnczQ2t2UHp5NEFESWI2NFdwYjNfb08wZUw5YnpHNEtYTUtkb1lIdFRMOVI1NWFibVdneE45Sm05STF3d2NKSXhYa01WOHU2?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "'그냥 다 내보내!' 몰락한 디펜딩 챔피언, 팬들도 분노 폭발"
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 5,
+      "representative_title": "서울 아파트 매매가격 하락세 심화",
+      "representative_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ca3p3ZVpnalZURzhlR0hMRjZhSnN6SFkxakdhN0RleWdldVRCRzM5NnZnaWVnSWhGbGlWeGxfeUFpUHRTQkRoOWVfMA?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dkpBa1llMlRmbmZRa08wZ2hkUVNlWWFDZVhjWlZtOTV5S1ByVkhyVDVXWnRoTWFGcE96dHZHU3Z5RUFyNE5Tc09jVXFWYkVzdEh4NUFhRGVJb0dtam1OZ200enItbHM?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 아파트 매매가격 하락세 심화",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ca3p3ZVpnalZURzhlR0hMRjZhSnN6SFkxakdhN0RleWdldVRCRzM5NnZnaWVnSWhGbGlWeGxfeUFpUHRTQkRoOWVfMA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNNIBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 아파트 매매 한 달 새 26.7% 급감",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IOHQyN18tZ3p4Tng5VExiUldKOWVhNldQNThZNGNvV3V4NXVBa2pfUl9ZZXQ1MDRsMEV0UjJFS3dKcFV2Qmp1TWVrS1pWaWJGNlRaV1pUdlpUc3pZYUtrSNIBeEFVX3lxTFB4Z0pTUmhqTG9PNXRfdU1lLWVoZGZwZDBNcERULXc0T1RoZ0tBa09EX25feU5KVlJJUklpemJleWZsZzE0b3BtRUVRRk1HclFGRzd1MklqRURzZ3dhaWZlWEZodjBRbUhGVkZCdkZvMXJNOEg3MkZZTg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
+        "서울 아파트 매매가격 하락세 심화",
+        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
+        "서울 아파트 매매 한 달 새 26.7% 급감",
+        "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\""
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "강남",
+      "count": 3,
+      "representative_title": "이재명 정부 집값 역설… 강남 하락·성북 급등",
+      "representative_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POERqMDltU1JJbG9KbXB2YU5qUm5xd2kxN2cyMjZ2dHlVOXJVd25feTk4ZDhaRTVIVlpTak5UY0ctb0hsWk1DQkhQczFJNktCdGl4STlTMTVOUGU4STZSWm4xa2pUTmRDMHBN0gFvQVVfeXFMUG45Sk55RFB0VHE0RDQwYjVfdjJ6SHZqeVZ1c0lpeGVQMW03Ny1SRExQWUNHVUd3U0o3T3RzX1NfRVJDMW1EMjdxdHdzMGJkRHVMSzVvSzh4S1l2SGt5aWJ0TkpyR1daeTBGTE5wQU5v?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "이재명 정부 집값 역설… 강남 하락·성북 급등",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POERqMDltU1JJbG9KbXB2YU5qUm5xd2kxN2cyMjZ2dHlVOXJVd25feTk4ZDhaRTVIVlpTak5UY0ctb0hsWk1DQkhQczFJNktCdGl4STlTMTVOUGU4STZSWm4xa2pUTmRDMHBN0gFvQVVfeXFMUG45Sk55RFB0VHE0RDQwYjVfdjJ6SHZqeVZ1c0lpeGVQMW03Ny1SRExQWUNHVUd3U0o3T3RzX1NfRVJDMW1EMjdxdHdzMGJkRHVMSzVvSzh4S1l2SGt5aWJ0TkpyR1daeTBGTE5wQU5v?oc=5",
+          "press": ""
+        },
+        {
+          "title": "(부동산정책 18개월)①강남 집값 잡았지만…강북 풍선효과에 전세 불안",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUUxJanVjYkZfRElneG9NN09DOG01R1U3YVJJME9Lc0wxd0tucDdvY3NrY3JDX19mV3FCLUNGTHNFVzh3aWctRjlwTEFfMzNjWkpQQUpJTExfN09aaUdYZg?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "이재명 정부 집값 역설… 강남 하락·성북 급등",
+        "(부동산정책 18개월)①강남 집값 잡았지만…강북 풍선효과에 전세 불안"
+      ],
+      "category": "부동산"
+    }
+  ]
+}
