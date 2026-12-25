@@ -1,17 +1,17 @@
 {
   "date": "2026-12-25",
-  "hour": "07",
-  "slot": "2026-12-25_07",
-  "crawled_at": "2026-12-25 07:00:05",
-  "total_articles": 402,
+  "hour": "10",
+  "slot": "2026-12-25_10",
+  "crawled_at": "2026-12-25 10:00:05",
+  "total_articles": 400,
   "topics": [
     {
       "rank": 1,
       "keyword": "탄핵",
-      "count": 30,
-      "representative_title": "헌법학자가 본 ‘대법원장 탄핵’의 헌정사적 의미",
-      "representative_link": "https://n.news.naver.com/article/262/0000019944?ntype=RANKING",
-      "press": "신동아",
+      "count": 26,
+      "representative_title": "\"대법원장 탄핵 반대\".. 사법부 독립 촉구 서명운동",
+      "representative_link": "https://n.news.naver.com/article/659/0000049861?ntype=RANKING",
+      "press": "전주MBC",
       "related_articles": [
         {
           "title": "[단독] 곽상언 \"탄핵 취소, 민주당이 상처 덜 받는 길\"…이언주 이어 두 번째 요구",
@@ -19,57 +19,57 @@
           "press": "JTBC"
         },
         {
-          "title": "\"이미 시위 떠난 화살\"‥탄핵 철회 선 긋고 조희대 조준",
-          "link": "https://n.news.naver.com/article/214/0001544348?ntype=RANKING",
-          "press": "MBC"
+          "title": "대학생 이어 청소년들도 민주당사로 '교복행진'…조희대 탄핵 반발 확산",
+          "link": "https://n.news.naver.com/article/088/0001047860?ntype=RANKING",
+          "press": "매일신문"
         },
         {
-          "title": "출구 못 찾고 '탄핵 자중지란'...\"조희대 핑계\" 또 구설",
-          "link": "https://n.news.naver.com/article/052/0002451651?ntype=RANKING",
-          "press": "YTN"
+          "title": "“국면 바뀐다”vs“당 신뢰 잃었다”, ‘탄핵 역풍’ 민주당, 엇갈린 전망",
+          "link": "https://n.news.naver.com/article/005/0001893349?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "대학생들 함성에 민주당 '뼈 아픈' 반성문… 고개 숙였지만 탄핵 철회는 '일축'",
-          "link": "https://n.news.naver.com/article/469/0000973563?ntype=RANKING",
-          "press": "한국일보"
+          "title": "전남대 후배 91%가 탄핵 규탄하자…與이개호 \"전남대 학생답지 못해\"",
+          "link": "https://n.news.naver.com/article/448/0000659646?ntype=RANKING",
+          "press": "TV조선"
         },
         {
-          "title": "2년 전 응원봉 들었던 여성들 어디에…'曺 탄핵 규탄'엔 왜 남학생이 많나",
-          "link": "https://n.news.naver.com/article/469/0000973561?ntype=RANKING",
-          "press": "한국일보"
+          "title": "싸늘해진 민심에도… 與 ‘탄핵 마이웨이’ [대법원장 탄핵심판]",
+          "link": "https://n.news.naver.com/article/022/0004185674?ntype=RANKING",
+          "press": "세계일보"
         }
       ],
       "related_titles": [
         "[단독] 곽상언 \"탄핵 취소, 민주당이 상처 덜 받는 길\"…이언주 이어 두 번째 요구",
-        "\"이미 시위 떠난 화살\"‥탄핵 철회 선 긋고 조희대 조준",
-        "출구 못 찾고 '탄핵 자중지란'...\"조희대 핑계\" 또 구설",
-        "대학생들 함성에 민주당 '뼈 아픈' 반성문… 고개 숙였지만 탄핵 철회는 '일축'",
-        "2년 전 응원봉 들었던 여성들 어디에…'曺 탄핵 규탄'엔 왜 남학생이 많나"
+        "대학생 이어 청소년들도 민주당사로 '교복행진'…조희대 탄핵 반발 확산",
+        "“국면 바뀐다”vs“당 신뢰 잃었다”, ‘탄핵 역풍’ 민주당, 엇갈린 전망",
+        "전남대 후배 91%가 탄핵 규탄하자…與이개호 \"전남대 학생답지 못해\"",
+        "싸늘해진 민심에도… 與 ‘탄핵 마이웨이’ [대법원장 탄핵심판]"
       ],
       "category": "국제"
     },
     {
       "rank": 2,
       "keyword": "조희대",
-      "count": 24,
-      "representative_title": "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해”",
-      "representative_link": "https://n.news.naver.com/article/028/0002838489?ntype=RANKING",
-      "press": "한겨레",
+      "count": 22,
+      "representative_title": "[속보]전남대 출신 與이개호 “조희대 따위 지키기 위해…”",
+      "representative_link": "https://n.news.naver.com/article/021/0002842499?ntype=RANKING",
+      "press": "문화일보",
       "related_articles": [
         {
-          "title": "'전남대 졸업' 與 이개호 \"조희대 따위 지키는 건 전남대 답지 못해\"",
-          "link": "https://n.news.naver.com/article/469/0000973550?ntype=RANKING",
-          "press": "한국일보"
+          "title": "전남대에 \"조희대 따위 지키려 나서다니\"…이개호, 모교 후배들 비판",
+          "link": "https://n.news.naver.com/article/057/0001984177?ntype=RANKING",
+          "press": "MBN"
         },
         {
-          "title": "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해”",
+          "title": "李대통령 지지율에 켜진 '비상등'…與선 '조희대·한준호' 교통정리 요구도",
+          "link": "https://n.news.naver.com/article/421/0009364777?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해”",
           "link": "https://n.news.naver.com/article/028/0002838489?ntype=RANKING",
           "press": "한겨레"
-        },
-        {
-          "title": "[속보]전남대 출신 與이개호 “조희대 따위 지키기 위해…”",
-          "link": "https://n.news.naver.com/article/021/0002842499?ntype=RANKING",
-          "press": "문화일보"
         },
         {
           "title": "민주당 이개호 의원 “조희대 따위 지키기 위해 나서는 건 전남대 학생답지 못해”",
@@ -77,42 +77,85 @@
           "press": "경향신문"
         },
         {
-          "title": "\"조희대 따위 지키는 건 전남대 학생답지 못해\"…'전남대 77학번' 與의원의 말",
-          "link": "https://n.news.naver.com/article/448/0000659637?ntype=RANKING",
-          "press": "TV조선"
+          "title": "[속보]전남대 출신 與이개호 “조희대 따위 지키기 위해…”",
+          "link": "https://n.news.naver.com/article/021/0002842499?ntype=RANKING",
+          "press": "문화일보"
         }
       ],
       "related_titles": [
-        "'전남대 졸업' 與 이개호 \"조희대 따위 지키는 건 전남대 답지 못해\"",
-        "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해”",
-        "[속보]전남대 출신 與이개호 “조희대 따위 지키기 위해…”",
+        "전남대에 \"조희대 따위 지키려 나서다니\"…이개호, 모교 후배들 비판",
+        "李대통령 지지율에 켜진 '비상등'…與선 '조희대·한준호' 교통정리 요구도",
+        "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해”",
         "민주당 이개호 의원 “조희대 따위 지키기 위해 나서는 건 전남대 학생답지 못해”",
-        "\"조희대 따위 지키는 건 전남대 학생답지 못해\"…'전남대 77학번' 與의원의 말"
+        "[속보]전남대 출신 與이개호 “조희대 따위 지키기 위해…”"
+      ],
+      "category": "정치"
+    },
+    {
+      "rank": 3,
+      "keyword": "만원",
+      "count": 18,
+      "representative_title": "월 55만원 벌겠다고 줄 섰다…노인들 몰린 '이 일자리'",
+      "representative_link": "https://n.news.naver.com/article/015/0005369683?ntype=RANKING",
+      "press": "한국경제",
+      "related_articles": [
+        {
+          "title": "“이모, 그래도 10만원은 주셔야죠”…조카 셋이면 30만원 ‘순삭’이라는 요즘 세뱃돈",
+          "link": "https://n.news.naver.com/article/011/0004696459?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "자녀에게 2억원 무이자로 빌려줘도 될까…차용증 직접 쓰면 0원·공정증서는 62만원 [노후의 셈법]",
+          "link": "https://n.news.naver.com/article/022/0004185782?ntype=RANKING",
+          "press": "세계일보"
+        },
+        {
+          "title": "월 55만원 벌겠다고 줄 섰다…노인들 몰린 '이 일자리'",
+          "link": "https://n.news.naver.com/article/015/0005369683?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+          "link": "https://n.news.naver.com/article/015/0005369690?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "\"신입인데 연봉이 1억7000만원\"…사람 못 구해 난리라는 직업 뭐길래",
+          "link": "https://n.news.naver.com/article/277/0005860920?ntype=RANKING",
+          "press": "아시아경제"
+        }
+      ],
+      "related_titles": [
+        "“이모, 그래도 10만원은 주셔야죠”…조카 셋이면 30만원 ‘순삭’이라는 요즘 세뱃돈",
+        "자녀에게 2억원 무이자로 빌려줘도 될까…차용증 직접 쓰면 0원·공정증서는 62만원 [노후의 셈법]",
+        "월 55만원 벌겠다고 줄 섰다…노인들 몰린 '이 일자리'",
+        "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+        "\"신입인데 연봉이 1억7000만원\"…사람 못 구해 난리라는 직업 뭐길래"
       ],
       "category": "사회/일반"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "민주당",
-      "count": 15,
+      "count": 14,
       "representative_title": "이언주 “책임 통감” 현수막에 민주당 발칵",
       "representative_link": "https://n.news.naver.com/article/449/0000371876?ntype=RANKING",
       "press": "채널A",
       "related_articles": [
-        {
-          "title": "“전남대답지 못해, 충격적” 또 학생 겨눈 민주당 의원",
-          "link": "https://n.news.naver.com/article/005/0001893348?ntype=RANKING",
-          "press": "국민일보"
-        },
         {
           "title": "시국선언문서 \"탄핵은 정치 보복\"…민주당 답은 그대로",
           "link": "https://n.news.naver.com/article/055/0001412977?ntype=RANKING",
           "press": "SBS"
         },
         {
-          "title": "“민주당 환멸” 탈당 뜻 밝힌 황현필, 대학생들에 “거짓말해선 안돼”",
-          "link": "https://n.news.naver.com/article/018/0006430828?ntype=RANKING",
-          "press": "이데일리"
+          "title": "“전남대답지 못해, 충격적” 또 학생 겨눈 민주당 의원",
+          "link": "https://n.news.naver.com/article/005/0001893348?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "\"광주는 변했다\" \"5·18 독점 착각 버려라\"…민주당 텃밭 청년들의 외침",
+          "link": "https://n.news.naver.com/article/448/0000659613?ntype=RANKING",
+          "press": "TV조선"
         },
         {
           "title": "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리",
@@ -120,52 +163,27 @@
           "press": "동아일보"
         },
         {
-          "title": "청년 반발에 우군도 부족…민주당, 탄핵정국 진퇴양난",
-          "link": "https://n.news.naver.com/article/417/0001169175?ntype=RANKING",
-          "press": "시대신문"
+          "title": "[대담] 유승찬 “민주당 권력 재편 불가피” 박동원 “공소 취소가 근원…李 결단 필요”",
+          "link": "https://n.news.naver.com/article/262/0000019945?ntype=RANKING",
+          "press": "신동아"
         }
       ],
       "related_titles": [
-        "“전남대답지 못해, 충격적” 또 학생 겨눈 민주당 의원",
         "시국선언문서 \"탄핵은 정치 보복\"…민주당 답은 그대로",
-        "“민주당 환멸” 탈당 뜻 밝힌 황현필, 대학생들에 “거짓말해선 안돼”",
+        "“전남대답지 못해, 충격적” 또 학생 겨눈 민주당 의원",
+        "\"광주는 변했다\" \"5·18 독점 착각 버려라\"…민주당 텃밭 청년들의 외침",
         "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리",
-        "청년 반발에 우군도 부족…민주당, 탄핵정국 진퇴양난"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 4,
-      "keyword": "전남대",
-      "count": 15,
-      "representative_title": "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
-      "representative_link": "https://n.news.naver.com/article/001/0016519956?ntype=RANKING",
-      "press": "연합뉴스",
-      "related_articles": [
-        {
-          "title": "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
-          "link": "https://n.news.naver.com/article/001/0016519956?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "'전남대 77학번' 이개호 국회의원 \"탄핵반대 충격적, 曺따위 지키는건 전남대답지 못해\"",
-          "link": "https://n.news.naver.com/article/088/0001047824?ntype=RANKING",
-          "press": "매일신문"
-        }
-      ],
-      "related_titles": [
-        "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
-        "'전남대 77학번' 이개호 국회의원 \"탄핵반대 충격적, 曺따위 지키는건 전남대답지 못해\""
+        "[대담] 유승찬 “민주당 권력 재편 불가피” 박동원 “공소 취소가 근원…李 결단 필요”"
       ],
       "category": "국제"
     },
     {
       "rank": 5,
       "keyword": "대통령",
-      "count": 14,
-      "representative_title": "대학생 총궐기에도 침묵 이어간 대통령",
-      "representative_link": "https://n.news.naver.com/article/005/0001893327?ntype=RANKING",
-      "press": "국민일보",
+      "count": 13,
+      "representative_title": "국민 65.7% “李대통령 재판 재개 필요하다”",
+      "representative_link": "https://n.news.naver.com/article/024/0000110558?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
         {
           "title": "[비하인드 뉴스] '이 대통령 5만원권' 밑에 김일성…\"뭐가 다르냐\"",
@@ -173,32 +191,32 @@
           "press": "JTBC"
         },
         {
-          "title": "대학생 총궐기에도 침묵 이어간 대통령",
-          "link": "https://n.news.naver.com/article/005/0001893327?ntype=RANKING",
-          "press": "국민일보"
+          "title": "전직 대통령 6명 떠나보낸 ‘대통령 염장이’…“가장 좋은 죽음은” [김수호의 리캐스트]",
+          "link": "https://n.news.naver.com/article/011/0004696515?ntype=RANKING",
+          "press": "서울경제"
         },
         {
-          "title": "이 대통령 계속되는 '선택적 침묵'‥지지율은 또 하락",
-          "link": "https://n.news.naver.com/article/214/0001544349?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "대학생 궐기 일주일째... 한마디도 안한 李대통령",
-          "link": "https://n.news.naver.com/article/023/0004017370?ntype=RANKING",
-          "press": "조선일보"
+          "title": "전직 대통령 6명 떠나보낸 ‘대통령 염장이’…“가장 좋은 죽음은” [김수호의 리캐스트]",
+          "link": "https://n.news.naver.com/article/011/0004696515?ntype=RANKING",
+          "press": "서울경제"
         },
         {
           "title": "'한은 반발'에 목소리 낸 대통령, 대학생 행진엔 거리두기",
           "link": "https://n.news.naver.com/article/047/0002540654?ntype=RANKING",
           "press": "오마이뉴스"
+        },
+        {
+          "title": "\"노무현 대통령 따라가길\"…성균관대생, 신상털이 당하자 법적 대응 예고",
+          "link": "https://n.news.naver.com/article/088/0001047861?ntype=RANKING",
+          "press": "매일신문"
         }
       ],
       "related_titles": [
         "[비하인드 뉴스] '이 대통령 5만원권' 밑에 김일성…\"뭐가 다르냐\"",
-        "대학생 총궐기에도 침묵 이어간 대통령",
-        "이 대통령 계속되는 '선택적 침묵'‥지지율은 또 하락",
-        "대학생 궐기 일주일째... 한마디도 안한 李대통령",
-        "'한은 반발'에 목소리 낸 대통령, 대학생 행진엔 거리두기"
+        "전직 대통령 6명 떠나보낸 ‘대통령 염장이’…“가장 좋은 죽음은” [김수호의 리캐스트]",
+        "전직 대통령 6명 떠나보낸 ‘대통령 염장이’…“가장 좋은 죽음은” [김수호의 리캐스트]",
+        "'한은 반발'에 목소리 낸 대통령, 대학생 행진엔 거리두기",
+        "\"노무현 대통령 따라가길\"…성균관대생, 신상털이 당하자 법적 대응 예고"
       ],
       "category": "정치"
     }
@@ -206,59 +224,16 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "엔비디아",
-      "count": 4,
-      "representative_title": "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
-      "representative_link": "https://n.news.naver.com/article/018/0006430824?ntype=RANKING",
-      "press": "이데일리",
-      "related_articles": [
-        {
-          "title": "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
-          "link": "https://n.news.naver.com/article/018/0006430824?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
-          "link": "https://n.news.naver.com/article/056/0012320021?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격",
-          "link": "https://n.news.naver.com/article/092/0002450892?ntype=RANKING",
-          "press": "지디넷코리아"
-        },
-        {
-          "title": "반도체 팔던 엔비디아, 'AI 중앙은행'으로…혁신일까 위험한 변신일까 [순환금융의 덫①]",
-          "link": "https://n.news.naver.com/article/665/0000008832?ntype=RANKING",
-          "press": "더스쿠프"
-        },
-        {
-          "title": "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
-          "link": "https://n.news.naver.com/article/018/0006430824?ntype=RANKING",
-          "press": "이데일리"
-        }
-      ],
-      "related_titles": [
-        "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
-        "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
-        "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격",
-        "반도체 팔던 엔비디아, 'AI 중앙은행'으로…혁신일까 위험한 변신일까 [순환금융의 덫①]",
-        "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
       "keyword": "배당",
-      "count": 4,
+      "count": 5,
       "representative_title": "“삼전닉스 배당 잔치 열리나” 세후 수령액은",
       "representative_link": "https://n.news.naver.com/article/050/0000114905?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥으로 향할까",
-          "link": "https://n.news.naver.com/article/022/0004185693?ntype=RANKING",
-          "press": "세계일보"
+          "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+          "link": "https://n.news.naver.com/article/015/0005369690?ntype=RANKING",
+          "press": "한국경제"
         },
         {
           "title": "\"10억 계좌 반토막 났는데도 월 배당 770만 원\"…93년생 파이어족의 '하락장 버티는 법'",
@@ -271,42 +246,111 @@
           "press": "SBS Biz"
         },
         {
-          "title": "“삼전닉스 배당 잔치 열리나” 세후 수령액은",
-          "link": "https://n.news.naver.com/article/050/0000114905?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법",
+          "link": "https://n.news.naver.com/article/030/0003500689?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥으로 향할까",
-          "link": "https://n.news.naver.com/article/022/0004185693?ntype=RANKING",
-          "press": "세계일보"
+          "title": "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법",
+          "link": "https://n.news.naver.com/article/030/0003500689?ntype=RANKING",
+          "press": "전자신문"
         }
       ],
       "related_titles": [
-        "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥으로 향할까",
+        "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
         "\"10억 계좌 반토막 났는데도 월 배당 770만 원\"…93년생 파이어족의 '하락장 버티는 법'",
         "28일 넘기면 배당 못 받는다…삼전닉스 지금 살까 말까",
-        "“삼전닉스 배당 잔치 열리나” 세후 수령액은",
-        "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥으로 향할까"
+        "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법",
+        "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "선물",
+      "count": 4,
+      "representative_title": "\"택배·배달 기사님도 드세요\"…아파트 엘베에 '진짜 산타의 선물' 떴다",
+      "representative_link": "https://n.news.naver.com/article/421/0009364744?ntype=RANKING",
+      "press": "뉴스1",
+      "related_articles": [
+        {
+          "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+          "link": "https://n.news.naver.com/article/011/0004696503?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
+          "link": "https://n.news.naver.com/article/079/0004223912?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "\"택배·배달 기사님도 드세요\"…아파트 엘베에 '진짜 산타의 선물' 떴다",
+          "link": "https://n.news.naver.com/article/421/0009364744?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]",
+          "link": "https://n.news.naver.com/article/008/0005460198?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+          "link": "https://n.news.naver.com/article/011/0004696503?ntype=RANKING",
+          "press": "서울경제"
+        }
+      ],
+      "related_titles": [
+        "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+        "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
+        "\"택배·배달 기사님도 드세요\"…아파트 엘베에 '진짜 산타의 선물' 떴다",
+        "\"선물\"이라더니 흉기를...또래 살해한 10대, 37세에 사회 나온다[뉴스속오늘]",
+        "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "삼성전자",
-      "count": 4,
-      "representative_title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-      "representative_link": "https://n.news.naver.com/article/015/0005369536?ntype=RANKING",
-      "press": "한국경제",
+      "keyword": "반토막",
+      "count": 3,
+      "representative_title": "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+      "representative_link": "https://n.news.naver.com/article/421/0009364766?ntype=RANKING",
+      "press": "뉴스1",
       "related_articles": [
         {
-          "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-          "link": "https://n.news.naver.com/article/015/0005369536?ntype=RANKING",
-          "press": "한국경제"
+          "title": "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+          "link": "https://n.news.naver.com/article/421/0009364766?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "\"반도체로 돈 벌더니 이젠 이자로도\"…삼성전자, 1년 새 48% ↑",
-          "link": "https://n.news.naver.com/article/215/0001277450?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+          "link": "https://n.news.naver.com/article/421/0009364766?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+          "link": "https://n.news.naver.com/article/421/0009364766?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+        "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
+        "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "만원",
+      "count": 3,
+      "representative_title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+      "representative_link": "https://n.news.naver.com/article/138/0002253261?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+          "link": "https://n.news.naver.com/article/138/0002253261?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
           "title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
@@ -314,108 +358,15 @@
           "press": "디지털데일리"
         },
         {
-          "title": "삼성전자, 내년부터 TV·가전·스마트폰에 ‘에이전틱 AI’ 적용",
-          "link": "https://n.news.naver.com/article/037/0000039382?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-          "link": "https://n.news.naver.com/article/015/0005369536?ntype=RANKING",
-          "press": "한국경제"
-        }
-      ],
-      "related_titles": [
-        "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
-        "\"반도체로 돈 벌더니 이젠 이자로도\"…삼성전자, 1년 새 48% ↑",
-        "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
-        "삼성전자, 내년부터 TV·가전·스마트폰에 ‘에이전틱 AI’ 적용",
-        "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-      "representative_link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
-      "press": "매경이코노미",
-      "related_articles": [
-        {
-          "title": "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승",
-          "link": "https://n.news.naver.com/article/648/0000053785?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-          "link": "https://n.news.naver.com/article/024/0000110532?ntype=RANKING",
-          "press": "매경이코노미"
-        },
-        {
-          "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-          "link": "https://n.news.naver.com/article/138/0002253322?ntype=RANKING",
+          "title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+          "link": "https://n.news.naver.com/article/138/0002253261?ntype=RANKING",
           "press": "디지털데일리"
-        },
-        {
-          "title": "“코스피 4600 언저리가 바닥 아닐까…문제는 앞으로 반년”",
-          "link": "https://n.news.naver.com/article/262/0000019949?ntype=RANKING",
-          "press": "신동아"
-        },
-        {
-          "title": "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승",
-          "link": "https://n.news.naver.com/article/648/0000053785?ntype=RANKING",
-          "press": "비즈워치"
         }
       ],
       "related_titles": [
-        "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승",
-        "“드디어 코스피 9000 가나요”...내년 증시 전망 보니",
-        "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-        "“코스피 4600 언저리가 바닥 아닐까…문제는 앞으로 반년”",
-        "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "크리스마스",
-      "count": 3,
-      "representative_title": "최악의 크리스마스 선물…이브날 ‘이 시간’ 심근경색 발생 쑥",
-      "representative_link": "https://n.news.naver.com/article/662/0000111399?ntype=RANKING",
-      "press": "농민신문",
-      "related_articles": [
-        {
-          "title": "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
-          "link": "https://n.news.naver.com/article/079/0004223912?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "최악의 크리스마스 선물…이브날 ‘이 시간’ 심근경색 발생 쑥",
-          "link": "https://n.news.naver.com/article/662/0000111399?ntype=RANKING",
-          "press": "농민신문"
-        },
-        {
-          "title": "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
-          "link": "https://n.news.naver.com/article/079/0004223912?ntype=RANKING",
-          "press": "노컷뉴스"
-        },
-        {
-          "title": "최악의 크리스마스 선물…이브날 ‘이 시간’ 심근경색 발생 쑥",
-          "link": "https://n.news.naver.com/article/662/0000111399?ntype=RANKING",
-          "press": "농민신문"
-        },
-        {
-          "title": "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
-          "link": "https://n.news.naver.com/article/079/0004223912?ntype=RANKING",
-          "press": "노컷뉴스"
-        }
-      ],
-      "related_titles": [
-        "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
-        "최악의 크리스마스 선물…이브날 ‘이 시간’ 심근경색 발생 쑥",
-        "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]",
-        "최악의 크리스마스 선물…이브날 ‘이 시간’ 심근경색 발생 쑥",
-        "\"301호 엄마입니다\"…출근길에 만난 뜻밖의 '크리스마스 선물'[이슈시개]"
+        "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+        "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+        "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지"
       ],
       "category": "주식/코인"
     }
@@ -562,7 +513,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 5,
+      "count": 4,
       "representative_title": "서울 아파트 매매가격 하락세 심화",
       "representative_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ca3p3ZVpnalZURzhlR0hMRjZhSnN6SFkxakdhN0RleWdldVRCRzM5NnZnaWVnSWhGbGlWeGxfeUFpUHRTQkRoOWVfMA?oc=5",
       "press": "",
@@ -586,19 +537,13 @@
           "title": "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IOHQyN18tZ3p4Tng5VExiUldKOWVhNldQNThZNGNvV3V4NXVBa2pfUl9ZZXQ1MDRsMEV0UjJFS3dKcFV2Qmp1TWVrS1pWaWJGNlRaV1pUdlpUc3pZYUtrSNIBeEFVX3lxTFB4Z0pTUmhqTG9PNXRfdU1lLWVoZGZwZDBNcERULXc0T1RoZ0tBa09EX25feU5KVlJJUklpemJleWZsZzE0b3BtRUVRRk1HclFGRzd1MklqRURzZ3dhaWZlWEZodjBRbUhGVkZCdkZvMXJNOEg3MkZZTg?oc=5",
           "press": ""
-        },
-        {
-          "title": "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vOUFaMmxkMHBXTFBldG1SbWdxUExheGFFS2M2U29PamJFX1BuT195WmZHWVlTbnJWVTU4YVBqNDd1bjJNNWV0UFdCMkgzeHdYY2Z3WUlEenhkZlNRd0Y1RHZGVQ?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "서울 집값 하락 전환…KB부동산·한국부동산원 모두 '강남 아파트값 하락' 주도",
         "서울 아파트 매매가격 하락세 심화",
         "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-        "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
-        "97주 만에 꺾인 서울 집값… 매수심리도 4주 연속 하락"
+        "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\""
       ],
       "category": "부동산"
     },
