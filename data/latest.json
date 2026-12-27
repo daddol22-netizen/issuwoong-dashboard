@@ -1,249 +1,335 @@
 {
   "date": "2026-12-27",
-  "hour": "10",
-  "slot": "2026-12-27_10",
-  "crawled_at": "2026-12-27 10:00:05",
-  "total_articles": 389,
+  "hour": "13",
+  "slot": "2026-12-27_13",
+  "crawled_at": "2026-12-27 13:00:06",
+  "total_articles": 388,
   "topics": [
     {
       "rank": 1,
       "keyword": "대통령",
-      "count": 30,
-      "representative_title": "이 대통령 “부부 싸움해도 살림 부수지 말아야”",
-      "representative_link": "https://n.news.naver.com/article/449/0000372017?ntype=RANKING",
-      "press": "채널A",
+      "count": 34,
+      "representative_title": "李 '권한' 발언 논란…한동훈 \"대통령 독재 선언\"",
+      "representative_link": "https://n.news.naver.com/article/119/0003170886?ntype=RANKING",
+      "press": "데일리안",
       "related_articles": [
         {
-          "title": "이 대통령 “부부 싸움해도 살림 부수지 말아야”",
-          "link": "https://n.news.naver.com/article/449/0000372017?ntype=RANKING",
-          "press": "채널A"
+          "title": "李 “목숨 위협받으며 대통령 돼…국민과 약속 반드시 지킬 것”",
+          "link": "https://n.news.naver.com/article/018/0006431115?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "이 대통령, AI부터 핵잠·지방이전까지 광폭 SNS...탄핵엔 말 아껴",
-          "link": "https://n.news.naver.com/article/052/0002452222?ntype=RANKING",
-          "press": "YTN"
+          "title": "장동혁, 이 대통령 어젯밤 '권한' 글에 \"독재 선언\"",
+          "link": "https://n.news.naver.com/article/055/0001413355?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "李 \"국힘도 한은 이전 공약\"… 임이자 \"도지사 공약과 대통령 결정 같나\"",
-          "link": "https://n.news.naver.com/article/469/0000973716?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "이 대통령 \"기득권 반발 따르기 마련‥국민께 약속한 일 꼭 해내야\"",
-          "link": "https://n.news.naver.com/article/214/0001544583?ntype=RANKING",
-          "press": "MBC"
+          "title": "李대통령 “변화엔 기득권 반발 따르기 마련…국민께 약속드린 일 꼭 해내야”",
+          "link": "https://n.news.naver.com/article/081/0003712514?ntype=RANKING",
+          "press": "서울신문"
         },
         {
           "title": "[속보]이 대통령, 35명 중 6명 입사포기에 “‘대거 포기’ 아니라 ‘대거 출근’ 아니냐”…공공기관 이전 ‘강행’ 의지 강조",
           "link": "https://n.news.naver.com/article/021/0002842641?ntype=RANKING",
           "press": "문화일보"
+        },
+        {
+          "title": "李 “목숨 위협받으며 대통령 돼…비난·반발해도 할 일 해야”",
+          "link": "https://n.news.naver.com/article/025/0003575349?ntype=RANKING",
+          "press": "중앙일보"
         }
       ],
       "related_titles": [
-        "이 대통령 “부부 싸움해도 살림 부수지 말아야”",
-        "이 대통령, AI부터 핵잠·지방이전까지 광폭 SNS...탄핵엔 말 아껴",
-        "李 \"국힘도 한은 이전 공약\"… 임이자 \"도지사 공약과 대통령 결정 같나\"",
-        "이 대통령 \"기득권 반발 따르기 마련‥국민께 약속한 일 꼭 해내야\"",
-        "[속보]이 대통령, 35명 중 6명 입사포기에 “‘대거 포기’ 아니라 ‘대거 출근’ 아니냐”…공공기관 이전 ‘강행’ 의지 강조"
+        "李 “목숨 위협받으며 대통령 돼…국민과 약속 반드시 지킬 것”",
+        "장동혁, 이 대통령 어젯밤 '권한' 글에 \"독재 선언\"",
+        "李대통령 “변화엔 기득권 반발 따르기 마련…국민께 약속드린 일 꼭 해내야”",
+        "[속보]이 대통령, 35명 중 6명 입사포기에 “‘대거 포기’ 아니라 ‘대거 출근’ 아니냐”…공공기관 이전 ‘강행’ 의지 강조",
+        "李 “목숨 위협받으며 대통령 돼…비난·반발해도 할 일 해야”"
       ],
-      "category": "산업/테크"
+      "category": "정치"
     },
     {
       "rank": 2,
+      "keyword": "조희대",
+      "count": 17,
+      "representative_title": "중고생 '조희대 탄핵반대' 집회...학생총회 잇달아",
+      "representative_link": "https://n.news.naver.com/article/052/0002452343?ntype=RANKING",
+      "press": "YTN",
+      "related_articles": [
+        {
+          "title": "[속보]중고생 ‘조희대 탄핵규탄’ 교복행진에 기동대 200명 등 배치",
+          "link": "https://n.news.naver.com/article/021/0002842679?ntype=RANKING",
+          "press": "문화일보"
+        },
+        {
+          "title": "중고생 '조희대 탄핵반대' 집회...학생총회 잇달아",
+          "link": "https://n.news.naver.com/article/052/0002452343?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "김민석 \"조희대 탄핵은 시대적 책무…스스로 바로잡길 기다렸다\"",
+          "link": "https://n.news.naver.com/article/079/0004224139?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "‘조희대 탄핵 반대’ 중고생 교복행진에…경찰, 기동대 200여 명 배치",
+          "link": "https://n.news.naver.com/article/449/0000372033?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "조희대 탄핵소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
+          "link": "https://n.news.naver.com/article/028/0002838631?ntype=RANKING",
+          "press": "한겨레"
+        }
+      ],
+      "related_titles": [
+        "[속보]중고생 ‘조희대 탄핵규탄’ 교복행진에 기동대 200명 등 배치",
+        "중고생 '조희대 탄핵반대' 집회...학생총회 잇달아",
+        "김민석 \"조희대 탄핵은 시대적 책무…스스로 바로잡길 기다렸다\"",
+        "‘조희대 탄핵 반대’ 중고생 교복행진에…경찰, 기동대 200여 명 배치",
+        "조희대 탄핵소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”"
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 3,
       "keyword": "탄핵",
-      "count": 23,
+      "count": 14,
       "representative_title": "'탄핵 반대' 시국에 헌법학자가 정말 궁금한 것",
       "representative_link": "https://n.news.naver.com/article/047/0002540791?ntype=RANKING",
       "press": "오마이뉴스",
       "related_articles": [
         {
-          "title": "“이리 가면 끌려내려 올 것”…李대통령이 탄핵 취소 직접 말하라는 한동훈",
-          "link": "https://n.news.naver.com/article/009/0005782965?ntype=RANKING",
-          "press": "매일경제"
+          "title": "김민석, 휴일 당원들에 메시지 “曺탄핵, 시대적 책무…힘 모아달라”",
+          "link": "https://n.news.naver.com/article/020/0003772649?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "탄핵 투쟁도 내홍?...장동혁 '마이웨이' vs 한동훈 '복당'",
-          "link": "https://n.news.naver.com/article/052/0002452287?ntype=RANKING",
-          "press": "YTN"
+          "title": "탄핵 정국서 맞붙은 조국·이언주…7년 전 ‘눈물 삭발’ 악연 소환",
+          "link": "https://n.news.naver.com/article/025/0003575334?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "\"마음먹고 나왔다\" 최강 한파 뚫고 모인 동국대생들… '曺 탄핵 규탄' 가결",
-          "link": "https://n.news.naver.com/article/469/0000973718?ntype=RANKING",
-          "press": "한국일보"
+          "title": "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
+          "link": "https://n.news.naver.com/article/028/0002838652?ntype=RANKING",
+          "press": "한겨레"
         },
         {
-          "title": "박주민 \"삼권분립도 국민주권 아래...'임명직' 조희대 탄핵, 각하·기각 될 일 없을 것, 자신\"[민방대담]",
-          "link": "https://n.news.naver.com/article/660/0000124465?ntype=RANKING",
+          "title": "전남대 이어 조선대·목포대도 학생총회…대학가 탄핵 논쟁 확산",
+          "link": "https://n.news.naver.com/article/660/0000124507?ntype=RANKING",
           "press": "kbc광주방송"
         },
         {
-          "title": "대학생 이어 중고생도 탄핵 반대 움직임…안민석 “교육계 수장 없어 답답”",
-          "link": "https://n.news.naver.com/article/087/0001240556?ntype=RANKING",
-          "press": "강원일보"
+          "title": "'탄핵 반대' 시국에 헌법학자가 정말 궁금한 것",
+          "link": "https://n.news.naver.com/article/047/0002540791?ntype=RANKING",
+          "press": "오마이뉴스"
         }
       ],
       "related_titles": [
-        "“이리 가면 끌려내려 올 것”…李대통령이 탄핵 취소 직접 말하라는 한동훈",
-        "탄핵 투쟁도 내홍?...장동혁 '마이웨이' vs 한동훈 '복당'",
-        "\"마음먹고 나왔다\" 최강 한파 뚫고 모인 동국대생들… '曺 탄핵 규탄' 가결",
-        "박주민 \"삼권분립도 국민주권 아래...'임명직' 조희대 탄핵, 각하·기각 될 일 없을 것, 자신\"[민방대담]",
-        "대학생 이어 중고생도 탄핵 반대 움직임…안민석 “교육계 수장 없어 답답”"
+        "김민석, 휴일 당원들에 메시지 “曺탄핵, 시대적 책무…힘 모아달라”",
+        "탄핵 정국서 맞붙은 조국·이언주…7년 전 ‘눈물 삭발’ 악연 소환",
+        "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
+        "전남대 이어 조선대·목포대도 학생총회…대학가 탄핵 논쟁 확산",
+        "'탄핵 반대' 시국에 헌법학자가 정말 궁금한 것"
       ],
       "category": "국제"
     },
     {
-      "rank": 3,
-      "keyword": "한동훈",
-      "count": 16,
-      "representative_title": "한동훈 “李, 이런 식으로 가다간 끌려 내려올 것”",
-      "representative_link": "https://n.news.naver.com/article/021/0002842661?ntype=RANKING",
-      "press": "문화일보",
+      "rank": 4,
+      "keyword": "매출",
+      "count": 13,
+      "representative_title": "알바생 영상 하나에 전국이 들썩…이삭토스트 '매출 폭발'",
+      "representative_link": "https://n.news.naver.com/article/215/0001277588?ntype=RANKING",
+      "press": "한국경제TV",
       "related_articles": [
         {
-          "title": "한동훈, 김민석 친형 '미 공작' 주장에 \"한강에 미 항공모함이라도 왔나\"",
-          "link": "https://n.news.naver.com/article/057/0001984287?ntype=RANKING",
-          "press": "MBN"
+          "title": "알바생 한 명이 기업 뒤집어놨다…\"전국민이 돈쭐을 내줬네\" 결국 매출 71.5% '껑충'",
+          "link": "https://n.news.naver.com/article/277/0005861151?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "한동훈 “李, 이런 식으로 가다간 끌려 내려올 것”",
-          "link": "https://n.news.naver.com/article/021/0002842661?ntype=RANKING",
-          "press": "문화일보"
+          "title": "“다 쳐내줄게 얼마든지ㅋ” 이순채 일냈다…이삭토스트 매출 ‘초대박’",
+          "link": "https://n.news.naver.com/article/081/0003712502?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
-          "link": "https://n.news.naver.com/article/032/0003491365?ntype=RANKING",
-          "press": "경향신문"
+          "title": "‘4200만뷰’ 이순채 영상, 이삭토스트 매출 71.5% 늘렸다",
+          "link": "https://n.news.naver.com/article/005/0001893572?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”",
-          "link": "https://n.news.naver.com/article/028/0002838611?ntype=RANKING",
-          "press": "한겨레"
+          "title": "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+          "link": "https://n.news.naver.com/article/030/0003500926?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "\"전남대생들 부모 배신\" 비판에…한동훈 \"민주공화국 배신\"",
-          "link": "https://n.news.naver.com/article/448/0000659846?ntype=RANKING",
-          "press": "TV조선"
+          "title": "알바생 '이순채' 영상 효과…이삭토스트, 매출 70% 넘게 뛰었다",
+          "link": "https://n.news.naver.com/article/469/0000973740?ntype=RANKING",
+          "press": "한국일보"
         }
       ],
       "related_titles": [
-        "한동훈, 김민석 친형 '미 공작' 주장에 \"한강에 미 항공모함이라도 왔나\"",
-        "한동훈 “李, 이런 식으로 가다간 끌려 내려올 것”",
-        "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
-        "보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”",
-        "\"전남대생들 부모 배신\" 비판에…한동훈 \"민주공화국 배신\""
+        "알바생 한 명이 기업 뒤집어놨다…\"전국민이 돈쭐을 내줬네\" 결국 매출 71.5% '껑충'",
+        "“다 쳐내줄게 얼마든지ㅋ” 이순채 일냈다…이삭토스트 매출 ‘초대박’",
+        "‘4200만뷰’ 이순채 영상, 이삭토스트 매출 71.5% 늘렸다",
+        "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+        "알바생 '이순채' 영상 효과…이삭토스트, 매출 70% 넘게 뛰었다"
       ],
       "category": "사회/일반"
     },
     {
-      "rank": 4,
-      "keyword": "조희대",
-      "count": 15,
-      "representative_title": "조희대 탄핵심판 '대법관 증인' 공방…비공개·제한적 신문 가능성도",
-      "representative_link": "https://n.news.naver.com/article/629/0000565456?ntype=RANKING",
-      "press": "더팩트",
-      "related_articles": [
-        {
-          "title": "동국대, 영하 10도 속 '조희대 탄핵소추 규탄' 결의‥중·고교생도 행진 예정",
-          "link": "https://n.news.naver.com/article/214/0001544582?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "류근 시인, ‘조희대 지키기’ 나선 전남대 학생들에 “광주는, 전남대는 그러면 안 됐다”",
-          "link": "https://n.news.naver.com/article/087/0001240553?ntype=RANKING",
-          "press": "강원일보"
-        },
-        {
-          "title": "[속보] 국회 탄핵소추단 \"조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려\"",
-          "link": "https://n.news.naver.com/article/002/0002472175?ntype=RANKING",
-          "press": "프레시안"
-        },
-        {
-          "title": "조희대 탄핵심판 '대법관 증인' 공방…비공개·제한적 신문 가능성도",
-          "link": "https://n.news.naver.com/article/629/0000565456?ntype=RANKING",
-          "press": "더팩트"
-        },
-        {
-          "title": "류근 시인 \"잡범 조희대 지키겠다고... 광주, 전남대는 그러면 안돼“",
-          "link": "https://n.news.naver.com/article/655/0000034082?ntype=RANKING",
-          "press": "CJB청주방송"
-        }
-      ],
-      "related_titles": [
-        "동국대, 영하 10도 속 '조희대 탄핵소추 규탄' 결의‥중·고교생도 행진 예정",
-        "류근 시인, ‘조희대 지키기’ 나선 전남대 학생들에 “광주는, 전남대는 그러면 안 됐다”",
-        "[속보] 국회 탄핵소추단 \"조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려\"",
-        "조희대 탄핵심판 '대법관 증인' 공방…비공개·제한적 신문 가능성도",
-        "류근 시인 \"잡범 조희대 지키겠다고... 광주, 전남대는 그러면 안돼“"
-      ],
-      "category": "국제"
-    },
-    {
       "rank": 5,
-      "keyword": "이전",
+      "keyword": "하이닉스",
       "count": 12,
-      "representative_title": "2차 이전 공공기관 '나주 혁신도시 집중 배치' 될 듯",
-      "representative_link": "https://n.news.naver.com/article/660/0000124490?ntype=RANKING",
-      "press": "kbc광주방송",
+      "representative_title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
+      "representative_link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
         {
-          "title": "“동전 던져서 정하자”…13년 ‘샅바싸움’ 조선의 수도 이전 전쟁 돌아보니",
-          "link": "https://n.news.naver.com/article/009/0005783106?ntype=RANKING",
-          "press": "매일경제"
+          "title": "SK하이닉스, 'HBM4E 8단' 세계 최초 양산…처리 속도 최고 수준·전력 효율 20%↑",
+          "link": "https://n.news.naver.com/article/437/0000527511?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "2차 이전 공공기관 '나주 혁신도시 집중 배치' 될 듯",
-          "link": "https://n.news.naver.com/article/660/0000124490?ntype=RANKING",
-          "press": "kbc광주방송"
+          "title": "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성",
+          "link": "https://n.news.naver.com/article/014/0005624851?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "'신의 직장' 지방行에 '입사 포기'…李, 공공기관 이전 의지 강조",
-          "link": "https://n.news.naver.com/article/448/0000659879?ntype=RANKING",
-          "press": "TV조선"
+          "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+          "link": "https://n.news.naver.com/article/030/0003500906?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "한은 세종 이전 반발에 與 “누구를 향해 죽창을 들겠다는 것인가”",
-          "link": "https://n.news.naver.com/article/050/0000114941?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
+          "link": "https://n.news.naver.com/article/366/0001214133?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "李, 춘천은 되고 세종은 왜 안 되나… 한은 이전 발표 사흘 만에 “재검토할 수도”",
-          "link": "https://n.news.naver.com/article/661/0000088684?ntype=RANKING",
-          "press": "JIBS"
+          "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
+          "link": "https://n.news.naver.com/article/138/0002253394?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "“동전 던져서 정하자”…13년 ‘샅바싸움’ 조선의 수도 이전 전쟁 돌아보니",
-        "2차 이전 공공기관 '나주 혁신도시 집중 배치' 될 듯",
-        "'신의 직장' 지방行에 '입사 포기'…李, 공공기관 이전 의지 강조",
-        "한은 세종 이전 반발에 與 “누구를 향해 죽창을 들겠다는 것인가”",
-        "李, 춘천은 되고 세종은 왜 안 되나… 한은 이전 발표 사흘 만에 “재검토할 수도”"
+        "SK하이닉스, 'HBM4E 8단' 세계 최초 양산…처리 속도 최고 수준·전력 효율 20%↑",
+        "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성",
+        "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+        "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
+        "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]"
       ],
-      "category": "노동/파업"
+      "category": "산업/테크"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "내년",
-      "count": 5,
-      "representative_title": "내년 코스피 7000?...\"연초 보릿고개 넘기면 기회\"",
-      "representative_link": "https://n.news.naver.com/article/648/0000053805?ntype=RANKING",
-      "press": "비즈워치",
+      "keyword": "하이닉스",
+      "count": 4,
+      "representative_title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
+      "representative_link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
         {
-          "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
-          "link": "https://n.news.naver.com/article/020/0003772606?ntype=RANKING",
-          "press": "동아일보"
+          "title": "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성",
+          "link": "https://n.news.naver.com/article/014/0005624851?ntype=RANKING",
+          "press": "파이낸셜뉴스"
         },
         {
-          "title": "내년 코스피 7000?...\"연초 보릿고개 넘기면 기회\"",
-          "link": "https://n.news.naver.com/article/648/0000053805?ntype=RANKING",
+          "title": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
+          "link": "https://n.news.naver.com/article/366/0001214133?ntype=RANKING",
+          "press": "조선비즈"
+        },
+        {
+          "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+          "link": "https://n.news.naver.com/article/648/0000053814?ntype=RANKING",
           "press": "비즈워치"
         },
         {
-          "title": "\"AI 성장 속도 의구심\"...내년 HBM '엔비디아 과반' 깨진다",
-          "link": "https://n.news.naver.com/article/215/0001277581?ntype=RANKING",
-          "press": "한국경제TV"
+          "title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
+          "link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성",
+          "link": "https://n.news.naver.com/article/014/0005624851?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        }
+      ],
+      "related_titles": [
+        "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성",
+        "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
+        "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+        "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
+        "HBM 엔비디아 독주 끝나나&#8943;SK하이닉스 따라잡는 삼성"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "비트코인",
+      "count": 4,
+      "representative_title": "“279조년도 못 기다려”…이삿짐 싸는 비트코인",
+      "representative_link": "https://n.news.naver.com/article/119/0003170871?ntype=RANKING",
+      "press": "데일리안",
+      "related_articles": [
+        {
+          "title": "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
+          "link": "https://n.news.naver.com/article/029/0003066280?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "“279조년도 못 기다려”…이삿짐 싸는 비트코인",
+          "link": "https://n.news.naver.com/article/119/0003170871?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
+          "link": "https://n.news.naver.com/article/374/0000551449?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
+          "link": "https://n.news.naver.com/article/092/0002451005?ntype=RANKING",
+          "press": "지디넷코리아"
+        },
+        {
+          "title": "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
+          "link": "https://n.news.naver.com/article/029/0003066280?ntype=RANKING",
+          "press": "디지털타임스"
+        }
+      ],
+      "related_titles": [
+        "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
+        "“279조년도 못 기다려”…이삿짐 싸는 비트코인",
+        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
+        "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
+        "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "내년",
+      "count": 4,
+      "representative_title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+      "representative_link": "https://n.news.naver.com/article/123/0002396944?ntype=RANKING",
+      "press": "조세일보",
+      "related_articles": [
+        {
+          "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+          "link": "https://n.news.naver.com/article/123/0002396944?ntype=RANKING",
+          "press": "조세일보"
+        },
+        {
+          "title": "“자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성 커”",
+          "link": "https://n.news.naver.com/article/037/0000039397?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+          "link": "https://n.news.naver.com/article/123/0002396944?ntype=RANKING",
+          "press": "조세일보"
         },
         {
           "title": "“자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성 커”",
@@ -257,31 +343,26 @@
         }
       ],
       "related_titles": [
-        "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
-        "내년 코스피 7000?...\"연초 보릿고개 넘기면 기회\"",
-        "\"AI 성장 속도 의구심\"...내년 HBM '엔비디아 과반' 깨진다",
+        "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+        "“자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성 커”",
+        "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
         "“자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성 커”",
         "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "keyword": "삼성전자",
       "count": 4,
-      "representative_title": "\"삼성전자, 새해 HBM 매출 1위\"",
-      "representative_link": "https://n.news.naver.com/article/092/0002450953?ntype=RANKING",
-      "press": "지디넷코리아",
+      "representative_title": "삼성전자 연말 배당 막차…28일까지 주식 보유해야",
+      "representative_link": "https://n.news.naver.com/article/417/0001169258?ntype=RANKING",
+      "press": "시대신문",
       "related_articles": [
         {
-          "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
-          "link": "https://n.news.naver.com/article/018/0006431049?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
-          "link": "https://n.news.naver.com/article/421/0009366003?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
+          "link": "https://n.news.naver.com/article/092/0002451001?ntype=RANKING",
+          "press": "지디넷코리아"
         },
         {
           "title": "삼성전자 연말 배당 막차…28일까지 주식 보유해야",
@@ -289,151 +370,70 @@
           "press": "시대신문"
         },
         {
-          "title": "\"삼성전자, 새해 HBM 매출 1위\"",
-          "link": "https://n.news.naver.com/article/092/0002450953?ntype=RANKING",
+          "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
+          "link": "https://n.news.naver.com/article/092/0002451001?ntype=RANKING",
           "press": "지디넷코리아"
         },
         {
-          "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
-          "link": "https://n.news.naver.com/article/018/0006431049?ntype=RANKING",
-          "press": "이데일리"
+          "title": "삼성전자 연말 배당 막차…28일까지 주식 보유해야",
+          "link": "https://n.news.naver.com/article/417/0001169258?ntype=RANKING",
+          "press": "시대신문"
+        },
+        {
+          "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
+          "link": "https://n.news.naver.com/article/092/0002451001?ntype=RANKING",
+          "press": "지디넷코리아"
         }
       ],
       "related_titles": [
-        "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
-        "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+        "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
         "삼성전자 연말 배당 막차…28일까지 주식 보유해야",
-        "\"삼성전자, 새해 HBM 매출 1위\"",
-        "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 4,
-      "representative_title": "몸값은 뚝, 수익률은 역대 최고…오피스텔 투자 괜찮나",
-      "representative_link": "https://n.news.naver.com/article/024/0000110614?ntype=RANKING",
-      "press": "매경이코노미",
-      "related_articles": [
-        {
-          "title": "삼전닉스 2027년에 1000조원 번다?…피크아웃론 무색하게 만든 시장 전망 [반도체 투자 리포트]",
-          "link": "https://n.news.naver.com/article/022/0004186053?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "'묻지마 존버', 장기 투자 아닌 위험의 방치다 [김병철의 연금술]",
-          "link": "https://n.news.naver.com/article/586/0000145136?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002741854?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "몸값은 뚝, 수익률은 역대 최고…오피스텔 투자 괜찮나",
-          "link": "https://n.news.naver.com/article/024/0000110614?ntype=RANKING",
-          "press": "매경이코노미"
-        },
-        {
-          "title": "삼전닉스 2027년에 1000조원 번다?…피크아웃론 무색하게 만든 시장 전망 [반도체 투자 리포트]",
-          "link": "https://n.news.naver.com/article/022/0004186053?ntype=RANKING",
-          "press": "세계일보"
-        }
-      ],
-      "related_titles": [
-        "삼전닉스 2027년에 1000조원 번다?…피크아웃론 무색하게 만든 시장 전망 [반도체 투자 리포트]",
-        "'묻지마 존버', 장기 투자 아닌 위험의 방치다 [김병철의 연금술]",
-        "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360]",
-        "몸값은 뚝, 수익률은 역대 최고…오피스텔 투자 괜찮나",
-        "삼전닉스 2027년에 1000조원 번다?…피크아웃론 무색하게 만든 시장 전망 [반도체 투자 리포트]"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "비트코인",
-      "count": 4,
-      "representative_title": "“병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽",
-      "representative_link": "https://n.news.naver.com/article/024/0000110613?ntype=RANKING",
-      "press": "매경이코노미",
-      "related_articles": [
-        {
-          "title": "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
-          "link": "https://n.news.naver.com/article/029/0003066280?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "AI 위협에 비트코인 창시자 행보 관심…“옮기거나 현금화 가능성”",
-          "link": "https://n.news.naver.com/article/056/0012320808?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "AI 위협에 비트코인 창시자 선택?...폴리마켓 \"옮기거나 현금화 가능성 30%\"",
-          "link": "https://n.news.naver.com/article/374/0000551431?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "“병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽",
-          "link": "https://n.news.naver.com/article/024/0000110613?ntype=RANKING",
-          "press": "매경이코노미"
-        },
-        {
-          "title": "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
-          "link": "https://n.news.naver.com/article/029/0003066280?ntype=RANKING",
-          "press": "디지털타임스"
-        }
-      ],
-      "related_titles": [
-        "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들",
-        "AI 위협에 비트코인 창시자 행보 관심…“옮기거나 현금화 가능성”",
-        "AI 위협에 비트코인 창시자 선택?...폴리마켓 \"옮기거나 현금화 가능성 30%\"",
-        "“병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽",
-        "‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들"
+        "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
+        "삼성전자 연말 배당 막차…28일까지 주식 보유해야",
+        "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 5,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "\"이러다 큰일 난다\"…코스피 덮친 '충격', 심상치 않은 움직임",
-      "representative_link": "https://n.news.naver.com/article/050/0000114943?ntype=RANKING",
-      "press": "한경비즈니스",
+      "keyword": "주식",
+      "count": 3,
+      "representative_title": "월 320만원 버는 31세 동민씨, 대출 '삼천' 받아 주식 투자한 대가",
+      "representative_link": "https://n.news.naver.com/article/665/0000008841?ntype=RANKING",
+      "press": "더스쿠프",
       "related_articles": [
         {
-          "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-          "link": "https://n.news.naver.com/article/030/0003500832?ntype=RANKING",
-          "press": "전자신문"
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "link": "https://n.news.naver.com/article/022/0004186042?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "\"이러다 큰일 난다\"…코스피 덮친 '충격', 심상치 않은 움직임",
-          "link": "https://n.news.naver.com/article/050/0000114943?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "월 320만원 버는 31세 동민씨, 대출 '삼천' 받아 주식 투자한 대가",
+          "link": "https://n.news.naver.com/article/665/0000008841?ntype=RANKING",
+          "press": "더스쿠프"
         },
         {
-          "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-          "link": "https://n.news.naver.com/article/030/0003500832?ntype=RANKING",
-          "press": "전자신문"
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "link": "https://n.news.naver.com/article/022/0004186042?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "\"이러다 큰일 난다\"…코스피 덮친 '충격', 심상치 않은 움직임",
-          "link": "https://n.news.naver.com/article/050/0000114943?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "월 320만원 버는 31세 동민씨, 대출 '삼천' 받아 주식 투자한 대가",
+          "link": "https://n.news.naver.com/article/665/0000008841?ntype=RANKING",
+          "press": "더스쿠프"
         },
         {
-          "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-          "link": "https://n.news.naver.com/article/030/0003500832?ntype=RANKING",
-          "press": "전자신문"
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "link": "https://n.news.naver.com/article/022/0004186042?ntype=RANKING",
+          "press": "세계일보"
         }
       ],
       "related_titles": [
-        "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-        "\"이러다 큰일 난다\"…코스피 덮친 '충격', 심상치 않은 움직임",
-        "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-        "\"이러다 큰일 난다\"…코스피 덮친 '충격', 심상치 않은 움직임",
-        "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다"
+        "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+        "월 320만원 버는 31세 동민씨, 대출 '삼천' 받아 주식 투자한 대가",
+        "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+        "월 320만원 버는 31세 동민씨, 대출 '삼천' 받아 주식 투자한 대가",
+        "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법"
       ],
       "category": "주식/코인"
     }
@@ -635,7 +635,7 @@
     {
       "rank": 2,
       "keyword": "서울",
-      "count": 4,
+      "count": 3,
       "representative_title": "서울 아파트 매매가격 하락세 심화",
       "representative_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ca3p3ZVpnalZURzhlR0hMRjZhSnN6SFkxakdhN0RleWdldVRCRzM5NnZnaWVnSWhGbGlWeGxfeUFpUHRTQkRoOWVfMA?oc=5",
       "press": "",
@@ -649,17 +649,11 @@
           "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNNIBeEFVX3lxTE0yU0w1QVVhSnYxdlBBSGkwb3ZYY1ZCWWVLSkozNG1DMUUzbUlXWHBSX1hybDZ5V3NFb21JZk5IODJmLXd3eGczSzUzZ3pnSmF5TzdHMUg4NFlEeE5FYVJZd3lDSkVWcHZwTzVSQzJwYmo1LWQ0OGFJNA?oc=5",
           "press": ""
-        },
-        {
-          "title": "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IOHQyN18tZ3p4Tng5VExiUldKOWVhNldQNThZNGNvV3V4NXVBa2pfUl9ZZXQ1MDRsMEV0UjJFS3dKcFV2Qmp1TWVrS1pWaWJGNlRaV1pUdlpUc3pZYUtrSNIBeEFVX3lxTFB4Z0pTUmhqTG9PNXRfdU1lLWVoZGZwZDBNcERULXc0T1RoZ0tBa09EX25feU5KVlJJUklpemJleWZsZzE0b3BtRUVRRk1HclFGRzd1MklqRURzZ3dhaWZlWEZodjBRbUhGVkZCdkZvMXJNOEg3MkZZTg?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "서울 아파트 매매가격 하락세 심화",
-        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락",
-        "서울 집값 3주째 하락…\"자산 80%가 부동산이면 삼전닉스보다 위험\""
+        "서울 집값 결국 마이너스…공공·민간 통계 모두 하락"
       ],
       "category": "부동산"
     }
