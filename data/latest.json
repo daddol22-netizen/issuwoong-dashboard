@@ -1,238 +1,373 @@
 {
-  "date": "2026-12-28",
-  "hour": "16",
-  "slot": "2026-12-28_16",
-  "crawled_at": "2026-12-28 16:00:05",
-  "total_articles": 393,
+  "date": "2026-12-29",
+  "hour": "07",
+  "slot": "2026-12-29_07",
+  "crawled_at": "2026-12-29 07:00:04",
+  "total_articles": 399,
   "topics": [
     {
       "rank": 1,
-      "keyword": "대통령",
-      "count": 31,
-      "representative_title": "李대통령, 한준호·강금실 등 임명장 수여",
-      "representative_link": "https://n.news.naver.com/article/374/0000551620?ntype=RANKING",
-      "press": "SBS Biz",
-      "related_articles": [
-        {
-          "title": "김어준 여론조사서 李대통령 지지율 또 최저 ‘34.2%’…국힘 42.7% 최고치",
-          "link": "https://n.news.naver.com/article/021/0002842899?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
-          "link": "https://n.news.naver.com/article/021/0002842881?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "與 “한준호 사퇴가 출구”라는데…보란 듯 임명장 수여한 대통령",
-          "link": "https://n.news.naver.com/article/025/0003575611?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "이 대통령, 한준호 행안부 장관 등 9명에 임명장 수여",
-          "link": "https://n.news.naver.com/article/469/0000973961?ntype=RANKING",
-          "press": "한국일보"
-        },
-        {
-          "title": "박민영 국민의힘 대변인 \"이 대통령, 계엄 선포할 것\"... 연일 극단적 주장",
-          "link": "https://n.news.naver.com/article/469/0000973960?ntype=RANKING",
-          "press": "한국일보"
-        }
-      ],
-      "related_titles": [
-        "김어준 여론조사서 李대통령 지지율 또 최저 ‘34.2%’…국힘 42.7% 최고치",
-        "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
-        "與 “한준호 사퇴가 출구”라는데…보란 듯 임명장 수여한 대통령",
-        "이 대통령, 한준호 행안부 장관 등 9명에 임명장 수여",
-        "박민영 국민의힘 대변인 \"이 대통령, 계엄 선포할 것\"... 연일 극단적 주장"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 2,
       "keyword": "탄핵",
-      "count": 16,
-      "representative_title": "‘사퇴론’ 일축 김민석, 탄핵 철회론 겨냥 징계 가능성 열어놔",
-      "representative_link": "https://n.news.naver.com/article/028/0002838769?ntype=RANKING",
-      "press": "한겨레",
+      "count": 28,
+      "representative_title": "전북대 대법원장 탄핵 규탄안 가결…95.3% 찬성",
+      "representative_link": "https://n.news.naver.com/article/422/0000940608?ntype=RANKING",
+      "press": "연합뉴스TV",
       "related_articles": [
         {
-          "title": "김민석 친형 김민웅 “재계 총수 대학가 탄핵 반대 배후 가능성”",
-          "link": "https://n.news.naver.com/article/666/0000138451?ntype=RANKING",
-          "press": "경기일보"
+          "title": "경북대 학생총회, ‘조희대 탄핵 규탄’ 99.8% 찬성",
+          "link": "https://n.news.naver.com/article/366/0001214464?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "‘사퇴론’ 일축 김민석, 탄핵 철회론 겨냥 징계 가능성 열어놔",
-          "link": "https://n.news.naver.com/article/028/0002838769?ntype=RANKING",
-          "press": "한겨레"
+          "title": "4·19 겪은 90세 고려대 교수, 조희대 탄핵 규탄 학생들에 “옳다 너희들 판단!”",
+          "link": "https://n.news.naver.com/article/366/0001214393?ntype=RANKING",
+          "press": "조선비즈"
         },
         {
-          "title": "김민석 “조희대 탄핵 역풍, 생각보다 심각…대표 거취와는 무관”",
-          "link": "https://n.news.naver.com/article/005/0001893767?ntype=RANKING",
+          "title": "툭하면 ‘법관 탄핵’ 언급…민주당이 자초한 ‘탄핵 역풍’",
+          "link": "https://n.news.naver.com/article/005/0001893918?ntype=RANKING",
           "press": "국민일보"
         },
         {
-          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
-          "link": "https://n.news.naver.com/article/023/0004017859?ntype=RANKING",
-          "press": "조선일보"
+          "title": "툭하면 ‘법관 탄핵’ 언급…민주당이 자초한 ‘탄핵 역풍’",
+          "link": "https://n.news.naver.com/article/005/0001893918?ntype=RANKING",
+          "press": "국민일보"
         },
         {
-          "title": "김민석, '탄핵 철회' 요구에 징계 가능성 시사…기각 책임론엔 선 긋기",
-          "link": "https://n.news.naver.com/article/055/0001413585?ntype=RANKING",
-          "press": "SBS"
+          "title": "[속보] 경북대 학생총회, '대법원장 탄핵 규탄' 결의안 가결…99.8% 찬성",
+          "link": "https://n.news.naver.com/article/057/0001984597?ntype=RANKING",
+          "press": "MBN"
         }
       ],
       "related_titles": [
-        "김민석 친형 김민웅 “재계 총수 대학가 탄핵 반대 배후 가능성”",
-        "‘사퇴론’ 일축 김민석, 탄핵 철회론 겨냥 징계 가능성 열어놔",
-        "김민석 “조희대 탄핵 역풍, 생각보다 심각…대표 거취와는 무관”",
-        "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
-        "김민석, '탄핵 철회' 요구에 징계 가능성 시사…기각 책임론엔 선 긋기"
+        "경북대 학생총회, ‘조희대 탄핵 규탄’ 99.8% 찬성",
+        "4·19 겪은 90세 고려대 교수, 조희대 탄핵 규탄 학생들에 “옳다 너희들 판단!”",
+        "툭하면 ‘법관 탄핵’ 언급…민주당이 자초한 ‘탄핵 역풍’",
+        "툭하면 ‘법관 탄핵’ 언급…민주당이 자초한 ‘탄핵 역풍’",
+        "[속보] 경북대 학생총회, '대법원장 탄핵 규탄' 결의안 가결…99.8% 찬성"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
+      "keyword": "쿠바",
+      "count": 28,
+      "representative_title": "65년 만에 쿠바 전격 공습‥트럼프 기자회견",
+      "representative_link": "https://n.news.naver.com/article/214/0001544944?ntype=RANKING",
+      "press": "MBC",
+      "related_articles": [
+        {
+          "title": "[속보] ‘쿠바 압박’ 트럼프 “짧은 기간만 대화…그 뒤엔 행동 나선다”",
+          "link": "https://n.news.naver.com/article/005/0001893923?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "쿠바, 美 공습 반발해 단교 선언…\"외교관 추방·유엔 안보리 긴급 소집 요구\" [美, 쿠바 공습]",
+          "link": "https://n.news.naver.com/article/014/0005625694?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "쿠바, 美 공습 반발해 단교 선언…\"외교관 추방·유엔 안보리 긴급 소집 요구\" [美, 쿠바 공습]",
+          "link": "https://n.news.naver.com/article/014/0005625694?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\"",
+          "link": "https://n.news.naver.com/article/052/0002453155?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\"",
+          "link": "https://n.news.naver.com/article/052/0002453155?ntype=RANKING",
+          "press": "YTN"
+        }
+      ],
+      "related_titles": [
+        "[속보] ‘쿠바 압박’ 트럼프 “짧은 기간만 대화…그 뒤엔 행동 나선다”",
+        "쿠바, 美 공습 반발해 단교 선언…\"외교관 추방·유엔 안보리 긴급 소집 요구\" [美, 쿠바 공습]",
+        "쿠바, 美 공습 반발해 단교 선언…\"외교관 추방·유엔 안보리 긴급 소집 요구\" [美, 쿠바 공습]",
+        "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\"",
+        "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\""
       ],
       "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "김민석",
-      "count": 15,
-      "representative_title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-      "representative_link": "https://n.news.naver.com/article/023/0004017864?ntype=RANKING",
-      "press": "조선일보",
+      "keyword": "규탄",
+      "count": 22,
+      "representative_title": "‘유승민 딸’ 유담 교수직 유지에 뿔난 인천대생들…규탄 가결",
+      "representative_link": "https://n.news.naver.com/article/018/0006431927?ntype=RANKING",
+      "press": "이데일리",
       "related_articles": [
         {
-          "title": "'한준호 재고 건의 왜 안 했나?' 김민석 \"용혜인과 판단 기준 달라\"",
-          "link": "https://n.news.naver.com/article/214/0001544770?ntype=RANKING",
-          "press": "MBC"
+          "title": "강원대 춘천캠 학생총회, 도내 첫 ‘대법원장 탄핵소추 규탄’ 결의안 가결",
+          "link": "https://n.news.naver.com/article/087/0001241184?ntype=RANKING",
+          "press": "강원일보"
         },
         {
-          "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-          "link": "https://n.news.naver.com/article/023/0004017864?ntype=RANKING",
-          "press": "조선일보"
+          "title": "‘유승민 딸’ 유담 교수직 유지에 뿔난 인천대생들…규탄 가결",
+          "link": "https://n.news.naver.com/article/018/0006431927?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
-          "link": "https://n.news.naver.com/article/032/0003491587?ntype=RANKING",
-          "press": "경향신문"
+          "title": "광주교대, '조희대 탄핵소추' 규탄 결의 채택 후 폐회…조선대 정족수 미달 무산",
+          "link": "https://n.news.naver.com/article/660/0000124629?ntype=RANKING",
+          "press": "kbc광주방송"
         },
         {
-          "title": "김민석 친형 김민웅, 재계 총수에 \"대학가 탄핵반대 배후 지원설\" 주장",
-          "link": "https://n.news.naver.com/article/448/0000660061?ntype=RANKING",
-          "press": "TV조선"
-        },
-        {
-          "title": "더불어민주당 윤리심판원, 12월 28일 오후 김민석 대표 징계 심의",
-          "link": "https://n.news.naver.com/article/657/0000059116?ntype=RANKING",
+          "title": "[속보] 경북대 학생총회, 찬성률 99.8%로 '탄핵소추 규탄 결의안' 통과",
+          "link": "https://n.news.naver.com/article/657/0000059146?ntype=RANKING",
           "press": "대구MBC"
+        },
+        {
+          "title": "인천대 전체학생총회, 유담 교수 임용 규탄 결의…“총장이 직접 사과하라”",
+          "link": "https://n.news.naver.com/article/666/0000138565?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "'한준호 재고 건의 왜 안 했나?' 김민석 \"용혜인과 판단 기준 달라\"",
-        "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-        "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
-        "김민석 친형 김민웅, 재계 총수에 \"대학가 탄핵반대 배후 지원설\" 주장",
-        "더불어민주당 윤리심판원, 12월 28일 오후 김민석 대표 징계 심의"
+        "강원대 춘천캠 학생총회, 도내 첫 ‘대법원장 탄핵소추 규탄’ 결의안 가결",
+        "‘유승민 딸’ 유담 교수직 유지에 뿔난 인천대생들…규탄 가결",
+        "광주교대, '조희대 탄핵소추' 규탄 결의 채택 후 폐회…조선대 정족수 미달 무산",
+        "[속보] 경북대 학생총회, 찬성률 99.8%로 '탄핵소추 규탄 결의안' 통과",
+        "인천대 전체학생총회, 유담 교수 임용 규탄 결의…“총장이 직접 사과하라”"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "조희대",
-      "count": 15,
-      "representative_title": "조희대 측 \"김상환·오영준 회피해야\"…헌재에 의견서 제출",
-      "representative_link": "https://n.news.naver.com/article/079/0004224455?ntype=RANKING",
-      "press": "노컷뉴스",
+      "keyword": "트럼프",
+      "count": 22,
+      "representative_title": "올해만 3번째 전쟁…트럼프 '공격버튼' 한반도 촉각",
+      "representative_link": "https://n.news.naver.com/article/437/0000527718?ntype=RANKING",
+      "press": "JTBC",
       "related_articles": [
         {
-          "title": "조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
-          "link": "https://n.news.naver.com/article/052/0002452820?ntype=RANKING",
-          "press": "YTN"
+          "title": "트럼프 \"쿠바전 끝까지 갈 수도\" 최후통첩…쿠바는 단교 선언(종합)",
+          "link": "https://n.news.naver.com/article/421/0009368992?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "조희대 측, 헌법재판관 이해충돌 제기 “증인 채택 전 회피해야”",
-          "link": "https://n.news.naver.com/article/005/0001893789?ntype=RANKING",
-          "press": "국민일보"
+          "title": "“대만은 중국의 일부”라는 트럼프… 동맹의 ‘레드라인’ 건드리다",
+          "link": "https://n.news.naver.com/article/023/0004017934?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "국회 소추단 \"조희대, 헌재가 판단하도록 변론기일 직접 나와야\"",
-          "link": "https://n.news.naver.com/article/214/0001544817?ntype=RANKING",
-          "press": "MBC"
+          "title": "트럼프, 쿠바에 \"보복 시도 말라\" 경고…미 추가공격 자제 시사",
+          "link": "https://n.news.naver.com/article/055/0001413764?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "조희대 측 \"김상환·오영준 회피해야\"…헌재에 의견서 제출",
-          "link": "https://n.news.naver.com/article/079/0004224455?ntype=RANKING",
-          "press": "노컷뉴스"
+          "title": "올해만 3번째 전쟁…트럼프 '공격버튼' 한반도 촉각",
+          "link": "https://n.news.naver.com/article/437/0000527718?ntype=RANKING",
+          "press": "JTBC"
         },
         {
-          "title": "조희대 측 \"김상환·오영준, 증인 심리 전 회피해야\"…의견서 제출",
-          "link": "https://n.news.naver.com/article/003/0014409689?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "트럼프, 쿠바에 “보복 시도 말라” 경고…추가공격 자제 시사",
+          "link": "https://n.news.naver.com/article/056/0012321799?ntype=RANKING",
+          "press": "KBS"
         }
       ],
       "related_titles": [
-        "조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
-        "조희대 측, 헌법재판관 이해충돌 제기 “증인 채택 전 회피해야”",
-        "국회 소추단 \"조희대, 헌재가 판단하도록 변론기일 직접 나와야\"",
-        "조희대 측 \"김상환·오영준 회피해야\"…헌재에 의견서 제출",
-        "조희대 측 \"김상환·오영준, 증인 심리 전 회피해야\"…의견서 제출"
+        "트럼프 \"쿠바전 끝까지 갈 수도\" 최후통첩…쿠바는 단교 선언(종합)",
+        "“대만은 중국의 일부”라는 트럼프… 동맹의 ‘레드라인’ 건드리다",
+        "트럼프, 쿠바에 \"보복 시도 말라\" 경고…미 추가공격 자제 시사",
+        "올해만 3번째 전쟁…트럼프 '공격버튼' 한반도 촉각",
+        "트럼프, 쿠바에 “보복 시도 말라” 경고…추가공격 자제 시사"
       ],
-      "category": "정치"
+      "category": "국제"
     },
     {
       "rank": 5,
-      "keyword": "한준호",
-      "count": 14,
-      "representative_title": "연세대 미래캠퍼스 학생들, 한준호 장관 공식 사과 요구",
-      "representative_link": "https://n.news.naver.com/article/087/0001240805?ntype=RANKING",
-      "press": "강원일보",
+      "keyword": "조희대",
+      "count": 20,
+      "representative_title": "'조희대 대법원장 파면 촉구' 교사 선언 나온다",
+      "representative_link": "https://n.news.naver.com/article/047/0002540952?ntype=RANKING",
+      "press": "오마이뉴스",
       "related_articles": [
         {
-          "title": "문희상 \"한준호 임명은 국민 뜻 거역한 일… DJ·노무현은 통합 택했다\" [원로 고언]",
-          "link": "https://n.news.naver.com/article/469/0000973901?ntype=RANKING",
-          "press": "한국일보"
+          "title": "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
+          "link": "https://n.news.naver.com/article/052/0002453160?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "李, 한준호·강금실 등 장차관급 9명 임명장 수여…인사 논란 정면돌파",
-          "link": "https://n.news.naver.com/article/020/0003772848?ntype=RANKING",
-          "press": "동아일보"
+          "title": "조희대 탄핵규탄 학생총회 연단 올랐다가 ‘박제’···대학생 공개 발언에 과도한 신상털기",
+          "link": "https://n.news.naver.com/article/032/0003491676?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "연세대 미래캠퍼스 학생들, 한준호 장관 공식 사과 요구",
-          "link": "https://n.news.naver.com/article/087/0001240805?ntype=RANKING",
-          "press": "강원일보"
+          "title": "한동훈 “조희대 탄핵반대 진짜 배후 알려주겠다…배후는 대한민국 헌법”",
+          "link": "https://n.news.naver.com/article/009/0005783872?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "김어준 \"민주당, 지금 선거 치르면 80석도 안 돼\"…한준호 여파 지적",
-          "link": "https://n.news.naver.com/article/003/0014409895?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "[단독] 국회 측 \"'조희대-한덕수 오찬 제보' 진위 확인…차량 자료 등 신청\"",
+          "link": "https://n.news.naver.com/article/055/0001413702?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "'조희대 대법원장 파면 촉구' 교사 선언 나온다",
+          "link": "https://n.news.naver.com/article/047/0002540952?ntype=RANKING",
+          "press": "오마이뉴스"
         }
       ],
       "related_titles": [
-        "문희상 \"한준호 임명은 국민 뜻 거역한 일… DJ·노무현은 통합 택했다\" [원로 고언]",
-        "李, 한준호·강금실 등 장차관급 9명 임명장 수여…인사 논란 정면돌파",
-        "연세대 미래캠퍼스 학생들, 한준호 장관 공식 사과 요구",
-        "김어준 \"민주당, 지금 선거 치르면 80석도 안 돼\"…한준호 여파 지적"
+        "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
+        "조희대 탄핵규탄 학생총회 연단 올랐다가 ‘박제’···대학생 공개 발언에 과도한 신상털기",
+        "한동훈 “조희대 탄핵반대 진짜 배후 알려주겠다…배후는 대한민국 헌법”",
+        "[단독] 국회 측 \"'조희대-한덕수 오찬 제보' 진위 확인…차량 자료 등 신청\"",
+        "'조희대 대법원장 파면 촉구' 교사 선언 나온다"
       ],
-      "category": "정치"
+      "category": "국제"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "삼성전자",
-      "count": 6,
-      "representative_title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
-      "representative_link": "https://n.news.naver.com/article/092/0002451029?ntype=RANKING",
-      "press": "지디넷코리아",
+      "keyword": "배당",
+      "count": 4,
+      "representative_title": "보험사에 묶인 돈 39조 풀린다…배당 '청신호'",
+      "representative_link": "https://n.news.naver.com/article/374/0000551689?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
-          "link": "https://n.news.naver.com/article/018/0006431430?ntype=RANKING",
-          "press": "이데일리"
+          "title": "배당락 무서워 '삼전 배당' 포기…개미, 코스피서 2조 팔았다",
+          "link": "https://n.news.naver.com/article/421/0009368493?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "삼성전자 이원진 사장 \"TV, 집 안의 세상 이해하는 기기로 진화\"",
-          "link": "https://n.news.naver.com/article/031/0001087377?ntype=RANKING",
-          "press": "아이뉴스24"
+          "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+          "link": "https://n.news.naver.com/article/009/0005783867?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "보험사에 묶인 돈 39조 풀린다…배당 '청신호'",
+          "link": "https://n.news.naver.com/article/374/0000551689?ntype=RANKING",
+          "press": "SBS Biz"
+        },
+        {
+          "title": "삼성전자는 오늘까지, SK하이닉스는 내년… 달라진 배당 공식",
+          "link": "https://n.news.naver.com/article/050/0000115001?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "배당락 무서워 '삼전 배당' 포기…개미, 코스피서 2조 팔았다",
+          "link": "https://n.news.naver.com/article/421/0009368493?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "배당락 무서워 '삼전 배당' 포기…개미, 코스피서 2조 팔았다",
+        "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+        "보험사에 묶인 돈 39조 풀린다…배당 '청신호'",
+        "삼성전자는 오늘까지, SK하이닉스는 내년… 달라진 배당 공식",
+        "배당락 무서워 '삼전 배당' 포기…개미, 코스피서 2조 팔았다"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "코스피",
+      "count": 3,
+      "representative_title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+      "representative_link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
+          "link": "https://n.news.naver.com/article/014/0005625706?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
+          "link": "https://n.news.naver.com/article/014/0005625706?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        },
+        {
+          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
+          "link": "https://n.news.naver.com/article/014/0005625706?ntype=RANKING",
+          "press": "파이낸셜뉴스"
+        }
+      ],
+      "related_titles": [
+        "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
+        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+        "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
+        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+        "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "종목",
+      "count": 3,
+      "representative_title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+      "representative_link": "https://n.news.naver.com/article/025/0003575503?ntype=RANKING",
+      "press": "중앙일보",
+      "related_articles": [
+        {
+          "title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+          "link": "https://n.news.naver.com/article/025/0003575503?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
+          "link": "https://n.news.naver.com/article/015/0005370667?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "“SK하닉, 280만원 간다”...하나증권 “주주환원 기대감” [오늘, 이 종목]",
+          "link": "https://n.news.naver.com/article/024/0000110635?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+          "link": "https://n.news.naver.com/article/025/0003575503?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
+          "link": "https://n.news.naver.com/article/015/0005370667?ntype=RANKING",
+          "press": "한국경제"
+        }
+      ],
+      "related_titles": [
+        "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+        "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
+        "“SK하닉, 280만원 간다”...하나증권 “주주환원 기대감” [오늘, 이 종목]",
+        "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+        "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 4,
+      "keyword": "삼성전자",
+      "count": 3,
+      "representative_title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+      "representative_link": "https://n.news.naver.com/article/056/0012321633?ntype=RANKING",
+      "press": "KBS",
+      "related_articles": [
+        {
+          "title": "\"마음이 지옥, 회사에 찍혀\" 삼성전자 연구원 자살 산재 불승인… \"삼성 주장 베껴\"",
+          "link": "https://n.news.naver.com/article/002/0002472373?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+          "link": "https://n.news.naver.com/article/056/0012321633?ntype=RANKING",
+          "press": "KBS"
         },
         {
           "title": "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원’",
@@ -240,22 +375,22 @@
           "press": "세계일보"
         },
         {
-          "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
-          "link": "https://n.news.naver.com/article/092/0002451029?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "\"마음이 지옥, 회사에 찍혀\" 삼성전자 연구원 자살 산재 불승인… \"삼성 주장 베껴\"",
+          "link": "https://n.news.naver.com/article/002/0002472373?ntype=RANKING",
+          "press": "프레시안"
         },
         {
-          "title": "이재용 삼성전자 회장, 2655조원 결단…반도체 호황, 미래 투자로[올해의 CEO]",
-          "link": "https://n.news.naver.com/article/050/0000114973?ntype=RANKING",
-          "press": "한경비즈니스"
+          "title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+          "link": "https://n.news.naver.com/article/056/0012321633?ntype=RANKING",
+          "press": "KBS"
         }
       ],
       "related_titles": [
-        "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
-        "삼성전자 이원진 사장 \"TV, 집 안의 세상 이해하는 기기로 진화\"",
+        "\"마음이 지옥, 회사에 찍혀\" 삼성전자 연구원 자살 산재 불승인… \"삼성 주장 베껴\"",
+        "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
         "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원’",
-        "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
-        "이재용 삼성전자 회장, 2655조원 결단…반도체 호황, 미래 투자로[올해의 CEO]"
+        "\"마음이 지옥, 회사에 찍혀\" 삼성전자 연구원 자살 산재 불승인… \"삼성 주장 베껴\"",
+        "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커"
       ],
       "category": "주식/코인"
     }
@@ -263,39 +398,33 @@
   "moljak_topics": [
     {
       "rank": 1,
-      "keyword": "같이",
-      "series_title": "같이의 몰락",
-      "count": 4,
-      "representative_title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+      "keyword": "정권",
+      "series_title": "정권의 몰락",
+      "count": 3,
+      "representative_title": "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2NJWGh5ak43UWsxeTRUQ2RrZmxzX1FRMUJ2dXo2T2VnQ1dCLTR3ejEyVHBMd0hodU5BUzgzM2tNdklkV0w3cXNzbmFoTkM2UFRadVcyOEdJeXVNczVYanFIaTdLMDRaUFh4cg?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZUxtQkpyOVF6MG95SzExRDJNdUFFVmtfLXJvVnJKSFRvSDc3V09kX05DY3pOU2hPQkFCMnZjU2RQU0JlY0NoR1hMSDlGeVhvUVQ5Z2ZBVThsMUI5LWI2WUln?oc=5",
+          "title": "김민석, 4년 전엔 “대통령 지지율 20%대면 정권 몰락 가시화”",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcFUtZHQzWWZkZEQ2ZERGcXh5M20yZ3labENIQWc3VGR3dm5ZZDNSbVdmMGNkOXBpUDZJeVVfeDlidExLbzRxc2diZVI4aUNFZW53QTd3?oc=5",
           "press": ""
         },
         {
-          "title": "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PcmE0SEN2VW53V3BFakd3Ym5CdjVlRTJIbE9GYmZuVEpWOS1nOGF3eHBseTR0a0FmeGhIVWJlb2o2WWVURXVzaTlBelBwc0lHSWsxUVpYMWFFQ3hLeGFWby1B?oc=5",
+          "title": "지지율 20%·曺탄핵 역풍에 레임덕 경고등 ‘李정권 몰락’ 조짐",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHUUdCRHpIN1IwWVBpclR5SXh4dHBKVDhIYWZqcHY5MzU3U1pURTBMbzBSM2dpSC1tLTljQTBiOXB3R2tlam4wN2s3UURvUFphWUd2QmlFeXlXZTFtZmYxQktYejhUSVNFZThXZGJ3?oc=5",
           "press": ""
         },
         {
-          "title": "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YUXdlemNyY09UbWNtMVRvc1BQX0s1blg5dXh0WHVUbkFSbmlja3lxSnZpNW9XM24yd1JXRE9ybFlsMDhFWDBiOENkcHZxeGw3czVRUVVMMUpUbHoxU1YzY2pn?oc=5",
-          "press": ""
-        },
-        {
-          "title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
+          "title": "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2NJWGh5ak43UWsxeTRUQ2RrZmxzX1FRMUJ2dXo2T2VnQ1dCLTR3ejEyVHBMd0hodU5BUzgzM2tNdklkV0w3cXNzbmFoTkM2UFRadVcyOEdJeXVNczVYanFIaTdLMDRaUFh4cg?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "강남집 팔아 ETF 산 이찬진 \"10억 넘었는데 같이 몰락…팔면 나쁜 X\"",
-        "[속보] 이찬진 \"10억원 ETF, 코스피와 같이 몰락\" 평가액 증발에 '쓴맛'",
-        "이찬진 “나도 ETF 투자로 같이 몰락…단일종목 레버리지 상장폐지 논의 중”",
-        "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”"
+        "김민석, 4년 전엔 “대통령 지지율 20%대면 정권 몰락 가시화”",
+        "지지율 20%·曺탄핵 역풍에 레임덕 경고등 ‘李정권 몰락’ 조짐",
+        "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표"
       ],
       "category": "몰락"
     },
@@ -327,52 +456,26 @@
     },
     {
       "rank": 3,
-      "keyword": "정권",
-      "series_title": "정권의 몰락",
-      "count": 2,
-      "representative_title": "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표",
-      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2NJWGh5ak43UWsxeTRUQ2RrZmxzX1FRMUJ2dXo2T2VnQ1dCLTR3ejEyVHBMd0hodU5BUzgzM2tNdklkV0w3cXNzbmFoTkM2UFRadVcyOEdJeXVNczVYanFIaTdLMDRaUFh4cg?oc=5",
+      "keyword": "처럼",
+      "series_title": "처럼의 몰락",
+      "count": 1,
+      "representative_title": "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtUXVnS2RuZ0t3b3ZEVWJYbVZma215dHU3UnJjZHE3QVM1cEJia2R4NTBJdjY3SDBybmNGOExMVmtLV0psX0FjNVA4bVVmdGFNMTRxRFo1bURsOXZsXzRkRA?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wb2NJWGh5ak43UWsxeTRUQ2RrZmxzX1FRMUJ2dXo2T2VnQ1dCLTR3ejEyVHBMd0hodU5BUzgzM2tNdklkV0w3cXNzbmFoTkM2UFRadVcyOEdJeXVNczVYanFIaTdLMDRaUFh4cg?oc=5",
-          "press": ""
-        },
-        {
-          "title": "부정평가 70% 육박, 정권 몰락 신호? 허민이 짚은 민주당의 치명적 오판ㅣ허민의 정치카페 [문화일보]",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56S0xfTVNSU3pidHcwZUhYWmM1SnhfeENOSVkwb1JXVXF6eWNqTHdxb1VxaTJoc1ZkWkl5aXdvNndQWXI3SHY4OUVHQi1oNGVHcWYtXw?oc=5",
+          "title": "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtUXVnS2RuZ0t3b3ZEVWJYbVZma215dHU3UnJjZHE3QVM1cEJia2R4NTBJdjY3SDBybmNGOExMVmtLV0psX0FjNVA4bVVmdGFNMTRxRFo1bURsOXZsXzRkRA?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "이재명 정권 몰락의 가속페달을 밟는 김민석 민주당 대표",
-        "부정평가 70% 육박, 정권 몰락 신호? 허민이 짚은 민주당의 치명적 오판ㅣ허민의 정치카페 [문화일보]"
+        "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]"
       ],
       "category": "몰락"
     },
     {
       "rank": 4,
-      "keyword": "정당으로",
-      "series_title": "정당으로의 몰락",
-      "count": 1,
-      "representative_title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
-      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
       "keyword": "영웅",
       "series_title": "영웅의 몰락",
       "count": 1,
@@ -390,120 +493,27 @@
         "[인터뷰] 영웅의 몰락, 인간의 얼굴 - 티모테 샬라메, 젠데이아, 제이슨 모모아"
       ],
       "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "정당으로",
+      "series_title": "정당으로의 몰락",
+      "count": 1,
+      "representative_title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”"
+      ],
+      "category": "몰락"
     }
   ],
-  "budongsan_topics": [
-    {
-      "rank": 1,
-      "keyword": "서울",
-      "count": 5,
-      "representative_title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트값 상승률 올 들어 최저…집값 하락 전망 확산",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yR0IyMVA1VHYyTUloLVpSekdBbTRQNUNMX2JDenRSNzdtMUlFX2NzMGpDYXFGV1E2cmcyV1Myc192bjVBVnQxNGVjbGRlSzhLQ3hVMHRMVVhrQQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BQngtamU1eWlXVUYwaDMwNW5Ddjkycl9wcVJQdzdYem9KVXlUN2hReXREU1EydkRxWFYzRXZDZl9TZUc4dkNRMlVwcEYwQUxxMHdSaWVSandMT1UyVW9uVlR1RHRzVUhu?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트값 오름폭 0.22%로 꺾여…KB “서울 집값 하락전망 우세”",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01NjN3bmhRczJweXVNRkNzV0Q2MF9HTGpLajM1Ql85MXhZVU9xX25yN3VlTTRPODdxQkp3WUFOc00yZ0p5SWhVXzVsXzVnR1ltbGdMRVo2dGlaTHV4NE5MRHZWSmFZY2NN?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-        "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
-        "서울 아파트값 상승률 올 들어 최저…집값 하락 전망 확산",
-        "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져",
-        "서울 아파트값 오름폭 0.22%로 꺾여…KB “서울 집값 하락전망 우세”"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 2,
-      "keyword": "강남",
-      "count": 4,
-      "representative_title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "강남 집값 '뚝', 강북·경기는 '들썩'…수도권 부동산 양극화 심화",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JSm5DaHp4dGxNSzIzazlUMUlnY0s3UDV5MlN6R01XS2tzUW9FamZDMTlOaVZGNjBqemdNV3hCNm1qLVVWdXl4R1NMVjhsc0N5a3E5SVFHeDRfZGVmVVluNHgxVjNUNU9tMEE?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 대장 아파트도 못 버텼다…압구정·반포·잠실·둔촌 줄줄이 가격 조정",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pVzQ5YjNKOHhnSk1SakdIbWpiZkNfWENmVjNvNmcwY1BhS1pNaTNydDJSZHp4cVRab09iUU1YdHN1Z1ZoWmpXaTNwOXphRVlQWEJvZmI3ZmRrN3RTdkxFVGpoN29EbDVW0gFsQVVfeXFMUE9WRDhabVRSbHg0LVpibGZMZ1N5ZmluZGZYcWxYR3B1NVBiLVpJTERteWpsdTd5alc2cmN6aXlNUU5wTnMta3dlUnJSUjRrdXRXTFI2a2dhVmVNc1BGXy04UHhSblZDaWNKdGNV?oc=5",
-          "press": ""
-        },
-        {
-          "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "강남 집값 '뚝', 강북·경기는 '들썩'…수도권 부동산 양극화 심화",
-        "강남 대장 아파트도 못 버텼다…압구정·반포·잠실·둔촌 줄줄이 가격 조정",
-        "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 3,
-      "keyword": "양극화",
-      "count": 2,
-      "representative_title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'",
-      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
-      "keyword": "결산",
-      "count": 2,
-      "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
-      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[2026 부동산 결산]①꿈꾸던 집값이 되었나요"
-      ],
-      "category": "부동산"
-    }
-  ]
+  "budongsan_topics": []
 }
