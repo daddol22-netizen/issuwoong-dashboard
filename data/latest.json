@@ -1,204 +1,210 @@
 {
   "date": "2026-12-28",
-  "hour": "10",
-  "slot": "2026-12-28_10",
-  "crawled_at": "2026-12-28 10:00:05",
+  "hour": "13",
+  "slot": "2026-12-28_13",
+  "crawled_at": "2026-12-28 13:00:06",
   "total_articles": 386,
   "topics": [
     {
       "rank": 1,
       "keyword": "대통령",
-      "count": 43,
-      "representative_title": "李 대통령 \"독재는 국민의힘 정권이 하던 것\"",
-      "representative_link": "https://n.news.naver.com/article/448/0000659997?ntype=RANKING",
-      "press": "TV조선",
+      "count": 40,
+      "representative_title": "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
+      "representative_link": "https://n.news.naver.com/article/021/0002842881?ntype=RANKING",
+      "press": "문화일보",
       "related_articles": [
         {
-          "title": "이 대통령 \"선비정신 발휘하라\"…한은 노조위원장에 직격",
-          "link": "https://n.news.naver.com/article/437/0000527573?ntype=RANKING",
-          "press": "JTBC"
+          "title": "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
+          "link": "https://n.news.naver.com/article/021/0002842881?ntype=RANKING",
+          "press": "문화일보"
         },
         {
-          "title": "[속보] 이 대통령 지지율 5주 만에 반등…다시 30%대로 [리얼미터]",
-          "link": "https://n.news.naver.com/article/009/0005783379?ntype=RANKING",
-          "press": "매일경제"
+          "title": "대통령 지시로 들여다봤더니…부산 환경미화원 인건비 16억 원 덜 지급",
+          "link": "https://n.news.naver.com/article/021/0002842892?ntype=RANKING",
+          "press": "문화일보"
         },
         {
-          "title": "李대통령 “국힘, 정당한 국정수행을 독재라 비난하기 전에 불법계엄부터 반성해야…모르고 흥분하는지, 알면서 선동하는지”",
-          "link": "https://n.news.naver.com/article/087/0001240835?ntype=RANKING",
-          "press": "강원일보"
+          "title": "이 대통령 \"국민의힘, 독재 말하기 전에 반성부터 하시라\"",
+          "link": "https://n.news.naver.com/article/214/0001544742?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "이 대통령 '권한' 발언 파장...야권 \"독재 선언\" 반발",
-          "link": "https://n.news.naver.com/article/052/0002452598?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "李대통령 \"일각서 집값 폭락 걱정&#8943;경착륙해도 시장 개입 없다\"",
-          "link": "https://n.news.naver.com/article/031/0001087284?ntype=RANKING",
-          "press": "아이뉴스24"
-        }
-      ],
-      "related_titles": [
-        "이 대통령 \"선비정신 발휘하라\"…한은 노조위원장에 직격",
-        "[속보] 이 대통령 지지율 5주 만에 반등…다시 30%대로 [리얼미터]",
-        "李대통령 “국힘, 정당한 국정수행을 독재라 비난하기 전에 불법계엄부터 반성해야…모르고 흥분하는지, 알면서 선동하는지”",
-        "이 대통령 '권한' 발언 파장...야권 \"독재 선언\" 반발",
-        "李대통령 \"일각서 집값 폭락 걱정&#8943;경착륙해도 시장 개입 없다\""
-      ],
-      "category": "노동/파업"
-    },
-    {
-      "rank": 2,
-      "keyword": "반도체",
-      "count": 14,
-      "representative_title": "반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주",
-      "representative_link": "https://n.news.naver.com/article/293/0000095432?ntype=RANKING",
-      "press": "블로터",
-      "related_articles": [
-        {
-          "title": "트럼프 \"대중 반도체 수출통제법 서명 안 할 것…발효는 허용\"",
-          "link": "https://n.news.naver.com/article/437/0000527576?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "반도체 공장 돌고 택배까지&#8943;현대차 로봇의 '공장 밖' 청사진",
-          "link": "https://n.news.naver.com/article/031/0001087291?ntype=RANKING",
-          "press": "아이뉴스24"
-        },
-        {
-          "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
-          "link": "https://n.news.naver.com/article/028/0002838764?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "[속보] 트럼프 “대중 반도체 수출통제법 거부 않겠지만 서명도 않겠다”…법 발효",
-          "link": "https://n.news.naver.com/article/029/0003066465?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "'삼전닉스 취업보다 의대가 좋다' 연고대 반도체 학과 60% 등록포기",
-          "link": "https://n.news.naver.com/article/002/0002472215?ntype=RANKING",
-          "press": "프레시안"
-        }
-      ],
-      "related_titles": [
-        "트럼프 \"대중 반도체 수출통제법 서명 안 할 것…발효는 허용\"",
-        "반도체 공장 돌고 택배까지&#8943;현대차 로봇의 '공장 밖' 청사진",
-        "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
-        "[속보] 트럼프 “대중 반도체 수출통제법 거부 않겠지만 서명도 않겠다”…법 발효",
-        "'삼전닉스 취업보다 의대가 좋다' 연고대 반도체 학과 60% 등록포기"
-      ],
-      "category": "산업/테크"
-    },
-    {
-      "rank": 3,
-      "keyword": "만에",
-      "count": 14,
-      "representative_title": "5평 보쌈집의 성공신화 놀부…39년 만에 파산 위기",
-      "representative_link": "https://n.news.naver.com/article/665/0000008856?ntype=RANKING",
-      "press": "더스쿠프",
-      "related_articles": [
-        {
-          "title": "“210억 투입” “심각한 상황”…2년 만에 ‘또’ 전 세계 덮친다는 ‘하얀 재앙’ [지금, 지구]",
-          "link": "https://n.news.naver.com/article/081/0003712584?ntype=RANKING",
-          "press": "서울신문"
-        },
-        {
-          "title": "내년 1월 경기 전망, 기대보다는 우려…한 달 만에 부정 전망 우세",
-          "link": "https://n.news.naver.com/article/029/0003066462?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "'상간 소송 패소' 가수 숙행, 1년 만에 SNS 재개…신곡 발표 예고",
-          "link": "https://n.news.naver.com/article/079/0004224271?ntype=RANKING",
+          "title": "李대통령, 국힘 '독재' 비판에 \"불법계엄 시도·비호나 반성하라\"",
+          "link": "https://n.news.naver.com/article/079/0004224269?ntype=RANKING",
           "press": "노컷뉴스"
         },
         {
-          "title": "김생민 말 듣고 6억에 낙찰받은 김영철 청담동 아파트, 12년 만에 25억",
-          "link": "https://n.news.naver.com/article/053/0000064200?ntype=RANKING",
-          "press": "주간조선"
-        },
-        {
-          "title": "5평 보쌈집의 성공신화 놀부…39년 만에 파산 위기",
-          "link": "https://n.news.naver.com/article/665/0000008856?ntype=RANKING",
-          "press": "더스쿠프"
+          "title": "김민석 “曺탄핵에 왜 李대통령 입장 요구하나…철회론은 당론위배 징계감”",
+          "link": "https://n.news.naver.com/article/029/0003066494?ntype=RANKING",
+          "press": "디지털타임스"
         }
       ],
       "related_titles": [
-        "“210억 투입” “심각한 상황”…2년 만에 ‘또’ 전 세계 덮친다는 ‘하얀 재앙’ [지금, 지구]",
-        "내년 1월 경기 전망, 기대보다는 우려…한 달 만에 부정 전망 우세",
-        "'상간 소송 패소' 가수 숙행, 1년 만에 SNS 재개…신곡 발표 예고",
-        "김생민 말 듣고 6억에 낙찰받은 김영철 청담동 아파트, 12년 만에 25억",
-        "5평 보쌈집의 성공신화 놀부…39년 만에 파산 위기"
+        "한동훈의 저격…“李대통령, 번지수 잘못 찾았다”",
+        "대통령 지시로 들여다봤더니…부산 환경미화원 인건비 16억 원 덜 지급",
+        "이 대통령 \"국민의힘, 독재 말하기 전에 반성부터 하시라\"",
+        "李대통령, 국힘 '독재' 비판에 \"불법계엄 시도·비호나 반성하라\"",
+        "김민석 “曺탄핵에 왜 李대통령 입장 요구하나…철회론은 당론위배 징계감”"
       ],
-      "category": "연예/문화"
+      "category": "국제"
     },
     {
-      "rank": 4,
-      "keyword": "트럼프",
-      "count": 13,
-      "representative_title": "트럼프 쿠바 공격 가능성에 마가도 반발… 밴스·루비오 대권가도에 변수",
-      "representative_link": "https://n.news.naver.com/article/366/0001214207?ntype=RANKING",
-      "press": "조선비즈",
+      "rank": 2,
+      "keyword": "김민석",
+      "count": 23,
+      "representative_title": "김민석 \"曺탄핵 기각돼도 내 거취와 연결할 사안 아냐\"",
+      "representative_link": "https://n.news.naver.com/article/656/0000196753?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "트럼프 쿠바 공격 가능성에 마가도 반발… 밴스·루비오 대권가도에 변수",
-          "link": "https://n.news.naver.com/article/366/0001214207?ntype=RANKING",
+          "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
+          "link": "https://n.news.naver.com/article/028/0002838769?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "김민석 “조희대 탄핵 역풍, 생각보다 심각…대표 거취와는 무관”",
+          "link": "https://n.news.naver.com/article/005/0001893767?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "'한준호 재고 건의 왜 안 했나?' 김민석 \"용혜인과 판단 기준 달라\"",
+          "link": "https://n.news.naver.com/article/214/0001544770?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "김민석 \"曺 탄핵 기각돼도 내 거취와 무관\"…'철회론' 의원엔 징계 시사",
+          "link": "https://n.news.naver.com/article/586/0000145164?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "김민석 “조희대 탄핵 기각돼도 대표 거취와 연결할 사안 아냐”",
+          "link": "https://n.news.naver.com/article/016/0002742079?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
+        "김민석 “조희대 탄핵 역풍, 생각보다 심각…대표 거취와는 무관”",
+        "'한준호 재고 건의 왜 안 했나?' 김민석 \"용혜인과 판단 기준 달라\"",
+        "김민석 \"曺 탄핵 기각돼도 내 거취와 무관\"…'철회론' 의원엔 징계 시사",
+        "김민석 “조희대 탄핵 기각돼도 대표 거취와 연결할 사안 아냐”"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "탄핵",
+      "count": 16,
+      "representative_title": "조국 \"탄핵 반대 대학생·청소년 경청해야…민주당은 내부 정리부터\"",
+      "representative_link": "https://n.news.naver.com/article/659/0000049927?ntype=RANKING",
+      "press": "전주MBC",
+      "related_articles": [
+        {
+          "title": "김민석에 “탄핵 기각되면 책임?” 묻자…“내 거취 연결할 사안 아냐” [자막뉴스]",
+          "link": "https://n.news.naver.com/article/449/0000372086?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "‘부산대 남부대공’ 별명까지… 조희대 탄핵 규탄 대학생들, 팬덤 생기고 신상털이도",
+          "link": "https://n.news.naver.com/article/366/0001214256?ntype=RANKING",
           "press": "조선비즈"
         },
         {
-          "title": "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
-          "link": "https://n.news.naver.com/article/001/0016522368?ntype=RANKING",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "트럼프 \"반도체통제법, 막진 않지만 서명 안할것\"…자동발효 수순(종합)",
-          "link": "https://n.news.naver.com/article/003/0014408775?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스픽]",
-          "link": "https://n.news.naver.com/article/374/0000551529?ntype=RANKING",
-          "press": "SBS Biz"
-        },
-        {
-          "title": "\"3차 세계대전 날 수도\" 경고한 트럼프…결국 대중 반도체법 자동 발효 허용",
-          "link": "https://n.news.naver.com/article/119/0003171026?ntype=RANKING",
-          "press": "데일리안"
+          "title": "조국 \"탄핵 반대 대학생·청소년 경청해야…민주당은 내부 정리부터\"",
+          "link": "https://n.news.naver.com/article/659/0000049927?ntype=RANKING",
+          "press": "전주MBC"
         }
       ],
       "related_titles": [
-        "트럼프 쿠바 공격 가능성에 마가도 반발… 밴스·루비오 대권가도에 변수",
-        "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
-        "트럼프 \"반도체통제법, 막진 않지만 서명 안할것\"…자동발효 수순(종합)",
-        "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스픽]",
-        "\"3차 세계대전 날 수도\" 경고한 트럼프…결국 대중 반도체법 자동 발효 허용"
+        "김민석에 “탄핵 기각되면 책임?” 묻자…“내 거취 연결할 사안 아냐” [자막뉴스]",
+        "‘부산대 남부대공’ 별명까지… 조희대 탄핵 규탄 대학생들, 팬덤 생기고 신상털이도",
+        "조국 \"탄핵 반대 대학생·청소년 경청해야…민주당은 내부 정리부터\""
       ],
-      "category": "산업/테크"
+      "category": "국제"
     },
     {
-      "rank": 5,
-      "keyword": "독재",
-      "count": 13,
-      "representative_title": "‘독재 선언’ 비판한 野에…李 “모르고 흥분하나, 알면서 선동하나”",
-      "representative_link": "https://n.news.naver.com/article/020/0003772817?ntype=RANKING",
-      "press": "동아일보",
+      "rank": 4,
+      "keyword": "조희대",
+      "count": 15,
+      "representative_title": "첫 기자회견서 “조희대 파면 확실…내년 3월 선고도 가능”",
+      "representative_link": "https://n.news.naver.com/article/449/0000372065?ntype=RANKING",
+      "press": "채널A",
       "related_articles": [
         {
-          "title": "‘독재 선언’ 비판한 野에…李 “모르고 흥분하나, 알면서 선동하나”",
-          "link": "https://n.news.naver.com/article/020/0003772817?ntype=RANKING",
-          "press": "동아일보"
+          "title": "조희대 한 사람을 지키려고 무엇을 잃는가 ②[김종구의 새벽에 문득]",
+          "link": "https://n.news.naver.com/article/002/0002472221?ntype=RANKING",
+          "press": "프레시안"
         },
         {
-          "title": "한동훈, 李 '권한' 발언에 \"독재 선언\"...\"대통령의 착각은 재앙\"",
-          "link": "https://n.news.naver.com/article/655/0000034088?ntype=RANKING",
+          "title": "첫 기자회견서 “조희대 파면 확실…내년 3월 선고도 가능”",
+          "link": "https://n.news.naver.com/article/449/0000372065?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "국힘 판사 출신 의원들 \"김상환·오영준, 조희대 탄핵심판 회피해야\"",
+          "link": "https://n.news.naver.com/article/088/0001048109?ntype=RANKING",
+          "press": "매일신문"
+        },
+        {
+          "title": "'조희대 탄핵심판' D-1&#8943;판사출신 국힘 의원들, 헌재 방문 항의",
+          "link": "https://n.news.naver.com/article/031/0001087367?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "류근 시인 \"잡범 조희대 지키겠다고... 광주, 전남대는 그러면 안돼“",
+          "link": "https://n.news.naver.com/article/655/0000034082?ntype=RANKING",
           "press": "CJB청주방송"
         }
       ],
       "related_titles": [
-        "‘독재 선언’ 비판한 野에…李 “모르고 흥분하나, 알면서 선동하나”",
-        "한동훈, 李 '권한' 발언에 \"독재 선언\"...\"대통령의 착각은 재앙\""
+        "조희대 한 사람을 지키려고 무엇을 잃는가 ②[김종구의 새벽에 문득]",
+        "첫 기자회견서 “조희대 파면 확실…내년 3월 선고도 가능”",
+        "국힘 판사 출신 의원들 \"김상환·오영준, 조희대 탄핵심판 회피해야\"",
+        "'조희대 탄핵심판' D-1&#8943;판사출신 국힘 의원들, 헌재 방문 항의",
+        "류근 시인 \"잡범 조희대 지키겠다고... 광주, 전남대는 그러면 안돼“"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 5,
+      "keyword": "국힘",
+      "count": 15,
+      "representative_title": "장동혁 통합 거부에…조기 전대-신당 창당론 불거진 국힘",
+      "representative_link": "https://n.news.naver.com/article/020/0003772771?ntype=RANKING",
+      "press": "동아일보",
+      "related_articles": [
+        {
+          "title": "李, 국힘 향해 “모르고 흥분했나, 알면서 선동하나…권한 의미 알고 시비거나”",
+          "link": "https://n.news.naver.com/article/005/0001893759?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "윤희석 \"국힘, 내년 봄 조기 전대 가능성 커…한동훈 복당이 분수령\"[뉴스연구소]",
+          "link": "https://n.news.naver.com/article/079/0004224347?ntype=RANKING",
+          "press": "노컷뉴스"
+        },
+        {
+          "title": "李지지율 31.6%, 5주만에 반등…민주 31.7% 국힘 45.7% [리얼미터]",
+          "link": "https://n.news.naver.com/article/025/0003575557?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "장동혁 통합 거부에…조기 전대-신당 창당론 불거진 국힘",
+          "link": "https://n.news.naver.com/article/020/0003772771?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "5주만에 '반짝' 반등? 李지지율 30%대 회복…국힘, 현 정부 출범 후 최고치[리얼미터]",
+          "link": "https://n.news.naver.com/article/088/0001048093?ntype=RANKING",
+          "press": "매일신문"
+        }
+      ],
+      "related_titles": [
+        "李, 국힘 향해 “모르고 흥분했나, 알면서 선동하나…권한 의미 알고 시비거나”",
+        "윤희석 \"국힘, 내년 봄 조기 전대 가능성 커…한동훈 복당이 분수령\"[뉴스연구소]",
+        "李지지율 31.6%, 5주만에 반등…민주 31.7% 국힘 45.7% [리얼미터]",
+        "장동혁 통합 거부에…조기 전대-신당 창당론 불거진 국힘",
+        "5주만에 '반짝' 반등? 李지지율 30%대 회복…국힘, 현 정부 출범 후 최고치[리얼미터]"
       ],
       "category": "정치"
     }
@@ -206,173 +212,216 @@
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "지지율",
-      "count": 9,
-      "representative_title": "이 대통령 지지율 31.6%…5주 만에 반등 [리얼미터]",
-      "representative_link": "https://n.news.naver.com/article/057/0001984447?ntype=RANKING",
-      "press": "MBN",
-      "related_articles": [
-        {
-          "title": "[속보] 이 대통령 지지율 5주 만에 반등…다시 30%대로 [리얼미터]",
-          "link": "https://n.news.naver.com/article/009/0005783379?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "李대통령 지지율 5주 만에 반등…2.3%P 올라 31.6%[아경-리얼미터 여론조사]",
-          "link": "https://n.news.naver.com/article/277/0005861259?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "[속보] 이 대통령 지지율 31.6%…5주 만에 2.3%p 반등[리얼미터]",
-          "link": "https://n.news.naver.com/article/421/0009367003?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "[속보]李대통령 지지율 31.6%…5주 만에 반등 30%대 회복",
-          "link": "https://n.news.naver.com/article/660/0000124555?ntype=RANKING",
-          "press": "kbc광주방송"
-        },
-        {
-          "title": "[속보]李대통령 지지율 5주만 반등, 29.3%→31.6% -리얼미터",
-          "link": "https://n.news.naver.com/article/021/0002842828?ntype=RANKING",
-          "press": "문화일보"
-        }
-      ],
-      "related_titles": [
-        "[속보] 이 대통령 지지율 5주 만에 반등…다시 30%대로 [리얼미터]",
-        "李대통령 지지율 5주 만에 반등…2.3%P 올라 31.6%[아경-리얼미터 여론조사]",
-        "[속보] 이 대통령 지지율 31.6%…5주 만에 2.3%p 반등[리얼미터]",
-        "[속보]李대통령 지지율 31.6%…5주 만에 반등 30%대 회복",
-        "[속보]李대통령 지지율 5주만 반등, 29.3%→31.6% -리얼미터"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
       "keyword": "삼성전자",
-      "count": 6,
-      "representative_title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
-      "representative_link": "https://n.news.naver.com/article/092/0002451001?ntype=RANKING",
-      "press": "지디넷코리아",
+      "count": 8,
+      "representative_title": "삼성전자 목표가 낮춘 iM증권, \"그래도 58% 상승 여력\"",
+      "representative_link": "https://n.news.naver.com/article/648/0000053839?ntype=RANKING",
+      "press": "비즈워치",
       "related_articles": [
         {
-          "title": "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원’",
-          "link": "https://n.news.naver.com/article/022/0004186204?ntype=RANKING",
-          "press": "세계일보"
+          "title": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
+          "link": "https://n.news.naver.com/article/018/0006431430?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
-          "link": "https://n.news.naver.com/article/092/0002451001?ntype=RANKING",
-          "press": "지디넷코리아"
-        },
-        {
-          "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
-          "link": "https://n.news.naver.com/article/648/0000053814?ntype=RANKING",
+          "title": "삼성전자 목표가 낮춘 iM증권, \"그래도 58% 상승 여력\"",
+          "link": "https://n.news.naver.com/article/648/0000053839?ntype=RANKING",
           "press": "비즈워치"
+        },
+        {
+          "title": "삼성전자 결산배당 받으려면 오늘까지…SK하이닉스는 내년에 정한다",
+          "link": "https://n.news.naver.com/article/030/0003501303?ntype=RANKING",
+          "press": "전자신문"
+        },
+        {
+          "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
+          "link": "https://n.news.naver.com/article/092/0002451029?ntype=RANKING",
+          "press": "지디넷코리아"
         },
         {
           "title": "'HBM 1위' 엔비디아 천하 끝나나...삼성전자 '턱끝' 추격, 7세대 속도전 총력",
           "link": "https://n.news.naver.com/article/243/0000107637?ntype=RANKING",
           "press": "이코노미스트"
-        },
-        {
-          "title": "[단독] ① 모덱서스 인수, 주주패싱·공시내용 차이 논란…의도적? 실수? [기업분석] 삼성전자",
-          "link": "https://n.news.naver.com/article/123/0002396976?ntype=RANKING",
-          "press": "조세일보"
         }
       ],
       "related_titles": [
-        "삼성전자 100주에 53만원?…연말 배당일 하루 늦게 사면 결산배당 ‘0원’",
-        "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
-        "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
-        "'HBM 1위' 엔비디아 천하 끝나나...삼성전자 '턱끝' 추격, 7세대 속도전 총력",
-        "[단독] ① 모덱서스 인수, 주주패싱·공시내용 차이 논란…의도적? 실수? [기업분석] 삼성전자"
+        "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
+        "삼성전자 목표가 낮춘 iM증권, \"그래도 58% 상승 여력\"",
+        "삼성전자 결산배당 받으려면 오늘까지…SK하이닉스는 내년에 정한다",
+        "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
+        "'HBM 1위' 엔비디아 천하 끝나나...삼성전자 '턱끝' 추격, 7세대 속도전 총력"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "지지율",
+      "count": 8,
+      "representative_title": "이 대통령 지지율 31.6%…5주 만에 반등 [리얼미터]",
+      "representative_link": "https://n.news.naver.com/article/057/0001984447?ntype=RANKING",
+      "press": "MBN",
+      "related_articles": [
+        {
+          "title": "李대통령 지지율 5주 만에 반등 31.6%…국힘 45.7% ‘최고치’·민주 31.7% [리얼미터]",
+          "link": "https://n.news.naver.com/article/029/0003066487?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "李지지율 31.6%, 5주만에 반등…민주 31.7% 국힘 45.7% [리얼미터]",
+          "link": "https://n.news.naver.com/article/025/0003575557?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "리얼미터 \"이 대통령 지지율 31.6%\"…최저치 찍고 5주 만에 반등",
+          "link": "https://n.news.naver.com/article/422/0000940318?ntype=RANKING",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "이 대통령 지지율 31.6%…5주 만에 2.3%p 반등 [자막뉴스]",
+          "link": "https://n.news.naver.com/article/449/0000372085?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "이 대통령 지지율 31.6%…5주 만에 반등 [리얼미터]",
+          "link": "https://n.news.naver.com/article/057/0001984447?ntype=RANKING",
+          "press": "MBN"
+        }
+      ],
+      "related_titles": [
+        "李대통령 지지율 5주 만에 반등 31.6%…국힘 45.7% ‘최고치’·민주 31.7% [리얼미터]",
+        "李지지율 31.6%, 5주만에 반등…민주 31.7% 국힘 45.7% [리얼미터]",
+        "리얼미터 \"이 대통령 지지율 31.6%\"…최저치 찍고 5주 만에 반등",
+        "이 대통령 지지율 31.6%…5주 만에 2.3%p 반등 [자막뉴스]",
+        "이 대통령 지지율 31.6%…5주 만에 반등 [리얼미터]"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "비트코인",
-      "count": 3,
-      "representative_title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
-      "representative_link": "https://n.news.naver.com/article/374/0000551525?ntype=RANKING",
-      "press": "SBS Biz",
+      "keyword": "반도체",
+      "count": 4,
+      "representative_title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+      "representative_link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+      "press": "디지털데일리",
       "related_articles": [
         {
-          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-          "link": "https://n.news.naver.com/article/374/0000551526?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
-          "link": "https://n.news.naver.com/article/374/0000551525?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF",
+          "link": "https://n.news.naver.com/article/123/0002396959?ntype=RANKING",
+          "press": "조세일보"
         },
         {
-          "title": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
-          "link": "https://n.news.naver.com/article/092/0002451005?ntype=RANKING",
-          "press": "지디넷코리아"
+          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-          "link": "https://n.news.naver.com/article/374/0000551526?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF",
+          "link": "https://n.news.naver.com/article/123/0002396959?ntype=RANKING",
+          "press": "조세일보"
         },
         {
-          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
-          "link": "https://n.news.naver.com/article/374/0000551525?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
-        "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
-        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기"
+        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+        "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF",
+        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
+        "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF",
+        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 4,
-      "keyword": "하이닉스",
+      "keyword": "비트코인",
       "count": 3,
-      "representative_title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-      "representative_link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
-      "press": "매경이코노미",
+      "representative_title": "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+      "representative_link": "https://n.news.naver.com/article/081/0003712683?ntype=RANKING",
+      "press": "서울신문",
       "related_articles": [
         {
-          "title": "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-          "link": "https://n.news.naver.com/article/648/0000053823?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+          "link": "https://n.news.naver.com/article/081/0003712683?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-          "link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
+          "link": "https://n.news.naver.com/article/374/0000551526?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-          "link": "https://n.news.naver.com/article/648/0000053823?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
+          "link": "https://n.news.naver.com/article/374/0000551525?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-          "link": "https://n.news.naver.com/article/024/0000110621?ntype=RANKING",
-          "press": "매경이코노미"
+          "title": "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+          "link": "https://n.news.naver.com/article/081/0003712683?ntype=RANKING",
+          "press": "서울신문"
         },
         {
-          "title": "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-          "link": "https://n.news.naver.com/article/648/0000053823?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
+          "link": "https://n.news.naver.com/article/374/0000551526?ntype=RANKING",
+          "press": "SBS Biz"
         }
       ],
       "related_titles": [
-        "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-        "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-        "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-        "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-        "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'"
+        "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
+        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
+        "비트코인 만들고 사라졌다…“67조원 움직이면 가격 폭락” 전망",
+        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 5,
+      "keyword": "급락",
+      "count": 3,
+      "representative_title": "[속보] '상한가→15% 급락→상한가'… 맞불 조치 임박? 희토류주 들썩",
+      "representative_link": "https://n.news.naver.com/article/215/0001277697?ntype=RANKING",
+      "press": "한국경제TV",
+      "related_articles": [
+        {
+          "title": "상한가→15% 급락→또 상한가…트럼프 입에 널뛰는 희토류株 [이런국장 저런주식]",
+          "link": "https://n.news.naver.com/article/011/0004697045?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "[속보] '상한가→15% 급락→상한가'… 맞불 조치 임박? 희토류주 들썩",
+          "link": "https://n.news.naver.com/article/215/0001277697?ntype=RANKING",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "“조원태 주식담보대출 2.9배 늘었는데”…담보 잡힌 한진칼 주가 38% 급락",
+          "link": "https://n.news.naver.com/article/138/0002253457?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "상한가→15% 급락→또 상한가…트럼프 입에 널뛰는 희토류株 [이런국장 저런주식]",
+          "link": "https://n.news.naver.com/article/011/0004697045?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "[속보] '상한가→15% 급락→상한가'… 맞불 조치 임박? 희토류주 들썩",
+          "link": "https://n.news.naver.com/article/215/0001277697?ntype=RANKING",
+          "press": "한국경제TV"
+        }
+      ],
+      "related_titles": [
+        "상한가→15% 급락→또 상한가…트럼프 입에 널뛰는 희토류株 [이런국장 저런주식]",
+        "[속보] '상한가→15% 급락→상한가'… 맞불 조치 임박? 희토류주 들썩",
+        "“조원태 주식담보대출 2.9배 늘었는데”…담보 잡힌 한진칼 주가 38% 급락",
+        "상한가→15% 급락→또 상한가…트럼프 입에 널뛰는 희토류株 [이런국장 저런주식]",
+        "[속보] '상한가→15% 급락→상한가'… 맞불 조치 임박? 희토류주 들썩"
       ],
       "category": "주식/코인"
     }
@@ -382,7 +431,7 @@
       "rank": 1,
       "keyword": "같이",
       "series_title": "같이의 몰락",
-      "count": 7,
+      "count": 6,
       "representative_title": "ETF의 저주, 금감원장도 못 피했다…“같이 몰락했다”",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUDI2OEtTOWFYdWJYamNQeEdaMkdUcXZJeGZ4aTF0aGp5NWJZb05XWExrbVdWMEhhYUtEN1dxSXZ3VVpZTVcwR0lScGx1bDY1eW9xblFLcVNxaGxNXy15OFo5d3RyTjZjcnc?oc=5",
       "press": "",
@@ -432,19 +481,19 @@
       "press": "",
       "related_articles": [
         {
-          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
+          "title": "2경기 연속 KO패…유튜버 ‘가짜 복서’의 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSUlCMndZdDI4SWZsNDk2SjhYYUtfejJqUk5waU94YVhMck1iam1DUENzTVFHZDM3MW0xUzR5TWFBUWM3SXNLTS1ONG5wc3ZWcmJfQ0ZndFduODJGdV9vclZ6RGpKbFU3WEwzSjhhak5odlc3RFppeE11VEMxVUZreg?oc=5",
           "press": ""
         },
         {
-          "title": "2경기 연속 KO패…유튜버 ‘가짜 복서’의 처참한 몰락",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSUlCMndZdDI4SWZsNDk2SjhYYUtfejJqUk5waU94YVhMck1iam1DUENzTVFHZDM3MW0xUzR5TWFBUWM3SXNLTS1ONG5wc3ZWcmJfQ0ZndFduODJGdV9vclZ6RGpKbFU3WEwzSjhhak5odlc3RFppeE11VEMxVUZreg?oc=5",
+          "title": "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWWNMRGVDNXFFTi1FTU5oYlc5MHBMcURjRHpta2FYZHRKMHVmZHdQUmUzOHdaMTBEWm5rNllieFZndm1SbmNvUDNmRlowNjlXOEtrNVNCUl9zblpHY19oRFJXRmhpcTB1MlliOGRtdmbSAXRBVV95cUxQRmFZSkh5X0dIRi1LOVgyM2pkdFR3bFhBS0oxLVNmcUtwZU91bzRRZ2gyc2RzRWF4T2s1bmdjZUVTQmhlUmxGVHFyUS0zVk5OSzNBbFdLblJCRXBDVmRuei0xNXRaTkFGcU9rUTYxSXRaRE5zOQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락",
-        "2경기 연속 KO패…유튜버 ‘가짜 복서’의 처참한 몰락"
+        "2경기 연속 KO패…유튜버 ‘가짜 복서’의 처참한 몰락",
+        "이렇게 말아먹기도 힘들다 재계 7위의 처참한 몰락"
       ],
       "category": "몰락"
     },
@@ -598,6 +647,25 @@
     },
     {
       "rank": 3,
+      "keyword": "양극화",
+      "count": 2,
+      "representative_title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'",
+      "representative_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "결산",
       "count": 2,
       "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
@@ -608,16 +676,10 @@
           "title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
           "press": ""
-        },
-        {
-          "title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
-        "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
-        "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화'"
+        "[2026 부동산 결산]①꿈꾸던 집값이 되었나요"
       ],
       "category": "부동산"
     }
