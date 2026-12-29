@@ -1,317 +1,353 @@
 {
   "date": "2026-12-29",
-  "hour": "10",
-  "slot": "2026-12-29_10",
-  "crawled_at": "2026-12-29 10:00:05",
-  "total_articles": 402,
+  "hour": "13",
+  "slot": "2026-12-29_13",
+  "crawled_at": "2026-12-29 13:00:05",
+  "total_articles": 404,
   "topics": [
     {
       "rank": 1,
-      "keyword": "쿠바",
-      "count": 35,
-      "representative_title": "미국, 쿠바 전격 공습…그런데 눈길은 중국으로",
-      "representative_link": "https://n.news.naver.com/article/665/0000008862?ntype=RANKING",
-      "press": "더스쿠프",
-      "related_articles": [
-        {
-          "title": "군복 입은 쿠바 대통령… “전투 준비 마쳐, 확전 피하되 침략 격퇴”",
-          "link": "https://n.news.naver.com/article/023/0004018066?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "‘이민자 아들’ 루비오, 쿠바 공습으로 별의 순간?… 밴스는 사라졌다",
-          "link": "https://n.news.naver.com/article/023/0004018059?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "악천후 덮친 한밤에 F-35 4기 출격…“쿠바, 대응사격 없었다”",
-          "link": "https://n.news.naver.com/article/009/0005783876?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "군복 입은 쿠바 대통령 \"미국 공격 않고 자위권도 포기 안 해\"",
-          "link": "https://n.news.naver.com/article/214/0001544986?ntype=RANKING",
-          "press": "MBC"
-        },
-        {
-          "title": "공습 7시간 뒤 트럼프 “붕괴 직전 쿠바, ‘단기’ 협상하자…어젯밤도 접촉”",
-          "link": "https://n.news.naver.com/article/029/0003066697?ntype=RANKING",
-          "press": "디지털타임스"
-        }
-      ],
-      "related_titles": [
-        "군복 입은 쿠바 대통령… “전투 준비 마쳐, 확전 피하되 침략 격퇴”",
-        "‘이민자 아들’ 루비오, 쿠바 공습으로 별의 순간?… 밴스는 사라졌다",
-        "악천후 덮친 한밤에 F-35 4기 출격…“쿠바, 대응사격 없었다”",
-        "군복 입은 쿠바 대통령 \"미국 공격 않고 자위권도 포기 안 해\"",
-        "공습 7시간 뒤 트럼프 “붕괴 직전 쿠바, ‘단기’ 협상하자…어젯밤도 접촉”"
-      ],
-      "category": "국제"
-    },
-    {
-      "rank": 2,
       "keyword": "대통령",
-      "count": 25,
-      "representative_title": "이 대통령, 한준호 장관 임명장 전달 '정면돌파' 기조",
-      "representative_link": "https://n.news.naver.com/article/654/0000219549?ntype=RANKING",
-      "press": "강원도민일보",
+      "count": 38,
+      "representative_title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
+      "representative_link": "https://n.news.naver.com/article/056/0012321909?ntype=RANKING",
+      "press": "KBS",
       "related_articles": [
         {
-          "title": "李 대통령 “국민과 약속 지키는 데 방해와 장애물이 너무 많다”",
-          "link": "https://n.news.naver.com/article/022/0004186531?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "여권 내 ‘한준호 사퇴론’에... 李 대통령, 장관 임명장으로 종지부",
-          "link": "https://n.news.naver.com/article/022/0004186485?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "‘신경 끄고 너나 잘하세요’…트럼프, 프랑스·멕시코 대통령 직격",
-          "link": "https://n.news.naver.com/article/666/0000138573?ntype=RANKING",
-          "press": "경기일보"
-        },
-        {
-          "title": "박민영 국힘 대변인 “李대통령 비상계엄 선포 가능성...尹계엄, 입법 폭거에 맞서“",
-          "link": "https://n.news.naver.com/article/666/0000138563?ntype=RANKING",
-          "press": "경기일보"
+          "title": "이 대통령 \"친구들 도움 필요하다\" 지지층에 호소... \"약속 지키는 데 방해 너무 많아\"",
+          "link": "https://n.news.naver.com/article/469/0000974183?ntype=RANKING",
+          "press": "한국일보"
         },
         {
           "title": "'서울 도심 사무실 4만평 빈다'는 보도에, 이 대통령 \"비라고 공공기관 이전하는 것\"",
           "link": "https://n.news.naver.com/article/469/0000974159?ntype=RANKING",
           "press": "한국일보"
+        },
+        {
+          "title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
+          "link": "https://n.news.naver.com/article/056/0012321909?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "李대통령 “‘돌맹이들’ 도움 필요”…한동훈 “민심 공격 명령 내린 것”",
+          "link": "https://n.news.naver.com/article/025/0003575831?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "李대통령 \"국민과 약속 지키는 데 방해·장애물 너무 많다\"",
+          "link": "https://n.news.naver.com/article/586/0000145252?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "李 대통령 “국민과 약속 지키는 데 방해와 장애물이 너무 많다”",
-        "여권 내 ‘한준호 사퇴론’에... 李 대통령, 장관 임명장으로 종지부",
-        "‘신경 끄고 너나 잘하세요’…트럼프, 프랑스·멕시코 대통령 직격",
-        "박민영 국힘 대변인 “李대통령 비상계엄 선포 가능성...尹계엄, 입법 폭거에 맞서“",
-        "'서울 도심 사무실 4만평 빈다'는 보도에, 이 대통령 \"비라고 공공기관 이전하는 것\""
+        "이 대통령 \"친구들 도움 필요하다\" 지지층에 호소... \"약속 지키는 데 방해 너무 많아\"",
+        "'서울 도심 사무실 4만평 빈다'는 보도에, 이 대통령 \"비라고 공공기관 이전하는 것\"",
+        "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
+        "李대통령 “‘돌맹이들’ 도움 필요”…한동훈 “민심 공격 명령 내린 것”",
+        "李대통령 \"국민과 약속 지키는 데 방해·장애물 너무 많다\""
       ],
       "category": "정치"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "탄핵",
-      "count": 21,
-      "representative_title": "조희대 '탄핵 철회'가 사실상 불가능한 까닭",
-      "representative_link": "https://n.news.naver.com/article/047/0002540974?ntype=RANKING",
-      "press": "오마이뉴스",
+      "count": 29,
+      "representative_title": "김민석, '曺탄핵' 주도 의원들에 \"총선때 가점\"",
+      "representative_link": "https://n.news.naver.com/article/586/0000145250?ntype=RANKING",
+      "press": "시사저널",
       "related_articles": [
         {
-          "title": "‘탄핵 책임’에 등 돌리는 김민석… 친형 김민웅은 학생 집회 음모론",
-          "link": "https://n.news.naver.com/article/023/0004018045?ntype=RANKING",
-          "press": "조선일보"
+          "title": "김민석, 曺탄핵 주도 의원들 거론하며 “총선때 가점 많이 드려야”",
+          "link": "https://n.news.naver.com/article/025/0003575851?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "김어준의 ‘꽃’ 면접조사 李지지율 34.2% 또 최저, 6주째 하락…曺탄핵 반대가 압도",
-          "link": "https://n.news.naver.com/article/029/0003066696?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "'조희대 탄핵 규탄' TK 대학 7곳으로…경북대 5746명 몰렸다",
+          "link": "https://n.news.naver.com/article/586/0000145251?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "대학생들 여당 의원 만나 대법원장 탄핵 추진 과정 숙의 부족 지적…\"청년·대학생에 대한 무시 폄훼 정치권에서 일상화\"",
-          "link": "https://n.news.naver.com/article/087/0001240961?ntype=RANKING",
-          "press": "강원일보"
+          "title": "김민석, '曺탄핵' 주도 의원들에 \"총선때 가점\"",
+          "link": "https://n.news.naver.com/article/586/0000145250?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "전북대 ‘조희대 탄핵 규탄’ 95% 찬성…경상도에 “징하게 좋다”",
-          "link": "https://n.news.naver.com/article/081/0003712927?ntype=RANKING",
-          "press": "서울신문"
+          "title": "김민석 “曺탄핵 앞장선 의원, 총선때 가점 드리는 제도 검토”",
+          "link": "https://n.news.naver.com/article/020/0003773104?ntype=RANKING",
+          "press": "동아일보"
         },
         {
-          "title": "카이스트, 15년 만에 학생총회…94.2% 찬성으로 대법원장 탄핵 규탄 결의안 가결",
-          "link": "https://n.news.naver.com/article/437/0000527754?ntype=RANKING",
-          "press": "JTBC"
+          "title": "김민석, 조희대 탄핵 앞장선 의원에 “총선 가점” 시사",
+          "link": "https://n.news.naver.com/article/028/0002838978?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "‘탄핵 책임’에 등 돌리는 김민석… 친형 김민웅은 학생 집회 음모론",
-        "김어준의 ‘꽃’ 면접조사 李지지율 34.2% 또 최저, 6주째 하락…曺탄핵 반대가 압도",
-        "대학생들 여당 의원 만나 대법원장 탄핵 추진 과정 숙의 부족 지적…\"청년·대학생에 대한 무시 폄훼 정치권에서 일상화\"",
-        "전북대 ‘조희대 탄핵 규탄’ 95% 찬성…경상도에 “징하게 좋다”",
-        "카이스트, 15년 만에 학생총회…94.2% 찬성으로 대법원장 탄핵 규탄 결의안 가결"
+        "김민석, 曺탄핵 주도 의원들 거론하며 “총선때 가점 많이 드려야”",
+        "'조희대 탄핵 규탄' TK 대학 7곳으로…경북대 5746명 몰렸다",
+        "김민석, '曺탄핵' 주도 의원들에 \"총선때 가점\"",
+        "김민석 “曺탄핵 앞장선 의원, 총선때 가점 드리는 제도 검토”",
+        "김민석, 조희대 탄핵 앞장선 의원에 “총선 가점” 시사"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "김민석",
+      "count": 22,
+      "representative_title": "민주당, '김민석 징계' 기각…정청래 \"공정한가? 납득 못해\"",
+      "representative_link": "https://n.news.naver.com/article/002/0002472388?ntype=RANKING",
+      "press": "프레시안",
+      "related_articles": [
+        {
+          "title": "정청래, 김민석 징계 기각에 '격분'…\"한심하고 부끄러운 무논리, 더 큰 부메랑 될 것\"",
+          "link": "https://n.news.naver.com/article/448/0000660302?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "'여론전' 다급한 김민석 \"탄핵소추 앞장선 의원, 총선 때 가점\"",
+          "link": "https://n.news.naver.com/article/437/0000527813?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "민주당, '김민석 징계' 기각…정청래 \"공정한가? 납득 못해\"",
+          "link": "https://n.news.naver.com/article/002/0002472388?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "김민석 '징계 청원 기각'에 친청계 '부글'…與 계파 갈등 '빨간불'",
+          "link": "https://n.news.naver.com/article/629/0000565888?ntype=RANKING",
+          "press": "더팩트"
+        },
+        {
+          "title": "민주당 윤리심판원, 김민석 대표 '신천지 의혹 발언' 징계 기각",
+          "link": "https://n.news.naver.com/article/657/0000059145?ntype=RANKING",
+          "press": "대구MBC"
+        }
+      ],
+      "related_titles": [
+        "정청래, 김민석 징계 기각에 '격분'…\"한심하고 부끄러운 무논리, 더 큰 부메랑 될 것\"",
+        "'여론전' 다급한 김민석 \"탄핵소추 앞장선 의원, 총선 때 가점\"",
+        "민주당, '김민석 징계' 기각…정청래 \"공정한가? 납득 못해\"",
+        "김민석 '징계 청원 기각'에 친청계 '부글'…與 계파 갈등 '빨간불'",
+        "민주당 윤리심판원, 김민석 대표 '신천지 의혹 발언' 징계 기각"
       ],
       "category": "국제"
     },
     {
       "rank": 4,
-      "keyword": "트럼프",
-      "count": 19,
-      "representative_title": "'혹 떼려다 혹 일라' 트럼프, 역풍 맞을 수도",
-      "representative_link": "https://n.news.naver.com/article/374/0000551796?ntype=RANKING",
-      "press": "SBS Biz",
+      "keyword": "조희대",
+      "count": 17,
+      "representative_title": "음흉한 조희대, 직진하는 이재명... '어떡할래, 민주당?'",
+      "representative_link": "https://n.news.naver.com/article/047/0002540976?ntype=RANKING",
+      "press": "오마이뉴스",
       "related_articles": [
         {
-          "title": "베네수엘라·이란 이어 쿠바까지…트럼프 올해 3번째 군사 행동 왜?",
-          "link": "https://n.news.naver.com/article/057/0001984603?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "트럼프, 대만을 중국 영토로 지칭…미국의 50년 대만 정책 바뀌나",
-          "link": "https://n.news.naver.com/article/029/0003066712?ntype=RANKING",
-          "press": "디지털타임스"
-        },
-        {
-          "title": "제한적 공습? 본격 전쟁?…트럼프 “추가 공격 원하지 않아”",
-          "link": "https://n.news.naver.com/article/028/0002838952?ntype=RANKING",
+          "title": "조희대, 대리인단에 “조금도 법 위반한 것 없어”…재판관 기피는 안 하기로",
+          "link": "https://n.news.naver.com/article/028/0002838985?ntype=RANKING",
           "press": "한겨레"
         },
         {
-          "title": "'혹 떼려다 혹 일라' 트럼프, 역풍 맞을 수도",
-          "link": "https://n.news.naver.com/article/374/0000551796?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "국회 탄핵소추단 \"조희대 측 이종석, 얼마나 법기술 부렸는지 알 것\" [현장영상+]",
+          "link": "https://n.news.naver.com/article/052/0002453296?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "'스페이스X 2주' 기부에 '트럼프 계좌' 하루만에 100만개 추가개설",
-          "link": "https://n.news.naver.com/article/030/0003501260?ntype=RANKING",
-          "press": "전자신문"
+          "title": "음흉한 조희대, 직진하는 이재명... '어떡할래, 민주당?'",
+          "link": "https://n.news.naver.com/article/047/0002540976?ntype=RANKING",
+          "press": "오마이뉴스"
+        },
+        {
+          "title": "조희대 측 “재판관 기피 신청 안 한다”…오늘 탄핵심판 첫 준비기일",
+          "link": "https://n.news.naver.com/article/449/0000372203?ntype=RANKING",
+          "press": "채널A"
+        },
+        {
+          "title": "[속보] 조희대 측 “재판관 기피신청 계획 없어…공정한 재판 기대”",
+          "link": "https://n.news.naver.com/article/024/0000110659?ntype=RANKING",
+          "press": "매경이코노미"
         }
       ],
       "related_titles": [
-        "베네수엘라·이란 이어 쿠바까지…트럼프 올해 3번째 군사 행동 왜?",
-        "트럼프, 대만을 중국 영토로 지칭…미국의 50년 대만 정책 바뀌나",
-        "제한적 공습? 본격 전쟁?…트럼프 “추가 공격 원하지 않아”",
-        "'혹 떼려다 혹 일라' 트럼프, 역풍 맞을 수도",
-        "'스페이스X 2주' 기부에 '트럼프 계좌' 하루만에 100만개 추가개설"
+        "조희대, 대리인단에 “조금도 법 위반한 것 없어”…재판관 기피는 안 하기로",
+        "국회 탄핵소추단 \"조희대 측 이종석, 얼마나 법기술 부렸는지 알 것\" [현장영상+]",
+        "음흉한 조희대, 직진하는 이재명... '어떡할래, 민주당?'",
+        "조희대 측 “재판관 기피 신청 안 한다”…오늘 탄핵심판 첫 준비기일",
+        "[속보] 조희대 측 “재판관 기피신청 계획 없어…공정한 재판 기대”"
       ],
-      "category": "국제"
+      "category": "산업/테크"
     },
     {
       "rank": 5,
-      "keyword": "공습",
-      "count": 14,
-      "representative_title": "\"악천후 골라 공습...정밀유도폭탄 32발로 타격\"",
-      "representative_link": "https://n.news.naver.com/article/052/0002453221?ntype=RANKING",
-      "press": "YTN",
+      "keyword": "쿠바",
+      "count": 16,
+      "representative_title": "미국, 쿠바 전격 공습…그런데 눈길은 중국으로",
+      "representative_link": "https://n.news.naver.com/article/665/0000008862?ntype=RANKING",
+      "press": "더스쿠프",
       "related_articles": [
         {
-          "title": "\"악천후 골라 공습...정밀유도폭탄 32발로 타격\"",
-          "link": "https://n.news.naver.com/article/052/0002453221?ntype=RANKING",
-          "press": "YTN"
+          "title": "'노벨평화상' 마차도, 美 쿠바 공격 지지… \"쿠바인 자유 위한 트럼프의 조치\"",
+          "link": "https://n.news.naver.com/article/469/0000974162?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "트럼프 규탄한 미 뉴욕시장…\"쿠바 폭격은 명백한 국제법 위반\"",
+          "link": "https://n.news.naver.com/article/057/0001984651?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "[국제 PICK] 쿠바 이민자의 아들, 쿠바 정권을 겨누다…루비오의 정치적 숙원",
+          "link": "https://n.news.naver.com/article/448/0000660313?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "[국제 PICK] 쿠바 이민자의 아들, 쿠바 정권을 겨누다…루비오의 정치적 숙원",
+          "link": "https://n.news.naver.com/article/448/0000660313?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "트럼프의 전격 쿠바 공습에 미국 인근 세 나라가 나섰다",
+          "link": "https://n.news.naver.com/article/047/0002541005?ntype=RANKING",
+          "press": "오마이뉴스"
         }
       ],
       "related_titles": [
-        "\"악천후 골라 공습...정밀유도폭탄 32발로 타격\""
+        "'노벨평화상' 마차도, 美 쿠바 공격 지지… \"쿠바인 자유 위한 트럼프의 조치\"",
+        "트럼프 규탄한 미 뉴욕시장…\"쿠바 폭격은 명백한 국제법 위반\"",
+        "[국제 PICK] 쿠바 이민자의 아들, 쿠바 정권을 겨누다…루비오의 정치적 숙원",
+        "[국제 PICK] 쿠바 이민자의 아들, 쿠바 정권을 겨누다…루비오의 정치적 숙원",
+        "트럼프의 전격 쿠바 공습에 미국 인근 세 나라가 나섰다"
       ],
-      "category": "사회/일반"
+      "category": "국제"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
       "keyword": "코스피",
-      "count": 5,
-      "representative_title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
-      "representative_link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
-      "press": "디지털데일리",
+      "count": 6,
+      "representative_title": "개미 본전은 코스피 7764...산타랠리도 실종",
+      "representative_link": "https://n.news.naver.com/article/024/0000110661?ntype=RANKING",
+      "press": "매경이코노미",
       "related_articles": [
-        {
-          "title": "오늘 배당락… 코스피 최대 60p 하락 전망, ‘쿠바 공습’ 새 변수",
-          "link": "https://n.news.naver.com/article/005/0001893925?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "9000 외치던 증권사들, 줄줄이 후퇴…코스피 전망 7000대로",
-          "link": "https://n.news.naver.com/article/018/0006431983?ntype=RANKING",
-          "press": "이데일리"
-        },
         {
           "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
           "link": "https://n.news.naver.com/article/014/0005625706?ntype=RANKING",
           "press": "파이낸셜뉴스"
         },
         {
-          "title": "코스피 7764 찍어야 본전…개인투자자 29조원 손실 추정",
-          "link": "https://n.news.naver.com/article/374/0000551778?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "개미는 ‘29조 비명’·외인은 ‘48조 웃음’…코스피 7764 넘어야 본전",
+          "link": "https://n.news.naver.com/article/029/0003066723?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴",
-          "link": "https://n.news.naver.com/article/138/0002253433?ntype=RANKING",
+          "title": "코스피 8000 가야 웃는다…개미들의 기막힌 현실",
+          "link": "https://n.news.naver.com/article/050/0000115036?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "개미 본전은 코스피 7764...산타랠리도 실종",
+          "link": "https://n.news.naver.com/article/024/0000110661?ntype=RANKING",
+          "press": "매경이코노미"
+        },
+        {
+          "title": "“美 쿠바 공습에도 반등”…코스피, 반도체주 강세에 5200선 넘봐",
+          "link": "https://n.news.naver.com/article/138/0002253570?ntype=RANKING",
           "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "오늘 배당락… 코스피 최대 60p 하락 전망, ‘쿠바 공습’ 새 변수",
-        "9000 외치던 증권사들, 줄줄이 후퇴…코스피 전망 7000대로",
         "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
-        "코스피 7764 찍어야 본전…개인투자자 29조원 손실 추정",
-        "“산타랠리 대신 반도체 한파”…코스피 5200선 붕괴"
+        "개미는 ‘29조 비명’·외인은 ‘48조 웃음’…코스피 7764 넘어야 본전",
+        "코스피 8000 가야 웃는다…개미들의 기막힌 현실",
+        "개미 본전은 코스피 7764...산타랠리도 실종",
+        "“美 쿠바 공습에도 반등”…코스피, 반도체주 강세에 5200선 넘봐"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "쿠바",
+      "keyword": "매수",
       "count": 3,
-      "representative_title": "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-      "representative_link": "https://n.news.naver.com/article/138/0002253564?ntype=RANKING",
-      "press": "디지털데일리",
+      "representative_title": "'오뚜기 사위' 김재우, 한 달 새 지분 1만주 매수…왜?",
+      "representative_link": "https://n.news.naver.com/article/003/0014411059?ntype=RANKING",
+      "press": "뉴시스",
       "related_articles": [
         {
-          "title": "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-          "link": "https://n.news.naver.com/article/138/0002253564?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소",
+          "link": "https://n.news.naver.com/article/018/0006432117?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "美 쿠바 새벽 공습에 '안전자산' 자금 쏠림.. 달러 강세·비트코인  약세",
-          "link": "https://n.news.naver.com/article/661/0000088798?ntype=RANKING",
-          "press": "JIBS"
+          "title": "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소",
+          "link": "https://n.news.naver.com/article/018/0006432117?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-          "link": "https://n.news.naver.com/article/138/0002253564?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "'오뚜기 사위' 김재우, 한 달 새 지분 1만주 매수…왜?",
+          "link": "https://n.news.naver.com/article/003/0014411059?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "美 쿠바 새벽 공습에 '안전자산' 자금 쏠림.. 달러 강세·비트코인  약세",
-          "link": "https://n.news.naver.com/article/661/0000088798?ntype=RANKING",
-          "press": "JIBS"
+          "title": "한국 증시 PBR ‘역사적 저점’ 도달… 지금은 ‘매수’ 관점으로 접근할 때",
+          "link": "https://n.news.naver.com/article/037/0000039411?ntype=RANKING",
+          "press": "주간동아"
         },
         {
-          "title": "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-          "link": "https://n.news.naver.com/article/138/0002253564?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소",
+          "link": "https://n.news.naver.com/article/018/0006432117?ntype=RANKING",
+          "press": "이데일리"
         }
       ],
       "related_titles": [
-        "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-        "美 쿠바 새벽 공습에 '안전자산' 자금 쏠림.. 달러 강세·비트코인  약세",
-        "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴",
-        "美 쿠바 새벽 공습에 '안전자산' 자금 쏠림.. 달러 강세·비트코인  약세",
-        "뉴욕증시, 쿠바 공습·대중 AI 칩 규제에 하락…WTI 80달러 붕괴"
+        "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소",
+        "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소",
+        "'오뚜기 사위' 김재우, 한 달 새 지분 1만주 매수…왜?",
+        "한국 증시 PBR ‘역사적 저점’ 도달… 지금은 ‘매수’ 관점으로 접근할 때",
+        "\"매수! 매수!\" 40분 만에 주가 8% 띄웠다…94억 꿀꺽한 주식강사 기소"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "붕괴",
+      "keyword": "쿠바",
       "count": 3,
-      "representative_title": "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-      "representative_link": "https://n.news.naver.com/article/655/0000034098?ntype=RANKING",
-      "press": "CJB청주방송",
+      "representative_title": "\"비트코인 투자자 살려\" 쿠바 공습에 또 털썩...5만달러선 다시 깨져",
+      "representative_link": "https://n.news.naver.com/article/243/0000107695?ntype=RANKING",
+      "press": "이코노미스트",
       "related_articles": [
         {
-          "title": "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-          "link": "https://n.news.naver.com/article/655/0000034098?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+          "link": "https://n.news.naver.com/article/138/0002253569?ntype=RANKING",
+          "press": "디지털데일리"
         },
         {
-          "title": "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-          "link": "https://n.news.naver.com/article/655/0000034098?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "\"비트코인 투자자 살려\" 쿠바 공습에 또 털썩...5만달러선 다시 깨져",
+          "link": "https://n.news.naver.com/article/243/0000107695?ntype=RANKING",
+          "press": "이코노미스트"
         },
         {
-          "title": "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-          "link": "https://n.news.naver.com/article/655/0000034098?ntype=RANKING",
-          "press": "CJB청주방송"
+          "title": "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+          "link": "https://n.news.naver.com/article/138/0002253569?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"비트코인 투자자 살려\" 쿠바 공습에 또 털썩...5만달러선 다시 깨져",
+          "link": "https://n.news.naver.com/article/243/0000107695?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+          "link": "https://n.news.naver.com/article/138/0002253569?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-        "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\"",
-        "한동훈 \"선거 전 국민연금으로 주가 띄워놓고 5,200선 붕괴… 수많은 국민 피눈물 흘려\""
+        "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+        "\"비트코인 투자자 살려\" 쿠바 공습에 또 털썩...5만달러선 다시 깨져",
+        "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+        "\"비트코인 투자자 살려\" 쿠바 공습에 또 털썩...5만달러선 다시 깨져",
+        "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓"
       ],
       "category": "주식/코인"
     }
@@ -351,6 +387,32 @@
     },
     {
       "rank": 2,
+      "keyword": "정당으로",
+      "series_title": "정당으로의 몰락",
+      "count": 2,
+      "representative_title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "“이대로면 영남 패권 정당으로 몰락”… 국민의힘 ‘극우 유튜버’ 경계령",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TQ3BTYldJTkFiRlhLWm9nYkpiSVB1cXMzWlhzNUdZcy12NnBDcHpWQmZ1SGlNWmRwRU8wejhjWWs0ek1EcXBsRTA0Q2dQVFdXMmlsaFROSnpqdEVVNUFFLUJROTdHd0Vxbjdv0gFvQVVfeXFMT2VYUmVlSTdDeFhlM0UyVGpNRFAtMnRvRkpWV0tud3ZPSXlDdVEwa21kSm9JNWp3VllzMWJoTEJQb3ByT0NDX1pqY1pZMG4xanZ0LXdRT2l0SGJScWhDMk0tellqR1NBOGh2ZGE0YW1Z?oc=5",
+          "press": ""
+        },
+        {
+          "title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "“이대로면 영남 패권 정당으로 몰락”… 국민의힘 ‘극우 유튜버’ 경계령",
+        "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
       "keyword": "영웅",
       "series_title": "영웅의 몰락",
       "count": 2,
@@ -376,7 +438,7 @@
       "category": "몰락"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "86기득권",
       "series_title": "86기득권의 몰락",
       "count": 1,
@@ -396,42 +458,22 @@
       "category": "몰락"
     },
     {
-      "rank": 4,
-      "keyword": "처럼",
-      "series_title": "처럼의 몰락",
-      "count": 1,
-      "representative_title": "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtUXVnS2RuZ0t3b3ZEVWJYbVZma215dHU3UnJjZHE3QVM1cEJia2R4NTBJdjY3SDBybmNGOExMVmtLV0psX0FjNVA4bVVmdGFNMTRxRFo1bURsOXZsXzRkRA?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtUXVnS2RuZ0t3b3ZEVWJYbVZma215dHU3UnJjZHE3QVM1cEJia2R4NTBJdjY3SDBybmNGOExMVmtLV0psX0FjNVA4bVVmdGFNMTRxRFo1bURsOXZsXzRkRA?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "천하람 \"李대통령, 내 의지야, 까라면 까?...소름, 재명본색, 국민주적정부, 尹처럼 몰락 길로\"[여의도초대석]"
-      ],
-      "category": "몰락"
-    },
-    {
       "rank": 5,
-      "keyword": "유엔",
-      "series_title": "유엔의 몰락",
+      "keyword": "대통령",
+      "series_title": "대통령의 몰락",
       "count": 1,
-      "representative_title": "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기",
-      "representative_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVWW4wX1cwRU1fZTJlbU0zTGt6SkNOQWlDUUZiTU1XVjRSME5ZeG15SzN5aUxRYk5kanFyVVBYMFZKc252bU5uMU9DdnlmMThIb3Y5QThkVEpNMTRGQ05JTXc0cFBTVzZzOW4xQzJMMmJZd000WUHSAWZBVV95cUxPbUlwdElJUkItYWNvNXJyLXZMYm1oZjZSTnkydFkwVjZicWxaWnROWlJ6cUZJeXc3eGVtTFBENUUxalhtalNLdGlqSmI3akF1ajVxUHowN05RSVFJMzV1eXhuMmUxR0E?oc=5",
+      "representative_title": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+      "representative_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XalJYdjFkY0NwZXlzN3pvZXF3QkZkSWRDSmJRcU0yLVRIMjFSaDB6MENCdzdPTFY0Mm9PdDhORFpHekVSd3JTMGdlX05iTmVKclBRN0xJUU1BUQ?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVWW4wX1cwRU1fZTJlbU0zTGt6SkNOQWlDUUZiTU1XVjRSME5ZeG15SzN5aUxRYk5kanFyVVBYMFZKc252bU5uMU9DdnlmMThIb3Y5QThkVEpNMTRGQ05JTXc0cFBTVzZzOW4xQzJMMmJZd000WUHSAWZBVV95cUxPbUlwdElJUkItYWNvNXJyLXZMYm1oZjZSTnkydFkwVjZicWxaWnROWlJ6cUZJeXc3eGVtTFBENUUxalhtalNLdGlqSmI3akF1ajVxUHowN05RSVFJMzV1eXhuMmUxR0E?oc=5",
+          "title": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XalJYdjFkY0NwZXlzN3pvZXF3QkZkSWRDSmJRcU0yLVRIMjFSaDB6MENCdzdPTFY0Mm9PdDhORFpHekVSd3JTMGdlX05iTmVKclBRN0xJUU1BUQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "81주년 유엔의 몰락… 트럼프 홀대에 초유의 수장 공백 위기"
+        "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락"
       ],
       "category": "몰락"
     }
@@ -440,7 +482,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 5,
+      "count": 6,
       "representative_title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
       "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
       "press": "",
@@ -461,13 +503,13 @@
           "press": ""
         },
         {
-          "title": "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BQngtamU1eWlXVUYwaDMwNW5Ddjkycl9wcVJQdzdYem9KVXlUN2hReXREU1EydkRxWFYzRXZDZl9TZUc4dkNRMlVwcEYwQUxxMHdSaWVSandMT1UyVW9uVlR1RHRzVUhu?oc=5",
+          "title": "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwUk9iUURudjMyU2FQa1A2WXA2Tlg4TGdEazhTcTM3RFpwWGxVYkN0T25MbHYxWmFFaFJNLUtLc0JuOElTVnJCbkZjUWQ4c3FIdGdVOHdR?oc=5",
           "press": ""
         },
         {
-          "title": "서울 아파트값 오름폭 0.22%로 꺾여…KB “서울 집값 하락전망 우세”",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01NjN3bmhRczJweXVNRkNzV0Q2MF9HTGpLajM1Ql85MXhZVU9xX25yN3VlTTRPODdxQkp3WUFOc00yZ0p5SWhVXzVsXzVnR1ltbGdMRVo2dGlaTHV4NE5MRHZWSmFZY2NN?oc=5",
+          "title": "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BQngtamU1eWlXVUYwaDMwNW5Ddjkycl9wcVJQdzdYem9KVXlUN2hReXREU1EydkRxWFYzRXZDZl9TZUc4dkNRMlVwcEYwQUxxMHdSaWVSandMT1UyVW9uVlR1RHRzVUhu?oc=5",
           "press": ""
         }
       ],
@@ -475,32 +517,27 @@
         "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
         "서울 집값 내리고 경기 올랐다…전국 매매 보합",
         "서울 아파트값 상승률 올 들어 최저…집값 하락 전망 확산",
-        "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져",
-        "서울 아파트값 오름폭 0.22%로 꺾여…KB “서울 집값 하락전망 우세”"
+        "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
+        "강남 3구 아파트값 일제히 하락…서울 집값 하락 전망도 커져"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "강남",
-      "count": 5,
+      "count": 4,
       "representative_title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
       "press": "",
       "related_articles": [
-        {
-          "title": "13억 넘보던 아파트가 어쩌다…강남 이어 이 동네도 '술렁' [시장톡]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nN3ppQWdzLTVZMkNNWmc1WkZSZkFGaHVnVkNlWk9jaXlCV3pNbXYxVWtSVjJEZkItRmU4TWNMdXUyc3FWNm90WEFSM3B2NHRkNk40N01CUURIQQ?oc=5",
-          "press": ""
-        },
         {
           "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
           "press": ""
         },
         {
-          "title": "강남 대장 아파트도 못 버텼다…압구정·반포·잠실·둔촌 줄줄이 가격 조정",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pVzQ5YjNKOHhnSk1SakdIbWpiZkNfWENmVjNvNmcwY1BhS1pNaTNydDJSZHp4cVRab09iUU1YdHN1Z1ZoWmpXaTNwOXphRVlQWEJvZmI3ZmRrN3RTdkxFVGpoN29EbDVW0gFsQVVfeXFMUE9WRDhabVRSbHg0LVpibGZMZ1N5ZmluZGZYcWxYR3B1NVBiLVpJTERteWpsdTd5alc2cmN6aXlNUU5wTnMta3dlUnJSUjRrdXRXTFI2a2dhVmVNc1BGXy04UHhSblZDaWNKdGNV?oc=5",
+          "title": "13억 넘보던 아파트가 어쩌다…강남 이어 이 동네도 '술렁' [시장톡]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nN3ppQWdzLTVZMkNNWmc1WkZSZkFGaHVnVkNlWk9jaXlCV3pNbXYxVWtSVjJEZkItRmU4TWNMdXUyc3FWNm90WEFSM3B2NHRkNk40N01CUURIQQ?oc=5",
           "press": ""
         },
         {
@@ -510,9 +547,8 @@
         }
       ],
       "related_titles": [
-        "13억 넘보던 아파트가 어쩌다…강남 이어 이 동네도 '술렁' [시장톡]",
         "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
-        "강남 대장 아파트도 못 버텼다…압구정·반포·잠실·둔촌 줄줄이 가격 조정",
+        "13억 넘보던 아파트가 어쩌다…강남 이어 이 동네도 '술렁' [시장톡]",
         "강남 집값 '뚝', 강북·경기는 '들썩'…수도권 부동산 양극화 심화"
       ],
       "category": "부동산"
