@@ -1,237 +1,377 @@
 {
-  "date": "2026-12-31",
-  "hour": "16",
-  "slot": "2026-12-31_16",
-  "crawled_at": "2026-12-31 16:00:06",
-  "total_articles": 410,
+  "date": "2027-01-01",
+  "hour": "07",
+  "slot": "2027-01-01_07",
+  "crawled_at": "2027-01-01 07:00:05",
+  "total_articles": 409,
   "topics": [
     {
       "rank": 1,
-      "keyword": "탄핵",
+      "keyword": "새해",
       "count": 22,
-      "representative_title": "헌재, 국회에 조희대 탄핵 사유 6가지 모두 보완 요구",
-      "representative_link": "https://n.news.naver.com/article/262/0000019963?ntype=RANKING",
-      "press": "신동아",
+      "representative_title": "카푸네, 더현대 서울서 새해 팝업스토어 연다",
+      "representative_link": "https://n.news.naver.com/article/353/0000057802?ntype=RANKING",
+      "press": "중앙SUNDAY",
       "related_articles": [
         {
-          "title": "김영진, 김민석 향해 “탄핵 결과, 누구도 국민 심판 못 빠져나가”",
-          "link": "https://n.news.naver.com/article/023/0004018550?ntype=RANKING",
+          "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+          "link": "https://n.news.naver.com/article/015/0005371948?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "“어르신 부양하면 60만원 드려요”…새해 효도수당 주는 이곳",
+          "link": "https://n.news.naver.com/article/025/0003576614?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "\"VVIP석 320만원\" 가수 비, 미얀마 새해 공연 강행하나…이미 도착한 상황",
+          "link": "https://n.news.naver.com/article/277/0005863210?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "“3,2,1 새해 소원 이루리!” 영하 15도 뚫고 광화문에 1만명",
+          "link": "https://n.news.naver.com/article/023/0004018629?ntype=RANKING",
           "press": "조선일보"
         },
         {
-          "title": "전·현직 교사들 \"조희대 탄핵, 삼권분립 작동…극우 교실 침투 막아야\"",
-          "link": "https://n.news.naver.com/article/057/0001984963?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "'탄핵 반대 집회' 참여 학생 파악한 강원교육청…안전 지도인가 불법 사찰인가 [법조계에 물어보니 794]",
-          "link": "https://n.news.naver.com/article/119/0003172775?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "무당층 71% ‘탄핵 반대’…18~29세 85.4%가 李 부정평가[리얼미터]",
-          "link": "https://n.news.naver.com/article/005/0001894503?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "홍준표, 국힘 중진 겨냥 \"박근혜 탄핵 때와 똑같은 짓…배신의 DNA\"",
-          "link": "https://n.news.naver.com/article/586/0000145414?ntype=RANKING",
-          "press": "시사저널"
+          "title": "새해 첫날 '영하 16도' 매서운 한파…해돋이 구름 사이로",
+          "link": "https://n.news.naver.com/article/001/0016530378?ntype=RANKING",
+          "press": "연합뉴스"
         }
       ],
       "related_titles": [
-        "김영진, 김민석 향해 “탄핵 결과, 누구도 국민 심판 못 빠져나가”",
-        "전·현직 교사들 \"조희대 탄핵, 삼권분립 작동…극우 교실 침투 막아야\"",
-        "'탄핵 반대 집회' 참여 학생 파악한 강원교육청…안전 지도인가 불법 사찰인가 [법조계에 물어보니 794]",
-        "무당층 71% ‘탄핵 반대’…18~29세 85.4%가 李 부정평가[리얼미터]",
-        "홍준표, 국힘 중진 겨냥 \"박근혜 탄핵 때와 똑같은 짓…배신의 DNA\""
+        "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+        "“어르신 부양하면 60만원 드려요”…새해 효도수당 주는 이곳",
+        "\"VVIP석 320만원\" 가수 비, 미얀마 새해 공연 강행하나…이미 도착한 상황",
+        "“3,2,1 새해 소원 이루리!” 영하 15도 뚫고 광화문에 1만명",
+        "새해 첫날 '영하 16도' 매서운 한파…해돋이 구름 사이로"
       ],
-      "category": "국제"
+      "category": "산업/테크"
     },
     {
       "rank": 2,
       "keyword": "만원",
-      "count": 22,
+      "count": 16,
       "representative_title": "대기업에 연봉 4560만원… 내년 구직자들 희망사항",
       "representative_link": "https://n.news.naver.com/article/050/0000115178?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원",
-          "link": "https://n.news.naver.com/article/023/0004018544?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원",
-          "link": "https://n.news.naver.com/article/023/0004018544?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "새해부터 혼인신고 하면 100만원…비수도권 30개 국립대 등록금 무료",
-          "link": "https://n.news.naver.com/article/056/0012323686?ntype=RANKING",
-          "press": "KBS"
-        },
-        {
-          "title": "“한달 만에 738만원 벌었다”…SK하닉 건설현장 초보 근로자 급여 공개 화제",
-          "link": "https://n.news.naver.com/article/016/0002743930?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "“12억짜리 집 살 바엔 월세 100만원 내고 100년 살래요”…집값에 등 돌린 사람들",
-          "link": "https://n.news.naver.com/article/016/0002743582?ntype=RANKING",
-          "press": "헤럴드경제"
-        }
-      ],
-      "related_titles": [
-        "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원",
-        "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원",
-        "새해부터 혼인신고 하면 100만원…비수도권 30개 국립대 등록금 무료",
-        "“한달 만에 738만원 벌었다”…SK하닉 건설현장 초보 근로자 급여 공개 화제",
-        "“12억짜리 집 살 바엔 월세 100만원 내고 100년 살래요”…집값에 등 돌린 사람들"
-      ],
-      "category": "노동/파업"
-    },
-    {
-      "rank": 3,
-      "keyword": "대통령",
-      "count": 22,
-      "representative_title": "李대통령·민주당 지지율 20%대…1020세대에선 10%대",
-      "representative_link": "https://n.news.naver.com/article/629/0000566833?ntype=RANKING",
-      "press": "더팩트",
-      "related_articles": [
-        {
-          "title": "[속보] 이 대통령 \"정치갈등에 국가미래 망쳐선 안돼\"…일몰법 처리 촉구",
-          "link": "https://n.news.naver.com/article/057/0001984994?ntype=RANKING",
-          "press": "MBN"
-        },
-        {
-          "title": "김민석, 이 대통령 “돌멩이들 도와줘” 호소에 “나는 이름부터 ‘석’”",
-          "link": "https://n.news.naver.com/article/028/0002839346?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "\"부부 싸움 심하게 해도...\" 이 대통령, 여야에 작심 당부 [현장영상+]",
-          "link": "https://n.news.naver.com/article/052/0002454404?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "가짜뉴스 잡겠다던 李대통령, 이틀 만에 '짜깁기 글' 직접 유포",
-          "link": "https://n.news.naver.com/article/119/0003172861?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "李대통령 지지율 28.9%·민주당 29.6%…국힘 48.0% [리얼미터]",
-          "link": "https://n.news.naver.com/article/016/0002743824?ntype=RANKING",
-          "press": "헤럴드경제"
-        }
-      ],
-      "related_titles": [
-        "[속보] 이 대통령 \"정치갈등에 국가미래 망쳐선 안돼\"…일몰법 처리 촉구",
-        "김민석, 이 대통령 “돌멩이들 도와줘” 호소에 “나는 이름부터 ‘석’”",
-        "\"부부 싸움 심하게 해도...\" 이 대통령, 여야에 작심 당부 [현장영상+]",
-        "가짜뉴스 잡겠다던 李대통령, 이틀 만에 '짜깁기 글' 직접 유포",
-        "李대통령 지지율 28.9%·민주당 29.6%…국힘 48.0% [리얼미터]"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 4,
-      "keyword": "조희대",
-      "count": 19,
-      "representative_title": "전·현직 교사 1937명 \"조희대 대법원장 파면 촉구\"",
-      "representative_link": "https://n.news.naver.com/article/448/0000660805?ntype=RANKING",
-      "press": "TV조선",
-      "related_articles": [
-        {
-          "title": "‘조희대 탄핵심판’ 김상환 헌재소장 “첨예한 사건일수록 숙고”",
-          "link": "https://n.news.naver.com/article/028/0002839396?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "조희대 측 \"국회 소추단 '감사원 격려금 문건 확인' 주장 불공정\"",
-          "link": "https://n.news.naver.com/article/003/0014417424?ntype=RANKING",
-          "press": "뉴시스"
-        },
-        {
-          "title": "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다",
-          "link": "https://n.news.naver.com/article/025/0003576406?ntype=RANKING",
+          "title": "도쿄 여행 중 맥주 마시고 의식 잃어…“884만원 결제됐다” 뭔일",
+          "link": "https://n.news.naver.com/article/025/0003576590?ntype=RANKING",
           "press": "중앙일보"
         },
         {
-          "title": "전·현직 교사 1937명 \"조희대 대법원장 파면 촉구\"",
-          "link": "https://n.news.naver.com/article/448/0000660805?ntype=RANKING",
-          "press": "TV조선"
+          "title": "“하닉 공사장에서 5개월 일하고 3000만원 받아” 급여 인증 화제",
+          "link": "https://n.news.naver.com/article/025/0003576666?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "이틀 만에 입 연 정청래 \"조희대 파면돼야\"…김민석 논란엔 침묵",
-          "link": "https://n.news.naver.com/article/421/0009374755?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "일본 여행 갔다가 맥주 한 잔에 '884만원' 날벼락…무슨 일이?",
+          "link": "https://n.news.naver.com/article/277/0005863220?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
+          "link": "https://n.news.naver.com/article/020/0003773894?ntype=RANKING",
+          "press": "동아일보"
+        },
+        {
+          "title": "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
+          "link": "https://n.news.naver.com/article/020/0003773894?ntype=RANKING",
+          "press": "동아일보"
         }
       ],
       "related_titles": [
-        "‘조희대 탄핵심판’ 김상환 헌재소장 “첨예한 사건일수록 숙고”",
-        "조희대 측 \"국회 소추단 '감사원 격려금 문건 확인' 주장 불공정\"",
-        "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다",
-        "전·현직 교사 1937명 \"조희대 대법원장 파면 촉구\"",
-        "이틀 만에 입 연 정청래 \"조희대 파면돼야\"…김민석 논란엔 침묵"
+        "도쿄 여행 중 맥주 마시고 의식 잃어…“884만원 결제됐다” 뭔일",
+        "“하닉 공사장에서 5개월 일하고 3000만원 받아” 급여 인증 화제",
+        "일본 여행 갔다가 맥주 한 잔에 '884만원' 날벼락…무슨 일이?",
+        "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
+        "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     },
     {
-      "rank": 5,
-      "keyword": "김민석",
-      "count": 14,
-      "representative_title": "'노무현 친척' 충북대생 \"부끄러운 줄 알라\"…김민석·김어준 직격",
-      "representative_link": "https://n.news.naver.com/article/018/0006433317?ntype=RANKING",
-      "press": "이데일리",
+      "rank": 3,
+      "keyword": "탄핵",
+      "count": 15,
+      "representative_title": "전국 대학 총학생회 “조희대 탄핵 즉각 철회하라”",
+      "representative_link": "https://n.news.naver.com/article/449/0000372521?ntype=RANKING",
+      "press": "채널A",
       "related_articles": [
         {
-          "title": "김민석 “‘인용 자신 없다’ 발언은 실수” 수습 나서…국민의힘, 청소년 불법 사찰 공세",
-          "link": "https://n.news.naver.com/article/056/0012323704?ntype=RANKING",
-          "press": "KBS"
+          "title": "민주당, 조희대 탄핵 놓고 때늦은 난상토론...이제야 \"국민과 괴리\" \"폭풍 몰려와\"",
+          "link": "https://n.news.naver.com/article/469/0000974870?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "“부끄러운 줄 아십시오”… ‘노무현 친척’ 충북대생, 김민석·김어준 직격",
-          "link": "https://n.news.naver.com/article/366/0001215082?ntype=RANKING",
+          "title": "경찰, 고려대 ‘대법원장 탄핵’ 대자보 훼손 30대 송치… “술취해 내용 몰랐다”",
+          "link": "https://n.news.naver.com/article/005/0001894652?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "범여 소추위원들, '탄핵규탄 98.8%' 홍익대서 대학생 15명 만나…'총학생회장 탄핵' 제주대도 갈까?",
+          "link": "https://n.news.naver.com/article/088/0001048954?ntype=RANKING",
+          "press": "매일신문"
+        },
+        {
+          "title": "김민석 “이미 시작된 탄핵 싸움…모든 걸 다 걸자”",
+          "link": "https://n.news.naver.com/article/366/0001215190?ntype=RANKING",
           "press": "조선비즈"
         },
         {
-          "title": "'노무현 친척' 충북대생 \"김민석 씨, 제발 부끄러운 줄 아십시오\"",
-          "link": "https://n.news.naver.com/article/437/0000528181?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "'노무현 친척' 충북대생 \"부끄러운 줄 알라\"…김민석·김어준 직격",
-          "link": "https://n.news.naver.com/article/018/0006433317?ntype=RANKING",
-          "press": "이데일리"
-        },
-        {
-          "title": "김민석 '웃고 넘기는건 연말까지'… \"지도적 인사 윤심원 비판 제동걸때\"",
-          "link": "https://n.news.naver.com/article/006/0000139532?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "김민석, ‘조희대 탄핵 철회’ 가능성 일축…“모든 걸 다 걸고 하자”",
+          "link": "https://n.news.naver.com/article/028/0002839480?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "김민석 “‘인용 자신 없다’ 발언은 실수” 수습 나서…국민의힘, 청소년 불법 사찰 공세",
-        "“부끄러운 줄 아십시오”… ‘노무현 친척’ 충북대생, 김민석·김어준 직격",
-        "'노무현 친척' 충북대생 \"김민석 씨, 제발 부끄러운 줄 아십시오\"",
-        "'노무현 친척' 충북대생 \"부끄러운 줄 알라\"…김민석·김어준 직격",
-        "김민석 '웃고 넘기는건 연말까지'… \"지도적 인사 윤심원 비판 제동걸때\""
+        "민주당, 조희대 탄핵 놓고 때늦은 난상토론...이제야 \"국민과 괴리\" \"폭풍 몰려와\"",
+        "경찰, 고려대 ‘대법원장 탄핵’ 대자보 훼손 30대 송치… “술취해 내용 몰랐다”",
+        "범여 소추위원들, '탄핵규탄 98.8%' 홍익대서 대학생 15명 만나…'총학생회장 탄핵' 제주대도 갈까?",
+        "김민석 “이미 시작된 탄핵 싸움…모든 걸 다 걸자”",
+        "김민석, ‘조희대 탄핵 철회’ 가능성 일축…“모든 걸 다 걸고 하자”"
       ],
-      "category": "사회/일반"
+      "category": "사건/사고"
+    },
+    {
+      "rank": 4,
+      "keyword": "만에",
+      "count": 14,
+      "representative_title": "지방 이전 발표 8일 만에…광화문에 1만명 모였다",
+      "representative_link": "https://n.news.naver.com/article/024/0000110724?ntype=RANKING",
+      "press": "매경이코노미",
+      "related_articles": [
+        {
+          "title": "요즘 밥값 아낀다더니…나흘 만에 200억 대박 터트린 곳 [권용훈의 트렌드워치]",
+          "link": "https://n.news.naver.com/article/015/0005372038?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방(종합)",
+          "link": "https://n.news.naver.com/article/001/0016530655?ntype=RANKING",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "캄보디아 구금됐던 경주시 공무원·통역사, 18일 만에 석방",
+          "link": "https://n.news.naver.com/article/666/0000139027?ntype=RANKING",
+          "press": "경기일보"
+        },
+        {
+          "title": "'네팔 대홍수' 4개월 만에 실종 한국인 2명 시신 발견‥남은 실종자 7명",
+          "link": "https://n.news.naver.com/article/214/0001545659?ntype=RANKING",
+          "press": "MBC"
+        },
+        {
+          "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
+          "link": "https://n.news.naver.com/article/028/0002839487?ntype=RANKING",
+          "press": "한겨레"
+        }
+      ],
+      "related_titles": [
+        "요즘 밥값 아낀다더니…나흘 만에 200억 대박 터트린 곳 [권용훈의 트렌드워치]",
+        "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방(종합)",
+        "캄보디아 구금됐던 경주시 공무원·통역사, 18일 만에 석방",
+        "'네팔 대홍수' 4개월 만에 실종 한국인 2명 시신 발견‥남은 실종자 7명",
+        "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방"
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 5,
+      "keyword": "대통령",
+      "count": 13,
+      "representative_title": "돌멩이 또 소환한 대통령…김민석 \"전 이름부터 돌멩이\"",
+      "representative_link": "https://n.news.naver.com/article/055/0001414540?ntype=RANKING",
+      "press": "SBS",
+      "related_articles": [
+        {
+          "title": "[속보] '盧 전 대통령 친척' 대학생, 김민석·김어준 비판 \"꽉 막힌 꼴통들\"",
+          "link": "https://n.news.naver.com/article/002/0002472852?ntype=RANKING",
+          "press": "프레시안"
+        },
+        {
+          "title": "돌멩이 또 소환한 대통령…김민석 \"전 이름부터 돌멩이\"",
+          "link": "https://n.news.naver.com/article/055/0001414540?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "\"이재명 대통령 입장 밝혀라\"...민주당 조목조목 비판",
+          "link": "https://n.news.naver.com/article/052/0002454592?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "\"새해엔 많이 바뀔 겁니다\"…이 대통령 1순위는 '양극화'",
+          "link": "https://n.news.naver.com/article/437/0000528300?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "李대통령 ‘TK패싱’ 반박했다가 정정… 추경호·장동혁 “가짜뉴스 확산”",
+          "link": "https://n.news.naver.com/article/081/0003713962?ntype=RANKING",
+          "press": "서울신문"
+        }
+      ],
+      "related_titles": [
+        "[속보] '盧 전 대통령 친척' 대학생, 김민석·김어준 비판 \"꽉 막힌 꼴통들\"",
+        "돌멩이 또 소환한 대통령…김민석 \"전 이름부터 돌멩이\"",
+        "\"이재명 대통령 입장 밝혀라\"...민주당 조목조목 비판",
+        "\"새해엔 많이 바뀔 겁니다\"…이 대통령 1순위는 '양극화'",
+        "李대통령 ‘TK패싱’ 반박했다가 정정… 추경호·장동혁 “가짜뉴스 확산”"
+      ],
+      "category": "정치"
     }
   ],
-  "stock_topics": [],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "새해",
+      "count": 3,
+      "representative_title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+      "representative_link": "https://n.news.naver.com/article/015/0005371948?ntype=RANKING",
+      "press": "한국경제",
+      "related_articles": [
+        {
+          "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+          "link": "https://n.news.naver.com/article/015/0005371948?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
+          "link": "https://n.news.naver.com/article/629/0000567187?ntype=RANKING",
+          "press": "더팩트"
+        },
+        {
+          "title": "월가, 새해 증시 엇갈린 전망 제시…AI 수익성·금리·정치 변수",
+          "link": "https://n.news.naver.com/article/293/0000095706?ntype=RANKING",
+          "press": "블로터"
+        },
+        {
+          "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+          "link": "https://n.news.naver.com/article/015/0005371948?ntype=RANKING",
+          "press": "한국경제"
+        },
+        {
+          "title": "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
+          "link": "https://n.news.naver.com/article/629/0000567187?ntype=RANKING",
+          "press": "더팩트"
+        }
+      ],
+      "related_titles": [
+        "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+        "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
+        "월가, 새해 증시 엇갈린 전망 제시…AI 수익성·금리·정치 변수",
+        "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+        "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "기관",
+      "count": 3,
+      "representative_title": "\"기준도 협의도 없는 일방 강제\"…한국은행 등 6개 기관 집회",
+      "representative_link": "https://n.news.naver.com/article/417/0001169877?ntype=RANKING",
+      "press": "시대신문",
+      "related_articles": [
+        {
+          "title": "“기준도 원칙도 없다”…한은·예보 등 6개 기관 노조, 지방이전 철회 촉구",
+          "link": "https://n.news.naver.com/article/138/0002253899?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"지방이전 재검토\"...한은 등 6개 기관 노조, 광화문서 집결해 요구",
+          "link": "https://n.news.naver.com/article/243/0000107796?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "\"기준도 협의도 없는 일방 강제\"…한국은행 등 6개 기관 집회",
+          "link": "https://n.news.naver.com/article/417/0001169877?ntype=RANKING",
+          "press": "시대신문"
+        },
+        {
+          "title": "“기준도 원칙도 없다”…한은·예보 등 6개 기관 노조, 지방이전 철회 촉구",
+          "link": "https://n.news.naver.com/article/138/0002253899?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "\"지방이전 재검토\"...한은 등 6개 기관 노조, 광화문서 집결해 요구",
+          "link": "https://n.news.naver.com/article/243/0000107796?ntype=RANKING",
+          "press": "이코노미스트"
+        }
+      ],
+      "related_titles": [
+        "“기준도 원칙도 없다”…한은·예보 등 6개 기관 노조, 지방이전 철회 촉구",
+        "\"지방이전 재검토\"...한은 등 6개 기관 노조, 광화문서 집결해 요구",
+        "\"기준도 협의도 없는 일방 강제\"…한국은행 등 6개 기관 집회",
+        "“기준도 원칙도 없다”…한은·예보 등 6개 기관 노조, 지방이전 철회 촉구",
+        "\"지방이전 재검토\"...한은 등 6개 기관 노조, 광화문서 집결해 요구"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 3,
+      "keyword": "투자",
+      "count": 3,
+      "representative_title": "정용진, 트럼프·머스크 만난다...美 첨단 산업 투자 확대 논의",
+      "representative_link": "https://n.news.naver.com/article/243/0000107784?ntype=RANKING",
+      "press": "이코노미스트",
+      "related_articles": [
+        {
+          "title": "정용진, 트럼프·머스크 만난다...美 첨단 산업 투자 확대 논의",
+          "link": "https://n.news.naver.com/article/243/0000107784?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
+          "press": "주간동아"
+        },
+        {
+          "title": "엔비디아 대신 월마트· 코스트코…새 투자 피난처 '클라우드9'은 안전할까 [경제용어사전]",
+          "link": "https://n.news.naver.com/article/665/0000008880?ntype=RANKING",
+          "press": "더스쿠프"
+        },
+        {
+          "title": "정용진, 트럼프·머스크 만난다...美 첨단 산업 투자 확대 논의",
+          "link": "https://n.news.naver.com/article/243/0000107784?ntype=RANKING",
+          "press": "이코노미스트"
+        },
+        {
+          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
+          "press": "주간동아"
+        }
+      ],
+      "related_titles": [
+        "정용진, 트럼프·머스크 만난다...美 첨단 산업 투자 확대 논의",
+        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+        "엔비디아 대신 월마트· 코스트코…새 투자 피난처 '클라우드9'은 안전할까 [경제용어사전]",
+        "정용진, 트럼프·머스크 만난다...美 첨단 산업 투자 확대 논의",
+        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어"
+      ],
+      "category": "주식/코인"
+    }
+  ],
   "moljak_topics": [
     {
       "rank": 1,
       "keyword": "정권",
       "series_title": "정권의 몰락",
-      "count": 9,
+      "count": 10,
       "representative_title": "\"탄핵 가점 아니다\"…\"내년 정권 몰락의 해\"",
       "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNTh4RVB5MWNteENkcG9RdTdwSTBvVG9sc2Y0SS1oY3lxQW5jYjhTLURQN0pqLVBKN0xZWmVMc0dSZnp1c1ZYNUZYaUNoZXlLWENYdzdjMXRlYnNiU2dMQWlHdUM4NnNvLUHSAWZBVV95cUxQTWM3OTRYLXF0ZjlPZmlCR0pBVDF0TlhKRGlQbF94VzV6WTlETEZTYThBNzZZT0xMMkc0N0c3SG0zS0dSWW5sUUw2STRJNDVFYjNQVGNKZGVBRG8xM1JZbFBoWnFmanc?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "\"정권 몰락의 해\" 벼르는 국힘…장동혁 거취론은 계속",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UaFlOWGRCV2xZeVQyWnFXckhuTGRCR1R3N2lXMElWZE1Za3ljejhKbkdQTUthVmI2X2dzdGpYMVJqci1sQXgtWEhnYVl1bk1pQ0NvbzZ6eHRtWEphSEhrMHQ1UTdiMUE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0ZaWG5Rc1cxQ3Ytdk0zbDBkc0hKLUFuUW9WNVN4S09ubnNibzhlYzExV0E0Q0RJdkEyd0hGQmxpdWNoaUVuaF9YUENmRXZnZXV5Nnp1T0JWcjlNVUI0TEFQekRSN2M1YktaLUtBM1VwSHJ4UUdmLXNCY3lVVHQ5SQ?oc=5",
+          "press": ""
+        },
         {
           "title": "국힘 \"2027년은 李 정권 몰락의 해 … 학생 불법 사찰, 붕괴 마침표될 것\"",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYNnlMZzJNd2M4cEZFSWFpWGFObFJ6eUoxdEg1RTFobUgzdjRGXzRCaklJN2V2eVJyclNWN0VLREJqdTczVVpEQ21kb3FXMXhXdDk3YjMxTWhSOEFCVVUtbU5XSmlVYlNmel9kaUQ1TE9nT2lkNHNVREZyVdIBgAFBVV95cUxPWUhFQm5vV1g2S1BpREpWdzlPZWFLczBQNVZVa0xZWXFiMDRianlmM0dvckxzUDRiYlpZNGF5YVFyOERMWmdjSm1wM3lvN3FMd0hWWkM0VENwdDdSTXFXdzZleVNyNG9EZkxEUkRtZlEwLWp3ZlVPSDhlY3RlSGQxTg?oc=5",
@@ -243,27 +383,17 @@
           "press": ""
         },
         {
-          "title": "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0ZaWG5Rc1cxQ3Ytdk0zbDBkc0hKLUFuUW9WNVN4S09ubnNibzhlYzExV0E0Q0RJdkEyd0hGQmxpdWNoaUVuaF9YUENmRXZnZXV5Nnp1T0JWcjlNVUI0TEFQekRSN2M1YktaLUtBM1VwSHJ4UUdmLXNCY3lVVHQ5SQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "장동혁 \"2027년 李정권 몰락의 해 될 것…'학생 불법사찰'로 붕괴 마침표\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tcWh0YkxjQVRPRzkwR0YtWGI1cXpUZEZqandjM0diNWtkXzZtYThDNzhteWlwbWRQUmRwcmZXa0pxcUprbFk0dEpqRXJuM3l0Y1I3WHJreDVPd0huLTlyNNIBeEFVX3lxTE1lMUM5MmhrMGVNSnVjOVY2RTVPM0JCUlBXMDhab1RFeWNtREswSHhIUWNTd2VHcDR3ZUk5RlRtU1QyUGNQeVZ5UjB4N05LNUNQVlRyWjUyY3J1d2NMQWtVak1abnhzTF9pZ0E2dzQtTGxjZ0tRVGR4OA?oc=5",
-          "press": ""
-        },
-        {
-          "title": "김민석, 4년 전엔 “대통령 지지율 20%대면 정권 몰락 가시화”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcFUtZHQzWWZkZEQ2ZERGcXh5M20yZ3labENIQWc3VGR3dm5ZZDNSbVdmMGNkOXBpUDZJeVVfeDlidExLbzRxc2diZVI4aUNFZW53QTd3?oc=5",
+          "title": "[포토] 장동혁 “2027년은 이재명 정권 몰락의 해 될 것”",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5TGZKOVFIOTlXQ2xUV1VCVUNfVXNSNkd5ZGg2UXdQRUNuOVdqS3lzYW9NU21pZkdNZ3lFaHF3WjJQaE9zckpqRDg0WkZiQnYtR1o5cUZ6TG1RZU5HeWxpUg?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
+        "\"정권 몰락의 해\" 벼르는 국힘…장동혁 거취론은 계속",
+        "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
         "국힘 \"2027년은 李 정권 몰락의 해 … 학생 불법 사찰, 붕괴 마침표될 것\"",
         "\"탄핵 가점 아니다\"…\"내년 정권 몰락의 해\"",
-        "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
-        "장동혁 \"2027년 李정권 몰락의 해 될 것…'학생 불법사찰'로 붕괴 마침표\"",
-        "김민석, 4년 전엔 “대통령 지지율 20%대면 정권 몰락 가시화”"
+        "[포토] 장동혁 “2027년은 이재명 정권 몰락의 해 될 것”"
       ],
       "category": "몰락"
     },
@@ -335,21 +465,21 @@
     },
     {
       "rank": 5,
-      "keyword": "펀드",
-      "series_title": "펀드의 몰락",
+      "keyword": "제국",
+      "series_title": "제국의 몰락",
       "count": 1,
-      "representative_title": "수익률 4233% 튀르키예 펀드 몰락…45만명 휘말렸다",
-      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WcGduaTZLRGN5ckhMTXJxbWI3NnlFaU5tWFNhWlNjc3lyYmhnUVlrY2ViR0Y1VHBSLXRUbGo1MjM0MXp5a3NtbF8tTU5tU1JoZEhhR2VUTFk0VVotY1hlaDd4NkJ2VmxP?oc=5",
+      "representative_title": "[미주중알일보는 어디로 2] “한국판 디즈니” 꿈꾸던 미디어 제국 몰락과 파장",
+      "representative_link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMFNQXzBkSTJOdEwtTkJSdUhOdmU2WFJwenpfVEZRNmd5bTBNUm8xdEhBZnJMcHM5UlNoMGktOW9tczhSNWhPY1QtUng4TkU2UXptTldxYjdBVWVJdXVXTXJuYjhLdFNRWFpMT0N0UldRSFlSUk5SOVg5Z0hRUHZQWGVxTXh6MmhSQl82NjQzY0tsMi1QcDNheUdJc1ZYaEtjbjhZSU80dHNocFB1aU5JUnZEaHZjZ3Q4ZldqQmNoYzNkcEhpU3RpWHBUUG5CbkFBYkJwTzVfb2hZR01XamVXSVVoVThaQzVQWDNpcDJoREQ1UWoxTmt4SWRfVVRVRGNRVUZiZnB4NVRpb1hhRFYxb2x2aWNIZmNPVXdmMTRHRGtMbkFtX1Rlbm1WVlhtYTNzUHlyeTVkWGo3U1hRYjc4?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "수익률 4233% 튀르키예 펀드 몰락…45만명 휘말렸다",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WcGduaTZLRGN5ckhMTXJxbWI3NnlFaU5tWFNhWlNjc3lyYmhnUVlrY2ViR0Y1VHBSLXRUbGo1MjM0MXp5a3NtbF8tTU5tU1JoZEhhR2VUTFk0VVotY1hlaDd4NkJ2VmxP?oc=5",
+          "title": "[미주중알일보는 어디로 2] “한국판 디즈니” 꿈꾸던 미디어 제국 몰락과 파장",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMFNQXzBkSTJOdEwtTkJSdUhOdmU2WFJwenpfVEZRNmd5bTBNUm8xdEhBZnJMcHM5UlNoMGktOW9tczhSNWhPY1QtUng4TkU2UXptTldxYjdBVWVJdXVXTXJuYjhLdFNRWFpMT0N0UldRSFlSUk5SOVg5Z0hRUHZQWGVxTXh6MmhSQl82NjQzY0tsMi1QcDNheUdJc1ZYaEtjbjhZSU80dHNocFB1aU5JUnZEaHZjZ3Q4ZldqQmNoYzNkcEhpU3RpWHBUUG5CbkFBYkJwTzVfb2hZR01XamVXSVVoVThaQzVQWDNpcDJoREQ1UWoxTmt4SWRfVVRVRGNRVUZiZnB4NVRpb1hhRFYxb2x2aWNIZmNPVXdmMTRHRGtMbkFtX1Rlbm1WVlhtYTNzUHlyeTVkWGo3U1hRYjc4?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "수익률 4233% 튀르키예 펀드 몰락…45만명 휘말렸다"
+        "[미주중알일보는 어디로 2] “한국판 디즈니” 꿈꾸던 미디어 제국 몰락과 파장"
       ],
       "category": "몰락"
     }
@@ -358,50 +488,50 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 9,
+      "count": 12,
       "representative_title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
       "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 3구 떨어질 때 성북 18% 뛰었다…서울 집값 대반전 [2026 부동산 결산]",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHcHRzdTdLN19iNDRXdklKQ3I3WFNncGhER1ZGVm84Ulh0YURRVEFESi1TdDdWYU81Nm1tNUNxdldRM3ZzcndvVGV5VnpoM3N0Y0E2Nzdma1NYS3dfNGlaWDZ0X1ZzM3NaMGFXX2RjVdIBc0FVX3lxTE0ya21SYUxSN00wUVRIY2FwckpjbTJvV3RRMHozMVpBN3hUbVFCdURiT1ZlclMtdG1lRmFQWktsTDFRZ0oxN1c5YTRVWlZ4Nk54WTJjcnBodFFJdTRpNFBIM0JlVHliWGJabXNFcDBOVmhBaE0?oc=5",
+          "press": ""
+        },
         {
           "title": "12억 넘던 아파트가 2개월 만에…버티던 서울 외곽도 '술렁'",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGT2hlbkt5SGoyVDF3U0lxYXBLNjVxc2QzZlQ1ZlJ2RU0yM01uVWhfUzUxb25TMzZfbHJtakpYY1JjbV96QjJMWTdrTjBOMFBpYmZTcTc4anJmUQ?oc=5",
           "press": ""
         },
         {
+          "title": "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NV2h2bUhMMmVLU004QjRHMzIxem9FRGpSUFJxeHdGNlhpVjh2QjFadkpSY2o4WkhpSFRCVVJFZ242c1UzUmdSQWhQTV9sZWYzdW9zcU1MX1c?oc=5",
+          "press": ""
+        },
+        {
           "title": "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WeUhsd2loVWltVGc4MWRKckIzeXY0S0tjeXdlSWRSR05vMFhVNWY5bFdITGVWbXVfTzZ4R0I1UDczYXVtWmtZbm95Wk40blFmMFgyWC1wX3ZtRkl2T3NhdjN4dTlNOFNlU1JhNW50ZGQ?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
-          "press": ""
-        },
-        {
-          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+        "강남 3구 떨어질 때 성북 18% 뛰었다…서울 집값 대반전 [2026 부동산 결산]",
         "12억 넘던 아파트가 2개월 만에…버티던 서울 외곽도 '술렁'",
-        "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
-        "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
-        "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-        "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑"
+        "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+        "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "강남",
-      "count": 2,
+      "count": 3,
       "representative_title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
       "press": "",
@@ -419,6 +549,25 @@
     },
     {
       "rank": 3,
+      "keyword": "결산",
+      "count": 2,
+      "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[2026 부동산 결산]①꿈꾸던 집값이 되었나요"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "강남불패",
       "count": 2,
       "representative_title": "[부동산 연말정산③] ′강남불패′ 깬 李정부, 남은 과제는?",
