@@ -1,145 +1,113 @@
 {
-  "date": "2027-01-01",
-  "hour": "16",
-  "slot": "2027-01-01_16",
-  "crawled_at": "2027-01-01 16:00:05",
-  "total_articles": 409,
+  "date": "2027-01-02",
+  "hour": "07",
+  "slot": "2027-01-02_07",
+  "crawled_at": "2027-01-02 07:00:05",
+  "total_articles": 405,
   "topics": [
     {
       "rank": 1,
       "keyword": "새해",
-      "count": 29,
+      "count": 27,
       "representative_title": "박스권 갇힌 비트코인…새해 변수는",
       "representative_link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
       "press": "비즈워치",
       "related_articles": [
         {
-          "title": "민주, 새해 벽두부터 또 ‘K배당’…국민여론은 반대 66%",
-          "link": "https://n.news.naver.com/article/005/0001894747?ntype=RANKING",
-          "press": "국민일보"
+          "title": "[단독] “어떻게 하루만에 339만원이 오르죠?”…새해 첫날 판매가 13% 올린 롤렉스",
+          "link": "https://n.news.naver.com/article/009/0005785697?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "이화영, 새해 편지서 “대북송금 조작 실체 밝혀지길”",
-          "link": "https://n.news.naver.com/article/005/0001894735?ntype=RANKING",
-          "press": "국민일보"
+          "title": "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/003/0014419526?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "첫째 낳으면 천만 원…새해 달라지는 복지제도",
-          "link": "https://n.news.naver.com/article/056/0012324222?ntype=RANKING",
-          "press": "KBS"
+          "title": "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
+          "link": "https://n.news.naver.com/article/023/0004018780?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "새해 시작과 동시에 \"응애~\"…0시 정각에 태어난 세 딸",
-          "link": "https://n.news.naver.com/article/422/0000941801?ntype=RANKING",
-          "press": "연합뉴스TV"
+          "title": "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
+          "link": "https://n.news.naver.com/article/277/0005863396?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "박스권 갇힌 비트코인…새해 변수는",
-          "link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비",
+          "link": "https://n.news.naver.com/article/001/0016531857?ntype=RANKING",
+          "press": "연합뉴스"
         }
       ],
       "related_titles": [
-        "민주, 새해 벽두부터 또 ‘K배당’…국민여론은 반대 66%",
-        "이화영, 새해 편지서 “대북송금 조작 실체 밝혀지길”",
-        "첫째 낳으면 천만 원…새해 달라지는 복지제도",
-        "새해 시작과 동시에 \"응애~\"…0시 정각에 태어난 세 딸",
-        "박스권 갇힌 비트코인…새해 변수는"
+        "[단독] “어떻게 하루만에 339만원이 오르죠?”…새해 첫날 판매가 13% 올린 롤렉스",
+        "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
+        "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
+        "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
+        "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 2,
-      "keyword": "장동혁",
-      "count": 18,
-      "representative_title": "장동혁 “임기 반드시 채울 것”… 한동훈 재징계도 시사",
-      "representative_link": "https://n.news.naver.com/article/366/0001215239?ntype=RANKING",
-      "press": "조선비즈",
+      "keyword": "만원",
+      "count": 17,
+      "representative_title": "대기업에 연봉 4560만원… 내년 구직자들 희망사항",
+      "representative_link": "https://n.news.naver.com/article/050/0000115178?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
-          "link": "https://n.news.naver.com/article/214/0001545744?ntype=RANKING",
-          "press": "MBC"
+          "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
+          "link": "https://n.news.naver.com/article/009/0005785858?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "장동혁 “임기 반드시 채울 것”… 한동훈 재징계도 시사",
-          "link": "https://n.news.naver.com/article/366/0001215239?ntype=RANKING",
-          "press": "조선비즈"
+          "title": "\"태국인 아내랑 잘 살게요\"…'월급 747만원' 벌어 들인 50대 초보 근로자",
+          "link": "https://n.news.naver.com/article/277/0005863318?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "신년부터 吳·韓 때린 장동혁 “반드시 재징계, 뭘 통합하자는 거냐”",
-          "link": "https://n.news.naver.com/article/023/0004018740?ntype=RANKING",
-          "press": "조선일보"
+          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
+          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "사퇴 요구에 꿈쩍 않는 장동혁 \"8월까지 임기 채울 것\"... 한동훈 재징계도 시사",
-          "link": "https://n.news.naver.com/article/469/0000974953?ntype=RANKING",
-          "press": "한국일보"
+          "title": "만원 한 장으로 칼국수도 못 먹네…김밥 한 줄도 4000원 육박",
+          "link": "https://n.news.naver.com/article/008/0005462828?ntype=RANKING",
+          "press": "머니투데이"
         },
         {
-          "title": "차기 대선주자 여론조사…오세훈23%·한동훈10%·장동혁7%·강훈식6% [케이스탯리서치]",
-          "link": "https://n.news.naver.com/article/057/0001985089?ntype=RANKING",
-          "press": "MBN"
+          "title": "“30년 만에 짜장면집 생겼다”…월 15만원 기본소득이 가져온 변화",
+          "link": "https://n.news.naver.com/article/666/0000139069?ntype=RANKING",
+          "press": "경기일보"
         }
       ],
       "related_titles": [
-        "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
-        "장동혁 “임기 반드시 채울 것”… 한동훈 재징계도 시사",
-        "신년부터 吳·韓 때린 장동혁 “반드시 재징계, 뭘 통합하자는 거냐”",
-        "사퇴 요구에 꿈쩍 않는 장동혁 \"8월까지 임기 채울 것\"... 한동훈 재징계도 시사",
-        "차기 대선주자 여론조사…오세훈23%·한동훈10%·장동혁7%·강훈식6% [케이스탯리서치]"
+        "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
+        "\"태국인 아내랑 잘 살게요\"…'월급 747만원' 벌어 들인 50대 초보 근로자",
+        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
+        "만원 한 장으로 칼국수도 못 먹네…김밥 한 줄도 4000원 육박",
+        "“30년 만에 짜장면집 생겼다”…월 15만원 기본소득이 가져온 변화"
       ],
-      "category": "사회/일반"
+      "category": "노동/파업"
     },
     {
       "rank": 3,
-      "keyword": "한동훈",
-      "count": 18,
-      "representative_title": "\"내년 총선 야당 더 뽑아야\" 54%…대통령감 오세훈·한동훈 순",
-      "representative_link": "https://n.news.naver.com/article/417/0001169912?ntype=RANKING",
-      "press": "시대신문",
-      "related_articles": [
-        {
-          "title": "한동훈, 부산행 비행기서 “사이비 민주주의 공격 저지…국민 저력 분출될 것”",
-          "link": "https://n.news.naver.com/article/021/0002843922?ntype=RANKING",
-          "press": "문화일보"
-        },
-        {
-          "title": "차기 대권, 오세훈 20.3% 한동훈 14.2% 순…범여권은 김민석 10.0% [에이스리서치]",
-          "link": "https://n.news.naver.com/article/119/0003173145?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "\"내년 총선 야당 더 뽑아야\" 54%…대통령감 오세훈·한동훈 순",
-          "link": "https://n.news.naver.com/article/417/0001169912?ntype=RANKING",
-          "press": "시대신문"
-        },
-        {
-          "title": "한동훈 “계엄 날 숨었던 정권이 계엄 명령 거부한 군인에게 징역 7년?”",
-          "link": "https://n.news.naver.com/article/033/0000054494?ntype=RANKING",
-          "press": "주간경향"
-        }
-      ],
-      "related_titles": [
-        "한동훈, 부산행 비행기서 “사이비 민주주의 공격 저지…국민 저력 분출될 것”",
-        "차기 대권, 오세훈 20.3% 한동훈 14.2% 순…범여권은 김민석 10.0% [에이스리서치]",
-        "\"내년 총선 야당 더 뽑아야\" 54%…대통령감 오세훈·한동훈 순",
-        "한동훈 “계엄 날 숨었던 정권이 계엄 명령 거부한 군인에게 징역 7년?”"
-      ],
-      "category": "정치"
-    },
-    {
-      "rank": 4,
       "keyword": "김민석",
-      "count": 18,
-      "representative_title": "김민석 \"조희대 탄핵으로 민주주의 바로 세울 것\"",
-      "representative_link": "https://n.news.naver.com/article/006/0000139547?ntype=RANKING",
-      "press": "미디어오늘",
+      "count": 15,
+      "representative_title": "김민석, AI에 탄핵심판 질문…휴대전화 포착",
+      "representative_link": "https://n.news.naver.com/article/449/0000372609?ntype=RANKING",
+      "press": "채널A",
       "related_articles": [
         {
-          "title": "차기 대통령 적합도...민주당 지지층 김민석 26.8%·국민의힘 지지층 오세훈 34.4%",
-          "link": "https://n.news.naver.com/article/660/0000124928?ntype=RANKING",
-          "press": "kbc광주방송"
+          "title": "文, 김민석 만나 일침…\"당내 분란에 경제성과 묻혀\"",
+          "link": "https://n.news.naver.com/article/586/0000145493?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "김민석 만난 문재인 “대학생 오도됐다 규정 말길”…당내 단결 당부",
+          "link": "https://n.news.naver.com/article/028/0002839590?ntype=RANKING",
+          "press": "한겨레"
         },
         {
           "title": "김민석 “조희대 대법원장 탄핵으로 헌정 질서 바로 세울 것”",
@@ -147,135 +115,168 @@
           "press": "조선비즈"
         },
         {
-          "title": "김민석 대표 \"조희대 대법원장 탄핵으로 헌정 질서 회복\"",
-          "link": "https://n.news.naver.com/article/656/0000197170?ntype=RANKING",
-          "press": "대전일보"
+          "title": "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해”",
+          "link": "https://n.news.naver.com/article/449/0000372615?ntype=RANKING",
+          "press": "채널A"
         },
         {
-          "title": "김민석, AI와 탄핵소추철회·헌재심판승복 문답 장면 포착…고민 깊었나",
-          "link": "https://n.news.naver.com/article/119/0003173156?ntype=RANKING",
-          "press": "데일리안"
-        },
-        {
-          "title": "김민석, 제미나이에 \"탄핵소추철회와 헌재심판승복 중 어느쪽…\" 질문 포착",
-          "link": "https://n.news.naver.com/article/088/0001049010?ntype=RANKING",
-          "press": "매일신문"
+          "title": "김민석, AI에 탄핵심판 질문…휴대전화 포착",
+          "link": "https://n.news.naver.com/article/449/0000372609?ntype=RANKING",
+          "press": "채널A"
         }
       ],
       "related_titles": [
-        "차기 대통령 적합도...민주당 지지층 김민석 26.8%·국민의힘 지지층 오세훈 34.4%",
+        "文, 김민석 만나 일침…\"당내 분란에 경제성과 묻혀\"",
+        "김민석 만난 문재인 “대학생 오도됐다 규정 말길”…당내 단결 당부",
         "김민석 “조희대 대법원장 탄핵으로 헌정 질서 바로 세울 것”",
-        "김민석 대표 \"조희대 대법원장 탄핵으로 헌정 질서 회복\"",
-        "김민석, AI와 탄핵소추철회·헌재심판승복 문답 장면 포착…고민 깊었나",
-        "김민석, 제미나이에 \"탄핵소추철회와 헌재심판승복 중 어느쪽…\" 질문 포착"
+        "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해”",
+        "김민석, AI에 탄핵심판 질문…휴대전화 포착"
       ],
       "category": "산업/테크"
     },
     {
-      "rank": 5,
-      "keyword": "미얀마",
-      "count": 17,
-      "representative_title": "\"비, 출연 취소해달라\" 요청에도…미얀마 공연 논란 해명",
-      "representative_link": "https://n.news.naver.com/article/055/0001414656?ntype=RANKING",
-      "press": "SBS",
+      "rank": 4,
+      "keyword": "탄핵",
+      "count": 14,
+      "representative_title": "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
+      "representative_link": "https://n.news.naver.com/article/052/0002454959?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
-          "link": "https://n.news.naver.com/article/028/0002839542?ntype=RANKING",
-          "press": "한겨레"
+          "title": "\"근거 대라\" 헌재 송곳 질의,&#160;\"자신 없다\" 소추단 내홍…曺 탄핵 기로",
+          "link": "https://n.news.naver.com/article/586/0000145488?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "“‘피 묻은 돈’ 받을 건가요” 지적에도 비, 미얀마 공연 강행",
-          "link": "https://n.news.naver.com/article/009/0005785664?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "가수 비, 내전 중인 미얀마 공연 논란에 “정치적 목적 없는 행사”",
-          "link": "https://n.news.naver.com/article/032/0003492632?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "가수 비, 미얀마 공연 논란 첫 입장...\"군부와 무관 확인\"",
-          "link": "https://n.news.naver.com/article/052/0002454782?ntype=RANKING",
+          "title": "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
+          "link": "https://n.news.naver.com/article/052/0002454959?ntype=RANKING",
           "press": "YTN"
         },
         {
-          "title": "\"피 묻은 돈\" 만류에도 미얀마 공연...비 \"군부와 무관 확인\"",
-          "link": "https://n.news.naver.com/article/052/0002454849?ntype=RANKING",
-          "press": "YTN"
+          "title": "‘조희대 탄핵’ 여론전 격화… 12일 ‘2차 준비기일’ 긴장 고조",
+          "link": "https://n.news.naver.com/article/005/0001894797?ntype=RANKING",
+          "press": "국민일보"
+        },
+        {
+          "title": "‘李 잘한다’ 47% ‘曺탄핵 찬성’ 54%…여론과 엇갈린 40대 [중앙일보 신년 여론조사]",
+          "link": "https://n.news.naver.com/article/025/0003576723?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "“탄핵 반대 59%·한준호 임명 부적절 70%”…다음 총선은? [여론조사]",
+          "link": "https://n.news.naver.com/article/056/0012324543?ntype=RANKING",
+          "press": "KBS"
         }
       ],
       "related_titles": [
-        "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
-        "“‘피 묻은 돈’ 받을 건가요” 지적에도 비, 미얀마 공연 강행",
-        "가수 비, 내전 중인 미얀마 공연 논란에 “정치적 목적 없는 행사”",
-        "가수 비, 미얀마 공연 논란 첫 입장...\"군부와 무관 확인\"",
-        "\"피 묻은 돈\" 만류에도 미얀마 공연...비 \"군부와 무관 확인\""
+        "\"근거 대라\" 헌재 송곳 질의,&#160;\"자신 없다\" 소추단 내홍…曺 탄핵 기로",
+        "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
+        "‘조희대 탄핵’ 여론전 격화… 12일 ‘2차 준비기일’ 긴장 고조",
+        "‘李 잘한다’ 47% ‘曺탄핵 찬성’ 54%…여론과 엇갈린 40대 [중앙일보 신년 여론조사]",
+        "“탄핵 반대 59%·한준호 임명 부적절 70%”…다음 총선은? [여론조사]"
       ],
-      "category": "정치"
+      "category": "국제"
+    },
+    {
+      "rank": 5,
+      "keyword": "서울역",
+      "count": 14,
+      "representative_title": "서울역 진입 KTX, 선로 무단진입 20대 충돌",
+      "representative_link": "https://n.news.naver.com/article/666/0000139088?ntype=RANKING",
+      "press": "경기일보",
+      "related_articles": [
+        {
+          "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+          "link": "https://n.news.naver.com/article/032/0003492697?ntype=RANKING",
+          "press": "경향신문"
+        },
+        {
+          "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
+          "link": "https://n.news.naver.com/article/052/0002455009?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "서울역 진입 KTX, 선로 들어간 남성과 충돌…다리 절단 중상",
+          "link": "https://n.news.naver.com/article/025/0003576764?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌…중상",
+          "link": "https://n.news.naver.com/article/437/0000528462?ntype=RANKING",
+          "press": "JTBC"
+        },
+        {
+          "title": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
+          "link": "https://n.news.naver.com/article/081/0003714244?ntype=RANKING",
+          "press": "서울신문"
+        }
+      ],
+      "related_titles": [
+        "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+        "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
+        "서울역 진입 KTX, 선로 들어간 남성과 충돌…다리 절단 중상",
+        "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌…중상",
+        "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송"
+      ],
+      "category": "건강/의료"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
-      "count": 4,
-      "representative_title": "코스피 4000이냐 9300이냐....2027년 증시 향방은?",
-      "representative_link": "https://n.news.naver.com/article/123/0002397286?ntype=RANKING",
-      "press": "조세일보",
+      "keyword": "만원",
+      "count": 10,
+      "representative_title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+      "representative_link": "https://n.news.naver.com/article/374/0000552465?ntype=RANKING",
+      "press": "SBS Biz",
       "related_articles": [
         {
-          "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-          "link": "https://n.news.naver.com/article/138/0002253944?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/003/0014419526?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
-          "title": "절망이 된 코스피, 조선일보 \"정부여당 믿었다가 직격탄\" 한겨레 \"금융당국 돌아봐야\"",
-          "link": "https://n.news.naver.com/article/006/0000139549?ntype=RANKING",
-          "press": "미디어오늘"
+          "title": "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
+          "link": "https://n.news.naver.com/article/023/0004018780?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "코스피 4000이냐 9300이냐....2027년 증시 향방은?",
-          "link": "https://n.news.naver.com/article/123/0002397286?ntype=RANKING",
-          "press": "조세일보"
+          "title": "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
+          "link": "https://n.news.naver.com/article/277/0005863396?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
-          "link": "https://n.news.naver.com/article/629/0000567187?ntype=RANKING",
-          "press": "더팩트"
+          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
+          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-          "link": "https://n.news.naver.com/article/138/0002253944?ntype=RANKING",
-          "press": "디지털데일리"
+          "title": "테슬라, 새해 되자마자 전기차 가격 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/469/0000975011?ntype=RANKING",
+          "press": "한국일보"
         }
       ],
       "related_titles": [
-        "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-        "절망이 된 코스피, 조선일보 \"정부여당 믿었다가 직격탄\" 한겨레 \"금융당국 돌아봐야\"",
-        "코스피 4000이냐 9300이냐....2027년 증시 향방은?",
-        "코스피 1만 외치던 증권가, 눈높이 7000대로 낮췄다…새해 증시 변수는",
-        "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]"
+        "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
+        "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
+        "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
+        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
+        "테슬라, 새해 되자마자 전기차 가격 최대 170만원 기습 인상"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
       "keyword": "새해",
-      "count": 3,
+      "count": 8,
       "representative_title": "박스권 갇힌 비트코인…새해 변수는",
       "representative_link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
       "press": "비즈워치",
       "related_articles": [
         {
-          "title": "박스권 갇힌 비트코인…새해 변수는",
-          "link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-          "press": "비즈워치"
-        },
-        {
-          "title": "턱시도 입고 마러라고 연회장 선 정용진…트럼프·머스크와 새해 첫 ‘기술·투자 외교’",
-          "link": "https://n.news.naver.com/article/029/0003067262?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
+          "press": "전자신문"
         },
         {
           "title": "박스권 갇힌 비트코인…새해 변수는",
@@ -283,139 +284,70 @@
           "press": "비즈워치"
         },
         {
-          "title": "턱시도 입고 마러라고 연회장 선 정용진…트럼프·머스크와 새해 첫 ‘기술·투자 외교’",
-          "link": "https://n.news.naver.com/article/029/0003067262?ntype=RANKING",
-          "press": "디지털타임스"
+          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
+          "press": "전자신문"
         },
         {
           "title": "박스권 갇힌 비트코인…새해 변수는",
           "link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
           "press": "비즈워치"
+        },
+        {
+          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
+          "press": "전자신문"
         }
       ],
       "related_titles": [
+        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
         "박스권 갇힌 비트코인…새해 변수는",
-        "턱시도 입고 마러라고 연회장 선 정용진…트럼프·머스크와 새해 첫 ‘기술·투자 외교’",
+        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
         "박스권 갇힌 비트코인…새해 변수는",
-        "턱시도 입고 마러라고 연회장 선 정용진…트럼프·머스크와 새해 첫 ‘기술·투자 외교’",
-        "박스권 갇힌 비트코인…새해 변수는"
+        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 3,
-      "keyword": "변수는",
+      "keyword": "투자",
       "count": 3,
-      "representative_title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-      "representative_link": "https://n.news.naver.com/article/293/0000095704?ntype=RANKING",
-      "press": "블로터",
+      "representative_title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+      "representative_link": "https://n.news.naver.com/article/353/0000057813?ntype=RANKING",
+      "press": "중앙SUNDAY",
       "related_articles": [
         {
-          "title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-          "link": "https://n.news.naver.com/article/293/0000095704?ntype=RANKING",
-          "press": "블로터"
+          "title": "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002744271?ntype=RANKING",
+          "press": "헤럴드경제"
         },
         {
-          "title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-          "link": "https://n.news.naver.com/article/293/0000095704?ntype=RANKING",
-          "press": "블로터"
+          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
+          "press": "주간동아"
         },
         {
-          "title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-          "link": "https://n.news.naver.com/article/293/0000095704?ntype=RANKING",
-          "press": "블로터"
+          "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+          "link": "https://n.news.naver.com/article/353/0000057813?ntype=RANKING",
+          "press": "중앙SUNDAY"
+        },
+        {
+          "title": "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
+          "link": "https://n.news.naver.com/article/016/0002744271?ntype=RANKING",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
+          "press": "주간동아"
         }
       ],
       "related_titles": [
-        "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-        "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-        "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 4,
-      "keyword": "배당",
-      "count": 3,
-      "representative_title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-      "representative_link": "https://n.news.naver.com/article/215/0001278146?ntype=RANKING",
-      "press": "한국경제TV",
-      "related_articles": [
-        {
-          "title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-          "link": "https://n.news.naver.com/article/215/0001278146?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-          "link": "https://n.news.naver.com/article/215/0001278146?ntype=RANKING",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-          "link": "https://n.news.naver.com/article/215/0001278146?ntype=RANKING",
-          "press": "한국경제TV"
-        }
-      ],
-      "related_titles": [
-        "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-        "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리",
-        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-        "속터진 와중에 울린 \"배당 입금이요\"…하닉 개미 표정 관리"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 5,
-      "keyword": "주식",
-      "count": 3,
-      "representative_title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-      "representative_link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
-      "press": "이코노미스트",
-      "related_articles": [
-        {
-          "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-          "link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-          "link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "\"반대로 하면 꿀빨아\" 서동주 부동산·주식 실패담…손실률 들어보니",
-          "link": "https://n.news.naver.com/article/243/0000107808?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-          "link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
-          "title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-          "link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
-          "press": "이코노미스트"
-        }
-      ],
-      "related_titles": [
-        "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-        "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-        "\"반대로 하면 꿀빨아\" 서동주 부동산·주식 실패담…손실률 들어보니",
-        "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-        "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니"
+        "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
+        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
+        "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+        "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
+        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어"
       ],
       "category": "주식/코인"
     }
@@ -493,46 +425,26 @@
     },
     {
       "rank": 3,
-      "keyword": "어셔가",
-      "series_title": "어셔가의 몰락",
+      "keyword": "헝다",
+      "series_title": "헝다의 몰락",
       "count": 1,
-      "representative_title": "어셔가의 몰락, 처음의 균열이 마지막 붕괴로",
-      "representative_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RblVQZ2JjQUZkMWZoNHdIY0pxajYxWENlQ09tRk1WOC01el8wbUVJeFQwSm9rSExnZDB3NGJiTDFTUzdtcW1GOXUtZG9GeURLZ0x6RnBJLWxqd29Jek52RHhBLV9tQQ?oc=5",
+      "representative_title": "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNFgxUS1oZ3gyazRhbzVTWEltaUd3aEdBT3lIS2d1SnhTWVRGa19XYlZfLW9fX0pGbXhMeUdtTXROUDFvcDRQYXdjLS1Td2xRYk5XQkE3bTZTOVFkVTFSby15WVJPdDQ?oc=5",
       "press": "",
       "related_articles": [
         {
-          "title": "어셔가의 몰락, 처음의 균열이 마지막 붕괴로",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RblVQZ2JjQUZkMWZoNHdIY0pxajYxWENlQ09tRk1WOC01el8wbUVJeFQwSm9rSExnZDB3NGJiTDFTUzdtcW1GOXUtZG9GeURLZ0x6RnBJLWxqd29Jek52RHhBLV9tQQ?oc=5",
+          "title": "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNFgxUS1oZ3gyazRhbzVTWEltaUd3aEdBT3lIS2d1SnhTWVRGa19XYlZfLW9fX0pGbXhMeUdtTXROUDFvcDRQYXdjLS1Td2xRYk5XQkE3bTZTOVFkVTFSby15WVJPdDQ?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "어셔가의 몰락, 처음의 균열이 마지막 붕괴로"
+        "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산"
       ],
       "category": "몰락"
     },
     {
       "rank": 4,
-      "keyword": "백화점",
-      "series_title": "백화점의 몰락",
-      "count": 1,
-      "representative_title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
-      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]"
-      ],
-      "category": "몰락"
-    },
-    {
-      "rank": 5,
       "keyword": "국가",
       "series_title": "국가의 몰락",
       "count": 1,
@@ -550,6 +462,26 @@
         "[신간] 라나 다스굽타 ‘국가의 몰락’ 출간…국민국가 이후 세계질서 조명"
       ],
       "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "백화점",
+      "series_title": "백화점의 몰락",
+      "count": 1,
+      "representative_title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]"
+      ],
+      "category": "몰락"
     }
   ],
   "budongsan_topics": [
@@ -562,8 +494,8 @@
       "press": "",
       "related_articles": [
         {
-          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+          "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
           "press": ""
         },
         {
@@ -572,34 +504,34 @@
           "press": ""
         },
         {
-          "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
-          "press": ""
-        },
-        {
           "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
           "press": ""
         },
         {
-          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5",
+          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+          "press": ""
+        },
+        {
+          "title": "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NV2h2bUhMMmVLU004QjRHMzIxem9FRGpSUFJxeHdGNlhpVjh2QjFadkpSY2o4WkhpSFRCVVJFZ242c1UzUmdSQWhQTV9sZWYzdW9zcU1MX1c?oc=5",
           "press": ""
         }
       ],
       "related_titles": [
-        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
-        "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
         "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
+        "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
         "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-        "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑"
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+        "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다"
       ],
       "category": "부동산"
     },
     {
       "rank": 2,
       "keyword": "강남",
-      "count": 4,
+      "count": 5,
       "representative_title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
       "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
       "press": "",
@@ -623,6 +555,25 @@
     },
     {
       "rank": 3,
+      "keyword": "떨어질",
+      "count": 2,
+      "representative_title": "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MWNrWFJyS1BFYTFFU05COHNPNTE1MGYzMVNzeWRCM2tzU2JabS1KWm9SNjR6YUF1c3Y1U3dBb2I4Mzd4bWFsZjYzZlV4SThsY0psQ01B?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MWNrWFJyS1BFYTFFU05COHNPNTE1MGYzMVNzeWRCM2tzU2JabS1KWm9SNjR6YUF1c3Y1U3dBb2I4Mzd4bWFsZjYzZlV4SThsY0psQ01B?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "결산",
       "count": 2,
       "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
@@ -637,25 +588,6 @@
       ],
       "related_titles": [
         "[2026 부동산 결산]①꿈꾸던 집값이 되었나요"
-      ],
-      "category": "부동산"
-    },
-    {
-      "rank": 4,
-      "keyword": "강남불패",
-      "count": 2,
-      "representative_title": "[부동산 연말정산③] ′강남불패′ 깬 李정부, 남은 과제는?",
-      "representative_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zRkRhXzM2c0FfdGwxcXl6cGx6YVU5SjRsWGt1bzFhZF9ZUmdGS0Vud2k2Q3pENmJ0dkZ2SWQzSjIxNjN6aDdmM3daNHNkNHp0TzZnb2Rna9IBU0FVX3lxTE1TTHU4U0FDTElyOGQ3NllVY0hyaGwyTVA4OHhYTmlBZXVGeGcwOVp1ang1ZEdQdjFBdmFOc2FyVzM0SmxvOFR0QkFmVDVtZ1hubGhN?oc=5",
-      "press": "",
-      "related_articles": [
-        {
-          "title": "[부동산 연말정산③] ′강남불패′ 깬 李정부, 남은 과제는?",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zRkRhXzM2c0FfdGwxcXl6cGx6YVU5SjRsWGt1bzFhZF9ZUmdGS0Vud2k2Q3pENmJ0dkZ2SWQzSjIxNjN6aDdmM3daNHNkNHp0TzZnb2Rna9IBU0FVX3lxTE1TTHU4U0FDTElyOGQ3NllVY0hyaGwyTVA4OHhYTmlBZXVGeGcwOVp1ang1ZEdQdjFBdmFOc2FyVzM0SmxvOFR0QkFmVDVtZ1hubGhN?oc=5",
-          "press": ""
-        }
-      ],
-      "related_titles": [
-        "[부동산 연말정산③] ′강남불패′ 깬 李정부, 남은 과제는?"
       ],
       "category": "부동산"
     }
