@@ -1,57 +1,57 @@
 {
   "date": "2027-01-02",
-  "hour": "13",
-  "slot": "2027-01-02_13",
-  "crawled_at": "2027-01-02 13:00:05",
-  "total_articles": 398,
+  "hour": "16",
+  "slot": "2027-01-02_16",
+  "crawled_at": "2027-01-02 16:00:05",
+  "total_articles": 390,
   "topics": [
     {
       "rank": 1,
       "keyword": "이란",
-      "count": 64,
-      "representative_title": "[속보]미국, 이란 공격",
+      "count": 65,
+      "representative_title": "미국, 이란 공격",
       "representative_link": "https://n.news.naver.com/article/050/0000115213?ntype=RANKING",
       "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
-          "link": "https://n.news.naver.com/article/214/0001545862?ntype=RANKING",
-          "press": "MBC"
+          "title": "‘청해부대 확대안’ 잉크도 안 말랐는데…美 이란 공습에 복잡해진 셈법",
+          "link": "https://n.news.naver.com/article/018/0006433818?ntype=RANKING",
+          "press": "이데일리"
         },
         {
-          "title": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
-          "link": "https://n.news.naver.com/article/214/0001545862?ntype=RANKING",
-          "press": "MBC"
+          "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도",
+          "link": "https://n.news.naver.com/article/055/0001414788?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "[속보] 트럼프, 이란 공격 관련 기자회견 연다···한국시간 2일 오후 11시",
-          "link": "https://n.news.naver.com/article/032/0003492724?ntype=RANKING",
-          "press": "경향신문"
+          "title": "\"미 대통령 암살 모의했다\"…트럼프, 이란 대규모 공격 이유?",
+          "link": "https://n.news.naver.com/article/055/0001414778?ntype=RANKING",
+          "press": "SBS"
         },
         {
-          "title": "트럼프, 이란 16개 도시 대공습…“모즈타바 은신처 노린듯”",
-          "link": "https://n.news.naver.com/article/009/0005785899?ntype=RANKING",
-          "press": "매일경제"
+          "title": "이란 '대권주자' 잘릴리 전 핵협상 대표 사망… 美 공습에 아내·아들까지 숨져",
+          "link": "https://n.news.naver.com/article/469/0000975053?ntype=RANKING",
+          "press": "한국일보"
         },
         {
-          "title": "[속보] 美, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"",
-          "link": "https://n.news.naver.com/article/015/0005372385?ntype=RANKING",
-          "press": "한국경제"
+          "title": "이스라엘, 이란 수백 곳 타격… \"모즈타바 소재 추정 건물 붕괴\"",
+          "link": "https://n.news.naver.com/article/469/0000975055?ntype=RANKING",
+          "press": "한국일보"
         }
       ],
       "related_titles": [
-        "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
-        "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
-        "[속보] 트럼프, 이란 공격 관련 기자회견 연다···한국시간 2일 오후 11시",
-        "트럼프, 이란 16개 도시 대공습…“모즈타바 은신처 노린듯”",
-        "[속보] 美, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\""
+        "‘청해부대 확대안’ 잉크도 안 말랐는데…美 이란 공습에 복잡해진 셈법",
+        "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도",
+        "\"미 대통령 암살 모의했다\"…트럼프, 이란 대규모 공격 이유?",
+        "이란 '대권주자' 잘릴리 전 핵협상 대표 사망… 美 공습에 아내·아들까지 숨져",
+        "이스라엘, 이란 수백 곳 타격… \"모즈타바 소재 추정 건물 붕괴\""
       ],
-      "category": "국제"
+      "category": "사건/사고"
     },
     {
       "rank": 2,
       "keyword": "트럼프",
-      "count": 38,
+      "count": 34,
       "representative_title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
       "representative_link": "https://n.news.naver.com/article/586/0000145503?ntype=RANKING",
       "press": "시사저널",
@@ -62,62 +62,62 @@
           "press": "시사저널"
         },
         {
-          "title": "[속보] 美, 이란에 9.8t 폭탄 투하…트럼프 \"공습 성공적\"",
-          "link": "https://n.news.naver.com/article/586/0000145502?ntype=RANKING",
+          "title": "이란에 '괴물 폭탄' 떨군 트럼프…美선 탄핵론, 韓선 파병 딜레마",
+          "link": "https://n.news.naver.com/article/586/0000145506?ntype=RANKING",
           "press": "시사저널"
         },
         {
-          "title": "로 칸나 美 하원의원 \"트럼프, 불법 전쟁 재개…3일 탄핵소추안 발의\"",
-          "link": "https://n.news.naver.com/article/008/0005462897?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "“합의보다 제압이 쉽다”…트럼프, 이란에 ‘모든 폭탄의 어머니’ 투하",
+          "link": "https://n.news.naver.com/article/025/0003576815?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "쿠바 이어 이란까지...트럼프, '레임덕 돌파' 위험한 승부수?",
-          "link": "https://n.news.naver.com/article/052/0002455114?ntype=RANKING",
-          "press": "YTN"
+          "title": "정용진 참석한 트럼프 신년파티…입장료만 330만원, “돈 있어도 못 가”",
+          "link": "https://n.news.naver.com/article/011/0004698817?ntype=RANKING",
+          "press": "서울경제"
         },
         {
-          "title": "빈살만도 트럼프 말렸다…“공습 몇 시간 전 통화서 대화 촉구”",
-          "link": "https://n.news.naver.com/article/020/0003774100?ntype=RANKING",
-          "press": "동아일보"
+          "title": "트럼프 “이란이 내 암살 모의하고 펜타닐 살포까지 계획했다”",
+          "link": "https://n.news.naver.com/article/016/0002744334?ntype=RANKING",
+          "press": "헤럴드경제"
         }
       ],
       "related_titles": [
         "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
-        "[속보] 美, 이란에 9.8t 폭탄 투하…트럼프 \"공습 성공적\"",
-        "로 칸나 美 하원의원 \"트럼프, 불법 전쟁 재개…3일 탄핵소추안 발의\"",
-        "쿠바 이어 이란까지...트럼프, '레임덕 돌파' 위험한 승부수?",
-        "빈살만도 트럼프 말렸다…“공습 몇 시간 전 통화서 대화 촉구”"
+        "이란에 '괴물 폭탄' 떨군 트럼프…美선 탄핵론, 韓선 파병 딜레마",
+        "“합의보다 제압이 쉽다”…트럼프, 이란에 ‘모든 폭탄의 어머니’ 투하",
+        "정용진 참석한 트럼프 신년파티…입장료만 330만원, “돈 있어도 못 가”",
+        "트럼프 “이란이 내 암살 모의하고 펜타닐 살포까지 계획했다”"
       ],
       "category": "국제"
     },
     {
       "rank": 3,
       "keyword": "새해",
-      "count": 27,
-      "representative_title": "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
-      "representative_link": "https://n.news.naver.com/article/023/0004018886?ntype=RANKING",
-      "press": "조선일보",
+      "count": 28,
+      "representative_title": "새해 해맞이 뒤 하산 중 추락…10대 남학생 숨져",
+      "representative_link": "https://n.news.naver.com/article/057/0001985152?ntype=RANKING",
+      "press": "MBN",
       "related_articles": [
-        {
-          "title": "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
-          "link": "https://n.news.naver.com/article/023/0004018886?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
-          "link": "https://n.news.naver.com/article/025/0003576774?ntype=RANKING",
-          "press": "중앙일보"
-        },
         {
           "title": "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
           "link": "https://n.news.naver.com/article/018/0006433739?ntype=RANKING",
           "press": "이데일리"
         },
         {
-          "title": "남양주서 새해 해돋이 본 고교생, 하산길 추락해 숨져",
-          "link": "https://n.news.naver.com/article/018/0006433801?ntype=RANKING",
-          "press": "이데일리"
+          "title": "새해 해맞이 나선 10대…50m 아래로 추락해 숨져",
+          "link": "https://n.news.naver.com/article/055/0001414759?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "박보영·공명, 새해 첫 커플 탄생...선후배에서 연인으로",
+          "link": "https://n.news.naver.com/article/009/0005785921?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+          "link": "https://n.news.naver.com/article/025/0003576774?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
           "title": "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’",
@@ -126,10 +126,10 @@
         }
       ],
       "related_titles": [
-        "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
-        "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
         "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
-        "남양주서 새해 해돋이 본 고교생, 하산길 추락해 숨져",
+        "새해 해맞이 나선 10대…50m 아래로 추락해 숨져",
+        "박보영·공명, 새해 첫 커플 탄생...선후배에서 연인으로",
+        "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
         "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’"
       ],
       "category": "노동/파업"
@@ -137,102 +137,65 @@
     {
       "rank": 4,
       "keyword": "공습",
-      "count": 23,
-      "representative_title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
-      "representative_link": "https://n.news.naver.com/article/028/0002839620?ntype=RANKING",
-      "press": "한겨레",
+      "count": 25,
+      "representative_title": "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+      "representative_link": "https://n.news.naver.com/article/052/0002455152?ntype=RANKING",
+      "press": "YTN",
       "related_articles": [
         {
-          "title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
-          "link": "https://n.news.naver.com/article/056/0012324764?ntype=RANKING",
-          "press": "KBS"
+          "title": "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+          "link": "https://n.news.naver.com/article/052/0002455152?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
-          "link": "https://n.news.naver.com/article/028/0002839622?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
-          "link": "https://n.news.naver.com/article/028/0002839620?ntype=RANKING",
-          "press": "한겨레"
+          "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
+          "link": "https://n.news.naver.com/article/629/0000567279?ntype=RANKING",
+          "press": "더팩트"
         }
       ],
       "related_titles": [
-        "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
-        "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
-        "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나"
+        "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+        "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "공격",
-      "count": 21,
-      "representative_title": "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP",
-      "representative_link": "https://n.news.naver.com/article/310/0000143186?ntype=RANKING",
-      "press": "여성신문",
+      "keyword": "사망",
+      "count": 19,
+      "representative_title": "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+      "representative_link": "https://n.news.naver.com/article/057/0001985180?ntype=RANKING",
+      "press": "MBN",
       "related_articles": [
         {
-          "title": "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP",
-          "link": "https://n.news.naver.com/article/310/0000143186?ntype=RANKING",
-          "press": "여성신문"
+          "title": "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+          "link": "https://n.news.naver.com/article/057/0001985180?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "남아공 최강팀 뛰던 2002년생 브라질 축구 선수, 훈련 중 머리 다쳐 사망",
+          "link": "https://n.news.naver.com/article/023/0004018915?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "익산서 외국인 여성 2명 둔기에 맞아 1명 사망·1명 중상…유력 용의자도 숨져",
+          "link": "https://n.news.naver.com/article/087/0001241959?ntype=RANKING",
+          "press": "강원일보"
         }
       ],
       "related_titles": [
-        "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP"
+        "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+        "남아공 최강팀 뛰던 2002년생 브라질 축구 선수, 훈련 중 머리 다쳐 사망",
+        "익산서 외국인 여성 2명 둔기에 맞아 1명 사망·1명 중상…유력 용의자도 숨져"
       ],
-      "category": "사회/일반"
+      "category": "사건/사고"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "코스피",
-      "count": 5,
-      "representative_title": "새해부터 '날벼락'...코스피, '초비상'",
-      "representative_link": "https://n.news.naver.com/article/050/0000115215?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "1등마저 40% 빗나갔다…증권사 코스피 전망 '낙제점'",
-          "link": "https://n.news.naver.com/article/586/0000145500?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
-          "link": "https://n.news.naver.com/article/023/0004018889?ntype=RANKING",
-          "press": "조선일보"
-        },
-        {
-          "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-          "link": "https://n.news.naver.com/article/138/0002253944?ntype=RANKING",
-          "press": "디지털데일리"
-        },
-        {
-          "title": "새해부터 '날벼락'...코스피, '초비상'",
-          "link": "https://n.news.naver.com/article/050/0000115215?ntype=RANKING",
-          "press": "한경비즈니스"
-        },
-        {
-          "title": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\"",
-          "link": "https://n.news.naver.com/article/123/0002397309?ntype=RANKING",
-          "press": "조세일보"
-        }
-      ],
-      "related_titles": [
-        "1등마저 40% 빗나갔다…증권사 코스피 전망 '낙제점'",
-        "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
-        "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-        "새해부터 '날벼락'...코스피, '초비상'",
-        "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\""
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 2,
       "keyword": "테슬라",
-      "count": 5,
+      "count": 4,
       "representative_title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
       "representative_link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
       "press": "디지털데일리",
@@ -258,9 +221,9 @@
           "press": "더스쿠프"
         },
         {
-          "title": "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지",
-          "link": "https://n.news.naver.com/article/417/0001169945?ntype=RANKING",
-          "press": "시대신문"
+          "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+          "link": "https://n.news.naver.com/article/092/0002451595?ntype=RANKING",
+          "press": "지디넷코리아"
         }
       ],
       "related_titles": [
@@ -268,50 +231,50 @@
         "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
         "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
         "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
-        "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지"
+        "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 3,
-      "keyword": "주식",
+      "rank": 2,
+      "keyword": "비트코인",
       "count": 3,
-      "representative_title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-      "representative_link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
-      "press": "이코노미스트",
+      "representative_title": "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+      "representative_link": "https://n.news.naver.com/article/119/0003173244?ntype=RANKING",
+      "press": "데일리안",
       "related_articles": [
         {
-          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-          "link": "https://n.news.naver.com/article/008/0005462848?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+          "link": "https://n.news.naver.com/article/029/0003067299?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
-          "link": "https://n.news.naver.com/article/003/0014419830?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005863447?ntype=RANKING",
+          "press": "아시아경제"
         },
         {
-          "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-          "link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
-          "press": "이코노미스트"
+          "title": "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+          "link": "https://n.news.naver.com/article/119/0003173244?ntype=RANKING",
+          "press": "데일리안"
         },
         {
-          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-          "link": "https://n.news.naver.com/article/008/0005462848?ntype=RANKING",
-          "press": "머니투데이"
+          "title": "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+          "link": "https://n.news.naver.com/article/029/0003067299?ntype=RANKING",
+          "press": "디지털타임스"
         },
         {
-          "title": "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
-          "link": "https://n.news.naver.com/article/003/0014419830?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005863447?ntype=RANKING",
+          "press": "아시아경제"
         }
       ],
       "related_titles": [
-        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-        "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
-        "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-        "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'"
+        "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+        "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+        "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+        "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+        "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인"
       ],
       "category": "주식/코인"
     }
@@ -452,7 +415,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 11,
+      "count": 12,
       "representative_title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
       "representative_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
       "press": "",
@@ -460,6 +423,11 @@
         {
           "title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[수도권 집값 뉴스센터 리포트] 서울 아파트값 5주째 하락 -0.08%…낙폭 줄고 전세는 보합",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yYXhmWVVmNU8yVGF6RG5SUUdTZzJlRDRreU00eWltd2VUOTJ0cS02dTNlYkpacHJ2MmlfSG9CMGozeE8xWUIxV0J3X1g4Y01US1I1bmktc3N4Nm5CUlgtSVBsVnA1endacC1zUlExejhVUQ?oc=5",
           "press": ""
         },
         {
@@ -476,19 +444,14 @@
           "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
           "press": ""
-        },
-        {
-          "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
         "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+        "[수도권 집값 뉴스센터 리포트] 서울 아파트값 5주째 하락 -0.08%…낙폭 줄고 전세는 보합",
         "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
         "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
-        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
-        "서울 집값 내리고 경기 올랐다…전국 매매 보합"
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화"
       ],
       "category": "부동산"
     },
@@ -519,6 +482,25 @@
     },
     {
       "rank": 3,
+      "keyword": "내년",
+      "count": 2,
+      "representative_title": "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaWd6VFptcHpZWWp0cWRoYUprUGVIZXJQYnNWUEpjTUZDMEYzY0NyYVNJRkczNGxsYy1nR1g2WFlBX3FPQmlXMUNIcmswdHJNXzhKMVdR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaWd6VFptcHpZWWp0cWRoYUprUGVIZXJQYnNWUEpjTUZDMEYzY0NyYVNJRkczNGxsYy1nR1g2WFlBX3FPQmlXMUNIcmswdHJNXzhKMVdR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
       "keyword": "떨어질",
       "count": 2,
       "representative_title": "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]",
@@ -537,7 +519,7 @@
       "category": "부동산"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "결산",
       "count": 2,
       "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",

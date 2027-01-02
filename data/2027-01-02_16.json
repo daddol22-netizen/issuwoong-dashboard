@@ -1,0 +1,541 @@
+{
+  "date": "2027-01-02",
+  "hour": "16",
+  "slot": "2027-01-02_16",
+  "crawled_at": "2027-01-02 16:00:05",
+  "total_articles": 390,
+  "topics": [
+    {
+      "rank": 1,
+      "keyword": "이란",
+      "count": 65,
+      "representative_title": "미국, 이란 공격",
+      "representative_link": "https://n.news.naver.com/article/050/0000115213?ntype=RANKING",
+      "press": "한경비즈니스",
+      "related_articles": [
+        {
+          "title": "‘청해부대 확대안’ 잉크도 안 말랐는데…美 이란 공습에 복잡해진 셈법",
+          "link": "https://n.news.naver.com/article/018/0006433818?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도",
+          "link": "https://n.news.naver.com/article/055/0001414788?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "\"미 대통령 암살 모의했다\"…트럼프, 이란 대규모 공격 이유?",
+          "link": "https://n.news.naver.com/article/055/0001414778?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "이란 '대권주자' 잘릴리 전 핵협상 대표 사망… 美 공습에 아내·아들까지 숨져",
+          "link": "https://n.news.naver.com/article/469/0000975053?ntype=RANKING",
+          "press": "한국일보"
+        },
+        {
+          "title": "이스라엘, 이란 수백 곳 타격… \"모즈타바 소재 추정 건물 붕괴\"",
+          "link": "https://n.news.naver.com/article/469/0000975055?ntype=RANKING",
+          "press": "한국일보"
+        }
+      ],
+      "related_titles": [
+        "‘청해부대 확대안’ 잉크도 안 말랐는데…美 이란 공습에 복잡해진 셈법",
+        "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도",
+        "\"미 대통령 암살 모의했다\"…트럼프, 이란 대규모 공격 이유?",
+        "이란 '대권주자' 잘릴리 전 핵협상 대표 사망… 美 공습에 아내·아들까지 숨져",
+        "이스라엘, 이란 수백 곳 타격… \"모즈타바 소재 추정 건물 붕괴\""
+      ],
+      "category": "사건/사고"
+    },
+    {
+      "rank": 2,
+      "keyword": "트럼프",
+      "count": 34,
+      "representative_title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+      "representative_link": "https://n.news.naver.com/article/586/0000145503?ntype=RANKING",
+      "press": "시사저널",
+      "related_articles": [
+        {
+          "title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+          "link": "https://n.news.naver.com/article/586/0000145503?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "이란에 '괴물 폭탄' 떨군 트럼프…美선 탄핵론, 韓선 파병 딜레마",
+          "link": "https://n.news.naver.com/article/586/0000145506?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "“합의보다 제압이 쉽다”…트럼프, 이란에 ‘모든 폭탄의 어머니’ 투하",
+          "link": "https://n.news.naver.com/article/025/0003576815?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "정용진 참석한 트럼프 신년파티…입장료만 330만원, “돈 있어도 못 가”",
+          "link": "https://n.news.naver.com/article/011/0004698817?ntype=RANKING",
+          "press": "서울경제"
+        },
+        {
+          "title": "트럼프 “이란이 내 암살 모의하고 펜타닐 살포까지 계획했다”",
+          "link": "https://n.news.naver.com/article/016/0002744334?ntype=RANKING",
+          "press": "헤럴드경제"
+        }
+      ],
+      "related_titles": [
+        "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+        "이란에 '괴물 폭탄' 떨군 트럼프…美선 탄핵론, 韓선 파병 딜레마",
+        "“합의보다 제압이 쉽다”…트럼프, 이란에 ‘모든 폭탄의 어머니’ 투하",
+        "정용진 참석한 트럼프 신년파티…입장료만 330만원, “돈 있어도 못 가”",
+        "트럼프 “이란이 내 암살 모의하고 펜타닐 살포까지 계획했다”"
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 3,
+      "keyword": "새해",
+      "count": 28,
+      "representative_title": "새해 해맞이 뒤 하산 중 추락…10대 남학생 숨져",
+      "representative_link": "https://n.news.naver.com/article/057/0001985152?ntype=RANKING",
+      "press": "MBN",
+      "related_articles": [
+        {
+          "title": "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
+          "link": "https://n.news.naver.com/article/018/0006433739?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "새해 해맞이 나선 10대…50m 아래로 추락해 숨져",
+          "link": "https://n.news.naver.com/article/055/0001414759?ntype=RANKING",
+          "press": "SBS"
+        },
+        {
+          "title": "박보영·공명, 새해 첫 커플 탄생...선후배에서 연인으로",
+          "link": "https://n.news.naver.com/article/009/0005785921?ntype=RANKING",
+          "press": "매일경제"
+        },
+        {
+          "title": "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+          "link": "https://n.news.naver.com/article/025/0003576774?ntype=RANKING",
+          "press": "중앙일보"
+        },
+        {
+          "title": "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’",
+          "link": "https://n.news.naver.com/article/082/0001414546?ntype=RANKING",
+          "press": "부산일보"
+        }
+      ],
+      "related_titles": [
+        "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
+        "새해 해맞이 나선 10대…50m 아래로 추락해 숨져",
+        "박보영·공명, 새해 첫 커플 탄생...선후배에서 연인으로",
+        "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+        "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’"
+      ],
+      "category": "노동/파업"
+    },
+    {
+      "rank": 4,
+      "keyword": "공습",
+      "count": 25,
+      "representative_title": "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+      "representative_link": "https://n.news.naver.com/article/052/0002455152?ntype=RANKING",
+      "press": "YTN",
+      "related_articles": [
+        {
+          "title": "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+          "link": "https://n.news.naver.com/article/052/0002455152?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
+          "link": "https://n.news.naver.com/article/629/0000567279?ntype=RANKING",
+          "press": "더팩트"
+        }
+      ],
+      "related_titles": [
+        "온건파라더니 취임 3주 만에 공습...아이젠코트 셈법은?",
+        "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구"
+      ],
+      "category": "사회/일반"
+    },
+    {
+      "rank": 5,
+      "keyword": "사망",
+      "count": 19,
+      "representative_title": "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+      "representative_link": "https://n.news.naver.com/article/057/0001985180?ntype=RANKING",
+      "press": "MBN",
+      "related_articles": [
+        {
+          "title": "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+          "link": "https://n.news.naver.com/article/057/0001985180?ntype=RANKING",
+          "press": "MBN"
+        },
+        {
+          "title": "남아공 최강팀 뛰던 2002년생 브라질 축구 선수, 훈련 중 머리 다쳐 사망",
+          "link": "https://n.news.naver.com/article/023/0004018915?ntype=RANKING",
+          "press": "조선일보"
+        },
+        {
+          "title": "익산서 외국인 여성 2명 둔기에 맞아 1명 사망·1명 중상…유력 용의자도 숨져",
+          "link": "https://n.news.naver.com/article/087/0001241959?ntype=RANKING",
+          "press": "강원일보"
+        }
+      ],
+      "related_titles": [
+        "브라질 축구 선수 사우리스, 머리 부상 2주 만에 사망",
+        "남아공 최강팀 뛰던 2002년생 브라질 축구 선수, 훈련 중 머리 다쳐 사망",
+        "익산서 외국인 여성 2명 둔기에 맞아 1명 사망·1명 중상…유력 용의자도 숨져"
+      ],
+      "category": "사건/사고"
+    }
+  ],
+  "stock_topics": [
+    {
+      "rank": 1,
+      "keyword": "테슬라",
+      "count": 4,
+      "representative_title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+      "representative_link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+          "link": "https://n.news.naver.com/article/092/0002451595?ntype=RANKING",
+          "press": "지디넷코리아"
+        },
+        {
+          "title": "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
+          "link": "https://n.news.naver.com/article/031/0001088829?ntype=RANKING",
+          "press": "아이뉴스24"
+        },
+        {
+          "title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
+          "link": "https://n.news.naver.com/article/665/0000008889?ntype=RANKING",
+          "press": "더스쿠프"
+        },
+        {
+          "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+          "link": "https://n.news.naver.com/article/092/0002451595?ntype=RANKING",
+          "press": "지디넷코리아"
+        }
+      ],
+      "related_titles": [
+        "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+        "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
+        "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+        "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
+        "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시"
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "비트코인",
+      "count": 3,
+      "representative_title": "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+      "representative_link": "https://n.news.naver.com/article/119/0003173244?ntype=RANKING",
+      "press": "데일리안",
+      "related_articles": [
+        {
+          "title": "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+          "link": "https://n.news.naver.com/article/029/0003067299?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005863447?ntype=RANKING",
+          "press": "아시아경제"
+        },
+        {
+          "title": "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+          "link": "https://n.news.naver.com/article/119/0003173244?ntype=RANKING",
+          "press": "데일리안"
+        },
+        {
+          "title": "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+          "link": "https://n.news.naver.com/article/029/0003067299?ntype=RANKING",
+          "press": "디지털타임스"
+        },
+        {
+          "title": "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+          "link": "https://n.news.naver.com/article/277/0005863447?ntype=RANKING",
+          "press": "아시아경제"
+        }
+      ],
+      "related_titles": [
+        "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+        "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+        "[주간코인] 비트코인, 긴 겨울 끝에 봄은 올까",
+        "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
+        "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인"
+      ],
+      "category": "주식/코인"
+    }
+  ],
+  "moljak_topics": [
+    {
+      "rank": 1,
+      "keyword": "정권",
+      "series_title": "정권의 몰락",
+      "count": 9,
+      "representative_title": "\"탄핵 가점 아니다\"…\"내년 정권 몰락의 해\"",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNTh4RVB5MWNteENkcG9RdTdwSTBvVG9sc2Y0SS1oY3lxQW5jYjhTLURQN0pqLVBKN0xZWmVMc0dSZnp1c1ZYNUZYaUNoZXlLWENYdzdjMXRlYnNiU2dMQWlHdUM4NnNvLUHSAWZBVV95cUxQTWM3OTRYLXF0ZjlPZmlCR0pBVDF0TlhKRGlQbF94VzV6WTlETEZTYThBNzZZT0xMMkc0N0c3SG0zS0dSWW5sUUw2STRJNDVFYjNQVGNKZGVBRG8xM1JZbFBoWnFmanc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "\"정권 몰락의 해\" 벼르는 국힘…장동혁 거취론은 계속",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UaFlOWGRCV2xZeVQyWnFXckhuTGRCR1R3N2lXMElWZE1Za3ljejhKbkdQTUthVmI2X2dzdGpYMVJqci1sQXgtWEhnYVl1bk1pQ0NvbzZ6eHRtWEphSEhrMHQ1UTdiMUE?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국힘 \"2027년은 李 정권 몰락의 해 … 학생 불법 사찰, 붕괴 마침표될 것\"",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYNnlMZzJNd2M4cEZFSWFpWGFObFJ6eUoxdEg1RTFobUgzdjRGXzRCaklJN2V2eVJyclNWN0VLREJqdTczVVpEQ21kb3FXMXhXdDk3YjMxTWhSOEFCVVUtbU5XSmlVYlNmel9kaUQ1TE9nT2lkNHNVREZyVdIBgAFBVV95cUxPWUhFQm5vV1g2S1BpREpWdzlPZWFLczBQNVZVa0xZWXFiMDRianlmM0dvckxzUDRiYlpZNGF5YVFyOERMWmdjSm1wM3lvN3FMd0hWWkM0VENwdDdSTXFXdzZleVNyNG9EZkxEUkRtZlEwLWp3ZlVPSDhlY3RlSGQxTg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0ZaWG5Rc1cxQ3Ytdk0zbDBkc0hKLUFuUW9WNVN4S09ubnNibzhlYzExV0E0Q0RJdkEyd0hGQmxpdWNoaUVuaF9YUENmRXZnZXV5Nnp1T0JWcjlNVUI0TEFQekRSN2M1YktaLUtBM1VwSHJ4UUdmLXNCY3lVVHQ5SQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[포토] 장동혁 “2027년은 이재명 정권 몰락의 해 될 것”",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5TGZKOVFIOTlXQ2xUV1VCVUNfVXNSNkd5ZGg2UXdQRUNuOVdqS3lzYW9NU21pZkdNZ3lFaHF3WjJQaE9zckpqRDg0WkZiQnYtR1o5cUZ6TG1RZU5HeWxpUg?oc=5",
+          "press": ""
+        },
+        {
+          "title": "\"탄핵 가점 아니다\"…\"내년 정권 몰락의 해\"",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNTh4RVB5MWNteENkcG9RdTdwSTBvVG9sc2Y0SS1oY3lxQW5jYjhTLURQN0pqLVBKN0xZWmVMc0dSZnp1c1ZYNUZYaUNoZXlLWENYdzdjMXRlYnNiU2dMQWlHdUM4NnNvLUHSAWZBVV95cUxQTWM3OTRYLXF0ZjlPZmlCR0pBVDF0TlhKRGlQbF94VzV6WTlETEZTYThBNzZZT0xMMkc0N0c3SG0zS0dSWW5sUUw2STRJNDVFYjNQVGNKZGVBRG8xM1JZbFBoWnFmanc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "\"정권 몰락의 해\" 벼르는 국힘…장동혁 거취론은 계속",
+        "국힘 \"2027년은 李 정권 몰락의 해 … 학생 불법 사찰, 붕괴 마침표될 것\"",
+        "국힘, 연말까지 '학생 사찰' 맹공…\"2027년 李 정권 몰락의 해\"",
+        "[포토] 장동혁 “2027년은 이재명 정권 몰락의 해 될 것”",
+        "\"탄핵 가점 아니다\"…\"내년 정권 몰락의 해\""
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 2,
+      "keyword": "정당으로",
+      "series_title": "정당으로의 몰락",
+      "count": 2,
+      "representative_title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+      "representative_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "“이대로면 영남 패권 정당으로 몰락”… 국민의힘 ‘극우 유튜버’ 경계령",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TQ3BTYldJTkFiRlhLWm9nYkpiSVB1cXMzWlhzNUdZcy12NnBDcHpWQmZ1SGlNWmRwRU8wejhjWWs0ek1EcXBsRTA0Q2dQVFdXMmlsaFROSnpqdEVVNUFFLUJROTdHd0Vxbjdv0gFvQVVfeXFMT2VYUmVlSTdDeFhlM0UyVGpNRFAtMnRvRkpWV0tud3ZPSXlDdVEwa21kSm9JNWp3VllzMWJoTEJQb3ByT0NDX1pqY1pZMG4xanZ0LXdRT2l0SGJScWhDMk0tellqR1NBOGh2ZGE0YW1Z?oc=5",
+          "press": ""
+        },
+        {
+          "title": "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZDhRR1JITXlzS2UzQ0dSci1HeXZjNXV0UmYxcE4wWGs2NjNoeHBQOHAtOEtfbnRraFh1aXhKdWp0QUJidlppdkdpZGZjb2tjYW1XdkxwNHFkTWluSlFUQjFvRXFFMndIdXc?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "“이대로면 영남 패권 정당으로 몰락”… 국민의힘 ‘극우 유튜버’ 경계령",
+        "김무성, 장동혁에 “대사면 내려라”…“이러다 영남 정당으로 몰락”"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 3,
+      "keyword": "헝다",
+      "series_title": "헝다의 몰락",
+      "count": 1,
+      "representative_title": "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNFgxUS1oZ3gyazRhbzVTWEltaUd3aEdBT3lIS2d1SnhTWVRGa19XYlZfLW9fX0pGbXhMeUdtTXROUDFvcDRQYXdjLS1Td2xRYk5XQkE3bTZTOVFkVTFSby15WVJPdDQ?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNFgxUS1oZ3gyazRhbzVTWEltaUd3aEdBT3lIS2d1SnhTWVRGa19XYlZfLW9fX0pGbXhMeUdtTXROUDFvcDRQYXdjLS1Td2xRYk5XQkE3bTZTOVFkVTFSby15WVJPdDQ?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "중국 부동산 공룡 헝다 몰락에 쐐기…본토 핵심 계열사 파산"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 4,
+      "keyword": "국가",
+      "series_title": "국가의 몰락",
+      "count": 1,
+      "representative_title": "[신간] 라나 다스굽타 ‘국가의 몰락’ 출간…국민국가 이후 세계질서 조명",
+      "representative_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTW5yTURLdUxiX2QweFppUGdwaGR0cFdHZng0MTJrdURvTGM5RXlyQkV2a19vX2dOWVdnYzVRU3B4UTdDUTY5ZGVmOU50eTBzZ3JOS21uUVVVd210cDRPdmdmdGY?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[신간] 라나 다스굽타 ‘국가의 몰락’ 출간…국민국가 이후 세계질서 조명",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTW5yTURLdUxiX2QweFppUGdwaGR0cFdHZng0MTJrdURvTGM5RXlyQkV2a19vX2dOWVdnYzVRU3B4UTdDUTY5ZGVmOU50eTBzZ3JOS21uUVVVd210cDRPdmdmdGY?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[신간] 라나 다스굽타 ‘국가의 몰락’ 출간…국민국가 이후 세계질서 조명"
+      ],
+      "category": "몰락"
+    },
+    {
+      "rank": 5,
+      "keyword": "백화점",
+      "series_title": "백화점의 몰락",
+      "count": 1,
+      "representative_title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URE15MWFQei05RUVMcTQyajJFRnhuWmJQUVdvX2ZPdnpKSDN4UkpqaF9TSnc2bFV2TnRleVFxYnpwb2xYa2l4cjctNWZyYkZQekx0SkdPRlV0ZUU?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "쉬인 때문에 망했다? 파리 170년 전통 백화점 몰락의 진짜 이유는 [특파원 리포트]"
+      ],
+      "category": "몰락"
+    }
+  ],
+  "budongsan_topics": [
+    {
+      "rank": 1,
+      "keyword": "서울",
+      "count": 12,
+      "representative_title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+      "representative_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
+          "press": ""
+        },
+        {
+          "title": "[수도권 집값 뉴스센터 리포트] 서울 아파트값 5주째 하락 -0.08%…낙폭 줄고 전세는 보합",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yYXhmWVVmNU8yVGF6RG5SUUdTZzJlRDRreU00eWltd2VUOTJ0cS02dTNlYkpacHJ2MmlfSG9CMGozeE8xWUIxV0J3X1g4Y01US1I1bmktc3N4Nm5CUlgtSVBsVnA1endacC1zUlExejhVUQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
+          "press": ""
+        },
+        {
+          "title": "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WeUhsd2loVWltVGc4MWRKckIzeXY0S0tjeXdlSWRSR05vMFhVNWY5bFdITGVWbXVfTzZ4R0I1UDczYXVtWmtZbm95Wk40blFmMFgyWC1wX3ZtRkl2T3NhdjN4dTlNOFNlU1JhNW50ZGQ?oc=5",
+          "press": ""
+        },
+        {
+          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+        "[수도권 집값 뉴스센터 리포트] 서울 아파트값 5주째 하락 -0.08%…낙폭 줄고 전세는 보합",
+        "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
+        "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 2,
+      "keyword": "강남",
+      "count": 5,
+      "representative_title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
+      "representative_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "강남 집값 얼마나 더 떨어질까…전문가 70% “반등은 하반기 이후” [2027 주택시장 전망]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUVl6bmlDcFhLUmh0Vi1jeWdtTm5WQ0lzYUNUc0VtQlVUOGZUVFk1NEdRd2pXaE1ma2RpZ0pENXh5SmtIWmRjOEd5bUFocXV3SS1XZm5B?oc=5",
+          "press": ""
+        },
+        {
+          "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "강남 집값 얼마나 더 떨어질까…전문가 70% “반등은 하반기 이후” [2027 주택시장 전망]",
+        "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 3,
+      "keyword": "내년",
+      "count": 2,
+      "representative_title": "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaWd6VFptcHpZWWp0cWRoYUprUGVIZXJQYnNWUEpjTUZDMEYzY0NyYVNJRkczNGxsYy1nR1g2WFlBX3FPQmlXMUNIcmswdHJNXzhKMVdR?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaWd6VFptcHpZWWp0cWRoYUprUGVIZXJQYnNWUEpjTUZDMEYzY0NyYVNJRkczNGxsYy1nR1g2WFlBX3FPQmlXMUNIcmswdHJNXzhKMVdR?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 4,
+      "keyword": "떨어질",
+      "count": 2,
+      "representative_title": "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]",
+      "representative_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MWNrWFJyS1BFYTFFU05COHNPNTE1MGYzMVNzeWRCM2tzU2JabS1KWm9SNjR6YUF1c3Y1U3dBb2I4Mzd4bWFsZjYzZlV4SThsY0psQ01B?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MWNrWFJyS1BFYTFFU05COHNPNTE1MGYzMVNzeWRCM2tzU2JabS1KWm9SNjR6YUF1c3Y1U3dBb2I4Mzd4bWFsZjYzZlV4SThsY0psQ01B?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "서초구 5억 떨어질 때 분당은 2억 뛰었다…‘6억 차이’ 집값, 결국 역전[부동산360]"
+      ],
+      "category": "부동산"
+    },
+    {
+      "rank": 5,
+      "keyword": "결산",
+      "count": 2,
+      "representative_title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
+      "representative_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
+      "press": "",
+      "related_articles": [
+        {
+          "title": "[2026 부동산 결산]①꿈꾸던 집값이 되었나요",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MSE4zbGZ0MnpIWThBSzNKQzE2TjI2WVFOSEdRYWFWU1hQdmc2enVEeE9EeVhfeUtVd2E2cnBobEJJWS1XWG1EcEdudWstb0dpUTNVQUs4cWZkZ011bHhDVlRCME0weHgwbkJnOFZpclI?oc=5",
+          "press": ""
+        }
+      ],
+      "related_titles": [
+        "[2026 부동산 결산]①꿈꾸던 집값이 되었나요"
+      ],
+      "category": "부동산"
+    }
+  ]
+}
