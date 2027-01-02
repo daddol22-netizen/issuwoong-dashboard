@@ -1,353 +1,250 @@
 {
   "date": "2027-01-02",
-  "hour": "07",
-  "slot": "2027-01-02_07",
-  "crawled_at": "2027-01-02 07:00:05",
-  "total_articles": 405,
+  "hour": "10",
+  "slot": "2027-01-02_10",
+  "crawled_at": "2027-01-02 10:00:05",
+  "total_articles": 402,
   "topics": [
     {
       "rank": 1,
+      "keyword": "이란",
+      "count": 43,
+      "representative_title": "[속보] 미, 이스라엘과 함께 이란 표적 공습",
+      "representative_link": "https://n.news.naver.com/article/016/0002744299?ntype=RANKING",
+      "press": "헤럴드경제",
+      "related_articles": [
+        {
+          "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시 [뉴욕포스트]",
+          "link": "https://n.news.naver.com/article/052/0002455070?ntype=RANKING",
+          "press": "YTN"
+        },
+        {
+          "title": "미·이스라엘, 이란 공격 재개…트럼프 “현대전 유례 찾기 힘든 규모”",
+          "link": "https://n.news.naver.com/article/081/0003714248?ntype=RANKING",
+          "press": "서울신문"
+        },
+        {
+          "title": "[속보] 미, 이스라엘과 이란 공습…테헤란서 폭발음",
+          "link": "https://n.news.naver.com/article/448/0000661084?ntype=RANKING",
+          "press": "TV조선"
+        },
+        {
+          "title": "[속보] \"美, 이란 최고지도자 하메네이 은신처 공격 추정\"-NYT",
+          "link": "https://n.news.naver.com/article/421/0009377278?ntype=RANKING",
+          "press": "뉴스1"
+        },
+        {
+          "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\"",
+          "link": "https://n.news.naver.com/article/421/0009377274?ntype=RANKING",
+          "press": "뉴스1"
+        }
+      ],
+      "related_titles": [
+        "[속보] 미군, 트럼프 지시에 이란 공습 개시 [뉴욕포스트]",
+        "미·이스라엘, 이란 공격 재개…트럼프 “현대전 유례 찾기 힘든 규모”",
+        "[속보] 미, 이스라엘과 이란 공습…테헤란서 폭발음",
+        "[속보] \"美, 이란 최고지도자 하메네이 은신처 공격 추정\"-NYT",
+        "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\""
+      ],
+      "category": "국제"
+    },
+    {
+      "rank": 2,
       "keyword": "새해",
-      "count": 27,
+      "count": 39,
       "representative_title": "박스권 갇힌 비트코인…새해 변수는",
       "representative_link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
       "press": "비즈워치",
       "related_articles": [
         {
-          "title": "[단독] “어떻게 하루만에 339만원이 오르죠?”…새해 첫날 판매가 13% 올린 롤렉스",
-          "link": "https://n.news.naver.com/article/009/0005785697?ntype=RANKING",
-          "press": "매일경제"
+          "title": "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
+          "link": "https://n.news.naver.com/article/052/0002455038?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
-          "link": "https://n.news.naver.com/article/003/0014419526?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "[날씨] 새해 덮친 체감 -20℃ '냉동고 한파'...당분간 계속",
+          "link": "https://n.news.naver.com/article/052/0002455041?ntype=RANKING",
+          "press": "YTN"
         },
         {
-          "title": "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
-          "link": "https://n.news.naver.com/article/023/0004018780?ntype=RANKING",
-          "press": "조선일보"
+          "title": "'공개 열애 12년' 이정재♥임세령, 여전히 달달…장동건·고소영·GD와 새해 맞이",
+          "link": "https://n.news.naver.com/article/421/0009377157?ntype=RANKING",
+          "press": "뉴스1"
         },
         {
-          "title": "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
-          "link": "https://n.news.naver.com/article/277/0005863396?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "새해 첫날부터 몰아친 강풍·한파… 부산서 신고 속출",
+          "link": "https://n.news.naver.com/article/082/0001414536?ntype=RANKING",
+          "press": "부산일보"
         },
         {
-          "title": "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비",
-          "link": "https://n.news.naver.com/article/001/0016531857?ntype=RANKING",
-          "press": "연합뉴스"
+          "title": "새해 첫날 집에서 고기 구워먹다가 일가족 의식 잃어…무슨 일",
+          "link": "https://n.news.naver.com/article/088/0001049044?ntype=RANKING",
+          "press": "매일신문"
         }
       ],
       "related_titles": [
-        "[단독] “어떻게 하루만에 339만원이 오르죠?”…새해 첫날 판매가 13% 올린 롤렉스",
-        "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
-        "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
-        "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
-        "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비"
+        "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
+        "[날씨] 새해 덮친 체감 -20℃ '냉동고 한파'...당분간 계속",
+        "'공개 열애 12년' 이정재♥임세령, 여전히 달달…장동건·고소영·GD와 새해 맞이",
+        "새해 첫날부터 몰아친 강풍·한파… 부산서 신고 속출",
+        "새해 첫날 집에서 고기 구워먹다가 일가족 의식 잃어…무슨 일"
       ],
       "category": "사회/일반"
     },
     {
-      "rank": 2,
-      "keyword": "만원",
-      "count": 17,
-      "representative_title": "대기업에 연봉 4560만원… 내년 구직자들 희망사항",
-      "representative_link": "https://n.news.naver.com/article/050/0000115178?ntype=RANKING",
-      "press": "한경비즈니스",
-      "related_articles": [
-        {
-          "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
-          "link": "https://n.news.naver.com/article/009/0005785858?ntype=RANKING",
-          "press": "매일경제"
-        },
-        {
-          "title": "\"태국인 아내랑 잘 살게요\"…'월급 747만원' 벌어 들인 50대 초보 근로자",
-          "link": "https://n.news.naver.com/article/277/0005863318?ntype=RANKING",
-          "press": "아시아경제"
-        },
-        {
-          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
-          "press": "세계일보"
-        },
-        {
-          "title": "만원 한 장으로 칼국수도 못 먹네…김밥 한 줄도 4000원 육박",
-          "link": "https://n.news.naver.com/article/008/0005462828?ntype=RANKING",
-          "press": "머니투데이"
-        },
-        {
-          "title": "“30년 만에 짜장면집 생겼다”…월 15만원 기본소득이 가져온 변화",
-          "link": "https://n.news.naver.com/article/666/0000139069?ntype=RANKING",
-          "press": "경기일보"
-        }
-      ],
-      "related_titles": [
-        "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
-        "\"태국인 아내랑 잘 살게요\"…'월급 747만원' 벌어 들인 50대 초보 근로자",
-        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-        "만원 한 장으로 칼국수도 못 먹네…김밥 한 줄도 4000원 육박",
-        "“30년 만에 짜장면집 생겼다”…월 15만원 기본소득이 가져온 변화"
-      ],
-      "category": "노동/파업"
-    },
-    {
       "rank": 3,
-      "keyword": "김민석",
-      "count": 15,
-      "representative_title": "김민석, AI에 탄핵심판 질문…휴대전화 포착",
-      "representative_link": "https://n.news.naver.com/article/449/0000372609?ntype=RANKING",
-      "press": "채널A",
+      "keyword": "트럼프",
+      "count": 26,
+      "representative_title": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
+      "representative_link": "https://n.news.naver.com/article/003/0014419919?ntype=RANKING",
+      "press": "뉴시스",
       "related_articles": [
         {
-          "title": "文, 김민석 만나 일침…\"당내 분란에 경제성과 묻혀\"",
-          "link": "https://n.news.naver.com/article/586/0000145493?ntype=RANKING",
+          "title": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
+          "link": "https://n.news.naver.com/article/003/0014419919?ntype=RANKING",
+          "press": "뉴시스"
+        },
+        {
+          "title": "쿠바 때린 트럼프, '베네수엘라 정권 붕괴'&#160;시나리오 재현할까 [최준영의 글로벌 워치]",
+          "link": "https://n.news.naver.com/article/586/0000145498?ntype=RANKING",
           "press": "시사저널"
         },
         {
-          "title": "김민석 만난 문재인 “대학생 오도됐다 규정 말길”…당내 단결 당부",
-          "link": "https://n.news.naver.com/article/028/0002839590?ntype=RANKING",
-          "press": "한겨레"
-        },
-        {
-          "title": "김민석 “조희대 대법원장 탄핵으로 헌정 질서 바로 세울 것”",
-          "link": "https://n.news.naver.com/article/366/0001215227?ntype=RANKING",
-          "press": "조선비즈"
-        },
-        {
-          "title": "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해”",
-          "link": "https://n.news.naver.com/article/449/0000372615?ntype=RANKING",
-          "press": "채널A"
-        },
-        {
-          "title": "김민석, AI에 탄핵심판 질문…휴대전화 포착",
-          "link": "https://n.news.naver.com/article/449/0000372609?ntype=RANKING",
-          "press": "채널A"
+          "title": "캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 \"막대한 흑자\"",
+          "link": "https://n.news.naver.com/article/586/0000145483?ntype=RANKING",
+          "press": "시사저널"
         }
       ],
       "related_titles": [
-        "文, 김민석 만나 일침…\"당내 분란에 경제성과 묻혀\"",
-        "김민석 만난 문재인 “대학생 오도됐다 규정 말길”…당내 단결 당부",
-        "김민석 “조희대 대법원장 탄핵으로 헌정 질서 바로 세울 것”",
-        "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해”",
-        "김민석, AI에 탄핵심판 질문…휴대전화 포착"
+        "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
+        "쿠바 때린 트럼프, '베네수엘라 정권 붕괴'&#160;시나리오 재현할까 [최준영의 글로벌 워치]",
+        "캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 \"막대한 흑자\""
       ],
-      "category": "산업/테크"
+      "category": "사회/일반"
     },
     {
       "rank": 4,
-      "keyword": "탄핵",
-      "count": 14,
-      "representative_title": "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
-      "representative_link": "https://n.news.naver.com/article/052/0002454959?ntype=RANKING",
-      "press": "YTN",
+      "keyword": "첫날",
+      "count": 22,
+      "representative_title": "휘발유 최고가격제 해제 첫날 충청권 기름값 하락",
+      "representative_link": "https://n.news.naver.com/article/656/0000197204?ntype=RANKING",
+      "press": "대전일보",
       "related_articles": [
         {
-          "title": "\"근거 대라\" 헌재 송곳 질의,&#160;\"자신 없다\" 소추단 내홍…曺 탄핵 기로",
-          "link": "https://n.news.naver.com/article/586/0000145488?ntype=RANKING",
-          "press": "시사저널"
-        },
-        {
-          "title": "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
-          "link": "https://n.news.naver.com/article/052/0002454959?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "‘조희대 탄핵’ 여론전 격화… 12일 ‘2차 준비기일’ 긴장 고조",
-          "link": "https://n.news.naver.com/article/005/0001894797?ntype=RANKING",
-          "press": "국민일보"
-        },
-        {
-          "title": "‘李 잘한다’ 47% ‘曺탄핵 찬성’ 54%…여론과 엇갈린 40대 [중앙일보 신년 여론조사]",
-          "link": "https://n.news.naver.com/article/025/0003576723?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "“탄핵 반대 59%·한준호 임명 부적절 70%”…다음 총선은? [여론조사]",
-          "link": "https://n.news.naver.com/article/056/0012324543?ntype=RANKING",
-          "press": "KBS"
+          "title": "휘발유 최고가격제 해제 첫날 충청권 기름값 하락",
+          "link": "https://n.news.naver.com/article/656/0000197204?ntype=RANKING",
+          "press": "대전일보"
         }
       ],
       "related_titles": [
-        "\"근거 대라\" 헌재 송곳 질의,&#160;\"자신 없다\" 소추단 내홍…曺 탄핵 기로",
-        "\"탄핵 철회\" 대학가 최후통첩에도 요지부동...신년도 '대치'",
-        "‘조희대 탄핵’ 여론전 격화… 12일 ‘2차 준비기일’ 긴장 고조",
-        "‘李 잘한다’ 47% ‘曺탄핵 찬성’ 54%…여론과 엇갈린 40대 [중앙일보 신년 여론조사]",
-        "“탄핵 반대 59%·한준호 임명 부적절 70%”…다음 총선은? [여론조사]"
+        "휘발유 최고가격제 해제 첫날 충청권 기름값 하락"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "서울역",
-      "count": 14,
-      "representative_title": "서울역 진입 KTX, 선로 무단진입 20대 충돌",
-      "representative_link": "https://n.news.naver.com/article/666/0000139088?ntype=RANKING",
-      "press": "경기일보",
+      "keyword": "이스라엘",
+      "count": 21,
+      "representative_title": "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’",
+      "representative_link": "https://n.news.naver.com/article/036/0000054667?ntype=RANKING",
+      "press": "한겨레21",
       "related_articles": [
         {
-          "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
-          "link": "https://n.news.naver.com/article/032/0003492697?ntype=RANKING",
-          "press": "경향신문"
-        },
-        {
-          "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
-          "link": "https://n.news.naver.com/article/052/0002455009?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "서울역 진입 KTX, 선로 들어간 남성과 충돌…다리 절단 중상",
-          "link": "https://n.news.naver.com/article/025/0003576764?ntype=RANKING",
-          "press": "중앙일보"
-        },
-        {
-          "title": "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌…중상",
-          "link": "https://n.news.naver.com/article/437/0000528462?ntype=RANKING",
-          "press": "JTBC"
-        },
-        {
-          "title": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
-          "link": "https://n.news.naver.com/article/081/0003714244?ntype=RANKING",
-          "press": "서울신문"
+          "title": "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’",
+          "link": "https://n.news.naver.com/article/036/0000054667?ntype=RANKING",
+          "press": "한겨레21"
         }
       ],
       "related_titles": [
-        "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
-        "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
-        "서울역 진입 KTX, 선로 들어간 남성과 충돌…다리 절단 중상",
-        "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌…중상",
-        "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송"
+        "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’"
       ],
-      "category": "건강/의료"
+      "category": "국제"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "만원",
-      "count": 10,
-      "representative_title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-      "representative_link": "https://n.news.naver.com/article/374/0000552465?ntype=RANKING",
-      "press": "SBS Biz",
+      "keyword": "테슬라",
+      "count": 7,
+      "representative_title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+      "representative_link": "https://n.news.naver.com/article/030/0003502907?ntype=RANKING",
+      "press": "전자신문",
       "related_articles": [
         {
-          "title": "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
-          "link": "https://n.news.naver.com/article/003/0014419526?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+          "link": "https://n.news.naver.com/article/030/0003502907?ntype=RANKING",
+          "press": "전자신문"
         },
         {
-          "title": "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
-          "link": "https://n.news.naver.com/article/023/0004018780?ntype=RANKING",
-          "press": "조선일보"
+          "title": "\"사람 같네\" 축구 몸싸움에 실수 만회까지…테슬라, 3세대 휴머노이드 공개",
+          "link": "https://n.news.naver.com/article/448/0000661068?ntype=RANKING",
+          "press": "TV조선"
         },
         {
-          "title": "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
-          "link": "https://n.news.naver.com/article/277/0005863396?ntype=RANKING",
-          "press": "아시아경제"
+          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/374/0000552465?ntype=RANKING",
+          "press": "SBS Biz"
         },
         {
-          "title": "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-          "link": "https://n.news.naver.com/article/022/0004187357?ntype=RANKING",
-          "press": "세계일보"
+          "title": "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
+          "link": "https://n.news.naver.com/article/031/0001088829?ntype=RANKING",
+          "press": "아이뉴스24"
         },
         {
-          "title": "테슬라, 새해 되자마자 전기차 가격 최대 170만원 기습 인상",
-          "link": "https://n.news.naver.com/article/469/0000975011?ntype=RANKING",
-          "press": "한국일보"
+          "title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+          "link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
+          "press": "디지털데일리"
         }
       ],
       "related_titles": [
-        "[단독] 테슬라, 韓서 새해 벽두부터 전기차 가격 최대 170만원 기습 인상",
-        "한국인이 사랑하는 테슬라... 새해 첫날 차값 170만원 올렸다",
-        "\"차 살 돈 다 모았는데…\" 테슬라, 새해 첫날 최대 170만원 더 받는다",
-        "월 배당 1000만원 넘게도 받았는데…퇴사한 30대, 10억 계좌에 생긴 일",
-        "테슬라, 새해 되자마자 전기차 가격 최대 170만원 기습 인상"
+        "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+        "\"사람 같네\" 축구 몸싸움에 실수 만회까지…테슬라, 3세대 휴머노이드 공개",
+        "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+        "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
+        "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상"
       ],
       "category": "주식/코인"
     },
     {
       "rank": 2,
-      "keyword": "새해",
-      "count": 8,
-      "representative_title": "박스권 갇힌 비트코인…새해 변수는",
-      "representative_link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-      "press": "비즈워치",
+      "keyword": "주식",
+      "count": 4,
+      "representative_title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
+      "representative_link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
+      "press": "이코노미스트",
       "related_articles": [
         {
-          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
-          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
-          "press": "전자신문"
+          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+          "link": "https://n.news.naver.com/article/008/0005462848?ntype=RANKING",
+          "press": "머니투데이"
         },
         {
-          "title": "박스권 갇힌 비트코인…새해 변수는",
-          "link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "고점 찍고 반토막 난 ‘삼전닉스’…20년간 1월엔 ’싼 주식’이 앞섰다",
+          "link": "https://n.news.naver.com/article/022/0004187557?ntype=RANKING",
+          "press": "세계일보"
         },
         {
-          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
-          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
-          "press": "전자신문"
+          "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
+          "link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
+          "press": "이코노미스트"
         },
         {
-          "title": "박스권 갇힌 비트코인…새해 변수는",
-          "link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-          "press": "비즈워치"
+          "title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
+          "link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
+          "press": "이코노미스트"
         },
         {
-          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
-          "link": "https://n.news.naver.com/article/030/0003502894?ntype=RANKING",
-          "press": "전자신문"
+          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+          "link": "https://n.news.naver.com/article/008/0005462848?ntype=RANKING",
+          "press": "머니투데이"
         }
       ],
       "related_titles": [
-        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
-        "박스권 갇힌 비트코인…새해 변수는",
-        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
-        "박스권 갇힌 비트코인…새해 변수는",
-        "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다"
-      ],
-      "category": "주식/코인"
-    },
-    {
-      "rank": 3,
-      "keyword": "투자",
-      "count": 3,
-      "representative_title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
-      "representative_link": "https://n.news.naver.com/article/353/0000057813?ntype=RANKING",
-      "press": "중앙SUNDAY",
-      "related_articles": [
-        {
-          "title": "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002744271?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
-          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
-          "press": "주간동아"
-        },
-        {
-          "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
-          "link": "https://n.news.naver.com/article/353/0000057813?ntype=RANKING",
-          "press": "중앙SUNDAY"
-        },
-        {
-          "title": "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
-          "link": "https://n.news.naver.com/article/016/0002744271?ntype=RANKING",
-          "press": "헤럴드경제"
-        },
-        {
-          "title": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
-          "link": "https://n.news.naver.com/article/037/0000039425?ntype=RANKING",
-          "press": "주간동아"
-        }
-      ],
-      "related_titles": [
-        "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
-        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
-        "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
-        "‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [투자360]",
-        "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어"
+        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+        "고점 찍고 반토막 난 ‘삼전닉스’…20년간 1월엔 ’싼 주식’이 앞섰다",
+        "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
+        "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
+        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]"
       ],
       "category": "주식/코인"
     }
@@ -488,11 +385,16 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 11,
-      "representative_title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-      "representative_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
+      "count": 12,
+      "representative_title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+      "representative_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
       "press": "",
       "related_articles": [
+        {
+          "title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
+          "press": ""
+        },
         {
           "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
@@ -512,19 +414,14 @@
           "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
           "press": ""
-        },
-        {
-          "title": "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NV2h2bUhMMmVLU004QjRHMzIxem9FRGpSUFJxeHdGNlhpVjh2QjFadkpSY2o4WkhpSFRCVVJFZ242c1UzUmdSQWhQTV9sZWYzdW9zcU1MX1c?oc=5",
-          "press": ""
         }
       ],
       "related_titles": [
+        "2년 만에 꺾인 서울 집값‥올해 부동산은?",
         "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
         "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
         "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
-        "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다"
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화"
       ],
       "category": "부동산"
     },
