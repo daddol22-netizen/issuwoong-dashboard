@@ -1,189 +1,246 @@
 {
   "date": "2027-01-02",
-  "hour": "10",
-  "slot": "2027-01-02_10",
-  "crawled_at": "2027-01-02 10:00:05",
-  "total_articles": 402,
+  "hour": "13",
+  "slot": "2027-01-02_13",
+  "crawled_at": "2027-01-02 13:00:05",
+  "total_articles": 398,
   "topics": [
     {
       "rank": 1,
       "keyword": "이란",
-      "count": 43,
-      "representative_title": "[속보] 미, 이스라엘과 함께 이란 표적 공습",
-      "representative_link": "https://n.news.naver.com/article/016/0002744299?ntype=RANKING",
-      "press": "헤럴드경제",
+      "count": 64,
+      "representative_title": "[속보]미국, 이란 공격",
+      "representative_link": "https://n.news.naver.com/article/050/0000115213?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시 [뉴욕포스트]",
-          "link": "https://n.news.naver.com/article/052/0002455070?ntype=RANKING",
-          "press": "YTN"
+          "title": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+          "link": "https://n.news.naver.com/article/214/0001545862?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "미·이스라엘, 이란 공격 재개…트럼프 “현대전 유례 찾기 힘든 규모”",
-          "link": "https://n.news.naver.com/article/081/0003714248?ntype=RANKING",
-          "press": "서울신문"
+          "title": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+          "link": "https://n.news.naver.com/article/214/0001545862?ntype=RANKING",
+          "press": "MBC"
         },
         {
-          "title": "[속보] 미, 이스라엘과 이란 공습…테헤란서 폭발음",
-          "link": "https://n.news.naver.com/article/448/0000661084?ntype=RANKING",
-          "press": "TV조선"
+          "title": "[속보] 트럼프, 이란 공격 관련 기자회견 연다···한국시간 2일 오후 11시",
+          "link": "https://n.news.naver.com/article/032/0003492724?ntype=RANKING",
+          "press": "경향신문"
         },
         {
-          "title": "[속보] \"美, 이란 최고지도자 하메네이 은신처 공격 추정\"-NYT",
-          "link": "https://n.news.naver.com/article/421/0009377278?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "트럼프, 이란 16개 도시 대공습…“모즈타바 은신처 노린듯”",
+          "link": "https://n.news.naver.com/article/009/0005785899?ntype=RANKING",
+          "press": "매일경제"
         },
         {
-          "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\"",
-          "link": "https://n.news.naver.com/article/421/0009377274?ntype=RANKING",
-          "press": "뉴스1"
+          "title": "[속보] 美, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"",
+          "link": "https://n.news.naver.com/article/015/0005372385?ntype=RANKING",
+          "press": "한국경제"
         }
       ],
       "related_titles": [
-        "[속보] 미군, 트럼프 지시에 이란 공습 개시 [뉴욕포스트]",
-        "미·이스라엘, 이란 공격 재개…트럼프 “현대전 유례 찾기 힘든 규모”",
-        "[속보] 미, 이스라엘과 이란 공습…테헤란서 폭발음",
-        "[속보] \"美, 이란 최고지도자 하메네이 은신처 공격 추정\"-NYT",
-        "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\""
+        "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+        "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+        "[속보] 트럼프, 이란 공격 관련 기자회견 연다···한국시간 2일 오후 11시",
+        "트럼프, 이란 16개 도시 대공습…“모즈타바 은신처 노린듯”",
+        "[속보] 美, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\""
       ],
       "category": "국제"
     },
     {
       "rank": 2,
-      "keyword": "새해",
-      "count": 39,
-      "representative_title": "박스권 갇힌 비트코인…새해 변수는",
-      "representative_link": "https://n.news.naver.com/article/648/0000053942?ntype=RANKING",
-      "press": "비즈워치",
+      "keyword": "트럼프",
+      "count": 38,
+      "representative_title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+      "representative_link": "https://n.news.naver.com/article/586/0000145503?ntype=RANKING",
+      "press": "시사저널",
       "related_articles": [
         {
-          "title": "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
-          "link": "https://n.news.naver.com/article/052/0002455038?ntype=RANKING",
+          "title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+          "link": "https://n.news.naver.com/article/586/0000145503?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "[속보] 美, 이란에 9.8t 폭탄 투하…트럼프 \"공습 성공적\"",
+          "link": "https://n.news.naver.com/article/586/0000145502?ntype=RANKING",
+          "press": "시사저널"
+        },
+        {
+          "title": "로 칸나 美 하원의원 \"트럼프, 불법 전쟁 재개…3일 탄핵소추안 발의\"",
+          "link": "https://n.news.naver.com/article/008/0005462897?ntype=RANKING",
+          "press": "머니투데이"
+        },
+        {
+          "title": "쿠바 이어 이란까지...트럼프, '레임덕 돌파' 위험한 승부수?",
+          "link": "https://n.news.naver.com/article/052/0002455114?ntype=RANKING",
           "press": "YTN"
         },
         {
-          "title": "[날씨] 새해 덮친 체감 -20℃ '냉동고 한파'...당분간 계속",
-          "link": "https://n.news.naver.com/article/052/0002455041?ntype=RANKING",
-          "press": "YTN"
-        },
-        {
-          "title": "'공개 열애 12년' 이정재♥임세령, 여전히 달달…장동건·고소영·GD와 새해 맞이",
-          "link": "https://n.news.naver.com/article/421/0009377157?ntype=RANKING",
-          "press": "뉴스1"
-        },
-        {
-          "title": "새해 첫날부터 몰아친 강풍·한파… 부산서 신고 속출",
-          "link": "https://n.news.naver.com/article/082/0001414536?ntype=RANKING",
-          "press": "부산일보"
-        },
-        {
-          "title": "새해 첫날 집에서 고기 구워먹다가 일가족 의식 잃어…무슨 일",
-          "link": "https://n.news.naver.com/article/088/0001049044?ntype=RANKING",
-          "press": "매일신문"
+          "title": "빈살만도 트럼프 말렸다…“공습 몇 시간 전 통화서 대화 촉구”",
+          "link": "https://n.news.naver.com/article/020/0003774100?ntype=RANKING",
+          "press": "동아일보"
         }
       ],
       "related_titles": [
-        "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
-        "[날씨] 새해 덮친 체감 -20℃ '냉동고 한파'...당분간 계속",
-        "'공개 열애 12년' 이정재♥임세령, 여전히 달달…장동건·고소영·GD와 새해 맞이",
-        "새해 첫날부터 몰아친 강풍·한파… 부산서 신고 속출",
-        "새해 첫날 집에서 고기 구워먹다가 일가족 의식 잃어…무슨 일"
+        "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+        "[속보] 美, 이란에 9.8t 폭탄 투하…트럼프 \"공습 성공적\"",
+        "로 칸나 美 하원의원 \"트럼프, 불법 전쟁 재개…3일 탄핵소추안 발의\"",
+        "쿠바 이어 이란까지...트럼프, '레임덕 돌파' 위험한 승부수?",
+        "빈살만도 트럼프 말렸다…“공습 몇 시간 전 통화서 대화 촉구”"
       ],
-      "category": "사회/일반"
+      "category": "국제"
     },
     {
       "rank": 3,
-      "keyword": "트럼프",
-      "count": 26,
-      "representative_title": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
-      "representative_link": "https://n.news.naver.com/article/003/0014419919?ntype=RANKING",
-      "press": "뉴시스",
+      "keyword": "새해",
+      "count": 27,
+      "representative_title": "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
+      "representative_link": "https://n.news.naver.com/article/023/0004018886?ntype=RANKING",
+      "press": "조선일보",
       "related_articles": [
         {
-          "title": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
-          "link": "https://n.news.naver.com/article/003/0014419919?ntype=RANKING",
-          "press": "뉴시스"
+          "title": "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
+          "link": "https://n.news.naver.com/article/023/0004018886?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "쿠바 때린 트럼프, '베네수엘라 정권 붕괴'&#160;시나리오 재현할까 [최준영의 글로벌 워치]",
-          "link": "https://n.news.naver.com/article/586/0000145498?ntype=RANKING",
-          "press": "시사저널"
+          "title": "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+          "link": "https://n.news.naver.com/article/025/0003576774?ntype=RANKING",
+          "press": "중앙일보"
         },
         {
-          "title": "캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 \"막대한 흑자\"",
-          "link": "https://n.news.naver.com/article/586/0000145483?ntype=RANKING",
-          "press": "시사저널"
+          "title": "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
+          "link": "https://n.news.naver.com/article/018/0006433739?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "남양주서 새해 해돋이 본 고교생, 하산길 추락해 숨져",
+          "link": "https://n.news.naver.com/article/018/0006433801?ntype=RANKING",
+          "press": "이데일리"
+        },
+        {
+          "title": "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’",
+          "link": "https://n.news.naver.com/article/082/0001414546?ntype=RANKING",
+          "press": "부산일보"
         }
       ],
       "related_titles": [
-        "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
-        "쿠바 때린 트럼프, '베네수엘라 정권 붕괴'&#160;시나리오 재현할까 [최준영의 글로벌 워치]",
-        "캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 \"막대한 흑자\""
+        "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
+        "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+        "“결혼 안 하면 곧 죽는다고”…'일타 강사' 이지영, 새해 작심 발언",
+        "남양주서 새해 해돋이 본 고교생, 하산길 추락해 숨져",
+        "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’"
       ],
-      "category": "사회/일반"
+      "category": "노동/파업"
     },
     {
       "rank": 4,
-      "keyword": "첫날",
-      "count": 22,
-      "representative_title": "휘발유 최고가격제 해제 첫날 충청권 기름값 하락",
-      "representative_link": "https://n.news.naver.com/article/656/0000197204?ntype=RANKING",
-      "press": "대전일보",
+      "keyword": "공습",
+      "count": 23,
+      "representative_title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
+      "representative_link": "https://n.news.naver.com/article/028/0002839620?ntype=RANKING",
+      "press": "한겨레",
       "related_articles": [
         {
-          "title": "휘발유 최고가격제 해제 첫날 충청권 기름값 하락",
-          "link": "https://n.news.naver.com/article/656/0000197204?ntype=RANKING",
-          "press": "대전일보"
+          "title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
+          "link": "https://n.news.naver.com/article/056/0012324764?ntype=RANKING",
+          "press": "KBS"
+        },
+        {
+          "title": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
+          "link": "https://n.news.naver.com/article/028/0002839622?ntype=RANKING",
+          "press": "한겨레"
+        },
+        {
+          "title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
+          "link": "https://n.news.naver.com/article/028/0002839620?ntype=RANKING",
+          "press": "한겨레"
         }
       ],
       "related_titles": [
-        "휘발유 최고가격제 해제 첫날 충청권 기름값 하락"
+        "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
+        "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
+        "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나"
       ],
       "category": "사회/일반"
     },
     {
       "rank": 5,
-      "keyword": "이스라엘",
+      "keyword": "공격",
       "count": 21,
-      "representative_title": "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’",
-      "representative_link": "https://n.news.naver.com/article/036/0000054667?ntype=RANKING",
-      "press": "한겨레21",
+      "representative_title": "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP",
+      "representative_link": "https://n.news.naver.com/article/310/0000143186?ntype=RANKING",
+      "press": "여성신문",
       "related_articles": [
         {
-          "title": "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’",
-          "link": "https://n.news.naver.com/article/036/0000054667?ntype=RANKING",
-          "press": "한겨레21"
+          "title": "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP",
+          "link": "https://n.news.naver.com/article/310/0000143186?ntype=RANKING",
+          "press": "여성신문"
         }
       ],
       "related_titles": [
-        "진보 돌풍에도 여전한 미국 민주당의 ‘이스라엘 사랑’"
+        "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP"
       ],
-      "category": "국제"
+      "category": "사회/일반"
     }
   ],
   "stock_topics": [
     {
       "rank": 1,
-      "keyword": "테슬라",
-      "count": 7,
-      "representative_title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
-      "representative_link": "https://n.news.naver.com/article/030/0003502907?ntype=RANKING",
-      "press": "전자신문",
+      "keyword": "코스피",
+      "count": 5,
+      "representative_title": "새해부터 '날벼락'...코스피, '초비상'",
+      "representative_link": "https://n.news.naver.com/article/050/0000115215?ntype=RANKING",
+      "press": "한경비즈니스",
       "related_articles": [
         {
-          "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
-          "link": "https://n.news.naver.com/article/030/0003502907?ntype=RANKING",
-          "press": "전자신문"
+          "title": "1등마저 40% 빗나갔다…증권사 코스피 전망 '낙제점'",
+          "link": "https://n.news.naver.com/article/586/0000145500?ntype=RANKING",
+          "press": "시사저널"
         },
         {
-          "title": "\"사람 같네\" 축구 몸싸움에 실수 만회까지…테슬라, 3세대 휴머노이드 공개",
-          "link": "https://n.news.naver.com/article/448/0000661068?ntype=RANKING",
-          "press": "TV조선"
+          "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
+          "link": "https://n.news.naver.com/article/023/0004018889?ntype=RANKING",
+          "press": "조선일보"
         },
         {
-          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-          "link": "https://n.news.naver.com/article/374/0000552465?ntype=RANKING",
-          "press": "SBS Biz"
+          "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
+          "link": "https://n.news.naver.com/article/138/0002253944?ntype=RANKING",
+          "press": "디지털데일리"
+        },
+        {
+          "title": "새해부터 '날벼락'...코스피, '초비상'",
+          "link": "https://n.news.naver.com/article/050/0000115215?ntype=RANKING",
+          "press": "한경비즈니스"
+        },
+        {
+          "title": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\"",
+          "link": "https://n.news.naver.com/article/123/0002397309?ntype=RANKING",
+          "press": "조세일보"
+        }
+      ],
+      "related_titles": [
+        "1등마저 40% 빗나갔다…증권사 코스피 전망 '낙제점'",
+        "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
+        "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
+        "새해부터 '날벼락'...코스피, '초비상'",
+        "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\""
+      ],
+      "category": "주식/코인"
+    },
+    {
+      "rank": 2,
+      "keyword": "테슬라",
+      "count": 5,
+      "representative_title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+      "representative_link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
+      "press": "디지털데일리",
+      "related_articles": [
+        {
+          "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+          "link": "https://n.news.naver.com/article/092/0002451595?ntype=RANKING",
+          "press": "지디넷코리아"
         },
         {
           "title": "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
@@ -194,23 +251,33 @@
           "title": "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
           "link": "https://n.news.naver.com/article/138/0002253966?ntype=RANKING",
           "press": "디지털데일리"
+        },
+        {
+          "title": "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
+          "link": "https://n.news.naver.com/article/665/0000008889?ntype=RANKING",
+          "press": "더스쿠프"
+        },
+        {
+          "title": "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지",
+          "link": "https://n.news.naver.com/article/417/0001169945?ntype=RANKING",
+          "press": "시대신문"
         }
       ],
       "related_titles": [
-        "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
-        "\"사람 같네\" 축구 몸싸움에 실수 만회까지…테슬라, 3세대 휴머노이드 공개",
-        "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+        "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
         "[속보] 테슬라, 전기차 가격 기습 인상&#8943;최대 170만원",
-        "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상"
+        "보조금 마지노선 지킨 테슬라…고가 모델 최대 170만원 기습 인상",
+        "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
+        "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지"
       ],
       "category": "주식/코인"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "keyword": "주식",
-      "count": 4,
-      "representative_title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-      "representative_link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
+      "count": 3,
+      "representative_title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
+      "representative_link": "https://n.news.naver.com/article/243/0000107820?ntype=RANKING",
       "press": "이코노미스트",
       "related_articles": [
         {
@@ -219,9 +286,9 @@
           "press": "머니투데이"
         },
         {
-          "title": "고점 찍고 반토막 난 ‘삼전닉스’…20년간 1월엔 ’싼 주식’이 앞섰다",
-          "link": "https://n.news.naver.com/article/022/0004187557?ntype=RANKING",
-          "press": "세계일보"
+          "title": "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
+          "link": "https://n.news.naver.com/article/003/0014419830?ntype=RANKING",
+          "press": "뉴시스"
         },
         {
           "title": "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
@@ -229,22 +296,22 @@
           "press": "이코노미스트"
         },
         {
-          "title": "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-          "link": "https://n.news.naver.com/article/243/0000107818?ntype=RANKING",
-          "press": "이코노미스트"
-        },
-        {
           "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
           "link": "https://n.news.naver.com/article/008/0005462848?ntype=RANKING",
           "press": "머니투데이"
+        },
+        {
+          "title": "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
+          "link": "https://n.news.naver.com/article/003/0014419830?ntype=RANKING",
+          "press": "뉴시스"
         }
       ],
       "related_titles": [
         "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-        "고점 찍고 반토막 난 ‘삼전닉스’…20년간 1월엔 ’싼 주식’이 앞섰다",
+        "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'",
         "주식 -97% '대폭락' 홍진경 해명?…\"투자자들 위안 됐다면 다행\"",
-        "“1월엔 주식 사면 오른다?”…10년 수익률 따져보니",
-        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]"
+        "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+        "1년 쉰다던 29세 딸, 주식 손실 후 \"1인 크리에이터 하겠다\"…부모는 '한숨'"
       ],
       "category": "주식/코인"
     }
@@ -385,7 +452,7 @@
     {
       "rank": 1,
       "keyword": "서울",
-      "count": 12,
+      "count": 11,
       "representative_title": "2년 만에 꺾인 서울 집값‥올해 부동산은?",
       "representative_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fbmlmb3ppbVlxLUFXZzBPOFd1aXdIY0NsNzdwakZRWmZ5Y09MejVhNnVERlZ1UTVpNy11TVZvaWhRR2JTRl9Tc1F1SElUTmIyMklfYk5QekRHRGNXQWhXaG5iS24tZUlRY0F5Z3ptMWl3YUY5dkZhYUdhWdIBe0FVX3lxTE5LUUJrbFRkQ0h4X3AtdjY1Smh0QnBmRHI2aE1NcmsyS18tM0RoTVlZOE5BUEdPWHIwemdreHFhZHM0Y0N2eWswNWt2SGRtQjJzeWxBcUdOa3FraS1PYzRWcmtvblg2NFFoSkxKRHl4M2Q2MnNiWEhNS1pxYw?oc=5",
       "press": "",
@@ -406,13 +473,13 @@
           "press": ""
         },
         {
-          "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
+          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
           "press": ""
         },
         {
-          "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+          "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
           "press": ""
         }
       ],
@@ -420,8 +487,8 @@
         "2년 만에 꺾인 서울 집값‥올해 부동산은?",
         "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
         "집값 떨어지는데 전셋값은 '껑충'…엇갈리는 서울 강남 아파트",
-        "서울 집값 내리고 경기 올랐다…전국 매매 보합",
-        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화"
+        "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+        "서울 집값 내리고 경기 올랐다…전국 매매 보합"
       ],
       "category": "부동산"
     },
